@@ -1,0 +1,213 @@
+{
+  "id": 89,
+  "slug": "te-matcha-y-ayuno-intermitente-rompe-ayuno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "beneficios-salud-cafeina-matcha",
+  "title": "¿El Té Matcha Rompe el Ayuno Intermitente? Agua vs Latte",
+  "metaDescription": "Diferencia clara entre matcha puro con agua (<6 kcal, compatible con ayuno) frente a añadir leche vegetal, colágeno o endulzantes.",
+  "primaryKeyword": "te matcha rompe el ayuno intermitente",
+  "secondaryKeywords": [
+    "te matcha rompe el ayuno intermitente guia",
+    "te matcha japones te matcha rompe",
+    "beneficios salud cafeina matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver te matcha rompe el ayuno intermitente con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial Puro (Sin aditivos)",
+    "waterTemp": "70–75 °C (solo con agua)",
+    "gramsPerCup": "1,5–2 g (<6 kcal)",
+    "costPerCup": "~0,90 € / taza en ayunas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El té matcha puro batido únicamente con agua no rompe el ayuno intermitente desde el punto de vista metabólico: una ración estándar de 2 gramos aporta apenas entre 5 y 6 kcal, cero azúcares y no provoca pico de insulina. Por el contrario, convertirlo en matcha latte con leche de vaca, bebida de avena, colágeno hidrolizado, aceite MCT o miel sí rompe el ayuno al activar vías digestivas e insulínicas.",
+  "products": [
+    {
+      "name": "Naoki Matcha Superior Blend (40 g)",
+      "badge": "Suave para tomar en ayunas",
+      "bestFor": "Beber solo con agua sin leche ni edulcorantes sin irritar el estómago",
+      "category": "Matcha Ceremonial Blend",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g (20 raciones)",
+      "costPerCupEstimate": "~0,95 € / taza",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "100 % té verde japonés puro sin azúcares ni aromas añadidos",
+        "Bajo contenido en taninos agresivos gracias al sombreado",
+        "Perfil dulce y sedoso que no pide leche ni edulcorantes",
+        "Testado en laboratorio frente a metales pesados"
+      ],
+      "pros": [
+        "Muy gentil con el estómago vacío frente a matchas culinarios baratos",
+        "Aporta L-teanina para mantener energía estable durante la ventana de ayuno",
+        "Disponibilidad continua en Amazon España y Estados Unidos"
+      ],
+      "cons": [
+        "Si tienes estómago muy sensible, conviene empezar con 1 gramo",
+        "Formato pequeño de 40 g si tomas dos tazas al día"
+      ],
+      "analysis": "Cuando tomas matcha en ayunas solo con agua, la calidad de la hoja importa mucho más que en un latte con leche: los grados culinarios baratos son ricos en catequinas astringentes que pueden provocar ligeras náuseas con el estómago vacío. Naoki Superior Blend ofrece un perfil de primera cosecha muy equilibrado, con dulzor natural y baja astringencia, lo que facilita disfrutarlo puro a 72 °C sin necesidad de añadir nada que rompa tu ayuno.",
+      "queryES": "Naoki Matcha Superior Blend ceremonial",
+      "queryUS": "Naoki Matcha Superior Blend ceremonial"
+    },
+    {
+      "name": "Ippodo Tea Sayaka-no-Mukashi (40 g)",
+      "badge": "Máxima suavidad gástrica",
+      "bestFor": "Protocolos de ayuno estrictos donde buscas cero amargor en agua pura",
+      "category": "Matcha Ceremonial Superior",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha Premium",
+      "weightOrCapacity": "40 g (20 raciones)",
+      "costPerCupEstimate": "~1,85 € / taza",
+      "priceRange": "34 € – 42 €",
+      "keySpecs": [
+        "Alta concentración de L-teanina dulce de Uji",
+        "Prácticamente cero astringencia en paladar y estómago",
+        "Puro tencha molido en piedra sin ningún aditivo",
+        "Lata hermética metálica de conservación"
+      ],
+      "pros": [
+        "Sensación cremosa en agua pura sin necesidad de añadir leche",
+        "Ayuda a controlar el apetito matinal sin nerviosismo",
+        "Calidad histórica de Kioto"
+      ],
+      "cons": [
+        "Precio por taza más elevado para uso diario",
+        "Stock intermitente en Amazon"
+      ],
+      "analysis": "Para quienes siguen ayuno intermitente 16/8 y echan de menos la cremosidad de un café con leche por la mañana, Ippodo Sayaka es un aliado excelente. Su riqueza en aminoácidos naturales deja una textura sedosa en boca únicamente con agua a 72–75 °C, haciendo innecesario cualquier chorrito de leche vegetal que interrumpa la ventana de ayuno.",
+      "queryES": "Ippodo Tea Sayaka matcha 40g",
+      "queryUS": "Ippodo Tea Sayaka matcha 40g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "matcha-puro-con-agua-vs-calorias",
+      "heading": "Matcha puro con agua: por qué menos de 6 kcal no rompen el ayuno",
+      "paragraphs": [
+        "A diferencia de una infusión de té verde en bolsita donde tiras las hojas tras infusionar, en el matcha ingieres la hoja entera pulverizada. Eso hace que mucha gente dude sobre si sus macronutrientes interrumpen el estado de ayuno.",
+        "Una ración estándar de 2 gramos de matcha japonés puro aporta aproximadamente entre 5 y 6 kcal, menos de 0,5 g de proteína y prácticamente cero carbohidratos disponibles (el resto es fibra insoluble de la hoja). Esta cantidad mínima no eleva la glucosa en sangre ni desencadena una respuesta insulínica, manteniendo activos los mecanismos de oxidación de grasas y autofagia basal."
+      ]
+    },
+    {
+      "id": "tabla-matcha-agua-latte-suplementos",
+      "heading": "Qué combinaciones rompen el ayuno y cuáles lo respetan",
+      "paragraphs": [
+        "El problema casi nunca es el matcha, sino todo lo que suele acompañarlo en la taza. Incluso un chorrito pequeño de leche de avena contiene maltosa y almidones que disparan la glucemia matinal, y el colágeno en polvo aporta aminoácidos que frenan las rutas de autofagia celular.",
+        "La siguiente tabla resume el impacto real de las preparaciones más habituales según tu objetivo durante el ayuno intermitente."
+      ],
+      "table": {
+        "caption": "Impacto metabólico de distintas formas de tomar matcha en ayunas",
+        "headers": [
+          "Preparación",
+          "Calorías aprox.",
+          "Pico insulina / mTOR",
+          "¿Rompe el ayuno?"
+        ],
+        "rows": [
+          [
+            "Matcha puro (2 g) + agua (70–150 ml)",
+            "5–6 kcal",
+            "Nulo",
+            "No (100 % compatible)"
+          ],
+          [
+            "Matcha + agua + zumo de medio limón",
+            "8–10 kcal",
+            "Mínimo / despreciable",
+            "No (compatible en ayuno metabólico)"
+          ],
+          [
+            "Matcha con colágeno hidrolizado (10 g)",
+            "35–40 kcal",
+            "Activa mTOR (aminoácidos)",
+            "Sí (rompe autofagia)"
+          ],
+          [
+            "Matcha Latte con bebida de avena (200 ml)",
+            "90–120 kcal",
+            "Alto (carbohidratos)",
+            "Sí (rompe por completo)"
+          ],
+          [
+            "Matcha Latte con leche de almendra sin azúcar",
+            "30–40 kcal",
+            "Bajo-medio",
+            "Sí en ayuno estricto; zona gris en control calórico"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "beneficios-del-matcha-en-ayunas",
+      "heading": "Ventajas específicas de tomar matcha durante la ventana de ayuno",
+      "paragraphs": [
+        "Lejos de perjudicar el ayuno, el matcha puro puede hacerlo más llevadero y efectivo. Sus catequinas (en particular la EGCG) favorecen la termogénesis y la movilización de ácidos grasos cuando los niveles de insulina están bajos, mientras que la cafeína ligera ayuda a mantener la concentración matinal.",
+        "Además, la L-teanina modula la respuesta del cortisol matinal y evita la sensación de hambre nerviosa o temblor que muchas personas experimentan al tomar café solo con el estómago vacío."
+      ],
+      "bullets": [
+        "Efecto saciante suave: el líquido caliente o frío con polifenoles reduce los picos subjetivos de apetito.",
+        "Hidratación limpia sin edulcorantes artificiales que puedan estimular el apetito por vía cefálica.",
+        "Energía sostenida de 4 a 6 horas sin bajón glucémico."
+      ]
+    },
+    {
+      "id": "como-evitar-molestias-estomacales-en-ayunas",
+      "heading": "Por qué a algunas personas les da náuseas el matcha en ayunas y cómo evitarlo",
+      "paragraphs": [
+        "Algunas personas notan ardor ligero o náuseas diez minutos después de beber té verde o matcha con el estómago vacío. Esto no significa intolerancia al té, sino una reacción gástrica a los taninos (polifenoles astringentes) cuando no hay alimento que amortigüe la acidez estomacal.",
+        "Para evitarlo, cumple tres reglas sencillas: elige un matcha ceremonial de primera cosecha (más rico en L-teanina y mucho más bajo en taninos que el culinario), reduce la dosis inicial a 1–1,5 gramos y prepara el té con agua a 70–72 °C como máximo, ya que el agua más caliente extrae más catequinas astringentes."
+      ],
+      "callout": {
+        "label": "Precaución con el hierro y los suplementos",
+        "text": "Los polifenoles del matcha reducen la absorción del hierro no hemo si se toman juntos. Si tomas suplementos de hierro por la mañana, sepáralos al menos 60–90 minutos de tu taza de matcha."
+      }
+    },
+    {
+      "id": "cuidado-con-matchas-con-aditivos-ocultos",
+      "heading": "Cuidado con los «matcha latte instantáneos» en sobres",
+      "paragraphs": [
+        "Revisa siempre la lista de ingredientes antes de comprar. Muchos productos etiquetados como «Matcha Mix» o «Matcha Latte Instantáneo» en supermercados contienen azúcar de caña, maltodextrina, leche desnatada en polvo o aceite de coco en polvo.",
+        "Para que tu bebida respete el ayuno intermitente, el envase debe listar un único ingrediente: 100 % té verde japonés (Camellia sinensis) molido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un poco de stevia o eritritol al matcha durante el ayuno?",
+      "answer": "Metabólicamente no aportan calorías ni glucosa, aunque algunos expertos en ayuno estricto evitan el sabor dulce en ayunas porque puede estimular una leve respuesta cefálica de insulina o aumentar las ganas de comer después."
+    },
+    {
+      "question": "¿El matcha con colágeno rompe el ayuno intermitente?",
+      "answer": "Sí. Aunque tenga pocas calorías, el colágeno es proteína pura (aminoácidos como glicina y prolina) que activa la vía mTOR e interrumpe la autofagia, además de requerir digestión proteica."
+    },
+    {
+      "question": "¿Es mejor tomar café solo o matcha en ayunas?",
+      "answer": "Ninguno rompe el ayuno si se toman solo con agua. El matcha suele sentar mejor a quienes sufren acidez o nerviosismo con el café solo en ayunas gracias a su menor acidez y al efecto calmante de la L-teanina."
+    },
+    {
+      "question": "¿Cuántos gramos de matcha puedo tomar durante el ayuno?",
+      "answer": "Entre 1,5 y 2 gramos por taza (unas 5–6 kcal) es la dosis ideal. Si tomas dos tazas espaciadas durante la mañana sigues dentro de un margen calórico insignificante."
+    }
+  ],
+  "relatedSlugs": [
+    "matcha-vs-cafe-cafeina-l-teanina-energia",
+    "cuanta-cafeina-tiene-una-taza-de-te-matcha",
+    "que-es-la-l-teanina-del-matcha-ondas-alfa",
+    "antioxidantes-egcg-matcha-vs-te-verde",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

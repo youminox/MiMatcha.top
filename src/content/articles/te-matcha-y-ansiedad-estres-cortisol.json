@@ -1,0 +1,206 @@
+{
+  "id": 161,
+  "slug": "te-matcha-y-ansiedad-estres-cortisol",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "beneficios-salud-cafeina-matcha",
+  "title": "Té Matcha y Ansiedad: Por Qué Se Tolera Mejor que el Café",
+  "metaDescription": "Cómo la L-teanina modula los picos de adrenalina y cuándo conviene optar por dosis suaves de 1.5 g o Hojicha bajo en cafeína.",
+  "primaryKeyword": "te matcha ansiedad estres cortisol",
+  "secondaryKeywords": [
+    "te matcha ansiedad estres cortisol guia",
+    "te matcha japones te matcha ansiedad",
+    "beneficios salud cafeina matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver te matcha ansiedad estres cortisol con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Yame (Japón)",
+    "grade": "Ceremonial Rico en L-Teanina",
+    "waterTemp": "70–74 °C (menor extracción de cafeína)",
+    "gramsPerCup": "1,5 g – 2 g",
+    "costPerCup": "~0,95 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El té matcha suele tolerarse mucho mejor que el café en personas propensas a la ansiedad porque combina una dosis moderada de cafeína (50–70 mg por taza de 2 g) con entre 30 y 45 mg de L-teanina, un aminoácido que cruza la barrera hematoencefálica, promueve ondas cerebrales alfa y amortigua los picos bruscos de adrenalina y cortisol. Aun así, no es descafeinado: si tienes hipersensibilidad a la cafeína, conviene empezar con 1–1,5 g por la mañana o pasar a té Hojicha tostado.",
+  "products": [
+    {
+      "name": "Naoki Matcha Yame Fragrant Blend (40 g)",
+      "badge": "Alto en L-teanina",
+      "bestFor": "Obtener un perfil suave y rico en aminoácidos calmantes sin astringencia",
+      "category": "Matcha Ceremonial Regional",
+      "originOrMaterial": "Yame, Fukuoka (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g (26 raciones de 1,5 g)",
+      "costPerCupEstimate": "~0,95 € / taza (1,5 g)",
+      "priceRange": "23 € – 28 €",
+      "keySpecs": [
+        "Cultivo sombreado tradicional de Yame rico en L-teanina",
+        "Bajo amargor ideal para preparar con agua templada a 70 °C",
+        "Sabor dulce natural que no exige azúcar añadido",
+        "Lata protectora de 40 g"
+      ],
+      "pros": [
+        "Mayor proporción L-teanina / catequinas que los grados culinarios",
+        "Efecto de enfoque sereno muy limpio con dosis de 1,5 g",
+        "Excelente palatabilidad solo con agua"
+      ],
+      "cons": [
+        "Sigue conteniendo cafeína natural",
+        "Precio superior al de un matcha latte básico"
+      ],
+      "analysis": "Si buscas el famoso efecto de «calma alerta» del matcha para sustituir al café sin sufrir temblores ni nerviosismo, la calidad del té importa tanto como la dosis. Los matchas culinarios crecidos al sol tienen mucha menos L-teanina, mientras que un primera cosecha sombreado de Yame como Naoki Yame Fragrant Blend concentra altos niveles de aminoácidos que suavizan el impacto de la cafeína.",
+      "queryES": "Naoki Matcha Yame Fragrant Blend",
+      "queryUS": "Naoki Matcha Yame Fragrant Blend"
+    },
+    {
+      "name": "Hojicha en Polvo Orgánico Japonés (Té Verde Tostado)",
+      "badge": "Alternativa casi sin cafeína",
+      "bestFor": "Tardes, personas con ansiedad alta o sensibilidad extrema a la cafeína",
+      "category": "Té Japonés Bajo en Cafeína",
+      "originOrMaterial": "Hojas y tallos de té verde japonés tostados",
+      "gradeOrType": "Hojicha en polvo para latte o infusión",
+      "weightOrCapacity": "50 g – 100 g",
+      "costPerCupEstimate": "~0,45 € / taza",
+      "priceRange": "14 € – 22 €",
+      "keySpecs": [
+        "Contenido mínimo de cafeína (aprox. 7–15 mg por taza)",
+        "Notas cálidas de cacao tostado, caramelo y avellana",
+        "Apto para tomar a media tarde o después de cenar",
+        "Se bate igual que el matcha con chasen o espumador"
+      ],
+      "pros": [
+        "No dispara el cortisol ni altera el sueño nocturno",
+        "Sabor reconfortante delicioso en latte caliente",
+        "Muy suave para el estómago"
+      ],
+      "cons": [
+        "No tiene color verde sino marrón tostado",
+        "Menor aporte de EGCG que el matcha crudo"
+      ],
+      "analysis": "Para quienes atraviesan una etapa de estrés agudo o sufren taquicardias con cualquier estimulante, incluso los 60 mg de cafeína de un matcha estándar pueden sobrar por la tarde. El Hojicha en polvo se elabora tostando hojas maduras y tallos a alta temperatura, proceso que volatiliza gran parte de la cafeína y deja un polvo aromático ideal para preparar «hojicha lattes» relajantes sin renunciar al ritual.",
+      "queryES": "hojicha en polvo japones organico",
+      "queryUS": "organic hojicha powder japanese"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanismo-l-teanina-cafeina-y-cortisol",
+      "heading": "La sinergia bioquímica: por qué el matcha no da el «subidón y bajón» del café",
+      "paragraphs": [
+        "Una taza de café solo de filtro o un espresso doble entrega entre 90 y 150 mg de cafeína sin moduladores naturales. Al absorberse rápido en ayunas, estimula el eje hipotálamo-hipofisario-adrenal, elevando de golpe el cortisol y la adrenalina; en personas sensibles o estresadas, eso se traduce en pulso acelerado, manos frías y nerviosismo seguido de fatiga horas después.",
+        "El té matcha japonés aporta menos cafeína por ración (unos 55–70 mg en 2 gramos) y, de forma simultánea, entrega entre 30 y 45 mg de L-teanina. Este aminoácido modula los receptores de glutamato, favorece la actividad cerebral en ondas alfa (asociadas a la atención serena y creativa) y atenúa la respuesta presora y ansiosa de la cafeína."
+      ]
+    },
+    {
+      "id": "comparativa-cafe-matcha-dosis-suave-hojicha",
+      "heading": "Comparativa de impacto nervioso: Café vs Matcha vs Hojicha",
+      "paragraphs": [
+        "No todas las bebidas con cafeína afectan igual al sistema nervioso. Esta tabla compara cifras orientativas por ración para ayudarte a calibrar tu tolerancia."
+      ],
+      "table": {
+        "caption": "Cafeína, L-teanina y respuesta típica al estrés por ración",
+        "headers": [
+          "Bebida",
+          "Cafeína aprox.",
+          "L-teanina aprox.",
+          "Efecto típico en personas ansiosas"
+        ],
+        "rows": [
+          [
+            "Café espresso / filtro (200 ml)",
+            "90–140 mg",
+            "0 mg",
+            "Pico rápido de alerta; riesgo alto de nerviosismo"
+          ],
+          [
+            "Matcha estándar (2 g)",
+            "55–70 mg",
+            "30–45 mg",
+            "Energía sostenida y estable durante 4–5 horas"
+          ],
+          [
+            "Matcha dosis suave (1,2–1,5 g)",
+            "35–48 mg",
+            "20–32 mg",
+            "Tolerancia excelente incluso en sensibilidad moderada"
+          ],
+          [
+            "Hojicha en polvo (2 g)",
+            "7–15 mg",
+            "10–15 mg",
+            "Prácticamente nulo impacto estimulante; apto tarde"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-tomar-matcha-si-tienes-ansiedad",
+      "heading": "Reglas prácticas para tomar matcha sin disparar tu ansiedad",
+      "paragraphs": [
+        "Incluso con L-teanina, el momento y la forma de tomar el matcha cambian mucho la respuesta fisiológica. El error más frecuente es beberlo en ayunas nada más despertar, cuando el pico natural de cortisol matutino ya está en su punto máximo del día.",
+        "Espera entre 60 y 90 minutos tras levantarte —idealmente después de un desayuno con proteína o grasas saludables— y empieza con una dosis moderada de 1,5 gramos en lugar de 2,5 o 3 gramos. Además, evita añadir azúcares refinados o siropes: las fluctuaciones de glucosa en sangre imitan y amplifican los síntomas físicos de ansiedad."
+      ],
+      "callout": {
+        "label": "Truco de temperatura para menor cafeína",
+        "text": "Preparar el matcha con agua a 70 °C (o incluso en frío con leche) resulta más suave para el estómago y ofrece una percepción mucho más dulce y calmada que usar agua a 85 °C."
+      }
+    },
+    {
+      "id": "cuando-evitar-matcha-y-elegir-hojicha",
+      "heading": "Cuándo conviene reducir la dosis o pasarse al Hojicha",
+      "paragraphs": [
+        "Si notas opresión en el pecho, insomnio nocturno o inquietud motora tras tomar matcha, no lo fuerces: significa que tu umbral actual de cafeína es más bajo o que estás acumulando otras fuentes (chocolate negro, refrescos, pre-entrenos).",
+        "Corta toda fuente de cafeína al menos 8 a 10 horas antes de acostarte y, para el antojo de media tarde, sustituye el matcha verde por Hojicha en polvo tostado. Conservarás el ritual de batir con leche caliente sin comprometer tu descanso."
+      ],
+      "bullets": [
+        "Elige siempre matcha ceremonial de primera cosecha: tiene más L-teanina que el grado culinario.",
+        "No superes 1 taza al día si estás en una etapa de estrés elevado o sueño ligero.",
+        "Evita tomarlo con el estómago completamente vacío para prevenir náuseas por taninos."
+      ]
+    },
+    {
+      "id": "matcha-y-sueno-nocturno",
+      "heading": "Impacto en el sueño: la vida media de la cafeína sigue aplicando",
+      "paragraphs": [
+        "Un mito extendido dice que la cafeína del matcha «no quita el sueño» gracias a la L-teanina. Aunque la L-teanina suaviza la sensación subjetiva de excitación durante el día, la molécula de cafeína sigue teniendo una vida media de unas 5 horas en el organismo.",
+        "Tomar un matcha de 2 gramos a las cinco de la tarde significa llegar a las diez de la noche con la mitad de esa cafeína todavía circulando, reduciendo la profundidad del sueño reparador y empeorando la tolerancia al estrés al día siguiente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El té matcha puede provocar ansiedad si soy muy sensible a la cafeína?",
+      "answer": "Sí, aunque mucho menos que el café. El matcha contiene cafeína real (alrededor de 30–35 mg por gramo). Si eres muy sensible, usa dosis pequeñas de 1–1,5 g por la mañana después de comer."
+    },
+    {
+      "question": "¿El matcha sube o baja el cortisol?",
+      "answer": "Como cualquier bebida con cafeína, en dosis altas o en ayunas puede elevar transitoriamente el cortisol, aunque de forma mucho más moderada que el café gracias a la acción amortiguadora de la L-teanina."
+    },
+    {
+      "question": "¿Es mejor tomar matcha con agua o en matcha latte para evitar nerviosismo?",
+      "answer": "Tomarlo en matcha latte con leche entera o bebida vegetal sin azúcar después de desayunar ralentiza ligeramente el vaciado gástrico y hace que la absorción sea aún más gradual y suave para el estómago."
+    },
+    {
+      "question": "¿A qué hora máxima recomiendan tomar la última taza?",
+      "answer": "Para proteger la arquitectura del sueño profundo —clave para regular el estrés—, lo ideal es no tomar matcha después de las 14:00 o 15:00 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "matcha-vs-cafe-cafeina-l-teanina-energia",
+    "cuanta-cafeina-tiene-una-taza-de-te-matcha",
+    "que-es-la-l-teanina-del-matcha-ondas-alfa",
+    "antioxidantes-egcg-matcha-vs-te-verde",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

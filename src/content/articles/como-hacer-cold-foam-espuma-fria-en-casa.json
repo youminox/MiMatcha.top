@@ -1,0 +1,195 @@
+{
+  "id": 132,
+  "slug": "como-hacer-cold-foam-espuma-fria-en-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "espumadores-electricos-matcha",
+  "title": "Cómo Hacer Cold Foam (Espuma Fría) Densa para Iced Matcha",
+  "metaDescription": "Tres fórmulas probadas (con leche desnatada, nata ligera o avena barista) usando espumador de mano o jarra en modo frío.",
+  "primaryKeyword": "como hacer espuma fria cold foam matcha",
+  "secondaryKeywords": [
+    "como hacer espuma fria cold foam matcha guia",
+    "te matcha japones como hacer espuma",
+    "espumadores electricos matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver como hacer espuma fria cold foam matcha con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial o Latte",
+    "waterTemp": "4–6 °C (lácteo) / 75 °C (base)",
+    "gramsPerCup": "2 g matcha + 60 ml cold foam",
+    "costPerCup": "~1,15 € en casa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer cold foam (espuma fría) densa y estable en casa para tu iced matcha latte necesitas líquidos muy fríos de nevera (4 °C) y proteínas o grasa suficiente para atrapar aire sin calor. Tienes tres fórmulas fiables: la ligera de proteína alta (70 ml de leche desnatada fría), la clásica de cafetería dulce (40 ml de nata para montar + 30 ml de leche entera + 1 cdta de sirope) y la vegana (70 ml de avena o soja barista bien fría), batidas 25–30 segundos con espumador eléctrico.",
+  "products": [
+    {
+      "name": "Subminimal NanoFoamer Lithium Espumador Recargable",
+      "badge": "Microespuma de cafetería",
+      "bestFor": "Conseguir un cold foam sedoso sin burbujas grandes tipo jabón",
+      "category": "Espumadores Eléctricos",
+      "originOrMaterial": "Acero inoxidable y cuerpo resistente al agua",
+      "gradeOrType": "Rejilla NanoScreen + motor recargable USB-C",
+      "weightOrCapacity": "Portátil de alto par",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "45 € – 59 €",
+      "keySpecs": [
+        "Incluye dos rejillas NanoScreen para regular la densidad de la crema",
+        "Batería de litio recargable con potencia constante",
+        "Apto para leche fría, nata ligera y bebidas vegetales barista",
+        "Resistencia al agua IPX4 para lavar bajo el grifo"
+      ],
+      "pros": [
+        "Logra una textura brillante y elástica superior a los espumadores de muelle barato",
+        "No pierde fuerza a mitad del batido como ocurre con pilas gastadas",
+        "También sirve para texturizar leche caliente para latte art"
+      ],
+      "cons": [
+        "Precio claramente superior al de un espumador básico de 12 €",
+        "Requiere cuidar las rejillas finas al guardarlas"
+      ],
+      "analysis": "La diferencia entre una espuma fría que se desinfla en dos minutos y un cold foam cremoso que cae en cascada sobre el hielo está en el tamaño de las burbujas. Mientras los espumadores de muelle simples meten burbujas grandes de aire, el Subminimal NanoFoamer hace pasar la leche fría a través de una micromalla a alta velocidad, generando una crema satinada idéntica a la de una cafetería de especialidad.",
+      "queryES": "Subminimal NanoFoamer Lithium espumador",
+      "queryUS": "Subminimal NanoFoamer Lithium milk frother"
+    },
+    {
+      "name": "Zulay Kitchen Milk Boss Espumador de Mano",
+      "badge": "Opción económica eficaz",
+      "bestFor": "Preparar cold foam rápido a diario con presupuesto ajustado",
+      "category": "Espumadores Eléctricos",
+      "originOrMaterial": "Acero inoxidable y ABS",
+      "gradeOrType": "Espiral clásica de alta rotación",
+      "weightOrCapacity": "Compacto con soporte",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "12 € – 16 €",
+      "keySpecs": [
+        "Cabezal espiral que monta nata ligera y leche en 25 segundos",
+        "Fácil de usar en cualquier vaso estrecho o jarra",
+        "Incluye soporte metálico vertical",
+        "Mantenimiento inmediato bajo el chorro de agua"
+      ],
+      "pros": [
+        "Muy barato y versátil para matcha y café frío",
+        "Funciona especialmente bien con la fórmula de nata + leche",
+        "Ocupa un espacio mínimo en la cocina"
+      ],
+      "cons": [
+        "Con leche vegetal normal (no barista) genera burbujas más gruesas",
+        "Usa pilas AA"
+      ],
+      "analysis": "Si no quieres gastar cincuenta euros en un espumador profesional, un modelo de mano fiable como el Zulay Milk Boss cumple con creces cuando usas la mezcla adecuada de nata y leche fría. Al trabajar dentro de un vaso alto y estrecho, su espiral incorpora aire con rapidez y deja la espuma lista en menos de medio minuto para coronar tu iced matcha.",
+      "queryES": "Zulay Kitchen Milk Boss espumador",
+      "queryUS": "Zulay Kitchen Milk Boss frother"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-del-cold-foam-estable",
+      "heading": "Por qué se hunde o se desinfla el cold foam (y cómo evitarlo)",
+      "paragraphs": [
+        "En las bebidas calientes, el vapor desnaturaliza parcialmente las proteínas de la leche y las vuelve flexibles para atrapar aire. En frío no cuentas con ayuda térmica, de modo que la estabilidad depende al 100 % de la temperatura inicial (4–6 °C), el contenido proteico o graso y el recipiente donde bates.",
+        "Si intentas espumar leche del tiempo o en un bol ancho poco profundo, el cabezal solo salpica y forma burbujas grandes que desaparecen antes de tocar el hielo. Usa siempre un vaso estrecho o jarra de 250 ml fría y sumerge el espumador en ángulo de 45 grados."
+      ]
+    },
+    {
+      "id": "tres-formulas-probadas-cold-foam",
+      "heading": "Las tres fórmulas probadas de cold foam para iced matcha",
+      "paragraphs": [
+        "Según busques menos calorías, textura dulce de cafetería o una opción 100 % vegetal, elige una de estas tres proporciones exactas."
+      ],
+      "table": {
+        "caption": "Comparativa de las tres bases de cold foam en casa",
+        "headers": [
+          "Fórmula",
+          "Ingredientes exactos (fríos)",
+          "Tiempo batido",
+          "Resultado en vaso"
+        ],
+        "rows": [
+          [
+            "1. Ligera alta proteína",
+            "70 ml leche desnatada fría + gota vainilla",
+            "30–35 s",
+            "Espuma firme, ligera, muy pocas calorías"
+          ],
+          [
+            "2. Clásica dulce (Sweet Cream)",
+            "40 ml nata 35 % + 30 ml leche entera + 5 ml sirope arce",
+            "20–25 s",
+            "Crema densa brillante que cae en cascada"
+          ],
+          [
+            "3. Vegana Barista",
+            "70 ml bebida de avena o soja barista fría",
+            "30–35 s",
+            "Textura sedosa estable sin lácteos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-con-espumador-mano-vs-jarra",
+      "heading": "Cómo batir con espumador de mano frente a jarra eléctrica en modo frío",
+      "paragraphs": [
+        "Con espumador de mano: vierte los 70 ml de base fría en un vaso alto. Enciende el espumador cerca de la superficie durante los primeros 5 segundos para introducir aire y luego bájalo al centro durante 20 segundos para homogeneizar y pulir las burbujas. Para la fórmula con nata, detente en cuanto espese como yogur líquido; si bates de más harás mantequilla o nata montada rígida que no se mezcla.",
+        "Con jarra espumadora eléctrica (como Cecotec o Aeroccino): selecciona el botón de modo frío (luz azul) con el accesorio de espiral puesto. El ciclo automático dura unos 60–75 segundos y entrega una espuma muy uniforme sin esfuerzo."
+      ],
+      "callout": {
+        "label": "Cold foam de matcha vs cold foam blanco",
+        "text": "Puedes hacer dos versiones visuales: iced matcha tradicional en capas (leche abajo, shot de matcha verde en medio y cold foam blanco de vainilla arriba) o bien batir 2 g de matcha disuelto en 20 ml de agua dentro del propio cold foam para coronar agua de coco o leche fría."
+      }
+    },
+    {
+      "id": "como-montar-el-iced-matcha-perfecto",
+      "heading": "Montaje del vaso para que la espuma flote intacta",
+      "paragraphs": [
+        "Llena un vaso transparente de 350 ml con cubitos de hielo grandes hasta el borde superior: el hielo actúa como plataforma física que frena la caída de la espuma. Añade tu base líquida fría (150 ml de leche o agua de coco) y el shot de matcha batido dejando al menos tres centímetros libres arriba.",
+        "Vierte el cold foam despacio apoyando el chorro sobre el cubito de hielo más alto. En cuestión de segundos verás el efecto cascada sin que el té se enturbie."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-con-bebidas-vegetales",
+      "heading": "Por qué fallan algunas bebidas vegetales normales",
+      "paragraphs": [
+        "Las bebidas vegetales estándar de almendra o arroz contienen más de un 95 % de agua y casi cero proteína o emulgente, por lo que es físicamente imposible que mantengan una espuma fría estable más de diez segundos.",
+        "Si tomas leche vegetal, busca en el envase la etiqueta «Barista» (especialmente en avena o soja): incorporan aceites vegetales y reguladores de acidez diseñados para retener microburbujas tanto en frío como en vapor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué la leche desnatada espuma más en frío que la entera?",
+      "answer": "La proteína de la leche es la responsable de formar la estructura de las burbujas, mientras que la grasa pesa y tiende a aplastarlas si no está batida en forma de nata espesa. Por eso la leche desnatada fría da una espuma seca y muy voluminosa."
+    },
+    {
+      "question": "¿Puedo hacer cold foam sin espumador eléctrico?",
+      "answer": "Sí, agitando con fuerza la leche desnatada o la avena barista fría dentro de un tarro de cristal con tapa durante 40 segundos, aunque el volumen y la suavidad serán menores que con espumador."
+    },
+    {
+      "question": "¿Se puede guardar el cold foam sobrante en la nevera?",
+      "answer": "No conviene: a los 20 minutos las fases líquida y gaseosa empiezan a separarse. Prepara justo los 60–70 ml que vas a consumir en el momento."
+    },
+    {
+      "question": "¿Qué endulzante funciona mejor dentro de la espuma fría?",
+      "answer": "Los endulzantes líquidos como sirope de arce, sirope de vainilla o miel diluida se integran al instante en frío, a diferencia del azúcar blanco que se queda en el fondo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-espumadores-electricos-matcha",
+    "mejores-jarras-espumadoras-leche-matcha-latte",
+    "subminimal-nanofoamer-lithium-espumador-matcha",
+    "zulay-kitchen-milk-boss-espumador-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": 38,
+  "slug": "receta-iced-matcha-latte-en-capas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Iced Matcha Latte en Capas: Secreto de Densidad y Receta",
+  "metaDescription": "Aprende cómo lograr el efecto degradado perfecto en vaso con hielo usando leche fría, sirope ligero y un shot concentrado de matcha a 75 °C.",
+  "primaryKeyword": "receta iced matcha latte en capas",
+  "secondaryKeywords": [
+    "receta iced matcha latte en capas guia",
+    "te matcha japones receta iced matcha",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver receta iced matcha latte en capas con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial Primera Cosecha",
+    "waterTemp": "75 °C (shot) / 4 °C (leche)",
+    "gramsPerCup": "2,5 g / vaso 300 ml",
+    "costPerCup": "~1,15 € en casa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1065,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El secreto para lograr un iced matcha latte en capas nítidas consiste en jugar con la densidad y la temperatura: llena el vaso con hielo abundante, añade sirope en el fondo, vierte 180 ml de leche muy fría (mayor densidad) y termina vertiendo despacio sobre un cubo de hielo un shot concentrado de 2,5 g de matcha batido con solo 45 ml de agua a 75 °C.",
+  "products": [
+    {
+      "name": "Naoki Matcha Superior Blend (40 g)",
+      "badge": "Ideal para Iced Latte",
+      "bestFor": "Mantener un verde jade intenso y sabor dulce al mezclarse con leche fría",
+      "category": "Matcha Ceremonial",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g (16–20 lattes)",
+      "costPerCupEstimate": "~1,15 € / vaso",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Primera cosecha sombreada con color verde vibrante",
+        "Baja astringencia incluso en bebidas sin azúcar",
+        "Se disuelve con facilidad en poca agua",
+        "Envase hermético protector de luz"
+      ],
+      "pros": [
+        "El contraste visual verde sobre leche blanca es espectacular",
+        "Sabor limpio con ligeras notas de nuez que combinan con avena",
+        "Precio muy equilibrado para tomar a diario"
+      ],
+      "cons": [
+        "Conviene pasarlo a lata si tardas más de un mes en acabarlo",
+        "Exige tamizado previo para no dejar puntos oscuros en el hielo"
+      ],
+      "analysis": "En un iced matcha latte en capas, el color es tan importante como el sabor porque la capa superior queda expuesta a la vista. Naoki Superior Blend aporta el verde esmeralda intenso propio de la primera cosecha de Kagoshima unido al cuerpo dulce de Uji. Al batir 2,5 gramos en 45 ml de agua a 75 °C obtienes un concentrado denso que flota sobre la leche fría sin teñirla de golpe ni dejar notas amargas.",
+      "queryES": "Naoki Matcha Superior Blend ceremonial",
+      "queryUS": "Naoki Matcha Superior Blend first harvest"
+    },
+    {
+      "name": "Vaso de Cristal Borosilicato Doble Pared / Alto 350 ml",
+      "badge": "Presentación de cafetería",
+      "bestFor": "Lucir el degradado de capas sin que la condensación moje la mesa",
+      "category": "Cristalería Matcha",
+      "originOrMaterial": "Vidrio borosilicato resistente al choque térmico",
+      "gradeOrType": "350 ml – 400 ml",
+      "weightOrCapacity": "Set de 2 o 4 unidades",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "15 € – 22 €",
+      "keySpecs": [
+        "Transparencia óptica para ver el degradado de capas",
+        "Soporta hielo frío y shot tibio sin agrietarse",
+        "Altura adecuada para 180 ml de leche más hielo",
+        "Apto para lavavajillas"
+      ],
+      "pros": [
+        "Evita que el hielo se derrita rápido por el calor de la mano",
+        "No transfiere olores ni sabores metálicos",
+        "Realza el efecto visual del matcha en suspensión"
+      ],
+      "cons": [
+        "Más delicado ante golpes que un vaso de vidrio grueso",
+        "Requiere pajita reutilizable para remover bien desde el fondo"
+      ],
+      "analysis": "Para que las capas se aprecien con claridad y el hielo no diluya la bebida en tres minutos, un vaso alto de vidrio borosilicato de unos 350 ml marca la diferencia. Su baja conductividad térmica ralentiza el deshielo y evita el charco de condensación en el escritorio, manteniendo las franjas blanca y verde bien definidas hasta que decidas remover.",
+      "queryES": "vaso cristal borosilicato iced latte 350 ml",
+      "queryUS": "borosilicate glass iced matcha latte cup"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-de-densidades-y-temperaturas",
+      "heading": "Por qué se forman las capas: densidad, azúcar y temperatura",
+      "paragraphs": [
+        "Cuando ves un iced matcha latte de cafetería perfectamente dividido en franjas, no hay trucos ocultos ni espesantes: es pura física de fluidos. Los líquidos más fríos y con mayor contenido en azúcares, grasas o proteínas son más densos y tienden a quedarse en la parte inferior del vaso.",
+        "Por el contrario, el shot de matcha batido con agua a 75 °C es más ligero y ligeramente tibio, por lo que flota de forma natural encima de la leche fría. Si bates el matcha con leche fría desde el principio o viertes agua tibia desde muy alto, ambas fases se mezclarán al instante."
+      ],
+      "bullets": [
+        "Capa inferior (más densa): sirope o endulzante líquido.",
+        "Capa media: leche entera o bebida vegetal fría de nevera (4 °C).",
+        "Capa superior (menos densa): concentrado de matcha en agua."
+      ]
+    },
+    {
+      "id": "tabla-ingredientes-y-orden-vertido",
+      "heading": "Proporciones exactas y orden de montaje del vaso",
+      "paragraphs": [
+        "Un vaso alto de 300 a 350 ml es el tamaño óptimo. Necesitas suficiente hielo para que haga de barrera física y frene la caída del té verde cuando lo viertas."
+      ],
+      "table": {
+        "caption": "Orden de capas y cantidades para un vaso de 300–350 ml",
+        "headers": [
+          "Orden",
+          "Ingrediente",
+          "Cantidad",
+          "Función en el vaso"
+        ],
+        "rows": [
+          [
+            "1 (Fondo)",
+            "Sirope de vainilla, arce o agave",
+            "5 – 10 ml (opcional)",
+            "Aumenta densidad base y aporta dulzor"
+          ],
+          [
+            "2 (Estructura)",
+            "Hielo en cubos grandes",
+            "6 – 8 cubos (llenar 3/4)",
+            "Enfría la leche y frena el vertido del matcha"
+          ],
+          [
+            "3 (Cuerpo)",
+            "Leche entera o Avena Barista fría",
+            "180 ml",
+            "Crea la franja blanca densa central"
+          ],
+          [
+            "4 (Tope)",
+            "2,5 g matcha + 45 ml agua a 75 °C",
+            "45 – 50 ml",
+            "Forma la capa verde flotante con crema"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-shot-concentrado",
+      "heading": "Cómo preparar el shot concentrado de matcha sin grumos",
+      "paragraphs": [
+        "Tamiza 2,5 gramos de matcha ceremonial dentro de un cuenco o vaso medidor con pico vertedor. Añade solo 45 ml de agua a 75 °C; no uses más agua o el shot quedará demasiado diluido y perderá color vibrante sobre la leche.",
+        "Bate con intensidad en movimiento «W» durante 20 segundos con un chasen o espumador eléctrico hasta formar una pasta líquida homogénea y con microespuma superficial. Déjala reposar diez segundos mientras colocas el hielo en el vaso."
+      ],
+      "callout": {
+        "label": "Truco del cubo de hielo",
+        "text": "Al verter el shot de matcha sobre la leche, apunta directamente al centro de un cubo de hielo que sobresalga. El hielo dispersará el chorro hacia los lados y evitará que penetre hasta el fondo."
+      }
+    },
+    {
+      "id": "mejor-leche-para-efecto-degradado",
+      "heading": "Qué leche mantiene mejor las capas separadas",
+      "paragraphs": [
+        "La leche entera fresca y la bebida de avena barista son las que generan una frontera más limpia entre el blanco y el verde, ya que su contenido en proteínas y grasas les otorga mayor densidad específica que al agua.",
+        "Las bebidas vegetales muy ligeras, como la leche de arroz o algunas leches de almendra con menos del 2 % de fruto seco, tienen una densidad casi idéntica a la del agua: en ellas el matcha tiende a descender formando nubes rápidas en lugar de una capa nítida."
+      ]
+    },
+    {
+      "id": "errores-comunes-iced-matcha",
+      "heading": "Errores que estropean el iced matcha latte en capas",
+      "paragraphs": [
+        "El fallo número uno es usar poco hielo. Si pones solo dos cubitos, la leche no se frena y el chorro de matcha cae directo al fondo mezclando toda la bebida antes de llegar a la mesa. Llena al menos tres cuartas partes del vaso con hielo compacto.",
+        "El segundo error es batir el matcha con agua demasiado caliente (90–100 °C). Además de amargar el té verde, un shot muy caliente derrite el hielo superior al instante, creando una capa aguada en la superficie."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede batir el matcha directamente con agua fría para hacer el iced latte?",
+      "answer": "Sí, usando un bote agitador cerrado (shaker) con agua fría, pero el polvo tarda más en hidratarse y genera menos crema. Batir primero con 45 ml de agua a 75 °C disuelve mejor los aromas y produce una capa superior más bonita."
+    },
+    {
+      "question": "¿Hay que remover las capas antes de beberlo?",
+      "answer": "Sí. Las capas sirven para apreciar la calidad del matcha y disfrutar de la presentación, pero al beberlo conviene remover con la pajita para integrar el té, la leche fría y el sirope del fondo."
+    },
+    {
+      "question": "¿Cómo evitar que el hielo agüe la bebida demasiado rápido?",
+      "answer": "Utiliza cubos de hielo grandes y macizos en lugar de hielo picado, enfría la leche en la nevera previamente y emplea solo 45 ml de agua tibia para el concentrado de matcha."
+    },
+    {
+      "question": "¿Qué grado de matcha necesito para que quede verde brillante?",
+      "answer": "Necesitas matcha ceremonial de primera cosecha. Los matchas culinarios tienen un tono verde oliva o amarillento que se vuelve grisáceo al mezclarse con leche fría."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "receta-mango-matcha-latte-helado",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

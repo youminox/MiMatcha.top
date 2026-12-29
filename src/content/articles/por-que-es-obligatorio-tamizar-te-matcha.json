@@ -1,0 +1,172 @@
+{
+  "id": 54,
+  "slug": "por-que-es-obligatorio-tamizar-te-matcha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tazones-chawan-kits-matcha",
+  "title": "Por Qué Es Obligatorio Tamizar el Té Matcha Antes de Batir",
+  "metaDescription": "La física de la electricidad estática en partículas de 5 micras y cómo 5 segundos con un tamiz furui eliminan el 95% de los grumos.",
+  "primaryKeyword": "por que tamizar el te matcha",
+  "secondaryKeywords": [
+    "por que tamizar el te matcha guia",
+    "te matcha japones por que tamizar",
+    "tazones chawan kits matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver por que tamizar el te matcha con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Japón (técnica tradicional)",
+    "grade": "Aplicable a todo matcha fino",
+    "waterTemp": "70–75 °C (tras tamizar)",
+    "gramsPerCup": "2–3 g pasados por tamiz furui",
+    "costPerCup": "Elimina el 95 % de grumos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 995,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Es obligatorio tamizar el té matcha antes de añadir agua porque sus partículas miden entre 5 y 10 micras y se agrupan por electricidad estática y humedad ambiente formando bolitas compactas. Cuando tocan el agua, esas bolitas se sellan por fuera y quedan secas por dentro; pasar el polvo 5 segundos por un tamiz fino (furui) elimina el 95 % de los grumos.",
+  "products": [
+    {
+      "name": "Tamiz Colador de Acero Inoxidable Malla Fina (Furui) para Matcha",
+      "badge": "Malla ultrafina 30-40 mesh",
+      "bestFor": "Deshacer aglomerados por estática en 5 segundos antes de batir",
+      "category": "Tamices Furui",
+      "originOrMaterial": "Acero inoxidable 304",
+      "gradeOrType": "Malla fina específica para matcha",
+      "weightOrCapacity": "Diámetro 7–8 cm (apoyo perfecto sobre chawan)",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "8 € – 15 €",
+      "keySpecs": [
+        "Malla fina calibrada para polvo de 5–10 micras",
+        "Acero inoxidable que no oxida ni retiene olores",
+        "Aro o mango adaptable al borde del cuenco chawan",
+        "Fácil limpieza con un golpecito en seco o aclarado rápido"
+      ],
+      "pros": [
+        "Garantiza una suspensión sedosa incluso con chasen o espumador eléctrico",
+        "Evita desperdiciar té en bolitas flotantes amargas",
+        "Dura prácticamente toda la vida sin mantenimiento complejo"
+      ],
+      "cons": [
+        "Hay que secarlo al 100 % si se lava antes de volver a tamizar polvo seco",
+        "Los coladores de té en hebra tienen malla demasiado gruesa y no sirven igual"
+      ],
+      "analysis": "A diferencia de un colador grande de cocina con agujeros amplios pensados para harina gruesa o pasta, un tamiz específico de malla fina (como los furui japoneses) obliga a que cada microaglomerado de matcha se rompa al ser presionado suavemente con el chashaku o una cuchara. Este modelo de acero inoxidable de 7–8 cm encaja directamente sobre la boca de un chawan o taza ancha, evitando que el polvo vuele fuera del cuenco. Es probablemente el accesorio más barato y con mayor impacto inmediato en la textura de tu taza.",
+      "queryES": "tamiz colador matcha acero inoxidable malla fina",
+      "queryUS": "matcha sifter stainless steel fine mesh"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-fisica-de-los-grumos-en-particulas-de-5-micras",
+      "heading": "La física detrás de los grumos: estática y partículas de 5 micras",
+      "paragraphs": [
+        "El té matcha no es un té soluble como el café instantáneo: no se disuelve químicamente en el agua, sino que queda suspendido en ella. Para lograr esa textura cremosa en boca, los molinos de granito pulverizan la hoja de tencha hasta alcanzar un tamaño de partícula de entre 5 y 10 micras (más fino que el talco).",
+        "A esa escala microscópica, las fuerzas electrostáticas (fuerzas de Van der Waals) y la mínima humedad del aire superan el peso de cada partícula individual, haciendo que se atraigan y formen pequeñas esferas apretadas dentro de la lata. Cuanto más fino y de mejor calidad es un matcha ceremonial, más tendencia tiene a apelmazarse."
+      ],
+      "bullets": [
+        "Tensión superficial del agua: al caer sobre una bolita de matcha sin tamizar, el agua moja la capa exterior formando una costra gelatinosa que atrapa polvo seco dentro.",
+        "Efecto del batidor: ni un chasen de 100 púas ni un espumador eléctrico logran romper con facilidad esas esferas selladas una vez flotan en el líquido.",
+        "Resultado en boca: tropezones amargos flotando en la espuma y poso pastoso en el fondo del cuenco."
+      ]
+    },
+    {
+      "id": "comparativa-matcha-tamizado-vs-sin-tamizar",
+      "heading": "Diferencia real en taza: matcha tamizado frente a sin tamizar",
+      "paragraphs": [
+        "Hacer la prueba lado a lado despeja cualquier duda en una sola mañana. Aunque batas el mismo tiempo y a la misma temperatura, el comportamiento del polvo en contacto con el agua cambia radicalmente."
+      ],
+      "table": {
+        "caption": "Impacto del tamizado previo en la preparación (2 g en 70 ml)",
+        "headers": [
+          "Variable en taza",
+          "Sin tamizar",
+          "Tamizado 5 segundos con furui"
+        ],
+        "rows": [
+          [
+            "Tiempo de batido necesario",
+            "35–45 segundos (y aún quedan grumos)",
+            "15–20 segundos hasta espuma uniforme"
+          ],
+          [
+            "Grumos visibles",
+            "Frecuentes en superficie y fondo",
+            "Prácticamente cero (reducción >95 %)"
+          ],
+          [
+            "Altura y finura de espuma",
+            "Irregular, burbujas grandes",
+            "Microespuma densa y cremosa"
+          ],
+          [
+            "Sensación en boca",
+            "Arenosa o con chispazos amargos",
+            "Sedosa, homogénea y más dulce"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-tamizar-en-5-segundos-sin-ensuciar",
+      "heading": "Cómo tamizar el matcha en 5 segundos sin manchar la encimera",
+      "paragraphs": [
+        "Tamizar no requiere botes especiales ni procesos lentos. Apoya el colador de malla fina directamente sobre tu cuenco chawan completamente seco, añade tus 2 o 2,5 gramos de matcha encima de la rejilla y desliza suavemente el dorso de tu chashaku o una cucharita seca presionando en círculos contra la malla.",
+        "Verás caer una nube fina y aireada en el fondo del cuenco. Da dos golpecitos suaves al borde del tamiz para que caigan los últimos restos y retíralo. Si preparas matcha todos los días, ni siquiera necesitas lavar el tamiz con agua tras cada uso: basta con darle un toque seco sobre el fregadero para que no quede humedad."
+      ],
+      "callout": {
+        "label": "Error típico al tamizar",
+        "text": "Asegúrate de que tanto el cuenco como el tamiz estén 100 % secos antes de echar el polvo. Si el colador conserva una gota de agua del lavado anterior, el matcha se pegará a la malla formando una pasta verde."
+      }
+    },
+    {
+      "id": "sirve-tamizar-un-lote-entero-de-golpe",
+      "heading": "¿Conviene tamizar toda la lata de golpe para ahorrar tiempo?",
+      "paragraphs": [
+        "Algunos aficionados tamizan los 30 g de golpe en un bote (natsume o lata hermética) para ganar esos cinco segundos cada mañana. En Japón, los maestros del té sí tamizan justo antes de una ceremonia para varios invitados y guardan el polvo en el natsume durante unas horas.",
+        "Para uso doméstico diario a lo largo de semanas, sin embargo, es mejor tamizar solo la dosis que vas a beber al instante. Al tamizar toda la lata de una vez introduces aire y humedad ambiental entre las partículas, acelerando la oxidación; además, al cabo de pocos días la estática volverá a agrupar parte del polvo."
+      ]
+    },
+    {
+      "id": "que-hacer-si-no-tienes-tamiz-a-mano",
+      "heading": "Solución de emergencia si hoy no tienes un tamiz en casa",
+      "paragraphs": [
+        "Si acabas de recibir tu primer matcha y todavía no tienes colador fino, puedes minimizar los grumos usando la técnica de la «pasta previa» (muy útil también para koicha o matcha latte).",
+        "Pon los 2 gramos de té en el cuenco seco, añade apenas 10 ml (dos cucharaditas) de agua tibia a 70 °C y mezcla despacio con el chasen o una cuchara aplastando suavemente contra el fondo hasta obtener una pasta verde brillante y lisa. Una vez sin grumos, añade el resto del agua (60 ml) y bate en W con normalidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve un colador de cocina normal para tamizar matcha?",
+      "answer": "Sirve en caso de apuro si tiene malla metálica fina (no los de plástico con agujeros grandes), aunque los tamices específicos de matcha (30–40 mesh) airean mucho mejor las partículas de 5 micras."
+    },
+    {
+      "question": "¿Si uso espumador eléctrico también tengo que tamizar?",
+      "answer": "Sí, incluso más que con el chasen. El cabezal pequeño de alambre del espumador eléctrico empuja las bolitas secas hacia los lados sin romperlas si no has tamizado antes."
+    },
+    {
+      "question": "¿Por qué mi matcha viejo hace más grumos que uno nuevo?",
+      "answer": "Cuando un envase lleva tiempo abierto absorbe humedad ambiental, lo que une las partículas con más fuerza. En ese caso, tamizar y hacer primero una pasta con 10 ml de agua resuelve el problema."
+    },
+    {
+      "question": "¿Se pierde cantidad de té al tamizar?",
+      "answer": "Prácticamente nada (menos de 0,05 g si das un golpecito suave al aro). Todo lo que queda arriba son bolitas que, al presionarlas con el dorso de la cuchara, pasan íntegramente al cuenco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-preparacion-te-matcha",
+    "mejores-tazones-chawan-ceramica-matcha",
+    "mejores-tamices-coladores-furui-matcha",
+    "mejores-kits-matcha-para-regalar",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

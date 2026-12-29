@@ -1,0 +1,211 @@
+{
+  "id": 109,
+  "slug": "cosechas-matcha-ichibancha-nibancha-sanbancha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "matcha-ceremonial-origenes",
+  "title": "Ichibancha vs Nibancha y Sanbancha: Las Cosechas del Matcha",
+  "metaDescription": "Por qué los brotes de primavera de abril-mayo concentran el máximo dulzor umami mientras las cosechas de verano sirven para repostería.",
+  "primaryKeyword": "cosechas te matcha ichibancha nibancha",
+  "secondaryKeywords": [
+    "cosechas te matcha ichibancha nibancha guia",
+    "te matcha japones cosechas te matcha",
+    "matcha ceremonial origenes"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver cosechas te matcha ichibancha nibancha con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji, Nishio, Kagoshima (Japón)",
+    "grade": "1.ª (Ichibancha) vs 2.ª y 3.ª cosecha",
+    "waterTemp": "70–75 °C (Ichibancha)",
+    "gramsPerCup": "2 g / 65 ml",
+    "costPerCup": "0,55 € – 1,80 € según cosecha"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1090,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El término Ichibancha designa la primera cosecha anual de té verde japonés (finales de abril a mayo), cuyos brotes tiernos acumulan las reservas de nutrientes del invierno y ofrecen el mayor nivel de L-teanina, clorofila y dulzor umami, imprescindibles para el matcha ceremonial. Nibancha (segunda cosecha, junio-julio) y Sanbancha (tercera, agosto-septiembre) reciben más sol estival, desarrollan mayor proporción de catequinas astringentes y se destinan a lattes, helados y repostería.",
+  "products": [
+    {
+      "name": "Ippodo Tea Sayaka-no-Mukashi (40 g)",
+      "badge": "Ejemplo puro de Ichibancha",
+      "bestFor": "Comprobar en taza el dulzor y la cremosidad de la primera cosecha",
+      "category": "Matcha Ceremonial Primera Cosecha",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "100 % Ichibancha sombreado",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~1,85 € / taza",
+      "priceRange": "34 € – 42 €",
+      "keySpecs": [
+        "Elaborado exclusivamente con brotes tiernos de primavera",
+        "Altísima concentración de L-teanina y bajo amargor",
+        "Color verde jade brillante y textura cremosa en usucha",
+        "Molienda tradicional en piedra en Kioto"
+      ],
+      "pros": [
+        "Experiencia sensorial limpia sin necesidad de endulzantes",
+        "Aroma dulce característico del tencha de primavera",
+        "Referencia indiscutible de lo que debe ser un grado ceremonial"
+      ],
+      "cons": [
+        "Precio elevado para usar en recetas con leche o azúcar",
+        "Stock intermitente en Amazon según temporada"
+      ],
+      "analysis": "Si nunca has probado la diferencia real entre una primera cosecha auténtica y un matcha comercial genérico, Ippodo Sayaka-no-Mukashi es la referencia más clara. Al elaborarse con brotes Ichibancha sombreados durante semanas en Uji, la planta frena la conversión de aminoácidos en polifenoles amargos. El resultado en taza solo con agua a 75 °C es sedoso, dulce y con un umami prolongado que desaparece por completo en las cosechas de verano.",
+      "queryES": "Ippodo Tea Sayaka matcha 40g",
+      "queryUS": "Ippodo Tea Sayaka matcha 40g"
+    },
+    {
+      "name": "Jade Leaf Matcha Culinary Grade (100 g)",
+      "badge": "Ejemplo equilibrado de Nibancha",
+      "bestFor": "Matcha latte diario, batidos y repostería donde el té debe destacar",
+      "category": "Matcha Culinario / Segunda Cosecha",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Segunda cosecha (Nibancha) ecológica",
+      "weightOrCapacity": "100 g (50 raciones)",
+      "costPerCupEstimate": "~0,45 € / ración",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Perfil robusto que atraviesa leche, azúcar y chocolate",
+        "Certificación ecológica JAS / USDA",
+        "Bolsa con cierre hermético de 100 gramos",
+        "Color verde intenso superior al de polvos genéricos de tercera cosecha"
+      ],
+      "pros": [
+        "Coste por ración muy económico para recetas diarias",
+        "Sabor firme con ligero amargor agradable en lattes y horneados",
+        "Disponibilidad continua en Amazon"
+      ],
+      "cons": [
+        "Resulta astringente si se bebe solo con agua en estilo usucha",
+        "Menor dulzor natural que un ceremonial de mayo"
+      ],
+      "analysis": "La segunda cosecha (Nibancha) no es sinónimo de mal té, sino de un propósito distinto. Jade Leaf Culinary utiliza hojas recogidas tras la primavera que conservan buen color pero aportan un nervio tánico superior. En un bizcocho, un tiramisú o un matcha latte con bebida de avena, esa firmeza vegetal evita que el té desaparezca entre grasas y azúcares, mientras ahorras más de la mitad respecto a un ceremonial.",
+      "queryES": "Jade Leaf Matcha Culinary 100g",
+      "queryUS": "Jade Leaf Matcha Culinary Grade 100g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciclo-anual-del-te-en-japon",
+      "heading": "Cómo funciona el calendario de cosechas de la Camellia sinensis",
+      "paragraphs": [
+        "La planta del té entra en letargo durante el invierno japonés. Durante esos meses fríos, el arbusto concentra aminoácidos y nutrientes en sus raíces para impulsar la brotación primaveral. Cuando llegan abril y mayo (alrededor del Hachijuhachiya, el día 88 tras el inicio de la primavera), emergen las yemas más tiernas y ricas del año.",
+        "Tras esa primera recogida, la planta vuelve a rebrotar con el calor y las horas de sol del verano japonés. Cada ciclo sucesivo crece más rápido, pero la radiación solar acelera la transformación química dentro de la hoja: la L-teanina dulce se convierte en catequinas más astringentes y la textura de la hoja se vuelve más fibrosa."
+      ]
+    },
+    {
+      "id": "diferencias-quimicas-ichibancha-nibancha-sanbancha",
+      "heading": "Tabla comparativa: Ichibancha frente a Nibancha y Sanbancha",
+      "paragraphs": [
+        "En la etiqueta de un buen matcha japonés suele figurar «First Harvest» o «Ichibancha» cuando es grado ceremonial. Si la marca omite el dato de cosecha y vende 100 gramos por 12 euros, casi con total seguridad estás comprando Nibancha, Sanbancha o incluso cosecha de otoño (Aki-bancha)."
+      ],
+      "table": {
+        "caption": "Características técnicas según el momento de recolección en Japón",
+        "headers": [
+          "Cosecha",
+          "Época del año",
+          "L-Teanina (dulzor)",
+          "Catequinas (astringencia)",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "Ichibancha (1.ª)",
+            "Abril – Mayo",
+            "Muy alta",
+            "Baja-media",
+            "Usucha y Koicha ceremonial"
+          ],
+          [
+            "Nibancha (2.ª)",
+            "Junio – Julio",
+            "Media",
+            "Media-alta",
+            "Matcha latte y cocina gourmet"
+          ],
+          [
+            "Sanbancha (3.ª)",
+            "Agosto – Septiembre",
+            "Baja",
+            "Alta",
+            "Repostería industrial, helados, batidos"
+          ],
+          [
+            "Shuto-bancha / Otoño",
+            "Octubre",
+            "Muy baja",
+            "Muy alta",
+            "Extractos o tés económicos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "papel-del-sombreado-en-primera-cosecha",
+      "heading": "El sombreado previo: el secreto que multiplica el efecto del Ichibancha",
+      "paragraphs": [
+        "No basta con recolectar en mayo para obtener un gran matcha. En las semanas previas a la cosecha Ichibancha (entre 20 y 30 días antes), los productores cubren los campos de tencha con mallas negras o esteras tradicionales de paja (honzu) bloqueando hasta el 85–90 % de la luz solar.",
+        "Al quedarse a oscuras, la planta produce un exceso de clorofila para intentar captar luz —de ahí el verde jade eléctrico— y retiene la L-teanina sin transformarla en polifenoles amargos. En las cosechas Nibancha y Sanbancha el periodo de sombreado suele ser más corto (o inexistente en calidades básicas), lo que explica su tono verde oliva apagado."
+      ],
+      "callout": {
+        "label": "Señal visual rápida en tu cocina",
+        "text": "Un Ichibancha auténtico pinta el papel blanco de un verde esmeralda luminoso y huele a crema dulce o alga fresca. Un Sanbancha suele verse amarillento o marrón-oliva y desprende un olor plano a heno o espinaca cocida."
+      }
+    },
+    {
+      "id": "cuando-conviene-elegir-nibancha",
+      "heading": "Por qué Nibancha tiene todo el sentido en lattes y cocina",
+      "paragraphs": [
+        "Existe la idea equivocada de que solo merece la pena comprar Ichibancha para todo. Si mezclas un matcha ceremonial delicado con 200 ml de leche de avena, sirope de vainilla o chocolate blanco, la grasa y el dulzor de la leche tapan sus matices sutiles.",
+        "Un buen Nibancha —preferiblemente sombreado unos días— conserva suficiente clorofila y tiene un punto amargo más marcado que corta la grasa de la leche, aportando sabor reconocible a té verde por la mitad de precio."
+      ],
+      "bullets": [
+        "Para beber solo con agua: exige siempre 100 % Ichibancha.",
+        "Para matcha latte diario sin azúcar: mezcla de Ichibancha tardío o Nibancha premium.",
+        "Para bizcochos, galletas o helados: Nibancha o Sanbancha de origen japonés."
+      ]
+    },
+    {
+      "id": "como-leer-etiquetas-para-evitar-enganos",
+      "heading": "Cómo verificar la cosecha antes de comprar en Amazon",
+      "paragraphs": [
+        "Dado que la palabra «Ceremonial» no está regulada legalmente en Europa ni en Estados Unidos, algunas marcas etiquetan como ceremonial polvos de segunda cosecha. Busca menciones explícitas como «First Harvest», «1st Flush», «Ichibancha» o «Spring Harvest», junto con la prefectura japonesa de origen (Uji, Nishio, Yame, Kagoshima).",
+        "Desconfía de latas muy baratas que no indican si el té proviene de primera cosecha ni detallan su región en Japón."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El matcha Ichibancha tiene más o menos cafeína que el Nibancha?",
+      "answer": "El Ichibancha suele tener algo más de cafeína natural porque los brotes jóvenes protegen su crecimiento con alcaloides, pero su altísima concentración de L-teanina suaviza la absorción y evita el nerviosismo."
+    },
+    {
+      "question": "¿Se puede mezclar Ichibancha y Nibancha en un mismo bote?",
+      "answer": "Sí, muchas marcas comerciales crean «blends» o mezclas combinando una base de primera cosecha tardía con segunda cosecha temprana para equilibrar precio, color y cuerpo en bebidas con leche."
+    },
+    {
+      "question": "¿Por qué el Sanbancha es más amargo?",
+      "answer": "Porque las hojas crecen bajo el sol intenso de verano. La luz solar activa la síntesis de catequinas (EGCG y polifenoles), que son excelentes antioxidantes pero aportan un sabor mucho más astringente y seco."
+    },
+    {
+      "question": "¿En qué mes llega a las tiendas el Ichibancha más fresco del año?",
+      "answer": "La recolección se realiza entre finales de abril y mayo; tras el procesado a tencha, el reposo breve en frío y la molienda en piedra, los lotes más frescos empiezan a llegar a Europa y América entre junio y julio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-ceremonial-calidad-precio",
+    "mejores-marcas-te-matcha-japones-amazon",
+    "mejores-te-matcha-ecologicos-certificados-bio",
+    "ippodo-tea-sayaka-matcha-ceremonial",
+    "mejores-te-matcha-latte-culinario"
+  ]
+}

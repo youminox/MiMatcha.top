@@ -1,0 +1,204 @@
+{
+  "id": 275,
+  "slug": "por-que-es-caro-el-te-matcha-ceremonial",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "matcha-ceremonial-origenes",
+  "title": "Por Qué Es Caro el Auténtico Té Matcha Ceremonial de Japón",
+  "metaDescription": "Desglose real del coste de producción: mano de obra en cosecha manual, sombreado, rendimiento de 40 g por hora en piedra y flete aéreo.",
+  "primaryKeyword": "por que es caro el te matcha ceremonial",
+  "secondaryKeywords": [
+    "por que es caro el te matcha ceremonial guia",
+    "te matcha japones por que es",
+    "matcha ceremonial origenes"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver por que es caro el te matcha ceremonial con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Nishio / Yame (Japón)",
+    "grade": "Ceremonial Primera Cosecha (Ichibancha)",
+    "waterTemp": "75 °C",
+    "gramsPerCup": "2 g / 65 ml",
+    "costPerCup": "0,90 € – 2,20 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El auténtico té matcha ceremonial japonés cuesta entre 25 € y 55 € los 30–40 gramos por cuatro cuellos de botella reales: requiere cubrir las plantaciones bajo sombra durante 20–30 días, solo utiliza los brotes más jóvenes de la primera cosecha de primavera (Ichibancha), se despalilla eliminando venas y tallos para obtener tencha puro, y cada molino tradicional de piedra de granito produce únicamente entre 30 y 40 gramos de polvo por hora.",
+  "products": [
+    {
+      "name": "Ippodo Tea Ikuyo-no-Mukashi (30 g / 100 g)",
+      "badge": "Mejor equilibrio japonés",
+      "bestFor": "Disfrutar de auténtico matcha molido en piedra de Kioto sin disparar el coste por taza",
+      "category": "Matcha Ceremonial Diario",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial clásico",
+      "weightOrCapacity": "30 g (lata) / 100 g (bolsa)",
+      "costPerCupEstimate": "0,90 € – 1,35 € / taza",
+      "priceRange": "20 € – 48 €",
+      "keySpecs": [
+        "Elaborado por Ippodo Tea Co. en Kioto con molienda tradicional",
+        "La bolsa de 100 g sitúa la taza por debajo de 1,00 €",
+        "Color verde esmeralda y aroma fresco de Uji",
+        "Versátil para usucha y matcha latte"
+      ],
+      "pros": [
+        "Demuestra la diferencia real frente a polvos baratos sin ser inaccesible",
+        "Formato de 100 g muy rentable para consumo diario",
+        "Consistencia histórica garantizada"
+      ],
+      "cons": [
+        "Stock fluctuante en Amazon",
+        "Ligero toque astringente si se bebe muy caliente"
+      ],
+      "analysis": "Entender por qué cuesta lo que cuesta el matcha ceremonial ayuda también a detectar cuándo una marca ofrece un precio justo. Ippodo Ikuyo en formato de 100 gramos es el ejemplo perfecto de equilibrio: obtienes tencha japonés auténtico molido en piedra en Kioto por menos de un euro la taza de 2 gramos, algo que ni una cafetería de especialidad puede igualar.",
+      "queryES": "Ippodo Tea Ikuyo matcha 30g 100g",
+      "queryUS": "Ippodo Tea Ikuyo matcha 30g 100g"
+    },
+    {
+      "name": "Naoki Matcha Superior Blend (40 g)",
+      "badge": "Puerta de entrada fiable",
+      "bestFor": "Comprobar la calidad de primera cosecha japonesa por ~0,95 € la ración",
+      "category": "Matcha Ceremonial Blend",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~0,95 € / taza",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Hojas de primera cosecha de primavera (Ichibancha)",
+        "Lata de 40 g con buen rendimiento por gramo",
+        "Bajo amargor y fácil disolución",
+        "Disponibilidad continua en Amazon"
+      ],
+      "pros": [
+        "Uno de los ceremonial auténticos más accesibles por taza",
+        "Sabor suave para iniciarse sin azúcar",
+        "Envío rápido Prime"
+      ],
+      "cons": [
+        "Menor complejidad aromática que los single-cultivar de concurso"
+      ],
+      "analysis": "Si quieres probar un ceremonial japonés legítimo sin gastar 40 euros en una sola lata, Naoki Superior Blend es la puerta de entrada más honesta en Amazon: primera cosecha japonesa real, sabor dulce y un precio cercano a los 20 € los 40 gramos.",
+      "queryES": "Naoki Matcha Superior Blend ceremonial",
+      "queryUS": "Naoki Matcha Superior Blend ceremonial"
+    }
+  ],
+  "sections": [
+    {
+      "id": "desglose-fases-produccion-tencha",
+      "heading": "Los cinco factores físicos que multiplican el precio del matcha ceremonial",
+      "paragraphs": [
+        "Un té verde Sencha japonés de buena calidad cuesta alrededor de 10–15 € por 100 gramos. ¿Por qué 30 gramos de matcha ceremonial pueden costar el triple? Porque la materia prima (tencha) y su transformación siguen un proceso agrícola e industrial completamente distinto y muy intensivo en mano de obra."
+      ],
+      "table": {
+        "caption": "Costes y cuellos de botella de la cadena del matcha ceremonial japonés",
+        "headers": [
+          "Fase del proceso",
+          "Impacto en rendimiento / coste",
+          "Efecto en la taza"
+        ],
+        "rows": [
+          [
+            "Sombreado 20–30 días (Tana / Kabuse)",
+            "Estructuras de malla, mano de obra y menor rendimiento por hectárea",
+            "Dispara L-teanina (umami) y clorofila"
+          ],
+          [
+            "Primera cosecha (Ichibancha)",
+            "Solo 1 vez al año (abril-mayo); brotes tiernos de menor peso",
+            "Dulzor natural sin amargor seco"
+          ],
+          [
+            "Despalillado a tencha",
+            "Se descartan tallos y nervios (pérdida de ~30 % de peso útil)",
+            "Textura sedosa y cero sabor leñoso"
+          ],
+          [
+            "Molino de granito (Ishiusu)",
+            "Solo 30–40 gramos por hora por cada molino",
+            "Partícula de 5–10 micras que no raspa"
+          ],
+          [
+            "Flete aéreo refrigerado y envase",
+            "Transporte rápido desde Japón en latas selladas con nitrógeno",
+            "Frescura cromática y aroma intactos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuello-de-botella-molino-granito",
+      "heading": "El cuello de botella del molino de granito: 40 gramos a la hora",
+      "paragraphs": [
+        "Este es el dato que más sorprende a quien visita una fábrica en Uji: un molino tradicional de piedra de granito (ishiusu) gira despacio, a unas 30–60 revoluciones por minuto, produciendo apenas entre 30 y 40 gramos de matcha por hora —es decir, una lata pequeña por cada hora de funcionamiento continuo.",
+        "No se puede acelerar la rotación porque la fricción calentaría la piedra por encima de 45 °C, quemando los compuestos aromáticos volátiles y volviendo el polvo amarronado. Los matchas baratos de supermercado suelen pulverizarse con molinos industriales de chorro de aire (jet mills) o bolas metálicas que producen kilos por minuto, generando partículas más gruesas o recalentadas."
+      ],
+      "callout": {
+        "label": "Comparativa rápida de coste por taza",
+        "text": "Una lata de 30 € (30 g) equivale a 2,00 € por taza de 2 g: sigue siendo más barata que un café latte para llevar (3,50–4,50 €), pero con hojas japonesas de primera cosecha."
+      }
+    },
+    {
+      "id": "cosecha-manual-y-despalillado",
+      "heading": "Por qué se descarta casi un tercio de la hoja cosechada",
+      "paragraphs": [
+        "Tras recoger los brotes tiernos de mayo y aplicarles vapor durante 15–20 segundos para detener la oxidación, las hojas se secan sin enrollarse. Antes de moler, unas máquinas de corriente de aire y cribas separan la lámina tierna de la hoja (tencha) de los tallos, venas centrales y peciolos.",
+        "Esas partes fibrosas contienen mucha celulosa y taninos amargos que arruinarían la cremosidad del usucha. Al eliminarlas, el productor pierde cerca de un 30 % del volumen cosechado, concentrando el coste agrícola en la parte más delicada."
+      ],
+      "bullets": [
+        "Los matchas baratos de cocina muelen la hoja entera (incluidos tallos), resultando más amarillentos y arenosos.",
+        "El tencha puro antes de moler se conserva en cámaras frigoríficas a baja temperatura y se muele bajo demanda para que no se oxide."
+      ]
+    },
+    {
+      "id": "escasez-global-y-flete-aereo",
+      "heading": "Demanda mundial disparada y transporte en frío desde Japón",
+      "paragraphs": [
+        "En los últimos años la demanda mundial de matcha japonés ha crecido mucho más rápido que la superficie cultivable en Uji, Nishio o Kagoshima, donde además escasea el relevo generacional de agricultores especializados. Dado que la cosecha ceremonial de primavera solo ocurre una vez al año, la oferta es físicamente limitada.",
+        "Además, el matcha es extremadamente sensible al calor y a la humedad de los barcos cargueros: las marcas serias lo envían por transporte aéreo desde Japón en envases opacos sellados al vacío o con gas inerte, sumando logística de alto coste al precio final en Europa o América."
+      ]
+    },
+    {
+      "id": "senales-de-alarma-matcha-muy-barato",
+      "heading": "Cuándo desconfiar de un supuesto «matcha ceremonial» demasiado barato",
+      "paragraphs": [
+        "Si ves en Amazon una bolsa de 200 gramos etiquetada como «Matcha Ceremonial Japonés» por 14 €, los números simplemente no cuadran. Ningún productor en Japón puede cultivar bajo sombra, despalillar tencha de primavera y molerlo en piedra a ese precio.",
+        "Detrás de esos precios suele haber té verde chino molido industrialmente, cosechas tardías de otoño con poca L-teanina o mezclas envejecidas de almacén. Para latte diario o repostería basta un buen culinario de 100 g por ~20 €, pero si buscas auténtico ceremonial japonés, el umbral realista arranca en torno a 0,85–1,20 € por taza."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el precio normal por gramo de un buen matcha ceremonial japonés?",
+      "answer": "En gama ceremonial diaria fiable (como Naoki, Mizuba o Ippodo Ikuyo), el precio razonable oscila entre 0,45 € y 0,80 € por gramo (es decir, 15 € a 28 € por 30–40 g). Los grados de concurso o koicha premium pueden superar 1,20 € por gramo."
+    },
+    {
+      "question": "¿Por qué el matcha chino es mucho más barato que el japonés?",
+      "answer": "En China suele procesarse con calor seco en sartén (en lugar de vapor), a menudo sin sombreado prolongado, usando cosechas múltiples y molienda industrial rápida. El resultado es un polvo más amarillento y amargo."
+    },
+    {
+      "question": "¿Compensa comprar matcha ceremonial si siempre le pongo leche?",
+      "answer": "Para un matcha latte diario es más inteligente comprar un ceremonial de entrada o latte-grade en formato de 60–100 g (como Ippodo Ikuyo 100 g o Encha Latte), reservando las latas caras de 30 g para tomarlas solas con agua."
+    },
+    {
+      "question": "¿Cómo sé si una lata cara realmente está fresca?",
+      "answer": "Revisa la fecha de consumo preferente (normalmente 6–12 meses desde el envasado), comprueba que la lata tenga sello interior hermético y fíjate en el color al abrir: debe ser verde jade vivo, nunca verde parduzco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-ceremonial-calidad-precio",
+    "mejores-marcas-te-matcha-japones-amazon",
+    "mejores-te-matcha-ecologicos-certificados-bio",
+    "ippodo-tea-sayaka-matcha-ceremonial",
+    "mejores-te-matcha-latte-culinario"
+  ]
+}

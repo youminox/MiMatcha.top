@@ -1,0 +1,197 @@
+{
+  "id": 272,
+  "slug": "trufas-nama-chocolate-matcha-japones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Trufas Nama Chocolate de Matcha (Estilo Royce Japón)",
+  "metaDescription": "Solo 4 ingredientes (chocolate blanco, nata, mantequilla y matcha) para crear los famosos cubos fundentes de chocolate japonés en casa.",
+  "primaryKeyword": "nama chocolate matcha receta",
+  "secondaryKeywords": [
+    "nama chocolate matcha receta guia",
+    "te matcha japones nama chocolate matcha",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver nama chocolate matcha receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial Diario o Culinario Premium",
+    "waterTemp": "50–60 °C (infusión en nata)",
+    "gramsPerCup": "15 g + 5 g espolvoreado",
+    "costPerCup": "~0,45 € por trufa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Nama Chocolate de matcha (popularizado por la casa Royce' de Hokkaido) es una ganache sedosa de chocolate blanco y nata fresca enriquecida con mantequilla que se funde literalmente en la lengua. La clave para que no quede blando ni empalagoso es respetar la proporción 2:1 entre chocolate blanco de cobertura (mínimo 30 % manteca de cacao) y nata al 35 %, incorporando 15 gramos de matcha tamizado para cortar el dulzor.",
+  "products": [
+    {
+      "name": "Naoki Matcha Superior Blend (40 g)",
+      "badge": "Color esmeralda en el rebozado",
+      "bestFor": "Lograr un verde vivo tanto dentro de la ganache como en el espolvoreado final",
+      "category": "Matcha Ceremonial Blend",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g",
+      "costPerCupEstimate": "~0,95 € / 2 g",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Verde esmeralda intenso ideal para el espolvoreado exterior sin amargar",
+        "Molienda ultrafina que se funde en el chocolate sin textura arenosa",
+        "Bajo amargor directo al tocar la lengua",
+        "Envase hermético de conservación"
+      ],
+      "pros": [
+        "El recubrimiento exterior sabe dulce y umami, nada áspero",
+        "Aporta un contraste visual espectacular frente al blanco crema",
+        "Rinde para dos tandas completas de 25 trufas"
+      ],
+      "cons": [
+        "Más caro que un matcha culinario básico si solo lo usas dentro de la masa"
+      ],
+      "analysis": "En el Nama Chocolate, una parte del matcha va dentro de la ganache y otra se espolvorea cruda por fuera justo antes de servir. Si usas un polvo culinario amargo para el acabado exterior, el primer contacto con la lengua resultará seco y áspero. Naoki Superior Blend aporta un verde brillante de primera cosecha con dulzor natural que convierte cada cubo en un bocado equilibrado.",
+      "queryES": "Naoki Matcha Superior Blend ceremonial",
+      "queryUS": "Naoki Matcha Superior Blend ceremonial"
+    },
+    {
+      "name": "Molde Cuadrado de Silicona o Acero 15x15 cm + Tamiz Fino",
+      "badge": "Corte limpio tipo joyería",
+      "bestFor": "Desmoldar bloques uniformes de 1,5 cm de grosor sin romper los bordes",
+      "category": "Accesorios de Repostería",
+      "originOrMaterial": "Silicona platino / Acero inoxidable",
+      "gradeOrType": "Molde cuadrado de repostería",
+      "weightOrCapacity": "15 x 15 cm (25–36 cubos)",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "10 € – 16 €",
+      "keySpecs": [
+        "Medidas compactas ideales para 400 g de chocolate blanco",
+        "Bordes rectos que evitan desperdiciar recortes laterales",
+        "Forrado rápido con papel vegetal para desmoldar en bloque",
+        "Apto para frigorífico y lavavajillas"
+      ],
+      "pros": [
+        "Permite obtener cubos idénticos de 2,5 x 2,5 cm estilo Royce",
+        "Muy fácil de limpiar tras enfriar la ganache"
+      ],
+      "cons": [
+        "Si usas un molde demasiado grande (>20 cm), los cubos quedarán muy finos"
+      ],
+      "analysis": "La presentación icónica del Nama Chocolate japonés exige cubos altos y simétricos de unos 1,5 a 2 cm de altura. Un molde cuadrado de 15 x 15 cm forrado con papel de hornear te da exactamente el grosor adecuado para cortar 25 cubos limpios con un cuchillo caliente.",
+      "queryES": "molde cuadrado reposteria 15x15 cm",
+      "queryUS": "6 inch square baking pan brownie"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-nama-chocolate",
+      "heading": "Por qué se llama «Nama» y qué lo diferencia de un bombón normal",
+      "paragraphs": [
+        "En japonés, la palabra «nama» (生) significa crudo o fresco, y en pastelería japonesa se utiliza para describir postres elaborados con crema fresca no sometida a largas cocciones ni conservantes. A diferencia de los bombones europeos con cobertura crujiente temperada, el Nama Chocolate no tiene cáscara dura.",
+        "Es un bloque puro de ganache de alta densidad enriquecida con un toque de mantequilla sin sal que permanece firme en nevera pero se derrite exactamente a 34–35 °C al entrar en contacto con el paladar."
+      ]
+    },
+    {
+      "id": "ingredientes-y-proporciones-exactas",
+      "heading": "Ingredientes exactos y tabla de proporciones críticas",
+      "paragraphs": [
+        "Al tener solo cuatro ingredientes, la calidad del chocolate blanco marca el 70 % del resultado. Evita las tabletas económicas de supermercado cargadas de azúcar y grasas vegetales añadidas: busca chocolate blanco de cobertura con al menos un 30–35 % de manteca de cacao."
+      ],
+      "table": {
+        "caption": "Fórmula equilibrada para 25 cubos (molde 15 x 15 cm)",
+        "headers": [
+          "Ingrediente",
+          "Cantidad exacta",
+          "Función técnica en la ganache"
+        ],
+        "rows": [
+          [
+            "Chocolate blanco de cobertura (32 %+ manteca cacao)",
+            "400 g (picado fino)",
+            "Estructura sólida al enfriar y cremosidad"
+          ],
+          [
+            "Nata líquida para montar (35 % MG)",
+            "180 ml",
+            "Emulsión fresca y textura fundente («nama»)"
+          ],
+          [
+            "Mantequilla sin sal a temperatura ambiente",
+            "20 g",
+            "Brillo sedoso y punto de fusión en boca"
+          ],
+          [
+            "Té matcha japonés tamizado (interior + exterior)",
+            "15 g (masa) + 5 g (cobertura)",
+            "Sabor umami, color verde y equilibrio frente al azúcar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-sin-cortar-ganache",
+      "heading": "Preparación paso a paso para una emulsión perfecta sin grumos",
+      "paragraphs": [
+        "Forra un molde cuadrado de 15 x 15 cm con papel de hornear dejando pestañas sobresalientes por los lados para desmoldar luego con facilidad. Pica el chocolate blanco en trozos muy pequeños en un bol amplio resistente al calor.",
+        "Calienta los 180 ml de nata en un cazo hasta que empiece a humear con pequeñas burbujas en los bordes (sin hervir a borbotones). Retira del fuego, tamiza los 15 gramos de matcha encima y bate con varillas hasta disolverlo por completo en la nata verde. Vierte la nata caliente sobre el chocolate picado, espera 2 minutos sin tocar para que funda y mezcla suavemente desde el centro con una espátula de silicona. Cuando esté homogéneo, añade los 20 g de mantequilla en dados pequeños e integra hasta obtener una crema brillante y espesa."
+      ],
+      "callout": {
+        "label": "No batas con varillas eléctricas",
+        "text": "Mezcla la ganache siempre con espátula en movimientos lentos circulares desde el centro. Si introduces aire con batidora, perderá la densidad aterciopelada típica de Royce."
+      }
+    },
+    {
+      "id": "enfriado-y-corte-perfecto",
+      "heading": "El secreto del corte limpio y el espolvoreado final",
+      "paragraphs": [
+        "Vierte la mezcla en el molde, alisa la superficie golpeando suavemente el molde contra la encimera para sacar burbujas de aire y refrigera un mínimo de 4 horas (mejor toda la noche) hasta que esté completamente firme.",
+        "Para cortar cubos perfectos sin que el cuchillo arrastre la ganache, sumerge un cuchillo largo de hoja lisa en agua muy caliente, sécalo con un paño limpio y realiza un corte vertical firme de arriba abajo sin serrar. Limpia y calienta el cuchillo tras cada corte. Por último, tamiza los 5 gramos de matcha reservados por todas las caras justo antes de servir."
+      ],
+      "bullets": [
+        "Si hace mucho calor en tu cocina, mete el bloque 15 minutos en el congelador antes de cortar.",
+        "Espolvorea el matcha final poco antes de servir para que no absorba humedad en la nevera."
+      ]
+    },
+    {
+      "id": "conservacion-y-regalo",
+      "heading": "Conservación en frío y trucos para regalar",
+      "paragraphs": [
+        "Al contener nata fresca y mantequilla, el Nama Chocolate debe conservarse siempre refrigerado en un recipiente hermético entre 2 °C y 6 °C, donde aguanta perfecto hasta 7 días (también puedes congelarlo hasta un mes antes de espolvorear).",
+        "Sácalo de la nevera 5 minutos antes de comer para que alcance su punto máximo de fundido en boca."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi ganache de chocolate blanco quedó demasiado blanda?",
+      "answer": "Suele ocurrir por usar chocolate blanco de mesa con demasiada azúcar y poca manteca de cacao, o por superar la proporción de nata (por ejemplo usar 200 ml para 300 g de chocolate). Respeta los 400 g de cobertura por 180 ml de nata."
+    },
+    {
+      "question": "¿Se puede hacer Nama Chocolate con chocolate negro en lugar de blanco?",
+      "answer": "Sí, pero el chocolate negro cubre el color verde y parte del sabor del matcha. Con chocolate blanco obtienes el contraste verde esmeralda icónico y el perfil lácteo suave de Japón."
+    },
+    {
+      "question": "¿Puedo añadir un chorrito de licor como hace Royce?",
+      "answer": "En Japón muchas versiones llevan 10 ml de Kirsch o ron blanco, aunque en el de matcha suele omitirse para no tapar el aroma del té verde. Si te gusta, añádelo junto con la mantequilla."
+    },
+    {
+      "question": "¿Cuánto duran las trufas fuera de la nevera?",
+      "answer": "A temperatura ambiente fresca (20 °C) aguantan unas 2 horas manteniendo la forma. En verano o para transportar más de 30 minutos conviene usar bolsa isotérmica."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": 160,
+  "slug": "como-preparar-matcha-concentrado-para-varios-dias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "matcha-latte-culinario",
+  "title": "¿Se Puede Preparar Matcha con Antelación para Toda la Semana?",
+  "metaDescription": "Por qué el matcha batido se oxida en horas y cuál es el método seguro (botella fría hermética máximo 24 h) si necesitas rapidez matutina.",
+  "primaryKeyword": "como hacer concentrado de matcha",
+  "secondaryKeywords": [
+    "como hacer concentrado de matcha guia",
+    "te matcha japones como hacer concentrado",
+    "matcha latte culinario"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver como hacer concentrado de matcha con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Matcha Latte / Diario",
+    "waterTemp": "Agua fría o 70 °C máx.",
+    "gramsPerCup": "10 g en 200 ml (4 dosis)",
+    "costPerCup": "Máximo 24–36 h en nevera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No es recomendable preparar té matcha concentrado para toda una semana (5–7 días), porque una vez hidratado el polvo sufre sedimentación rápida, oxidación de catequinas y degradación del color verde esmeralda en cuestión de horas. Si necesitas ahorrar tiempo por las mañanas, el límite práctico seguro para mantener buen sabor y color es preparar concentrado para un máximo de 24 a 36 horas en botella de cristal opaca o dentro de la nevera sin aire.",
+  "products": [
+    {
+      "name": "Encha Matcha Orgánico Grado Latte (60 g)",
+      "badge": "Estable en concentrados fríos",
+      "bestFor": "Preparar iced matcha lattes rápidos con buena retención cromática",
+      "category": "Matcha Grado Latte",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial / Latte Orgánico",
+      "weightOrCapacity": "60 g",
+      "costPerCupEstimate": "~0,85 € / ración",
+      "priceRange": "20 € – 26 €",
+      "keySpecs": [
+        "Certificación ecológica orgánica",
+        "Color verde intenso que aguanta mejor el frío",
+        "Sabor limpio pensado para combinar con leche",
+        "Cosecha de Uji con bajo amargor"
+      ],
+      "pros": [
+        "Mantiene un perfil agradable incluso tras unas horas en nevera",
+        "Se integra muy bien en lattes fríos con hielo",
+        "Sin astringencia excesiva"
+      ],
+      "cons": [
+        "Precio algo superior a los culinarios básicos",
+        "No debe guardarse hidratado más de 1 día y medio"
+      ],
+      "analysis": "Cuando preparas un concentrado líquido para el día siguiente, los matchas culinarios baratos se oxidan con rapidez volviéndose pardos y amargos en pocas horas. Un té de primera cosecha pensado para lattes como Encha Latte Grade conserva mejor su clorofila y su dulzor suave durante 24 horas en refrigeración, evitando ese sabor metálico a hierba pasada.",
+      "queryES": "Encha Matcha Latte organico",
+      "queryUS": "Encha Matcha Latte grade organic"
+    },
+    {
+      "name": "Botellas de Cristal Herméticas con Tapón Mecánico (250 ml)",
+      "badge": "Envase ideal para 24 h",
+      "bestFor": "Guardar 2–3 raciones de concentrado sin cámara de aire ni olores",
+      "category": "Conservación y Meal Prep",
+      "originOrMaterial": "Cristal grueso con junta de silicona",
+      "gradeOrType": "Botella hermética reutilizable",
+      "weightOrCapacity": "250 ml",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "12 € – 18 € (pack)",
+      "keySpecs": [
+        "Cierre hermético que permite agitar fuerte antes de servir",
+        "Cristal inerte que no absorbe olores de nevera",
+        "Tamaño justo para llenar hasta arriba y minimizar oxígeno",
+        "Fácil lavado en lavavajillas"
+      ],
+      "pros": [
+        "Permite re-suspender el poso en 5 segundos agitando",
+        "No retiene sabores de otros usos",
+        "Tamaño compacto para puerta de nevera"
+      ],
+      "cons": [
+        "Al ser cristal transparente, debe guardarse siempre en la oscuridad de la nevera",
+        "Más pesadas que el plástico si las llevas fuera"
+      ],
+      "analysis": "Si vas a dejar preparado un concentrado de matcha la noche anterior, el envase marca la diferencia: dejarlo en una jarra abierta o medio vacía oxida el té en pocas horas. Una botella pequeña de cristal de 200–250 ml llena casi hasta el borde reduce el oxígeno atrapado y te permite agitar con energía justo antes de verter sobre tu leche.",
+      "queryES": "botellas cristal hermeticas 250ml",
+      "queryUS": "250ml glass swing top bottles"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-dura-toda-la-semana",
+      "heading": "Qué le ocurre exactamente al matcha batido tras 24, 48 y 72 horas",
+      "paragraphs": [
+        "Muchas personas aplican al matcha la lógica del «cold brew» de café, que aguanta una semana entera en la nevera sin estropearse. Sin embargo, el café es una infusión filtrada de compuestos solubles estables, mientras que el matcha es hoja vegetal cruda molida suspendida en agua.",
+        "En cuanto hidratas el polvo, empiezan tres procesos inevitables: las partículas se precipitan al fondo formando un sedimento compacto; los polifenoles (catequinas) reaccionan con el oxígeno disuelto y pierden frescura; y la clorofila se degrada cambiando el verde jade brillante por un tono oliva apagado. A partir de las 48 horas, el sabor se vuelve plano, astringente y ligeramente rancio."
+      ]
+    },
+    {
+      "id": "evolucion-matcha-concentrado-nevera",
+      "heading": "Línea temporal real del concentrado de matcha refrigerado",
+      "paragraphs": [
+        "Basándonos en pruebas prácticas de color, aroma y sabor en refrigeración a 4 °C, esta tabla resume qué puedes esperar según el tiempo transcurrido."
+      ],
+      "table": {
+        "caption": "Degradación del concentrado de matcha líquido en nevera (4 °C, envase cerrado)",
+        "headers": [
+          "Tiempo en nevera",
+          "Color del líquido",
+          "Sabor y aroma",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "0 – 12 horas",
+            "Verde vivo brillante",
+            "Fresco, muy cercano al recién batido",
+            "Óptimo (ideal hacerlo la noche anterior)"
+          ],
+          [
+            "12 – 24 horas",
+            "Verde esmeralda ligeramente más oscuro",
+            "Suave, pérdida leve de aroma floral",
+            "Válido para matcha latte y recetas frías"
+          ],
+          [
+            "24 – 36 horas",
+            "Verde oliva apagado",
+            "Más plano y algo más seco",
+            "Límite aceptable solo con leche/endulzante"
+          ],
+          [
+            "48+ horas (2–7 días)",
+            "Verde pardo / amarronado",
+            "Oxidado, amargo y sabor a hoja pasada",
+            "No recomendable"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metodo-seguro-para-24-horas",
+      "heading": "El método correcto para dejar listo tu concentrado la noche anterior",
+      "paragraphs": [
+        "Si sales de casa con el tiempo justo y quieres tener el desayuno en diez segundos, prepara únicamente la dosis de hoy y mañana (máximo 2–3 raciones en 24–36 horas). Usa agua fría filtrada o a temperatura ambiente —no agua caliente—, ya que el calor acelera la oxidación de la clorofila incluso antes de enfriarse en la nevera.",
+        "Mezcla 6 gramos de matcha tamizado con 120 ml de agua fría usando un espumador eléctrico o agitando en un frasco hasta disolver por completo. Pasa el concentrado a una botella pequeña de cristal hermética llena casi hasta el tope para dejar el mínimo aire posible y guárdala en la zona más fría de la nevera. Por la mañana, agita 10 segundos y vierte 40 ml sobre tu leche."
+      ],
+      "callout": {
+        "label": "Nunca guardes matcha ya mezclado con leche",
+        "text": "Si mezclas el matcha con leche de vaca o avena desde el día anterior, la fermentación y la interacción proteica deterioran mucho antes la textura y el sabor que guardando el concentrado solo con agua."
+      }
+    },
+    {
+      "id": "truco-cubitos-de-hielo-de-matcha",
+      "heading": "Alternativa para toda la semana: cubitos de hielo de concentrado",
+      "paragraphs": [
+        "Si de verdad necesitas «batch cooking» semanal para cinco o siete días seguidos, la única forma física de frenar la oxidación es congelar el concentrado inmediatamente después de batirlo.",
+        "Prepara un concentrado de 12 gramos de matcha en 240 ml de agua fría y repártelo en una cubitera de silicona con tapa hermética (por ejemplo, 40 ml por hueco). Una vez congelados, pásalos a una bolsa hermética para evitar olores del congelador. Por la mañana, solo tienes que echar dos cubitos verdes en un vaso con leche fría o tibia: no aguachan la bebida y conservan el color mucho mejor que la nevera líquida."
+      ],
+      "bullets": [
+        "Usa cubiteras de silicona con tapa para que el té no absorba olores del congelador.",
+        "Un cubito de 40 ml (2 g de matcha) equivale a una ración individual de iced latte.",
+        "Consume los cubitos congelados en un plazo máximo de 2–3 semanas."
+      ]
+    },
+    {
+      "id": "alternativa-rapida-sin-concentrado",
+      "heading": "Cómo preparar un matcha fresco en 40 segundos sin hacer concentrado",
+      "paragraphs": [
+        "En la práctica, preparar un matcha fresco cada mañana lleva menos de un minuto si optimizas el orden: deja ya pesado o tamizado el té en un botecito seco la noche anterior, o usa una cuchara medidora de 1 g y un espumador eléctrico USB-C.",
+        "Echas 40 ml de agua a 75 °C, bates 15 segundos con el espumador y añades la leche. Obtendrás el 100 % del aroma y de los antioxidantes sin ningún riesgo de oxidación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierde antioxidantes el matcha si lo dejo hecho en la nevera de un día para otro?",
+      "answer": "Sí, parte de las catequinas EGCG y de la vitamina C natural se oxidan progresivamente al contacto con el agua y el oxígeno disuelto, aunque en 12–24 horas en botella cerrada y fría todavía conserva una fracción importante."
+    },
+    {
+      "question": "¿Es normal que aparezca un poso verde espeso en el fondo de la botella?",
+      "answer": "Totalmente normal. El matcha no se disuelve, sino que está en suspensión física. Al reposar unas horas, las partículas bajan por gravedad; basta con agitar la botella cerrada 10 segundos antes de servir."
+    },
+    {
+      "question": "¿Puedo calentar al microondas un concentrado de matcha guardado en nevera?",
+      "answer": "No calientes directamente el concentrado de matcha en el microondas porque hierve desigual y quema el té. Si quieres un latte caliente, calienta primero la leche aparte a 65 °C y vierte en ella el concentrado frío."
+    },
+    {
+      "question": "¿Por qué venden concentrados de matcha en botella en algunos supermercados?",
+      "answer": "Los concentrados comerciales embotellados suelen llevar ácido ascórbico (vitamina C) como antioxidante, estabilizantes, conservantes y pasteurización o envasado en atmósfera inerte, algo que no ocurre en una preparación casera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-latte-culinario",
+    "mejores-te-matcha-con-colageno-funcionales",
+    "jade-leaf-matcha-culinary-grade-100g",
+    "encha-matcha-organico-grado-latte",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

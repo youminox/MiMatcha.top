@@ -1,0 +1,207 @@
+{
+  "id": 189,
+  "slug": "que-significa-umami-en-el-te-matcha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "matcha-ceremonial-origenes",
+  "title": "Qué Es el Sabor Umami en el Té Matcha y Cómo Percibirlo",
+  "metaDescription": "Guía de cata sensorial para identificar notas dulces marinas, de crema, frutos secos y brotes tiernos frente a la astringencia.",
+  "primaryKeyword": "que es sabor umami en te matcha",
+  "secondaryKeywords": [
+    "que es sabor umami en te matcha guia",
+    "te matcha japones que es sabor",
+    "matcha ceremonial origenes"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver que es sabor umami en te matcha con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Nishio / Yame (Japón)",
+    "grade": "Ceremonial Primera Cosecha",
+    "waterTemp": "70–75 °C",
+    "gramsPerCup": "2 g / 60 ml",
+    "costPerCup": "0,95 € – 1,85 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El umami en el té matcha es el quinto sabor básico —junto al dulce, salado, ácido y amargo— y se percibe como una sensación redonda, sabrosa, ligeramente marina y cremosa que llena la boca sin sequedad ni amargor. En el matcha japonés auténtico procede principalmente de la L-teanina y otros aminoácidos acumulados gracias al sombreado previo a la cosecha.",
+  "products": [
+    {
+      "name": "Ippodo Tea Sayaka-no-Mukashi (40 g)",
+      "badge": "Referencia de umami equilibrado",
+      "bestFor": "Experimentar por primera vez un umami limpio y sedoso solo con agua",
+      "category": "Matcha Ceremonial Superior",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~1,85 € / taza",
+      "priceRange": "34 € – 42 €",
+      "keySpecs": [
+        "Alta concentración natural de L-teanina de brotes sombreados",
+        "Molienda tradicional en piedra de granito en Kioto",
+        "Perfil cremoso con mínima astringencia",
+        "Lata hermética de 40 g con cierre interior"
+      ],
+      "pros": [
+        "Permite identificar con claridad notas dulces de crema y nuez verde",
+        "Final largo y aterciopelado sin necesidad de endulzantes",
+        "Consistencia lote tras lote respaldada por Ippodo"
+      ],
+      "cons": [
+        "Precio elevado para usar en recetas con leche o batidos",
+        "Stock intermitente en Amazon según importadores"
+      ],
+      "analysis": "Para entender qué es el umami en boca no sirve cualquier matcha de supermercado, ya que los grados culinarios están dominados por catequinas amargas. Ippodo Tea Sayaka-no-Mukashi es una referencia didáctica perfecta: batido a 72–75 °C despliega una textura densa que envuelve la lengua, con recuerdos sutiles a caldo vegetal suave, crema fresca y almendra tierna, demostrando por qué un buen matcha ceremonial no necesita azúcar.",
+      "queryES": "Ippodo Tea Sayaka matcha 40g",
+      "queryUS": "Ippodo Tea Sayaka matcha 40g"
+    },
+    {
+      "name": "Naoki Matcha Superior Blend (40 g)",
+      "badge": "Puerta de entrada accesible",
+      "bestFor": "Entrenar el paladar en el dulzor umami diario por menos de 1 € la taza",
+      "category": "Matcha Ceremonial Blend",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~0,95 € / taza",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Combinación de hojas de primera cosecha de Uji y Kagoshima",
+        "Baja astringencia pensada para tomar solo con agua",
+        "Color verde jade vibrante",
+        "Disponibilidad estable en Amazon"
+      ],
+      "pros": [
+        "Muy amable para paladares acostumbrados al café o tés suaves",
+        "Buen equilibrio entre notas dulces y toque vegetal",
+        "Precio muy competitivo para consumo diario"
+      ],
+      "cons": [
+        "Umami algo menos profundo y marino que los single-cultivar de Uji o Yame",
+        "Conviene tamizarlo siempre para evitar microgrumos"
+      ],
+      "analysis": "Si quieres entrenar tu paladar sin invertir casi 40 euros en una lata japonesa de alta gama, Naoki Superior Blend ofrece una introducción honesta al perfil umami. Sus notas de fruto seco tostado ligero y hierba dulce permiten notar la diferencia frente a un té verde infundido convencional, sirviendo como excelente punto de partida antes de explorar cultivares específicos como Samidori u Okumidori.",
+      "queryES": "Naoki Matcha Superior Blend ceremonial",
+      "queryUS": "Naoki Matcha Superior Blend ceremonial"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-del-umami-l-teanina-y-sombreado",
+      "heading": "De dónde sale el umami: la magia de las tres semanas a la sombra",
+      "paragraphs": [
+        "Todas las plantas de té verde (Camellia sinensis) producen aminoácidos en sus raíces —principalmente L-teanina— que viajan hacia los brotes jóvenes. Cuando el sol incide directamente sobre las hojas, la planta convierte esa L-teanina en catequinas, los compuestos polifenólicos responsables del sabor amargo y astringente.",
+        "Para elaborar tencha (la hoja base del matcha ceremonial), los agricultores japoneses cubren los campos con mallas negras o cañizo durante 20 a 30 días antes de la primera cosecha de primavera. Privada de luz directa, la planta frena la conversión a catequinas, dispara su concentración de clorofila y retiene niveles altísimos de L-teanina, arginina y glutamato natural."
+      ]
+    },
+    {
+      "id": "como-sabe-el-umami-en-boca",
+      "heading": "A qué sabe exactamente el umami del matcha (sin compararlo con comida salada)",
+      "paragraphs": [
+        "Quien prueba el término «umami» por primera vez suele asociarlo al caldo dashi, el queso parmesano o la salsa de soja, lo que genera expectativas confusas antes de probar un té. En el matcha, el umami no sabe a salado ni a carne: se manifiesta como una densidad sedosa que recubre la lengua y deja un dulzor persistente en la parte posterior del paladar.",
+        "En cata profesional se describe mediante familias aromáticas concretas que van desde los brotes tiernos de guisante y espárrago blanco hasta crema de leche, mantequilla fresca, cacao verde o una ligera brisa marina tipo alga nori dulce."
+      ],
+      "table": {
+        "caption": "Mapa sensorial: cómo distinguir umami auténtico frente a astringencia o deterioro",
+        "headers": [
+          "Sensación en taza",
+          "Causa química",
+          "Indicador en el matcha",
+          "Ajuste recomendado"
+        ],
+        "rows": [
+          [
+            "Dulzor redondo y caldo sedoso",
+            "L-teanina y aminoácidos",
+            "Primera cosecha bien sombreada",
+            "Disfrutar solo a 70–75 °C"
+          ],
+          [
+            "Notas marinas y crema",
+            "Sulfuro de dimetilo y teanina",
+            "Cultivares como Samidori o Asahi",
+            "Ideal para usucha y koicha"
+          ],
+          [
+            "Sequedad en encías y lengua",
+            "Exceso de catequinas (EGCG)",
+            "Cosecha tardía o agua muy caliente",
+            "Bajar agua a 70 °C o usar en latte"
+          ],
+          [
+            "Sabor plano a heno o pescado",
+            "Oxidación por luz y oxígeno",
+            "Lata vieja o mal cerrada",
+            "Reemplazar té y guardar en frío"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ejercicio-practico-para-percibir-umami",
+      "heading": "Prueba práctica en casa para entrenar tu paladar en dos minutos",
+      "paragraphs": [
+        "Si hasta ahora solo has bebido matcha con leche o endulzantes, tu paladar necesita una referencia limpia. Prepara 2 gramos de matcha ceremonial en 60 ml de agua a 72 °C y tómate un sorbo pequeño sin tragarlo de golpe.",
+        "Deja que el té bañe el centro de la lengua durante cuatro segundos, traga despacio y exhala suavemente por la nariz. Esa sensación aterciopelada que permanece y te hace salivar ligeramente —en lugar de dejarte la boca seca como un té negro sobrecocido— es el umami puro del matcha japonés."
+      ],
+      "bullets": [
+        "No lo pruebes justo después de comer algo muy dulce o picante.",
+        "Usa agua filtrada de mineralización débil: el agua muy dura apaga los aminoácidos.",
+        "Compara dos tazas del mismo matcha: una batida a 70 °C y otra a 95 °C para notar el salto inmediato de dulzor a amargor."
+      ]
+    },
+    {
+      "id": "cultivares-y-regiones-mas-ricas-en-umami",
+      "heading": "Regiones y cultivares japoneses famosos por su carga umami",
+      "paragraphs": [
+        "Aunque Uji (Kioto) es la cuna histórica, existen regiones como Yame (Fukuoka) y Nishio (Aichi) que destacan precisamente por perfiles ultra-umami, cremosos y casi nulos en astringencia.",
+        "Si ves en la etiqueta nombres de cultivares como Asahi, Gokou, Samidori o Saemidori, estás ante variedades seleccionadas por su altísima producción de aminoácidos. En cambio, Yabukita —el cultivar más extendido de Japón— ofrece un carácter más equilibrado, fresco y ligeramente vegetal."
+      ],
+      "callout": {
+        "label": "Ojo con el umbral de intensidad",
+        "text": "Un matcha con muchísimo umami puede resultar casi «denso» o recordar ligeramente a caldo de verduras para quienes prefieren bebidas frescas y ligeras. Para lattes con hielo, un perfil con un toque vivaz funciona mejor que un matcha ultra-umami."
+      }
+    },
+    {
+      "id": "como-conservar-el-umami-en-casa",
+      "heading": "Por qué el umami desaparece si dejas la bolsa abierta",
+      "paragraphs": [
+        "Los compuestos aromáticos que acompañan a la L-teanina son extremadamente volátiles y sensibles al oxígeno, la luz y el calor. Un matcha que olía a crema fresca al abrir la lata puede volverse plano en cinco semanas si se guarda en un tarro de cristal transparente junto a los fogones.",
+        "Cierra siempre la lata opaca al instante tras dosificar tus 2 gramos y consúmela en un plazo de 4 a 6 semanas una vez abierta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El sabor umami significa que el té matcha lleva glutamato añadido?",
+      "answer": "No. Un té matcha japonés puro solo contiene hojas de Camellia sinensis molidas a la piedra. El umami procede de aminoácidos naturales de la propia planta, especialmente L-teanina y ácido glutámico natural."
+    },
+    {
+      "question": "¿Por qué algunos matchas saben a hierba amarga en lugar de umami?",
+      "answer": "Suele ocurrir por tres motivos: es un matcha de grado culinario (segunda o tercera cosecha con poco sombreado), se batió con agua demasiado caliente (por encima de 85 °C) o el polvo lleva meses oxidado."
+    },
+    {
+      "question": "¿Tiene más beneficios para la salud un matcha alto en umami?",
+      "answer": "Sí, en términos de concentración y relajación: mayor umami indica mayor contenido de L-teanina, el aminoácido que promueve ondas alfa cerebrales y suaviza el impacto de la cafeína."
+    },
+    {
+      "question": "¿Se percibe el umami en un matcha latte con leche?",
+      "answer": "Parcialmente. La leche suaviza el amargor, pero también tapa los matices más delicados. Por eso el umami en todo su esplendor se aprecia mejor en usucha (solo con agua) o koicha."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-ceremonial-calidad-precio",
+    "mejores-marcas-te-matcha-japones-amazon",
+    "mejores-te-matcha-ecologicos-certificados-bio",
+    "ippodo-tea-sayaka-matcha-ceremonial",
+    "mejores-te-matcha-latte-culinario"
+  ]
+}

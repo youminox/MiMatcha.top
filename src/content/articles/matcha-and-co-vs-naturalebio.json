@@ -1,0 +1,256 @@
+{
+  "id": 334,
+  "slug": "matcha-and-co-vs-naturalebio",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "matcha-ceremonial-origenes",
+  "title": "Matcha & CO vs NaturaleBio: Comparativa y Cuál Comprar",
+  "metaDescription": "Duelo de los dos superventas de Amazon España: comparamos sabor, origen en Japón, color, formato 30 g vs 100 g y costo real por taza.",
+  "primaryKeyword": "matcha and co vs naturalebio",
+  "secondaryKeywords": [
+    "matcha and co vs naturalebio amazon",
+    "matcha & co ceremonial",
+    "matcha ceremonial origenes"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar matcha and co vs naturalebio con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Matcha & CO Ceremonial",
+    "NaturaleBio Ceremonial 100g"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Uji, Kioto vs Japón Orgánico",
+    "grade": "Ceremonial Lata vs Bolsa Bio",
+    "waterTemp": "75 °C",
+    "gramsPerCup": "2 g / 65–200 ml",
+    "costPerCup": "0,36 € – 1,25 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Matcha & CO ofrece mayor finura aromática, mejor color verde esmeralda, origen explícito en Uji y un sabor claramente más suave para beber solo con agua o en lattes limpios, aunque cuesta alrededor de 1,25 € por taza en su lata de 30 g. NaturaleBio gana por goleada en economía (0,36 € por taza en su bolsa de 100 g), siendo la mejor opción si tomas matcha latte o batidos todos los días con presupuesto ajustado.",
+  "comparisonTable": {
+    "caption": "Matcha & CO vs NaturaleBio y alternativas en Amazon España",
+    "headers": [
+      "Producto",
+      "Formato",
+      "Origen declarado",
+      "Coste / taza (2 g)",
+      "Sabor solo con agua",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "Matcha & CO Original 30 g",
+        "Lata 30 g",
+        "Uji, Kioto (Japón)",
+        "~1,25 €",
+        "Suave, vegetal limpio",
+        "Usucha de entrada y latte"
+      ],
+      [
+        "Matcha & CO Bolsa 80 g / 100 g",
+        "Bolsa zip opaca",
+        "Uji, Kioto (Japón)",
+        "~0,85 €",
+        "Suave, vegetal limpio",
+        "Consumo diario con calidad Uji"
+      ],
+      [
+        "NaturaleBio Matcha Bio 100 g",
+        "Bolsa zip 100 g",
+        "Japón (orgánico)",
+        "~0,36 €",
+        "Más seco y herbal",
+        "Matcha latte diario y batidos"
+      ],
+      [
+        "Clearspring Ceremonial 30 g",
+        "Lata 30 g",
+        "Uji, Kioto (Japón)",
+        "~1,45 €",
+        "Dulce, muy sedoso",
+        "Alternativa bio superior"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Matcha & CO Té Matcha Ecológico 30 g (Uji)",
+      "badge": "Ganador en sabor y frescura",
+      "bestFor": "Quienes beben matcha solo con agua o en lattes sin azúcar y valoran origen Uji",
+      "category": "Matcha Ceremonial Ecológico",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Ecológico",
+      "weightOrCapacity": "30 g (15 tazas)",
+      "costPerCupEstimate": "~1,25 € / taza",
+      "priceRange": "17 € – 20 €",
+      "keySpecs": [
+        "Origen certificado en Uji (Kioto)",
+        "Certificación ecológica europea",
+        "Lata metálica opaca rígida de 30 g",
+        "Molienda fina fácil de espumar"
+      ],
+      "pros": [
+        "Color verde vivo más brillante y atractivo que NaturaleBio",
+        "Menor astringencia al beberlo solo con agua a 75 °C",
+        "Envase metálico hermético reutilizable incluido"
+      ],
+      "cons": [
+        "Cuesta más del triple por gramo que NaturaleBio 100 g",
+        "La lata de 30 g se termina rápido si tomas dos tazas al día"
+      ],
+      "analysis": "Matcha & CO se ha convertido en la marca española de referencia por cuidar tanto el envase como la selección del polvo de Uji. Frente a NaturaleBio, la diferencia salta a la vista nada más abrir la lata: el tono verde es más luminoso, el aroma en seco resulta más dulce y la textura al batirlo con chasen queda más sedosa. Si disfrutas del usucha con agua o preparas iced matcha latte sin siropes, ese salto de calidad se nota en cada sorbo.",
+      "queryES": "Matcha and CO te matcha ecologico 30g",
+      "queryUS": "Matcha and CO organic matcha 30g"
+    },
+    {
+      "name": "NaturaleBio Té Matcha Ceremonial Bio 100 g",
+      "badge": "Ganador absoluto en ahorro",
+      "bestFor": "Consumidores diarios de matcha latte, smoothies y recetas que priorizan precio por taza",
+      "category": "Matcha Ecológico Económico",
+      "originOrMaterial": "Japón (cultivo orgánico)",
+      "gradeOrType": "Ceremonial Comercial / Latte",
+      "weightOrCapacity": "100 g (50 tazas)",
+      "costPerCupEstimate": "~0,36 € / taza",
+      "priceRange": "15 € – 19 €",
+      "keySpecs": [
+        "Bolsa opaca de 100 gramos (50 dosis)",
+        "Certificación ecológica orgánica",
+        "Sin aditivos, azúcares ni colorantes",
+        "Miles de reseñas verificadas en Amazon España"
+      ],
+      "pros": [
+        "Coste por taza imbatible en torno a 36 céntimos",
+        "Calidad muy honesta dentro de su rango económico",
+        "Suficiente cuerpo para que no desaparezca en leche vegetal"
+      ],
+      "cons": [
+        "Presenta un punto más seco y amargo si se bebe solo con agua",
+        "El cierre zip de la bolsa requiere trasvase a lata opaca para durar fresco"
+      ],
+      "analysis": "NaturaleBio es el rey de las ventas económicas en Amazon Europa porque ofrece té verde japonés ecológico real por menos de veinte euros los 100 gramos. Conviene ser realistas: aunque la bolsa indica «ceremonial», en cata se comporta como un buen grado diario o latte. En bebidas con leche de avena o almendra funciona estupendamente, pero si lo bebes solo con agua notarás menos dulzor umami y más sequedad que en Matcha & CO.",
+      "queryES": "NaturaleBio te matcha ceremonial bio 100g",
+      "queryUS": "NaturaleBio organic matcha 100g"
+    },
+    {
+      "name": "Matcha & CO Té Matcha Ecológico Premium / Bolsa 80 g",
+      "badge": "El punto intermedio inteligente",
+      "bestFor": "Quienes quieren el sabor Uji de Matcha & CO bajando el coste por taza",
+      "category": "Matcha Ceremonial Formato Ahorro",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Ecológico",
+      "weightOrCapacity": "80 g (40 tazas)",
+      "costPerCupEstimate": "~0,85 € / taza",
+      "priceRange": "32 € – 36 €",
+      "keySpecs": [
+        "Mismo origen Uji de la marca en formato ahorro",
+        "40 raciones de 2 gramos",
+        "Ideal para rellenar la lata metálica de 30 g",
+        "Certificación bio europea"
+      ],
+      "pros": [
+        "Reduce alrededor de un 30 % el precio por taza frente a la lata de 30 g",
+        "Mantiene la suavidad y el color de Uji",
+        "Alternativa perfecta si NaturaleBio se te queda corto en sabor"
+      ],
+      "cons": [
+        "Desembolso inicial más alto que una bolsa de 18 €",
+        "Requiere disponer de una lata opaca para conservarlo bien"
+      ],
+      "analysis": "Si ya has probado la lata de 30 g de Matcha & CO y no quieres bajar al perfil más rústico de NaturaleBio, los formatos grandes de Matcha & CO (como su recambio de 80 g o 100 g) son el puente lógico. Pagas algo más del doble por taza que en NaturaleBio, pero sigues por debajo del euro manteniendo el perfil limpio de Uji.",
+      "queryES": "Matcha and CO te matcha 80g 100g",
+      "queryUS": "Matcha and CO matcha 80g 100g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origen-color-y-molienda",
+      "heading": "Diferencias en origen, color y molienda al abrir el envase",
+      "paragraphs": [
+        "La primera diferencia práctica entre ambos superventas está en la transparencia geográfica. Matcha & CO declara explícitamente origen en Uji (Kioto), la región más prestigiosa de Japón, y su polvo presenta un verde esmeralda vivo con textura muy fina y homogénea.",
+        "NaturaleBio indica origen Japón y cultivo ecológico certificado, pero sin especificar prefectura ni cosecha concreta. Su polvo tiene un verde correcto (sin caer en tonos marrones de tés chinos baratos), aunque ligeramente menos saturado y con un aroma vegetal algo más terroso que Matcha & CO."
+      ],
+      "bullets": [
+        "Matcha & CO: verde más eléctrico, molienda muy fina, aroma dulce fresco.",
+        "NaturaleBio: verde medio honesto, aroma más herbal/seco.",
+        "Ambos cuentan con certificación ecológica orgánica europea."
+      ]
+    },
+    {
+      "id": "comparativa-en-usucha-vs-matcha-latte",
+      "heading": "Cómo rinde cada uno en usucha con agua frente a matcha latte",
+      "paragraphs": [
+        "Si preparas ambos en formato usucha (2 gramos en 65 ml de agua a 75 °C sin leche ni azúcar), Matcha & CO gana con claridad. Su entrada es más suave, genera una microespuma más fina y deja menos sensación astringente en los laterales de la lengua.",
+        "En cambio, cuando viertes 180 ml de leche de avena barista o almendra con hielo y un toque de sirope, la distancia entre ambos se estrecha mucho. La grasa y el dulzor natural de la leche suavizan el punto más firme de NaturaleBio, logrando un iced latte muy digno por una fracción del precio."
+      ],
+      "callout": {
+        "label": "Consejo para suavizar NaturaleBio",
+        "text": "Si usas NaturaleBio para beber solo con agua, baja la temperatura a 70–72 °C y tamízalo bien: reducirás notablemente su punto seco."
+      }
+    },
+    {
+      "id": "lata-30g-vs-bolsa-100g-analisis-coste",
+      "heading": "Análisis de precio real por taza: 1,25 € frente a 0,36 €",
+      "paragraphs": [
+        "Desde el punto de vista económico, comparamos dos estrategias opuestas: Matcha & CO vende 30 gramos en lata metálica por unos 18–20 € (aprox. 1,25 € por taza de 2 g), mientras que NaturaleBio vende 100 gramos en bolsa zip por unos 16–19 € (aprox. 0,36 € por taza).",
+        "Si tomas dos matcha lattes al día en casa, NaturaleBio cuesta unos 21 € al mes frente a los 75 € mensuales de comprar latas pequeñas de Matcha & CO. La diferencia anual supera los 600 euros."
+      ]
+    },
+    {
+      "id": "envase-y-conservacion-en-casa",
+      "heading": "Lata metálica frente a bolsa zip: cuál conserva mejor la frescura",
+      "paragraphs": [
+        "Matcha & CO juega con ventaja desde el primer día gracias a su lata metálica opaca rígida, ideal si consumes matcha 3 o 4 veces por semana y tardas un mes en acabarla.",
+        "La bolsa de 100 g de NaturaleBio protege bien de la luz mientras está cerrada, pero tras varias semanas abriendo la cremallera zip conviene pasar una parte a un bote opaco pequeño y cerrar el resto con pinza para que no se oxide."
+      ]
+    },
+    {
+      "id": "veredicto-cual-elegir-en-amazon",
+      "heading": "Veredicto final: Matcha & CO o NaturaleBio",
+      "paragraphs": [
+        "Elige Matcha & CO si es tu primer matcha, si lo vas a beber solo con agua (usucha) o si tomas pocas tazas a la semana y quieres máxima frescura y sabor limpio de Uji en lata.",
+        "Elige NaturaleBio si tomas matcha latte, batidos o bowls todos los días, ya dominas la preparación y buscas el coste por ración más bajo sin renunciar a té verde japonés ecológico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido para decidir entre Matcha & CO y NaturaleBio",
+    "paragraphs": [
+      "No son rivales directos en calidad pura, sino dos respuestas distintas a dos presupuestos. Matcha & CO entrega un té más fino, verde y amable al paladar; NaturaleBio entrega tres veces más cantidad por el mismo dinero para uso diario con leche.",
+      "Una estrategia muy popular consiste en comprar primero una lata de Matcha & CO 30 g para conocer el sabor auténtico de Uji y aprovechar después la lata vacía para guardar recambios de 80–100 g."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál sabe menos amargo: Matcha & CO o NaturaleBio?",
+      "answer": "Matcha & CO sabe menos amargo y resulta más suave cuando se toma solo con agua caliente a 75 °C. NaturaleBio tiene un perfil algo más seco y herbal."
+    },
+    {
+      "question": "¿Ambos son 100 % té verde japonés ecológico?",
+      "answer": "Sí, ambos cuentan con certificación bio europea y declaran origen japonés sin azúcares ni aditivos."
+    },
+    {
+      "question": "¿Puedo usar NaturaleBio para beberlo solo con agua?",
+      "answer": "Sí se puede, aunque te recomendamos tamizarlo bien y usar agua a 70–72 °C para suavizar su ligera astringencia."
+    },
+    {
+      "question": "¿Cuánto dura una bolsa de 100 g de NaturaleBio?",
+      "answer": "Tomando una ración estándar de 2 gramos al día, la bolsa de 100 gramos dura exactamente 50 días."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-ceremonial-calidad-precio",
+    "mejores-marcas-te-matcha-japones-amazon",
+    "mejores-te-matcha-ecologicos-certificados-bio",
+    "ippodo-tea-sayaka-matcha-ceremonial",
+    "mejores-te-matcha-latte-culinario"
+  ]
+}

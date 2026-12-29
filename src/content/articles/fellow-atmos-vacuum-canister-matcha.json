@@ -1,0 +1,256 @@
+{
+  "id": 139,
+  "slug": "fellow-atmos-vacuum-canister-matcha",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "temperatura-conservacion-matcha",
+  "title": "Fellow Atmos Vacuum Canister Opaco: Análisis Conservación",
+  "metaDescription": "¿Evita la oxidación del matcha? Analizamos el bote hermético al vacío opaco Fellow Atmos de acero mate (0.4 L): cómo saca el oxígeno girando la tapa.",
+  "primaryKeyword": "fellow atmos bote vacio conservar te matcha",
+  "secondaryKeywords": [
+    "fellow atmos bote vacio conservar te matcha amazon",
+    "fellow atmos vacuum canister 0.4l",
+    "temperatura conservacion matcha"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar fellow atmos bote vacio conservar te matcha con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Fellow Atmos Vacuum Canister 0.4L",
+    "Kotobuki Lata Hermética",
+    "Fellow Carter Move Mug"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Diseño San Francisco / Acero 304",
+    "grade": "Bote de Vacío Opaco 0,4 L",
+    "waterTemp": "Almacenamiento fresco (<20 °C)",
+    "gramsPerCup": "Capacidad ~100–150 g de matcha",
+    "costPerCup": "Inversión única (~35 € – 42 €)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, el Fellow Atmos Vacuum Canister opaco de 0,4 L es el mejor recipiente doméstico disponible en Amazon para frenar la oxidación del té matcha abierto, especialmente si compras bolsas grandes de 100 g. Al girar la tapa integrada un par de veces, su bomba expulsa el oxígeno del interior reduciendo la presión y bloqueando al 100 % la luz y la humedad. Para que dure años sin atascarse con el polvo fino de matcha, conviene guardar la bolsa cerrada dentro o limpiar la junta de silicona periódicamente.",
+  "comparisonTable": {
+    "caption": "Fellow Atmos 0,4 L frente a otras soluciones de conservación para matcha",
+    "headers": [
+      "Recipiente",
+      "Sistema de cierre",
+      "Bloqueo luz UV",
+      "Capacidad matcha",
+      "Mantenimiento",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Fellow Atmos Opaco 0,4 L",
+        "Bomba de vacío integrada en tapa",
+        "100 % (acero mate)",
+        "100–150 g (o bolsa entera)",
+        "Limpiar filtro/junta si hay polvo",
+        "35 € – 42 €"
+      ],
+      [
+        "Kotobuki Lata Japonesa Doble Tapa",
+        "Doble tapa de presión",
+        "100 % (lata metálica)",
+        "100–120 g",
+        "Nulo (muy sencilla)",
+        "15 € – 22 €"
+      ],
+      [
+        "Bote de cristal con cierre pinza",
+        "Junta hermética sin vacío",
+        "0 % (deja pasar la luz)",
+        "100–200 g",
+        "Muy fácil",
+        "8 € – 14 €"
+      ],
+      [
+        "Bolsa doypack original con zip",
+        "Cierre zip estándar",
+        "90–100 % (si es opaca)",
+        "100 g",
+        "Ninguno (desechable)",
+        "0 € (incluida)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fellow Atmos Vacuum Canister Acero Mate 0,4 L",
+      "badge": "Producto Analizado",
+      "bestFor": "Proteger bolsas de 100 g de matcha ceremonial o lotes caros de Uji durante meses",
+      "category": "Conservación de Matcha",
+      "originOrMaterial": "Acero inoxidable 304 acabado mate",
+      "gradeOrType": "Bote hermético al vacío sin bombas externas",
+      "weightOrCapacity": "0,4 litros (~100–150 g polvo o lata pequeña dentro)",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "35 € – 42 €",
+      "keySpecs": [
+        "Bomba de vacío integrada: basta girar la tapa adelante y atrás 4–6 veces",
+        "Indicador visual verde en la tapa que confirma vacío activo",
+        "Cuerpo de acero opaco negro o blanco mate (bloqueo total de luz UV)",
+        "Botón central de liberación rápida de presión antes de abrir"
+      ],
+      "pros": [
+        "Elimina el oxígeno residual cada vez que cierras el bote",
+        "El formato de 0,4 L deja poco espacio de aire libre con bolsas de 100 g",
+        "Estética minimalista impecable en la encimera o despensa"
+      ],
+      "cons": [
+        "No es apto para lavavajillas (la tapa lleva el mecanismo de vacío)",
+        "Si echas el polvo suelto directamente, el polvo muy fino puede ensuciar la válvula con el tiempo"
+      ],
+      "analysis": "El matcha empieza a perder su verde eléctrico y sus notas dulces de L-teanina en cuanto entra en contacto con el oxígeno ambiental. Una lata normal solo sella el aire que ya quedó atrapado dentro; el Fellow Atmos Vacuum Canister va un paso más allá bombeando activamente ese oxígeno hacia fuera con un simple giro de muñeca. En la versión opaca de 0,4 litros (descarta siempre la versión de cristal transparente), cabe perfectamente una bolsa de 100 gramos de Ippodo o Matchaflix o incluso una lata pequeña cerrada, duplicando el tiempo de frescura real.",
+      "queryES": "Fellow Atmos Vacuum Canister 0.4L mate",
+      "queryUS": "Fellow Atmos Vacuum Canister 0.4L matte black"
+    },
+    {
+      "name": "Kotobuki Lata Hermética Japonesa Doble Tapa",
+      "badge": "Alternativa económica y sin piezas",
+      "bestFor": "Quienes consumen 30–50 g cada mes y buscan sencillez japonesa indestructible",
+      "category": "Conservación de Matcha",
+      "originOrMaterial": "Acero estañado japonés",
+      "gradeOrType": "Lata de doble tapa tradicional",
+      "weightOrCapacity": "100–150 g de té",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "15 € – 22 €",
+      "keySpecs": [
+        "Doble cierre estanco (tapa interior de presión + tapa exterior)",
+        "Opacidad total frente a la luz",
+        "Sin válvulas ni gomas complejas que mantener",
+        "Fabricación tradicional japonesa"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que el Fellow Atmos",
+        "Dura décadas sin ningún mantenimiento mecánico",
+        "Perfecta para trasvasar porciones semanales de 30 g"
+      ],
+      "cons": [
+        "No extrae el oxígeno del interior al cerrar",
+        "La tapa interior puede costar algo de sacar al principio"
+      ],
+      "analysis": "Si consumes tu lata de 30 o 40 gramos en dos o tres semanas, no necesitas pagar cuarenta euros por un sistema de vacío activo. Una buena lata japonesa con doble tapa interior bloquea la luz y la humedad por quince euros y jamás fallará. El Fellow Atmos solo compensa claramente cuando compras formatos de 100 gramos o guardas varias latas ceremoniales abiertas a la vez.",
+      "queryES": "lata hermetica te matcha japonesa doble tapa",
+      "queryUS": "Kotobuki japanese tea tin double lid"
+    },
+    {
+      "name": "Fellow Carter Move Mug 350 ml",
+      "badge": "Complemento para llevar",
+      "bestFor": "Transportar tu matcha ya batido fuera de casa sin alterar el sabor",
+      "category": "Termos y Vasos",
+      "originOrMaterial": "Acero inoxidable con revestimiento cerámico",
+      "gradeOrType": "Vaso térmico cerámico",
+      "weightOrCapacity": "350 ml",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "32 € – 38 €",
+      "keySpecs": [
+        "Interior cerámico True Taste que evita sabor metálico",
+        "Hermético para llevar en mochila",
+        "Mantiene frío 24 h y calor 12 h",
+        "Misma estética mate que el Fellow Atmos"
+      ],
+      "pros": [
+        "Conserva intacto el perfil limpio del té matcha",
+        "Excelente aislamiento térmico",
+        "Muy fácil de enjuagar"
+      ],
+      "cons": [
+        "Precio elevado frente a termos de acero estándar"
+      ],
+      "analysis": "De poco sirve conservar el polvo de matcha en un bote al vacío si luego lo sirves en un termo de acero barato que le da gusto metálico en diez minutos. El Fellow Carter Move Mug comparte exactamente la misma filosofía de cuidado del aroma gracias a su recubrimiento interior cerámico, convirtiéndose en el compañero natural del Atmos si te llevas el matcha a la oficina.",
+      "queryES": "Fellow Carter Move Mug 350 ml",
+      "queryUS": "Fellow Carter Move Mug 12 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-vacio-del-fellow-atmos",
+      "heading": "Cómo funciona el sistema de vacío integrado (y qué versión comprar)",
+      "paragraphs": [
+        "A diferencia de otros botes que requieren una bomba de mano externa o máquinas de vacío, el Fellow Atmos integra el mecanismo directamente en la tapa. Al girarla hacia un lado y hacia otro unas cinco veces, una válvula unidireccional extrae el aire del interior hasta que un pequeño indicador verde se hunde y queda bloqueado.",
+        "Un detalle obligatorio antes de comprar: Fellow vende el Atmos en cristal transparente, acero blanco mate y acero negro mate. Para té matcha debes elegir SIEMPRE una de las versiones opacas (negro o blanco mate) de 0,4 litros; el bote de cristal deja pasar la luz ultravioleta y destruye la clorofila en días."
+      ],
+      "bullets": [
+        "Capacidad 0,4 L: la ideal para té matcha (100 g ocupan poco volumen y conviene minimizar el aire libre).",
+        "Evita los tamaños de 0,7 L o 1,2 L salvo que guardes múltiples latas selladas juntas.",
+        "Indicador verde: si ves el anillo verde hundido, el vacío sigue intacto."
+      ]
+    },
+    {
+      "id": "regla-de-oro-no-echar-polvo-suelto",
+      "heading": "El truco clave para usar Fellow Atmos con matcha sin atascar la válvula",
+      "paragraphs": [
+        "El Fellow Atmos se diseñó originalmente para café en grano, donde no hay polvo fino flotando. El matcha tiene partículas de 5 micras: si viertes el polvo suelto directamente dentro del cilindro de acero, al bombear el vacío las partículas microscópicas pueden subir hacia el filtro de la tapa y obstruir la junta de silicona.",
+        "La solución es sencillísima: deja el matcha dentro de su bolsa zip original (o dentro de su lata pequeña abierta sin la tapa superior) y mete la bolsa entera dentro del Fellow Atmos. Así la válvula aspira aire limpio sin polvo en suspensión y funciona durante años sin perder estanqueidad."
+      ],
+      "callout": {
+        "label": "Mantenimiento de la tapa en 30 segundos",
+        "text": "Si alguna vez notas que el vacío se pierde en pocas horas, desmonta suavemente la junta inferior de silicona de la tapa, límpiala con un paño húmedo (nunca la sumerjas bajo el grifo) y vuelve a colocarla bien seca."
+      }
+    },
+    {
+      "id": "cuanto-alarga-realmente-la-vida-del-matcha",
+      "heading": "Cuánto tiempo conserva el color y el aroma frente a una lata normal",
+      "paragraphs": [
+        "Una bolsa abierta de 100 g de matcha ceremonial suele empezar a perder brillo y notas dulces a partir de la cuarta o quinta semana en una despensa normal. Guardada dentro del Fellow Atmos opaco en un armario fresco (16–20 °C), mantiene el color verde esmeralda y la frescura inicial entre 3 y 4 meses sin problemas.",
+        "Esto hace que el bote se amortice rápido si compras formatos ahorro de 100 g (como Ippodo Ikuyo o Matchaflix) en lugar de pagar latas pequeñas de 30 g cada quince días. Al reducir el oxígeno disponible en cada cierre, la clorofila y la L-teanina se conservan mucho mejor hasta la última cucharada."
+      ]
+    },
+    {
+      "id": "se-puede-meter-el-fellow-atmos-en-la-nevera",
+      "heading": "¿Conviene meter el Fellow Atmos en la nevera o en la despensa?",
+      "paragraphs": [
+        "Si vas a abrir el bote cada mañana para preparar tu desayuno, déjalo en un armario oscuro y fresco a temperatura ambiente constante, lejos del horno, del lavavajillas o de la cafetera. Sacar un bote frío de la nevera cada día provoca condensación interna de humedad en cuanto entra aire cálido de la cocina, lo que apelmaza el té en bolitas duras.",
+        "Solo tiene sentido guardarlo en la nevera si vas a dejar una lata cerrada de reserva durante varios meses sin abrirla, y siempre recordando esperar entre 12 y 24 horas a temperatura ambiente antes de romper el precinto."
+      ]
+    },
+    {
+      "id": "para-quien-compensa-la-inversion",
+      "heading": "Veredicto: para quién merece la pena pagar 35–40 € por este bote",
+      "paragraphs": [
+        "El Fellow Atmos 0,4 L opaco es una compra brillante si compras matcha ceremonial japonés de calidad en bolsas de 100 gramos o si alternas dos o tres latas abiertas a la vez y quieres proteger cada gramo de la oxidación y de la pérdida de aroma.",
+        "Si únicamente compras latas pequeñas de 30 gramos que consumes en dos semanas, una lata japonesa tradicional de doble tapa por quince euros cumple sobradamente sin complicaciones mecánicas ni juntas que limpiar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra: cómo elegir tu Fellow Atmos en Amazon",
+    "paragraphs": [
+      "Asegúrate de seleccionar exactamente la versión de 0,4 L en acero inoxidable opaco (negro mate o blanco mate) y evita el modelo de vidrio transparente, ya que la luz degrada el matcha rápidamente.",
+      "Recuerda guardar la bolsa original del té dentro del bote en lugar de verter el polvo suelto: mantendrás la válvula de vacío limpia como el primer día y protegerás tu inversión en matcha de Uji o Kagoshima durante meses."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe una bolsa de 100 g de matcha dentro del Fellow Atmos de 0,4 L?",
+      "answer": "Sí, doblando ligeramente la parte superior de la bolsa doypack de 100 g cabe con holgura dentro del formato de 0,4 litros."
+    },
+    {
+      "question": "¿Se puede lavar la tapa del Fellow Atmos en el lavavajillas?",
+      "answer": "No. La tapa aloja el mecanismo mecánico de bomba y válvula; sumergirla en agua o meterla al lavavajillas la estropea. Límpiala únicamente con un paño húmedo."
+    },
+    {
+      "question": "¿Es mejor el Fellow Atmos de cristal o el de acero opaco?",
+      "answer": "Para té matcha es obligatorio el de acero opaco (negro o blanco mate), porque la luz solar o artificial destruye la clorofila y los aminoácidos del té en pocos días."
+    },
+    {
+      "question": "¿Cuánto dura el vacío sin volver a girar la tapa?",
+      "answer": "En condiciones normales y con la junta limpia, mantiene el vacío entre 4 y 7 días seguidos; como al abrirlo cada día vuelves a girar la tapa al cerrar, se renueva constantemente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hervidores-control-temperatura-matcha",
+    "mejores-basculas-precision-latas-hermeticas-matcha",
+    "mejores-termos-vasos-llevar-matcha",
+    "fellow-stagg-ekg-hervidor-temperatura-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": 136,
+  "slug": "te-matcha-para-estudiar-y-trabajar-enfoque",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "beneficios-salud-cafeina-matcha",
+  "title": "Té Matcha para Estudiar y Trabajar: Protocolo de Enfoque",
+  "metaDescription": "Cómo dosificar tu primera taza 60–90 minutos después de despertar para evitar bajones vespertinos durante sesiones largas de concentración.",
+  "primaryKeyword": "te matcha para estudiar concentracion",
+  "secondaryKeywords": [
+    "te matcha para estudiar concentracion guia",
+    "te matcha japones te matcha para",
+    "beneficios salud cafeina matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver te matcha para estudiar concentracion con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial Primera Cosecha (alto en L-teanina)",
+    "waterTemp": "72–75 °C",
+    "gramsPerCup": "2 g (60–70 mg cafeína + 25–40 mg L-teanina)",
+    "costPerCup": "~1,00 € / sesión de 4 h"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El té matcha mejora la concentración sostenida al estudiar o trabajar gracias a la sinergia entre su cafeína (55–70 mg por taza de 2 g) y la L-teanina (25–40 mg), un aminoácido que induce ondas cerebrales alfa y frena el nerviosismo típico del café. Para evitar el bajón de energía de la tarde, retrasa tu primera taza entre 60 y 90 minutos tras despertar (cuando baja el pico natural de cortisol) y evita tomarlo después de las 15:00–16:00 h para no interferir con el sueño profundo.",
+  "products": [
+    {
+      "name": "Ippodo Tea Ikuyo-no-Mukashi (30 g / 100 g)",
+      "badge": "Equilibrio enfoque diario",
+      "bestFor": "Estudiantes y profesionales que buscan claridad mental diaria sin taquicardias",
+      "category": "Matcha Ceremonial Diario",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "30 g / 100 g",
+      "costPerCupEstimate": "0,90 € – 1,35 € / taza",
+      "priceRange": "20 € – 48 €",
+      "keySpecs": [
+        "Cultivado a la sombra en Kioto para maximizar L-teanina",
+        "Aporte equilibrado de cafeína sin picos bruscos",
+        "Sabor fresco y limpio para tomar solo o en latte de escritorio",
+        "Bolsa de 100 g económica para todo el trimestre"
+      ],
+      "pros": [
+        "Sensación de alerta tranquila durante 3–4 horas seguidas",
+        "No irrita el estómago tanto como el café solo en ayunas",
+        "Excelente consistencia entre lotes"
+      ],
+      "cons": [
+        "Precio superior al de un matcha culinario",
+        "Requiere conservar la bolsa bien cerrada lejos de la luz"
+      ],
+      "analysis": "Si vas a usar el matcha como herramienta de estudio o trabajo intelectual, la cantidad de L-teanina importa mucho más que la dosis bruta de cafeína. Los matchas sombreados de primera cosecha como Ippodo Ikuyo concentran niveles altos de este aminoácido porque las hojas jóvenes se protegen del sol durante semanas antes de la recolección. El resultado en escritorio es una vigilia estable y sin temblor en las manos.",
+      "queryES": "Ippodo Tea Ikuyo matcha",
+      "queryUS": "Ippodo Tea Ikuyo matcha"
+    },
+    {
+      "name": "Fellow Carter Move Mug Termo Cerámico 350 ml",
+      "badge": "Compañero de biblioteca y oficina",
+      "bestFor": "Llevar tu matcha caliente o frío sin que coja sabor metálico",
+      "category": "Termos y Vasos",
+      "originOrMaterial": "Acero inoxidable con interior cerámico",
+      "gradeOrType": "Termo hermético anti-olores",
+      "weightOrCapacity": "350 ml",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "32 € – 38 €",
+      "keySpecs": [
+        "Revestimiento interior cerámico que respeta el sabor del té verde",
+        "Mantiene la bebida caliente 12 h o fría 24 h",
+        "Tapa hermética a prueba de fugas en mochila",
+        "Incluye rejilla protectora para hielo o salpicaduras"
+      ],
+      "pros": [
+        "Cero sabor metálico que arruine el umami del matcha",
+        "Cabe en portavasos estándar de coche y escritorio",
+        "Muy fácil de limpiar tras tomar matcha con leche"
+      ],
+      "cons": [
+        "Precio superior al de un termo de acero básico"
+      ],
+      "analysis": "Muchos estudiantes preparan su matcha por la mañana y lo llevan en un termo de acero desnudo, arruinando el aroma delicado del té en veinte minutos por la reacción con el metal. El interior cerámico del Fellow Carter Move Mug aísla por completo la bebida y conserva la temperatura exacta tanto en un usucha caliente como en un iced matcha latte durante toda una jornada de biblioteca.",
+      "queryES": "Fellow Carter Move Mug termo ceramico",
+      "queryUS": "Fellow Carter Move Mug ceramic"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-matcha-da-enfoque-sin-nervios",
+      "heading": "Cafeína + L-teanina: por qué el enfoque del matcha es distinto al del café",
+      "paragraphs": [
+        "Una taza de matcha preparada con 2 gramos aporta entre 55 y 70 mg de cafeína (algo menos que un espresso, que ronda 75–90 mg). Si solo fuera por la cafeína, sería simplemente un café suave. La diferencia real está en los 25 a 40 mg de L-teanina natural presentes en la hoja sombreada.",
+        "La L-teanina atraviesa la barrera hematoencefálica en unos 30–40 minutos, estimula las ondas cerebrales alfa (asociadas a la atención relajada) y modula la liberación de catecolaminas. En la práctica, bloquea el pico de ansiedad y el bajón brusco a las dos horas, ofreciendo entre 3 y 4 horas de concentración lineal."
+      ]
+    },
+    {
+      "id": "protocolo-horario-anti-bajon",
+      "heading": "Protocolo horario: cuándo tomarlo para rendir todo el día",
+      "paragraphs": [
+        "El error más común al estudiar o trabajar desde casa es tomarse el primer estimulante nada más abrir los ojos. Durante los primeros 45–60 minutos tras despertar, tu cuerpo genera un pico fisiológico de cortisol para activarte de forma natural. Meter cafeína encima de ese pico aumenta la tolerancia y provoca el clásico desplome energético a media tarde."
+      ],
+      "table": {
+        "caption": "Protocolo diario recomendado de matcha para estudio y trabajo",
+        "headers": [
+          "Franja horaria",
+          "Acción recomendada",
+          "Dosis de matcha",
+          "Objetivo fisiológico"
+        ],
+        "rows": [
+          [
+            "07:00 – 08:00 (despertar)",
+            "Solo agua e hidratación",
+            "0 g",
+            "Dejar actuar al pico natural de cortisol"
+          ],
+          [
+            "08:30 – 09:30 (taza 1)",
+            "Primer matcha (usucha o latte)",
+            "2 g (60–70 mg caf.)",
+            "Bloque de trabajo profundo de 3,5–4 h"
+          ],
+          [
+            "13:30 – 15:00 (taza 2 opcional)",
+            "Refuerzo ligero tras comer",
+            "1,5 g (45–50 mg caf.)",
+            "Evitar somnolencia postprandial sin dañar sueño"
+          ],
+          [
+            "Después de las 16:00",
+            "Evitar matcha / pasar a hojicha",
+            "0 g",
+            "Proteger la arquitectura del sueño profundo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ceremonial-vs-culinario-para-concentracion",
+      "heading": "Por qué el grado ceremonial tiene más L-teanina que el culinario",
+      "paragraphs": [
+        "La L-teanina se sintetiza en las raíces de la planta del té y sube a los brotes jóvenes; cuando la luz solar incide sobre la hoja, la L-teanina se convierte en catequinas astringentes. Al cubrir los campos de tencha con mallas de sombra durante 20 a 30 días antes de la primera cosecha, se bloquea esa conversión y el aminoácido se acumula en el brote.",
+        "Por eso un matcha ceremonial de primera cosecha no solo sabe más dulce: concentra significativamente más L-teanina que un polvo culinario de cosecha tardía expuesta al sol."
+      ],
+      "callout": {
+        "label": "Regla para sesiones nocturnas",
+        "text": "La vida media de la cafeína ronda las 5–6 horas. Si te acuestas a las 23:30 h y tomas un matcha a las 18:00 h para estudiar, a medianoche todavía tendrás la mitad de la cafeína circulando y dormirás peor al día siguiente."
+      }
+    },
+    {
+      "id": "tomarlo-solo-o-con-leche-en-ayunas",
+      "heading": "En ayunas vs después de desayunar: cuidado con el estómago",
+      "paragraphs": [
+        "Aunque el matcha es menos ácido que el café tostado, sus catequinas (como el EGCG) pueden provocar ligeras náuseas o pesadez en personas sensibles si se bebe solo con agua con el estómago completamente vacío.",
+        "Si estudias temprano antes de desayunar, prepáralo en formato matcha latte con leche entera o bebida vegetal con algo de grasa y proteína, o acompáñalo de un puñado de frutos secos o una tostada para ralentizar la absorción y mantener estable la glucemia."
+      ]
+    },
+    {
+      "id": "combinacion-con-hidratacion-y-descansos",
+      "heading": "Hidratación y pausas: el complemento que multiplica el efecto",
+      "paragraphs": [
+        "Ningún nootrópico natural compensa la deshidratación leve, que reduce la velocidad de procesamiento mental desde las primeras horas de la mañana. Acompaña cada taza de matcha con un vaso grande de agua mineral para mantener un rendimiento cognitivo estable durante toda la jornada.",
+        "Aprovecha además el ritual de cinco minutos de calentar el agua a 75 °C, tamizar y batir el té a media mañana como una pausa activa real lejos de las pantallas: te ayudará a reiniciar la atención antes del segundo bloque de tareas sin caer en el scroll automático del móvil."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas tazas de matcha puedo tomar al día para estudiar?",
+      "answer": "Lo óptimo para la mayoría de adultos son 1 a 2 tazas diarias (2 a 4 gramos de polvo en total), lo que aporta entre 110 y 140 mg de cafeína bien modulada por L-teanina."
+    },
+    {
+      "question": "¿Cuánto tarda en hacer efecto el té matcha?",
+      "answer": "Empiezas a notar la activación entre 20 y 30 minutos después de beberlo, alcanzando su meseta de concentración estable entre los 45 minutos y las 3 horas siguientes."
+    },
+    {
+      "question": "¿Es mejor tomar matcha frío o caliente para concentrarse?",
+      "answer": "El efecto cognitivo es idéntico mientras uses la misma dosis de polvo (2 g). En verano un iced matcha hidrata más; en invierno el usucha caliente resulta más reconfortante."
+    },
+    {
+      "question": "¿Puedo combinar café por la mañana y matcha por la tarde?",
+      "answer": "Sí, es una estrategia muy popular: un café temprano y un matcha de 1,5–2 g después de comer (antes de las 15:30 h) para mantener el ritmo de trabajo sin sobrepasarte de cafeína."
+    }
+  ],
+  "relatedSlugs": [
+    "matcha-vs-cafe-cafeina-l-teanina-energia",
+    "cuanta-cafeina-tiene-una-taza-de-te-matcha",
+    "que-es-la-l-teanina-del-matcha-ondas-alfa",
+    "antioxidantes-egcg-matcha-vs-te-verde",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

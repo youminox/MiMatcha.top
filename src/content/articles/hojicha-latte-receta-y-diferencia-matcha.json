@@ -1,0 +1,204 @@
+{
+  "id": 319,
+  "slug": "hojicha-latte-receta-y-diferencia-matcha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Hojicha Latte: Qué Es, Receta y Diferencias con el Matcha",
+  "metaDescription": "Descubre el té verde japonés tostado en polvo bajo en cafeína, ideal para la tarde-noche con notas de caramelo y cacao.",
+  "primaryKeyword": "hojicha latte receta diferencia matcha",
+  "secondaryKeywords": [
+    "hojicha latte receta diferencia matcha guia",
+    "te matcha japones hojicha latte receta",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver hojicha latte receta diferencia matcha con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Kioto / Shizuoka (Japón)",
+    "grade": "Té Verde Tostado en Polvo",
+    "waterTemp": "80–85 °C",
+    "gramsPerCup": "2–3 g / 180 ml leche",
+    "costPerCup": "~0,55 € por taza"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El hojicha (ほうじ茶) es un té verde japonés cuyas hojas y tallos se tuestan a alta temperatura en porcelana hasta adquirir un color marrón cálido y un aroma a caramelo, avellana y cacao tostado. En su versión en polvo fino para Hojicha Latte ofrece una textura igual de cremosa que el matcha latte, pero con hasta un 70–80 % menos de cafeína y cero amargor astringente, convirtiéndolo en la bebida ideal para disfrutar por la tarde o noche.",
+  "products": [
+    {
+      "name": "Hojicha en Polvo Orgánico Japonés (Powder)",
+      "badge": "Alternativa Nocturna Sin Desvelo",
+      "bestFor": "Preparar hojicha lattes cremosos por la tarde o noche con notas de caramelo",
+      "category": "Té Japonés Tostado en Polvo",
+      "originOrMaterial": "Japón (Kioto / Shizuoka)",
+      "gradeOrType": "Hojicha micro-molido para latte",
+      "weightOrCapacity": "50 g / 100 g",
+      "costPerCupEstimate": "~0,55 € / taza",
+      "priceRange": "14 € – 22 €",
+      "keySpecs": [
+        "100 % té verde japonés tostado y pulverizado fino",
+        "Bajo contenido en cafeína (aprox. 7–15 mg por taza)",
+        "Notas naturales de cacao, café suave y caramelo tostado",
+        "Se disuelve igual que el matcha con chasen o espumador"
+      ],
+      "pros": [
+        "No quita el sueño incluso si se toma después de cenar",
+        "Cero amargor o sabor herbal que rechazan algunos paladares",
+        "Combina de maravilla con leche de avena, sirope de arce o canela"
+      ],
+      "cons": [
+        "No tiene el tono verde ni la L-teanina alta del matcha sombreado",
+        "Menor variedad de marcas disponibles en Amazon España que de matcha"
+      ],
+      "analysis": "Para disfrutar de un auténtico Hojicha Latte en casa sin necesidad de infusionar y colar hojas enteras, busca siempre hojicha en polvo (Hojicha Powder). Al igual que el matcha, se bate en suspensión directa con un poco de agua caliente antes de añadir la leche espumada, generando una bebida de color café con leche y un aroma reconfortante a galleta tostada y cacao sin apenas cafeína.",
+      "queryES": "hojicha en polvo japones latte",
+      "queryUS": "japanese hojicha powder organic"
+    },
+    {
+      "name": "Naoki Matcha Superior Blend (40 g)",
+      "badge": "Pareja de Mañana",
+      "bestFor": "Alternar energía limpia por la mañana (matcha) con calma tostada por la tarde (hojicha)",
+      "category": "Matcha Ceremonial Blend",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g",
+      "costPerCupEstimate": "~0,95 € / taza",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Alto contenido natural de L-teanina y cafeína modulada",
+        "Sabor fresco y dulce para arrancar la mañana",
+        "Compatible con los mismos utensilios (chasen y espumador)",
+        "Stock estable en Amazon"
+      ],
+      "pros": [
+        "Complementa al hojicha en una rutina diaria completa",
+        "Textura sedosa en agua o latte",
+        "Sin amargor agresivo"
+      ],
+      "cons": [
+        "No apto para última hora de la noche por su cafeína",
+        "Requiere agua más templada (75 °C) que el hojicha"
+      ],
+      "analysis": "Muchos aficionados al té japonés adoptan una rutina de dos tiempos: matcha por la mañana para aprovechar el impulso enfocado de la L-teanina y la cafeína, y hojicha por la tarde para disfrutar de un latte cálido sin alterar el descanso nocturno. Naoki Superior Blend es el compañero matinal perfecto si ya preparas hojicha en casa.",
+      "queryES": "Naoki Matcha Superior Blend",
+      "queryUS": "Naoki Matcha Superior Blend"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-hojicha-y-por-que-es-marron",
+      "heading": "Qué es exactamente el hojicha y por qué sabe a caramelo y cacao",
+      "paragraphs": [
+        "Aunque su color marrón tostado recuerda al café o al té negro, el hojicha pertenece botánicamente a la familia del té verde japonés. Se elabora habitualmente a partir de hojas de bancha (cosecha de verano u otoño) o kukicha (tallos), que se someten a un tostado rápido a unos 200 °C tras el vaporizado inicial.",
+        "Ese proceso térmico transforma los azúcares y aminoácidos de la hoja mediante reacciones de Maillard, eliminando el perfil herbáceo fresco del sencha y creando notas cálidas de nuez tostada, caramelo, madera dulce y cacao ligero."
+      ]
+    },
+    {
+      "id": "diferencias-hojicha-vs-matcha",
+      "heading": "Hojicha vs Matcha: comparativa técnica punto por punto",
+      "paragraphs": [
+        "Comparten país de origen y la comodidad de prepararse batidos en polvo, pero sus efectos, sabor y temperatura óptima son opuestos."
+      ],
+      "table": {
+        "caption": "Diferencias clave entre Matcha y Hojicha en polvo",
+        "headers": [
+          "Característica",
+          "Matcha Ceremonial / Latte",
+          "Hojicha en Polvo"
+        ],
+        "rows": [
+          [
+            "Color",
+            "Verde jade brillante (clorofila)",
+            "Marrón caramelo / café tostado"
+          ],
+          [
+            "Procesado",
+            "Sombreado 21+ días, vapor, secado sin tostar",
+            "Sin sombrear (o mínimo), tostado a ~200 °C"
+          ],
+          [
+            "Cafeína por taza (2 g)",
+            "55–75 mg (estimulante)",
+            "7–15 mg (muy baja, apto tarde-noche)"
+          ],
+          [
+            "Perfil de sabor",
+            "Umami, vegetal fresco, cremoso",
+            "Caramelo, avellana, cacao tostado, cero amargor"
+          ],
+          [
+            "Temperatura del agua",
+            "70–75 °C",
+            "80–85 °C"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "receta-hojicha-latte-paso-a-paso",
+      "heading": "Cómo hacer un Hojicha Latte cremoso en tres minutos",
+      "paragraphs": [
+        "Tamiza 2,5 gramos (aproximadamente una cucharadita colmada) de hojicha en polvo en un cuenco o taza amplia. Añade 45 ml de agua caliente a 80–85 °C —al estar tostado, tolera agua más caliente que el matcha sin amargar— y bate con chasen o espumador eléctrico durante 15 segundos hasta formar una crema marrón lisa.",
+        "Calienta y espuma 180 ml de bebida de avena barista o leche entera (a 60–65 °C) y viértela sobre el concentrado de hojicha. Si te gusta un punto goloso, una cucharadita de sirope de arce o de dátiles potencia espectacularmente sus notas tostadas."
+      ],
+      "callout": {
+        "label": "Versión fría (Iced Hojicha Latte)",
+        "text": "Disuelve los 2,5 g de hojicha en 40 ml de agua a 80 °C, añade 5 ml de sirope de vainilla o arce, llena un vaso con hielo y 180 ml de leche fría de almendra o avena, y vierte el concentrado encima."
+      }
+    },
+    {
+      "id": "beneficios-baja-cafeina",
+      "heading": "Por qué tiene tan poca cafeína y quién debería elegirlo",
+      "paragraphs": [
+        "Dos factores explican la suavidad estimulante del hojicha: primero, suele elaborarse con hojas maduras y tallos que de forma natural acumulan mucha menos cafeína que los brotes jóvenes sombreados del matcha; segundo, el tostado intenso sublima y reduce parte de la cafeína restante.",
+        "Por eso es muy habitual servir hojicha en hospitales, residencias y hogares japoneses a niños, personas mayores o personas sensibles a la cafeína que quieren una bebida reconfortante después de comer."
+      ],
+      "bullets": [
+        "Ideal como sustituto del café descafeinado sin disolventes químicos.",
+        "Muy suave para el estómago al carecer casi de catequinas astringentes."
+      ]
+    },
+    {
+      "id": "usos-en-reposteria-tostada",
+      "heading": "Bonus: el hojicha en polvo en helados, tiramisú y galletas",
+      "paragraphs": [
+        "Al igual que el matcha, el hojicha en polvo es un ingrediente fantástico en pastelería moderna. Aporta un sabor elegante a praliné de té tostado en panna cotta, helado casero, cookies de mantequilla o tiramisú sin cafeína."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El hojicha latte sabe a café?",
+      "answer": "No sabe exactamente a café espresso, pero comparte ese registro cálido, tostado y reconfortante con notas de cacao suave, caramelo y fruto seco tostado, sin acidez."
+    },
+    {
+      "question": "¿Puedo usar el mismo chasen de bambú para matcha y hojicha?",
+      "answer": "Sí, basta con enjuagarlo muy bien bajo el grifo con agua tibia justo después de batir y dejarlo secar en su soporte."
+    },
+    {
+      "question": "¿El hojicha en polvo tiene los mismos antioxidantes que el matcha?",
+      "answer": "Conserva parte de los polifenoles, pero en menor concentración que el matcha porque el tostado a alta temperatura reduce las catequinas como el EGCG (lo que también elimina el amargor)."
+    },
+    {
+      "question": "¿Puedo hacer hojicha latte con hojas sueltas en lugar de polvo?",
+      "answer": "Sí, infusionando 6 g de hojas de hojicha en 80 ml de agua a 90 °C durante 2 minutos y colando antes de añadir leche espumada, aunque la versión en polvo ofrece mucho más cuerpo e intensidad."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

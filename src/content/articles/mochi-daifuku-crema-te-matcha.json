@@ -1,0 +1,212 @@
+{
+  "id": 221,
+  "slug": "mochi-daifuku-crema-te-matcha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Mochi Daifuku Relleno de Crema de Matcha en Microondas",
+  "metaDescription": "Prepara auténtica masa elástica de arroz glutinoso (shiratamako) en 5 minutos rellena de ganache montada o helado de matcha.",
+  "primaryKeyword": "mochi de matcha receta casera",
+  "secondaryKeywords": [
+    "mochi de matcha receta casera guia",
+    "te matcha japones mochi de matcha",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver mochi de matcha receta casera con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Japón (shiratamako / mochiko + matcha)",
+    "grade": "Culinario Premium / Latte",
+    "waterTemp": "Cocción microondas 2–3 min",
+    "gramsPerCup": "10 g entre masa y crema",
+    "costPerCup": "~0,55 € por mochi"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mochi daifuku relleno de crema de matcha se prepara hidratando harina de arroz glutinoso japonés (shiratamako o mochiko) con agua y azúcar, y cociéndola en intervalos de 60 segundos en microondas mientras se remueve hasta que queda translúcida y elástica. Tras enfriar ligeramente sobre maicena (katakuriko), se envuelve una bola semicongelada de ganache montada de chocolate blanco y té matcha para que mantenga su forma redonda perfecta.",
+  "products": [
+    {
+      "name": "Harina de Arroz Glutinoso Japonés Shiratamako o Mochiko (400 g)",
+      "badge": "Ingrediente clave de la masa",
+      "bestFor": "Lograr esa textura sedosa y elástica que no se endurece en nevera",
+      "category": "Ingredientes Japoneses",
+      "originOrMaterial": "Arroz dulce glutinoso molido (Japón / EE. UU.)",
+      "gradeOrType": "Shiratamako / Mochiko",
+      "weightOrCapacity": "400 g – 454 g",
+      "costPerCupEstimate": "~0,25 € / mochi",
+      "priceRange": "6 € – 12 €",
+      "keySpecs": [
+        "100 % harina de arroz glutinoso (sin gluten)",
+        "Shiratamako aporta textura más fina y sedosa que la harina normal",
+        "Mochiko ofrece excelente elasticidad con menos grumos en microondas",
+        "Rinde para más de 30 mochis caseros"
+      ],
+      "pros": [
+        "Imprescindible: con harina de arroz normal el mochi se rompe y queda harinoso",
+        "Se hidrata en segundos con agua fría antes de cocer",
+        "Larga conservación en despensa"
+      ],
+      "cons": [
+        "Shiratamako viene en pequeños gránulos que requieren deshacerse con el agua",
+        "La masa caliente es muy pegajosa si no usas fécula de patata o maíz"
+      ],
+      "analysis": "El error número uno al intentar hacer mochis en casa es comprar «harina de arroz» estándar en el supermercado. La harina de arroz común carece de amilopectina suficiente y produce una pasta quebradiza que se desmorona al envolver la crema. Utilizar shiratamako (el estándar japonés para daifuku) o mochiko (harina de arroz glutinoso dulce) garantiza esa mordida elástica, suave y ligeramente chiclosa tan característica. Para el método rápido de microondas, ambos funcionan de maravilla y permiten envolver bolas de ganache de matcha fría sin que la piel se agriete.",
+      "queryES": "harina arroz glutinoso mochiko shiratamako",
+      "queryUS": "Mochiko sweet rice flour shiratamako"
+    },
+    {
+      "name": "Matcha & CO Té Matcha Ecológico Culinario / Premium (80 g)",
+      "badge": "Color intenso en crema y masa",
+      "bestFor": "Teñir tanto la ganache de nata como espolvorear el exterior del mochi",
+      "category": "Matcha Culinario Premium",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Culinario Alta Gama Bio",
+      "weightOrCapacity": "80 g",
+      "costPerCupEstimate": "~0,30 € / mochi",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Molienda ultrafina fácil de disolver en nata caliente",
+        "Verde esmeralda intenso que contrasta con la masa blanca",
+        "Equilibrio vegetal limpio sin amargor áspero",
+        "Formato de 80 g ideal para repostería frecuente"
+      ],
+      "pros": [
+        "La ganache de matcha queda cremosa y con sabor auténtico a té japonés",
+        "No deja motas oscuras si se tamiza antes de mezclar",
+        "Sirve tanto para el relleno como para masa de mochi verde"
+      ],
+      "cons": [
+        "Necesita tamizado previo antes de espolvorear sobre el daifuku",
+        "Conviene guardar el bote bien cerrado tras usarlo"
+      ],
+      "analysis": "En un mochi daifuku, el relleno de nata y chocolate blanco actúa como un lienzo muy lácteo y dulce que exige un matcha con buen pigmento y carácter limpio. Matcha & CO en formato culinario premium se disuelve sin resistencia en la nata caliente antes de montarla, tiñendo la ganache de un verde jade apetecible y aportando ese toque umami-vegetal que evita que el bocado resulte empalagoso.",
+      "queryES": "Matcha & CO te matcha 80g",
+      "queryUS": "Jade Leaf culinary organic matcha 100g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-microondas-funciona-tan-bien-para-mochi",
+      "heading": "Por qué el microondas logra auténtica masa daifuku en 5 minutos",
+      "paragraphs": [
+        "Tradicionalmente, el mochi ceremonial (kagami mochi) se prepara cociendo arroz glutinoso entero al vapor y golpeándolo con un mazo de madera hasta formar una pasta homogénea. Sin embargo, en la repostería japonesa doméstica actual —incluidas muchas pastelerías de wagashi— el uso de harina shiratamako cocida al vapor o en microondas (gyūhi) es el estándar para los daifuku rellenos de crema.",
+        "El microondas calienta la suspensión de agua y almidón desde dentro de manera rápida, gelatinizando la amilopectina en apenas 2 minutos y medio sin secar la superficie. El resultado es una masa gyūhi aún más tierna y elástica que aguanta suave en la nevera."
+      ]
+    },
+    {
+      "id": "ingredientes-masa-y-ganache-matcha",
+      "heading": "Ingredientes exactos para 8 mochis rellenos de crema de matcha",
+      "paragraphs": [
+        "El truco logístico para montar mochis sin desesperarse es preparar primero el relleno y congelarlo en porciones redondas de 20 gramos: envolver crema blanda a temperatura ambiente dentro de una masa caliente y pegajosa es casi imposible."
+      ],
+      "table": {
+        "caption": "Fórmula para 8 Mochi Daifuku de Crema de Matcha",
+        "headers": [
+          "Parte de la receta",
+          "Ingrediente",
+          "Cantidad exacta",
+          "Nota técnica"
+        ],
+        "rows": [
+          [
+            "Relleno (ganache)",
+            "Nata para montar (35 % MG)",
+            "150 ml",
+            "Bien fría antes de montar"
+          ],
+          [
+            "Relleno (ganache)",
+            "Chocolate blanco + matcha",
+            "60 g + 6 g matcha",
+            "Fundir con 50 ml nata caliente"
+          ],
+          [
+            "Masa exterior (gyūhi)",
+            "Shiratamako o Mochiko",
+            "100 g",
+            "Harina de arroz glutinoso"
+          ],
+          [
+            "Masa exterior (gyūhi)",
+            "Azúcar blanco + agua",
+            "40 g + 160 ml",
+            "El azúcar mantiene la masa tierna"
+          ],
+          [
+            "Espolvoreado",
+            "Maicena o fécula de patata",
+            "40 g aprox.",
+            "Para estirar sin que se pegue"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-paso-a-paso-relleno-y-masa",
+      "heading": "Paso a paso: bolitas congeladas, cocción en microondas y cerrado",
+      "paragraphs": [
+        "Empieza por el relleno: calienta 50 ml de nata hasta que humee sin hervir, viértela sobre los 60 g de chocolate blanco picado y los 6 g de matcha tamizado, y remueve hasta lograr una crema verde lisa. Añade los 100 ml de nata fría restante, cubre a piel y enfría 2 horas en nevera. Cuando esté bien fría, móntala con varillas hasta que forme picos firmes. Con una cuchara o manga, forma 8 bolitas sobre papel vegetal y congélalas 60 minutos hasta que estén firmes al tacto.",
+        "Para la masa, mezcla en un bol apto para microondas los 100 g de shiratamako, los 40 g de azúcar y los 160 ml de agua poco a poco hasta disolver cualquier grumo. Cubre con film transparente perforado y cocina 60 segundos a 800 W. Saca, remueve enérgicamente con espátula húmeda, vuelve a tapar y cocina otros 60 segundos. Remueve de nuevo y da un último golpe de 30–40 segundos hasta que la masa deje de ser blanca opaca y se vuelva translúcida y brillante."
+      ],
+      "bullets": [
+        "Vuelca la masa caliente sobre una bandeja generosamente espolvoreada con maicena.",
+        "Espolvorea tus manos y un rodillo con maicena, divide en 8 porciones y aplana discos de ~9 cm dejando el centro algo más grueso.",
+        "Coloca una bola congelada de crema de matcha en el centro, junta los bordes hacia arriba y pellizca fuerte para sellar."
+      ],
+      "callout": {
+        "label": "Secreta suavidad: no escatimes en el azúcar de la masa",
+        "text": "El azúcar en el mochi no solo endulza: retiene humedad dentro del almidón gelatinizado e impide que la piel se vuelva dura como una goma al enfriarse en la nevera."
+      }
+    },
+    {
+      "id": "variaciones-con-helado-y-fresa",
+      "heading": "Variaciones: mochi de helado de matcha o con corazón de fresa",
+      "paragraphs": [
+        "Con la misma técnica puedes sustituir la ganache montada por bolas de helado de té matcha bien congeladas a -18 °C: solo asegúrate de trabajar rápido de dos en dos y devolver los mochis terminados al congelador durante 30 minutos para que el helado recupere firmeza.",
+        "Otra versión clásica japonesa (Ichigo Daifuku) consiste en esconder una fresa fresca pequeña entera dentro de la crema de matcha antes de cerrar el mochi, aportando un estallido ácido espectacular al morder."
+      ]
+    },
+    {
+      "id": "conservacion-y-tiempo-optimo-de-consumo",
+      "heading": "Cómo conservar los mochis sin que se endurezcan ni suden",
+      "paragraphs": [
+        "Una vez cerrados, sacude el exceso de maicena con un pincel suave de repostería y colócalos con el cierre hacia abajo en cápsulas de papel de magdalena. Si llevan ganache de nata, guárdalos en un táper hermético en la nevera y consúmelos en 24–48 horas.",
+        "Si vas a tardar más días, congélalos envueltos individualmente en film transparente justo tras formarlos y déjalos descongelar 15 minutos en nevera antes de comer."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar harina de arroz normal en lugar de shiratamako o mochiko?",
+      "answer": "No. La harina de arroz común no contiene el almidón glutinoso necesario para crear elasticidad y se romperá en trozos al intentar envolver la crema."
+    },
+    {
+      "question": "¿Cómo sé que la masa de mochi ya está bien cocida en el microondas?",
+      "answer": "Pasa de un color blanco lechoso opaco a un tono ligeramente translúcido, brillante y muy elástico que se estira sin romperse al levantarlo con la espátula."
+    },
+    {
+      "question": "¿Por qué se me pega la masa por todas partes al formarla?",
+      "answer": "Necesitas espolvorear abundante maicena o fécula de patata tanto sobre la encimera como en tus manos y rodillo. Una vez formada la bola, retiras el exceso con un pincel seco."
+    },
+    {
+      "question": "¿Puedo teñir de verde también la masa exterior con matcha?",
+      "answer": "Sí: añade 4 gramos de matcha tamizado junto con el azúcar y el shiratamako antes de añadir el agua, aunque visualmente el contraste entre piel blanca y corazón verde intenso resulta muy atractivo."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

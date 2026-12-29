@@ -1,0 +1,212 @@
+{
+  "id": 157,
+  "slug": "matcha-vs-sencha-en-polvo-funmatsucha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "matcha-ceremonial-origenes",
+  "title": "Té Matcha vs Té Verde Molido (Funmatsucha / Konacha)",
+  "metaDescription": "Por qué triturar hojas de té verde normal no produce matcha: diferencias en sabor, astringencia, textura arenosa y valor nutricional.",
+  "primaryKeyword": "diferencia matcha y sencha en polvo",
+  "secondaryKeywords": [
+    "diferencia matcha y sencha en polvo guia",
+    "te matcha japones diferencia matcha y",
+    "matcha ceremonial origenes"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver diferencia matcha y sencha en polvo con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Japón (Tencha vs Sencha)",
+    "grade": "Comparativa de Procesado",
+    "waterTemp": "70–75 °C",
+    "gramsPerCup": "2 g / 65 ml",
+    "costPerCup": "0,95 € vs 0,25 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Triturar hojas de té verde sencha o bancha en un molinillo doméstico no produce té matcha: el resultado es funmatsucha (té verde pulverizado). El matcha auténtico exige cultivar hojas sombreadas durante 20–30 días, retirar tallos y nervios centrales (obteniendo tencha) y moler lentamente en molinos de piedra de granito hasta alcanzar 5–15 micras, logrando un polvo sedoso, verde jade y rico en L-teanina dulce en lugar de un polvo amarillento, áspero y muy amargo.",
+  "products": [
+    {
+      "name": "Ippodo Tea Sayaka-no-Mukashi (40 g)",
+      "badge": "Referencia de Tencha auténtico",
+      "bestFor": "Comprobar en boca la diferencia abismal de un matcha sombreado real frente al té molido",
+      "category": "Matcha Ceremonial Superior",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Matcha Ceremonial 100 % Tencha",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~1,85 € / taza",
+      "priceRange": "34 € – 42 €",
+      "keySpecs": [
+        "Elaborado exclusivamente con tencha de primera cosecha sin tallos",
+        "Molienda lenta en piedra de granito en Kioto",
+        "Textura cremosa sin sensación arenosa en la lengua",
+        "Dulzor umami pronunciado y mínima astringencia"
+      ],
+      "pros": [
+        "Demuestra al instante por qué el sombreado elimina el amargor áspero",
+        "Espuma fina y estable que no se consigue con sencha pulverizado",
+        "Color verde esmeralda inconfundible"
+      ],
+      "cons": [
+        "Precio elevado propio de un tencha de Uji de alta gama",
+        "Stock limitado en determinadas épocas del año"
+      ],
+      "analysis": "Cuando alguien prueba por primera vez un matcha auténtico de Uji como Ippodo Sayaka después de haber tomado «té verde en polvo» barato o sencha triturado, el contraste es inmediato. La ausencia de tallos leñosos, el sombreado previo de la planta y la molienda en granito producen una suspensión sedosa que envuelve el paladar con dulzor umami, sin raspar la garganta ni dejar poso arenoso en el fondo de la taza.",
+      "queryES": "Ippodo Tea Sayaka matcha",
+      "queryUS": "Ippodo Tea Sayaka matcha"
+    },
+    {
+      "name": "Naoki Matcha Superior Blend (40 g)",
+      "badge": "Entrada accesible al matcha real",
+      "bestFor": "Sustituir polvos genéricos de herbolario por matcha japonés real a precio moderado",
+      "category": "Matcha Ceremonial Blend",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~0,95 € / taza",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "100 % tencha japonés de primera cosecha",
+        "Granulometría ultrafina sin restos de nervios vegetales",
+        "Lata protectora frente a la oxidación",
+        "Relación calidad-precio excelente en Amazon"
+      ],
+      "pros": [
+        "Cuesta menos de un euro por taza y es matcha real",
+        "Sabor suave y dulce ideal para transición diaria",
+        "Disponibilidad continua"
+      ],
+      "cons": [
+        "Menos complejo que Sayaka",
+        "Lata de 40 g se consume rápido si lo tomas a diario"
+      ],
+      "analysis": "Muchos compradores frustrados por el sabor amargo y terroso de los polvos baratos de té verde creen que simplemente «no les gusta el matcha». Naoki Superior Blend es el punto de entrada ideal para descubrir la diferencia real entre el tencha sombreado y un funmatsucha corriente, manteniendo un coste por taza por debajo de un euro.",
+      "queryES": "Naoki Matcha Superior Blend 40g",
+      "queryUS": "Naoki Matcha Superior Blend 40g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-cultivo-sombreado-tencha-vs-sencha",
+      "heading": "El origen botánico: por qué el sombreado cambia la química de la hoja",
+      "paragraphs": [
+        "Tanto el matcha como el sencha proceden de la misma planta, la Camellia sinensis. La divergencia empieza unas tres o cuatro semanas antes de la cosecha de primavera: mientras el sencha crece a pleno sol —acumulando catequinas amargas que protegen a la hoja de la radiación UV—, las plantaciones destinadas a matcha se cubren con mallas oscuras que bloquean entre el 75 % y el 90 % de la luz solar.",
+        "Al quedarse sin sol directo, la planta compensa produciendo una cantidad masiva de clorofila (de ahí el verde eléctrico) y retiene la L-teanina en la hoja en lugar de convertirla en catequinas astringentes. Ese cambio bioquímico explica por qué el matcha sabe dulce y umami mientras el sencha pulverizado resulta seco y punzante."
+      ]
+    },
+    {
+      "id": "procesado-retirada-tallos-y-molienda",
+      "heading": "Retirada de nervios y molienda en piedra frente a molinillos industriales",
+      "paragraphs": [
+        "Tras el vaporizado inicial para frenar la oxidación, las hojas de sencha se enrollan en agujas y se secan completas. En cambio, para producir matcha, las hojas se secan planas y pasan por máquinas de aire que separan por completo los tallos y las venas fibrosas, dejando únicamente la pulpa blanda de la hoja: eso es el tencha.",
+        "Por último, el tencha se introduce en molinos tradicionales de piedra de granito que giran despacio para no calentar el polvo, produciendo apenas 30–40 gramos por hora con partículas de 5 a 15 micras. Un sencha en polvo (funmatsucha) suele triturarse con cuchillas de acero o molinos de chorro de aire mucho más rápidos, dejando fragmentos gruesos de tallo de 40–100 micras que se sienten arenosos en la boca y se hunden rápido al fondo de la taza."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-matcha-funmatsucha-konacha",
+      "heading": "Comparativa técnica: Matcha vs Funmatsucha vs Konacha",
+      "paragraphs": [
+        "En tiendas asiáticas y supermercados conviven tres términos japoneses que suelen confundirse. Esta tabla aclara exactamente qué hay dentro de cada paquete."
+      ],
+      "table": {
+        "caption": "Diferencias reales entre Matcha, Funmatsucha y Konacha",
+        "headers": [
+          "Característica",
+          "Matcha auténtico",
+          "Funmatsucha (Sencha en polvo)",
+          "Konacha (Restos de hoja)"
+        ],
+        "rows": [
+          [
+            "Materia prima",
+            "Tencha sombreado sin tallos",
+            "Sencha o bancha cultivado al sol",
+            "Microfragmentos tras cribar gyokuro/sencha"
+          ],
+          [
+            "Tamaño de partícula",
+            "5–15 micras (sedoso)",
+            "40–100+ micras (arenoso)",
+            "Fragmentos visibles (no es polvo)"
+          ],
+          [
+            "Color del polvo",
+            "Verde esmeralda vibrante",
+            "Verde oliva o amarillento",
+            "Verde oscuro"
+          ],
+          [
+            "Sabor en taza",
+            "Umami, dulce, espuma cremosa",
+            "Astringente, seco, amargo",
+            "Fuerte y refrescante (se cuela)"
+          ],
+          [
+            "Precio orientativo",
+            "0,70 € – 2,00 € / taza",
+            "0,15 € – 0,30 € / taza",
+            "0,10 € – 0,25 € / taza"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-detectar-falso-matcha-al-comprar",
+      "heading": "Cómo detectar si te están vendiendo sencha en polvo etiquetado como matcha",
+      "paragraphs": [
+        "En marketplaces y herbolarios no es raro encontrar bolsas de 250 gramos por 8 euros etiquetadas como «té verde matcha». Basta con hacer tres comprobaciones rápidas para identificar un funmatsucha encubierto:",
+        "Primero, observa el color sobre papel blanco: si tira a amarillo pardo o verde militar apagado, no es tencha de primera cosecha. Segundo, frota una pizca entre el pulgar y el índice: el matcha real se siente como talco o sombra de ojos fina y cubre la huella dactilar de forma uniforme, mientras el sencha triturado deja sensación granulada. Tercero, al batirlo con agua tibia, el falso matcha apenas genera microespuma y deja un poso grueso en diez segundos."
+      ],
+      "bullets": [
+        "Desconfía de envases transparentes expuestos a la luz en estanterías.",
+        "Comprueba el origen concreto en Japón (Uji, Kagoshima, Yame, Shizuoka).",
+        "Un precio inferior a 10 € por 100 gramos es casi imposible para tencha japonés auténtico."
+      ],
+      "callout": {
+        "label": "Nota nutricional importante",
+        "text": "El funmatsucha de sencha sigue teniendo catequinas antioxidantes (a veces incluso más EGCG amargo que el matcha), pero mucha menos L-teanina calmante y peor experiencia sensorial en boca."
+      }
+    },
+    {
+      "id": "cuando-si-tiene-sentido-usar-funmatsucha",
+      "heading": "Cuándo puede tener sentido usar té verde en polvo frente al matcha",
+      "paragraphs": [
+        "El funmatsucha no es un producto «malo» en Japón: simplemente cumple otro papel. En restaurantes de sushi se utiliza mucho para servir té verde rápido y barato mezclándolo con agua caliente sin esperar infusión, y en industria alimentaria aporta antioxidantes sin disparar el coste.",
+        "Para uso doméstico en un smoothie con fruta dulce o en un bizcocho muy especiado, puedes usar un culinario económico; pero si quieres disfrutar del sabor de una taza de matcha solo con agua o un latte limpio sin azúcar, necesitas matcha de tencha auténtico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer matcha en casa moliendo hojas de té verde en un molinillo de café?",
+      "answer": "No obtendrás matcha. Un molinillo doméstico de cuchillas o muelas de café no baja de 150–200 micras, calienta la hoja quemando aromas y tritura tallos amargos junto con sencha cultivado al sol. El resultado será un polvo grueso que se hunde en el agua."
+    },
+    {
+      "question": "¿El funmatsucha tiene menos cafeína que el matcha?",
+      "answer": "Suele tener algo menos de cafeína y bastante menos L-teanina que el matcha ceremonial, porque las hojas de sencha crecen al sol y muchas veces proceden de cosechas más tardías."
+    },
+    {
+      "question": "¿Por qué el matcha auténtico cuesta tanto más que el té verde en polvo?",
+      "answer": "Porque requiere tres semanas de sombreado manual o estructural, recolección selectiva, desvenado completo para obtener tencha puro y una molienda en piedra que apenas produce 30–40 gramos por hora y molino."
+    },
+    {
+      "question": "¿El té konacha que sirven en restaurantes japoneses es matcha?",
+      "answer": "No. El konacha (a menudo llamado agari) se prepara con los fragmentos pequeños de hoja que quedan tras procesar gyokuro y sencha; se infusiona brevemente con agua caliente y se bebe sin batir espuma."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-ceremonial-calidad-precio",
+    "mejores-marcas-te-matcha-japones-amazon",
+    "mejores-te-matcha-ecologicos-certificados-bio",
+    "ippodo-tea-sayaka-matcha-ceremonial",
+    "mejores-te-matcha-latte-culinario"
+  ]
+}

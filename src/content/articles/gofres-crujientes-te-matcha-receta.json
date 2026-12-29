@@ -1,0 +1,216 @@
+{
+  "id": 301,
+  "slug": "gofres-crujientes-te-matcha-receta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Gofres Crujientes de Té Matcha por Fuera y Tiernos por Dentro",
+  "metaDescription": "Proporción de almidón de maíz y matcha culinario para preparar waffles verdes irresistibles acompañados de fruta fresca.",
+  "primaryKeyword": "gofres waffles de matcha receta",
+  "secondaryKeywords": [
+    "gofres waffles de matcha receta guia",
+    "te matcha japones gofres waffles de",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver gofres waffles de matcha receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Culinario Premium",
+    "waterTemp": "190–200 °C (gofrera)",
+    "gramsPerCup": "10 g por 6 gofres",
+    "costPerCup": "~0,50 € / gofre"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr gofres de té matcha crujientes por fuera y tiernos por dentro sin que se reblandezcan a los dos minutos, sustituye un 20 % de la harina de trigo por almidón de maíz (maicena), monta las claras a punto de nieve aparte, tamiza 10 g de matcha culinario japonés con los secos y cocina a temperatura media-alta sin abrir la gofrera antes de que deje de salir vapor.",
+  "products": [
+    {
+      "name": "Jade Leaf Matcha Culinario Orgánico (100 g)",
+      "badge": "Ideal para plancha y gofrera",
+      "bestFor": "Masas calientes de desayuno donde buscas color verde vivo y sabor neto a té",
+      "category": "Matcha Culinario Orgánico",
+      "originOrMaterial": "Kagoshima y Uji (Japón)",
+      "gradeOrType": "Culinario Orgánico JAS/USDA",
+      "weightOrCapacity": "100 g",
+      "costPerCupEstimate": "~0,25 € por gramo",
+      "priceRange": "22 € – 28 €",
+      "keySpecs": [
+        "Resiste bien la cocción rápida en plancha de gofrera",
+        "Color verde intenso que destaca bajo la corteza dorada",
+        "Certificación orgánica japonesa y americana",
+        "Bolsa opaca de 100 g para 10 tandas de gofres"
+      ],
+      "pros": [
+        "Muy rentable para desayunos de fin de semana",
+        "No deja notas amargas ásperas al combinarlo con mantequilla y fruta",
+        "Fácil de tamizar con la harina y la maicena"
+      ],
+      "cons": [
+        "Demasiado intenso para beber solo con agua caliente",
+        "Requiere tamizado para no dejar vetas en el batido"
+      ],
+      "analysis": "En la gofrera la masa recibe calor directo por ambas caras durante tres a cuatro minutos, un tiempo mucho más corto que en el horno tradicional, lo que ayuda a preservar el tono verde en la miga interior. Jade Leaf Culinary 100 g aporta justo el equilibrio de intensidad vegetal y color brillante necesario para que el gofre sepa realmente a té verde japonés frente a la mantequilla y el sirope.",
+      "queryES": "Jade Leaf Matcha culinary grade 100g",
+      "queryUS": "Jade Leaf Matcha culinary grade 100g"
+    },
+    {
+      "name": "Gofrera Eléctrica Doble Antiadherente con Control de Temperatura",
+      "badge": "Placas profundas estilo belga",
+      "bestFor": "Conseguir cavidades profundas crujientes sin que se pegue la masa de matcha",
+      "category": "Pequeño Electrodoméstico",
+      "originOrMaterial": "Acero inoxidable + placas antiadherentes",
+      "gradeOrType": "1000–1200 W con termostato",
+      "weightOrCapacity": "2 gofres belgas simultáneos",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "32 € – 55 €",
+      "keySpecs": [
+        "Termostato regulable para no quemar el exterior del gofre",
+        "Cavidades profundas para retener yogur, fruta o sirope",
+        "Recubrimiento antiadherente fácil de limpiar en tibio",
+        "Indicador luminoso de precalentado listo"
+      ],
+      "pros": [
+        "Sella el exterior rápidamente formando corteza crujiente",
+        "Evita que tengas que bañar las placas en aceite",
+        "Permite controlar el punto de tostado para no oscurecer el verde"
+      ],
+      "cons": [
+        "Ocupa espacio en el armario si no es de almacenamiento vertical",
+        "Las placas fijas deben limpiarse con paño húmedo, no bajo el grifo"
+      ],
+      "analysis": "Con gofres de té matcha, el control de temperatura de la gofrera marca la diferencia entre un dorado apetecible sobre interior verde esmeralda y un gofre quemado de color marrón oscuro. Un modelo de 1000–1200 W con selector de potencia te permite cocinar en punto medio-alto para evaporar la humedad superficial sin carbonizar los azúcares.",
+      "queryES": "gofrera electrica doble placas profundas",
+      "queryUS": "belgian waffle maker temperature control"
+    }
+  ],
+  "sections": [
+    {
+      "id": "truco-del-almidon-de-maiz-y-claras",
+      "heading": "Por qué el almidón de maíz y las claras montadas dan el crujiente perfecto",
+      "paragraphs": [
+        "La mayoría de recetas caseras de gofres producen tortitas con forma de rejilla: quedan blandos por fuera al cabo de tres minutos. El secreto técnico de los waffles crujientes estilo belga es doble: sustituir parte de la harina por maicena (almidón de maíz) y separar las yemas de las claras.",
+        "La maicena reduce el gluten total de la masa y absorbe humedad superficial al tocar las placas calientes, formando una costra fina y quebradiza. Por su parte, las claras montadas a punto de nieve introducen aire estable que deja el interior ligero como una nube."
+      ]
+    },
+    {
+      "id": "ingredientes-exactos-para-6-gofres",
+      "heading": "Ingredientes exactos para 6 gofres grandes",
+      "paragraphs": [
+        "Prepara la masa con la leche y los huevos a temperatura ambiente para que la mantequilla derretida no solidifique en grumos."
+      ],
+      "table": {
+        "caption": "Fórmula equilibrada para 6 gofres crujientes de matcha",
+        "headers": [
+          "Ingrediente",
+          "Cantidad",
+          "Función en el resultado"
+        ],
+        "rows": [
+          [
+            "Harina de trigo común",
+            "160 g",
+            "Base estructural del gofre"
+          ],
+          [
+            "Almidón de maíz (maicena)",
+            "40 g",
+            "Corteza exterior crujiente duradera"
+          ],
+          [
+            "Té matcha culinario tamizado",
+            "10 g (1,5 cdas.)",
+            "Sabor intenso y miga verde brillante"
+          ],
+          [
+            "Azúcar blanco + levadura química",
+            "35 g + 10 g",
+            "Dulzor moderado y empuje en placa"
+          ],
+          [
+            "Huevos L (separados yemas y claras)",
+            "2 unidades",
+            "Riqueza en yemas y aireado en claras"
+          ],
+          [
+            "Leche entera o bebida de soja/avena",
+            "260 ml",
+            "Hidratación fluida de la masa"
+          ],
+          [
+            "Mantequilla derretida (o aceite suave)",
+            "65 g",
+            "Crujiente dorado y sabor de obrador"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-coccion-en-gofrera",
+      "heading": "Preparación y cocción sin que se ablanden ni se quemen",
+      "paragraphs": [
+        "Tamiza en un bol la harina, el almidón de maíz, el matcha, la levadura química y una pizca de sal. En otro recipiente bate las dos yemas con el azúcar, la leche y la mantequilla derretida templada.",
+        "Une los líquidos con los secos removiendo lo justo con varillas hasta que no haya harina suelta (no sobrebatas). Monta las dos claras a punto de nieve firme con una pizca de azúcar e incorpóralas a la masa verde con movimientos envolventes suaves usando una espátula."
+      ],
+      "bullets": [
+        "Precalienta la gofrera al 75–80 % de su potencia y pincela muy ligeramente con mantequilla o aceite.",
+        "Vierte la masa sin rebosar, cierra la tapa y no la abras durante los primeros 3 minutos.",
+        "Cuando deje de salir vapor por los laterales (aprox. 3,5–4 min), abre y pasa el gofre a una rejilla metálica, nunca apilados en un plato."
+      ],
+      "callout": {
+        "label": "Regla de oro tras sacar el gofre",
+        "text": "Si pones un gofre recién hecho directamente sobre un plato llano, el vapor atrapado debajo lo reblandecerá en 60 segundos. Déjalo respirar 2 minutos sobre una rejilla de enfriamiento antes de servir."
+      }
+    },
+    {
+      "id": "acompanamientos-que-combinan-con-matcha",
+      "heading": "Toppings recomendados que equilibran el té verde",
+      "paragraphs": [
+        "Para resaltar las notas herbáceas y ligeramente amargas del matcha, busca acompañamientos con contraste ácido o lácteo suave: fresas frescas, frambuesas, kiwi o arándanos acompañados de yogur griego natural o nata montada poco azucarada.",
+        "Si prefieres un desayuno más goloso, unos hilos de chocolate blanco fundido, mantequilla de anacardo o un poco de miel de flores combinan de maravilla sin tapar el té."
+      ]
+    },
+    {
+      "id": "como-congelar-y-recalentar-en-tostadora",
+      "heading": "Cómo congelar sobras y devolverles el crujiente en 2 minutos",
+      "paragraphs": [
+        "Si haces tanda doble el domingo, deja enfriar por completo los gofres sobrantes sobre la rejilla y guárdalos en bolsa hermética en el congelador separados por papel vegetal.",
+        "Para desayunar entre semana, mételos directamente congelados en la tostadora durante 2 minutos: recuperan exactamente el crujiente exterior recién salido de la gofrera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo preparar esta receta sin almidón de maíz usando solo harina?",
+      "answer": "Sí, usando 200 g de harina en total, pero perderán el crujiente más rápido tras salir de la gofrera."
+    },
+    {
+      "question": "¿Por qué mis gofres de matcha salieron marrones por fuera?",
+      "answer": "Es normal que la superficie caramelice un poco en dorado, pero si salen muy oscuros es por exceso de azúcar o temperatura demasiado alta en la gofrera. Al partirlos por la mitad verás el interior verde brillante."
+    },
+    {
+      "question": "¿Se pueden hacer veganos sin huevo ni leche?",
+      "answer": "Sí: usa bebida de soja barista (270 ml), 65 ml de aceite de coco suave y 1 cucharada extra de maicena para dar estructura en lugar de los huevos."
+    },
+    {
+      "question": "¿Cuánto aguanta la masa cruda en la nevera?",
+      "answer": "Si has montado las claras a punto de nieve conviene cocinarla en los siguientes 20 minutos para que no pierda el aire. Si la dejas de un día para otro, añade las claras montadas justo antes de hornear."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

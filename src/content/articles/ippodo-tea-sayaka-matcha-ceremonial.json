@@ -1,0 +1,254 @@
+{
+  "id": 9,
+  "slug": "ippodo-tea-sayaka-matcha-ceremonial",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "matcha-ceremonial-origenes",
+  "title": "Ippodo Tea Sayaka-no-Mukashi: Análisis y Opiniones",
+  "metaDescription": "Reseña profunda de Ippodo Sayaka 40 g de Kioto: perfil umami equilibrado, costo por taza de 2 g, preparación en usucha y koicha y comparativa con Ikuyo.",
+  "primaryKeyword": "ippodo sayaka matcha opiniones",
+  "secondaryKeywords": [
+    "ippodo sayaka matcha opiniones amazon",
+    "ippodo tea sayaka 40g",
+    "matcha ceremonial origenes"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar ippodo sayaka matcha opiniones con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Ippodo Tea Sayaka 40g",
+    "Ippodo Tea Ikuyo",
+    "Marukyu Koyamaen Isuzu"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Uji, Kioto (Casa Ippodo, 1717)",
+    "grade": "Ceremonial Primera Cosecha",
+    "waterTemp": "70–75 °C (Usucha y Koicha)",
+    "gramsPerCup": "2 g / 60–70 ml",
+    "costPerCup": "~1,85 € (lata 40 g)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": true,
+  "image": "/images/articles/ippodo-tea-sayaka-matcha-ceremonial.webp",
+  "imageAlt": "Cuenco oscuro estilo raku con té matcha usucha verde esmeralda recién batido junto a polvo fino tamizado y batidor chasen de bambú en luz suave",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Ippodo Tea Sayaka-no-Mukashi (40 g) es uno de los mejores matchas ceremoniales de Kioto para beber solo con agua (usucha): combina un umami rico, cuerpo sedoso y amargor prácticamente nulo a unos 1,85 € por taza de 2 gramos, superando a Ikuyo en redondez dulce aunque sin sello ecológico europeo.",
+  "comparisonTable": {
+    "caption": "Ippodo Sayaka-no-Mukashi frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Origen",
+      "Perfil en Usucha",
+      "Apto para Koicha",
+      "Formato",
+      "Coste / taza (2 g)"
+    ],
+    "rows": [
+      [
+        "Ippodo Tea Sayaka 40g",
+        "Uji, Kioto (Japón)",
+        "Umami intenso, dulce y cremoso",
+        "Sí (ligero)",
+        "Lata 40 g",
+        "~1,85 €"
+      ],
+      [
+        "Ippodo Tea Ikuyo",
+        "Uji, Kioto (Japón)",
+        "Fresco, vivo, ligero punto seco",
+        "No (solo usucha/latte)",
+        "Bolsa 100 g / Lata 30 g",
+        "~1,10 €"
+      ],
+      [
+        "Marukyu Koyamaen Isuzu",
+        "Uji, Kioto (Japón)",
+        "Equilibrado, nota vegetal clásica",
+        "No",
+        "Lata 40 g",
+        "~1,60 €"
+      ],
+      [
+        "Matcha & CO Ceremonial",
+        "Uji, Kioto (Japón)",
+        "Vegetal suave con sello Bio UE",
+        "No",
+        "Lata 30 g / 80 g",
+        "~1,15 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ippodo Tea Sayaka-no-Mukashi (40 g)",
+      "badge": "Protagonista: equilibrio umami de Kioto",
+      "bestFor": "Beber solo con agua a 74 °C (usucha) buscando suavidad sin astringencia",
+      "category": "Matcha Ceremonial Premium",
+      "originOrMaterial": "Uji, Prefectura de Kioto (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha (cultivo convencional tradicional)",
+      "weightOrCapacity": "40 g (20 tazas de 2 g)",
+      "costPerCupEstimate": "~1,85 € / taza",
+      "priceRange": "34 € – 42 €",
+      "keySpecs": [
+        "Casa histórica de Kioto con más de 300 años (fundada en 1717)",
+        "Molienda lenta en molinos de granito",
+        "Lata metálica con sello interior hermético abre-fácil",
+        "Recomendado oficialmente por Ippodo tanto para usucha como koicha suave"
+      ],
+      "pros": [
+        "Textura cremosa y dulzor persistente sin sensación seca en garganta",
+        "Microespuma verde jade brillante muy fácil de levantar con chasen",
+        "Aroma complejo a crema fresca, guisante tierno y alga dulce"
+      ],
+      "cons": [
+        "Precio elevado si lo mezclas con leche y azúcar",
+        "No cuenta con certificación ecológica europea (priorizan abono tradicional)"
+      ],
+      "analysis": "Sayaka-no-Mukashi ocupa el escalón intermedio-alto del catálogo de Ippodo y es probablemente su lata más equilibrada. Mientras los grados superiores como Ummon se disparan en precio para uso exclusivo en ceremonia espesa (koicha), Sayaka ofrece un umami profundo y cero amargor en usucha diario por ~1,85 € la taza. Al abrir la lata de 40 g sorprende el color verde eléctrico intenso y la ausencia total de notas terrosas o a hierba seca. Batido en 65 ml de agua a 74 °C deja un retrogusto dulce limpio que dura minutos.",
+      "queryES": "Ippodo Tea Sayaka matcha 40g",
+      "queryUS": "Ippodo Tea Sayaka no Mukashi matcha 40g"
+    },
+    {
+      "name": "Ippodo Tea Ikuyo-no-Mukashi",
+      "badge": "Alternativa económica de la misma casa",
+      "bestFor": "Consumo diario frecuente y matcha latte premium sin perder el sello Ippodo",
+      "category": "Matcha Ceremonial Diario",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "30 g / 100 g",
+      "costPerCupEstimate": "~1,10 € / taza",
+      "priceRange": "22 € – 55 €",
+      "keySpecs": [
+        "Perfil diseñado para ser más ligero y refrescante",
+        "Disponible en bolsa de 100 g muy rentable",
+        "Misma molienda en piedra de Kioto",
+        "Tolera bien leche de avena o bebida fría"
+      ],
+      "pros": [
+        "Aproximadamente un 40 % más barato por taza que Sayaka",
+        "Sabor limpio y refrescante sin pesadez",
+        "Ideal para alternar usucha ligero y lattes"
+      ],
+      "cons": [
+        "Menor densidad cremosa y menos umami que Sayaka",
+        "Ligero final astringente si el agua supera los 78 °C"
+      ],
+      "analysis": "Ikuyo es el hermano menor de Sayaka dentro de Ippodo. Comparte la limpieza aromática y la frescura de los blends de Kioto, pero aporta menos densidad en boca y un toque más vivaz y ligeramente seco al final del sorbo. Si tomas dos tazas al día o te gusta alternar entre agua sola y matcha latte frío, Ikuyo en formato de 100 g es una compra más racional; si buscas el placer puro del usucha sin leche, Sayaka justifica la diferencia.",
+      "queryES": "Ippodo Tea Ikuyo matcha",
+      "queryUS": "Ippodo Tea Ikuyo matcha 100g"
+    },
+    {
+      "name": "Marukyu Koyamaen Isuzu (40 g)",
+      "badge": "Rival histórico directo de Uji",
+      "bestFor": "Paladares que disfrutan el perfil clásico japonés ligeramente más vegetal",
+      "category": "Matcha Ceremonial Uji",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~1,60 € / taza",
+      "priceRange": "30 € – 36 €",
+      "keySpecs": [
+        "Productor galardonado en concursos nacionales de té en Japón",
+        "Lata hermética de 40 g con tapa interior",
+        "Perfil clásico de Uji enfocado a usucha",
+        "Gran consistencia entre cosechas"
+      ],
+      "pros": [
+        "Algo más económico que Sayaka manteniendo nivel artesanal",
+        "Color verde esmeralda vibrante y molienda impecable",
+        "Equilibrio clásico entre frescura vegetal y umami"
+      ],
+      "cons": [
+        "Más difícil de encontrar con stock estable en Amazon España",
+        "Menos cremoso en boca que Sayaka"
+      ],
+      "analysis": "Marukyu Koyamaen es junto a Ippodo el gran nombre clásico de Uji. Su referencia Isuzu compite frente a frente con Sayaka en el rango de 40 gramos: ofrece una taza muy limpia y vibrante, con un carácter algo más vegetal y fresco, mientras que Sayaka resulta un punto más dulce y mantecoso. La disponibilidad suele decidir la compra entre ambos.",
+      "queryES": "Marukyu Koyamaen Isuzu matcha 40g",
+      "queryUS": "Marukyu Koyamaen Isuzu matcha 40g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-ippodo-sayaka-destaca",
+      "heading": "Qué hace especial a Ippodo Sayaka-no-Mukashi frente a matchas comerciales",
+      "paragraphs": [
+        "Quien viene de probar matchas de supermercado o bolsas económicas de Amazon nota dos diferencias inmediatas en Ippodo Sayaka: el aroma al abrir la lata y la ausencia de sequedad en la garganta.",
+        "Ippodo mezcla cultivares sombreados de primavera en las colinas de Uji para equilibrar tres ejes: dulzor aminoacídico (L-teanina), cuerpo cremoso y un toque mínimo de frescura verde que evita que el té resulte empalagoso."
+      ],
+      "bullets": [
+        "Color: verde jade intenso y luminoso.",
+        "Molienda: polvo ultrafino en granito que apenas sedimenta.",
+        "Versatilidad ceremonial: apto para usucha y koicha ligero."
+      ],
+      "callout": {
+        "label": "No lo desperdicies en un latte azucarado",
+        "text": "Sayaka cuesta alrededor de 1,85 € por taza de 2 g. Si lo mezclas con 200 ml de leche de avena y sirope, perderás sus matices finos. Para lattes es mejor usar Ikuyo o Encha Latte."
+      }
+    },
+    {
+      "id": "como-preparar-sayaka-usucha-y-koicha",
+      "heading": "Cómo preparar Sayaka en usucha y en koicha espeso",
+      "paragraphs": [
+        "Para usucha tradicional, tamiza 2 gramos en un chawan precalentado, añade 60–70 ml de agua mineral débil a 73–75 °C y bate en «W» rápida con un chasen de 100 puntas durante 20 segundos.",
+        "Si quieres probarlo en estilo koicha (té espeso ceremonial), usa 4 gramos tamizados con solo 30–35 ml de agua a 72 °C y amasa suavemente con el chasen en movimientos lentos circulares hasta lograr una crema brillante sin burbujas."
+      ]
+    },
+    {
+      "id": "sayaka-vs-ikuyo-cual-comprar",
+      "heading": "Sayaka o Ikuyo: cómo decidir entre las dos latas más vendidas de Ippodo",
+      "paragraphs": [
+        "Ikuyo es la puerta de entrada de Ippodo: ligero, refrescante y asequible. Sayaka sube un peldaño claro en concentración de umami, densidad sedosa y dulzor final. Si bebes una sola taza al día disfrutando el ritual puro con agua, Sayaka merece la inversión."
+      ]
+    },
+    {
+      "id": "por-que-no-lleva-sello-ecologico",
+      "heading": "Por qué Ippodo Sayaka no tiene certificación Bio europea",
+      "paragraphs": [
+        "En Japón, la agricultura orgánica certificada limita ciertos fertilizantes orgánicos nitrogenados tradicionales que disparan la L-teanina en las hojas sombreadas. Casas históricas como Ippodo y Marukyu Koyamaen priorizan el perfil organoléptico de competición bajo estrictos controles sanitarios japoneses antes que el sello bio comercial."
+      ]
+    },
+    {
+      "id": "frescura-y-lata-de-40g",
+      "heading": "Conservación de la lata de 40 gramos y fechas de caducidad",
+      "paragraphs": [
+        "Ippodo envasa Sayaka con una pestaña metálica interior sellada que protege los aromas volátiles durante el transporte desde Kioto. Una vez retirada esa membrana, vuelve a cerrar la tapa exterior firme y consume los 40 gramos en 4 a 6 semanas para disfrutarlo en su pico aromático."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: para quién es Ippodo Sayaka",
+    "paragraphs": [
+      "Ippodo Tea Sayaka-no-Mukashi es la compra acertada si ya sabes preparar matcha con agua a 74 °C y chasen de bambú, y buscas dar un salto real hacia el sabor umami auténtico de Kioto sin pagar los 70–90 € de las ediciones de competición.",
+      "Si en cambio prefieres certificación ecológica europea y envío rápido Prime en España, Matcha & CO Ceremonial es tu alternativa práctica; y si buscas la misma casa Ippodo para tomar con leche o dos veces al día, elige Ippodo Ikuyo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas tazas salen de la lata de 40 gramos de Ippodo Sayaka?",
+      "answer": "Con la dosis estándar de 2 gramos por usucha salen exactamente 20 tazas. Si lo preparas en estilo koicha espeso (4 g por ración), rinde 10 servicios."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Sayaka-no-Mukashi y Horai-no-Mukashi?",
+      "answer": "Ninguna en el té: en la nomenclatura de Ippodo, Sayaka (40 g) y Horai (20 g) corresponden exactamente al mismo blend ceremonial en distinto tamaño de lata."
+    },
+    {
+      "question": "¿Merece la pena para hacer matcha latte?",
+      "answer": "Aunque funciona muy bien, es poco rentable económicamente. Su suavidad delicada queda tapada por la leche; para lattes rinde mucho mejor Ikuyo o un grado latte específico."
+    },
+    {
+      "question": "¿Cómo sé si mi lata de Ippodo en Amazon es fresca?",
+      "answer": "Revisa la fecha de consumo preferente (best before) impresa en la base de la lata: Ippodo suele fijarla a 6 meses desde el envasado en Kioto, por lo que cuanto más lejos esté esa fecha, más fresco está el lote."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-ceremonial-calidad-precio",
+    "mejores-marcas-te-matcha-japones-amazon",
+    "mejores-te-matcha-ecologicos-certificados-bio",
+    "matcha-and-co-te-matcha-ceremonial-ecologico",
+    "mejores-te-matcha-latte-culinario"
+  ]
+}

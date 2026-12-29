@@ -1,0 +1,257 @@
+{
+  "id": 231,
+  "slug": "bodum-pavina-vasos-doble-pared-matcha",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tazones-chawan-kits-matcha",
+  "title": "Bodum Pavina Vasos Térmicos Doble Pared: Análisis para Matcha",
+  "metaDescription": "Por qué los vasos Bodum Pavina de borosilicato son los favoritos para Iced Matcha Latte: cero condensación exterior, efecto capas y durabilidad.",
+  "primaryKeyword": "bodum pavina doble pared iced matcha",
+  "secondaryKeywords": [
+    "bodum pavina doble pared iced matcha amazon",
+    "bodum pavina doble pared",
+    "tazones chawan kits matcha"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar bodum pavina doble pared iced matcha con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bodum Pavina Doble Pared",
+    "Fellow Carter Move Mug",
+    "Jade Leaf Glass Bowl"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Diseño Danés / Vidrio Borosilicato",
+    "grade": "Vasos Térmicos Iced & Hot Matcha",
+    "waterTemp": "-20 °C a 180 °C",
+    "gramsPerCup": "Capacidad 250 / 350 ml",
+    "costPerCup": "Set reutilizable de 2 a 6 uds"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los vasos Bodum Pavina de doble pared fabricados en vidrio borosilicato soplado a mano son la opción más equilibrada para servir tanto Iced Matcha Latte como matcha latte caliente en casa. Su cámara de aire aislante mantiene los hielos enteros durante más tiempo sin generar condensación que moje el escritorio, a la vez que crea un efecto visual flotante espectacular para las capas verde y blanco.",
+  "comparisonTable": {
+    "caption": "Bodum Pavina frente a otras soluciones térmicas y de vidrio para matcha",
+    "headers": [
+      "Producto",
+      "Material",
+      "Capacidad",
+      "Uso principal",
+      "Aislamiento / Condensación",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Bodum Pavina Doble Pared",
+        "Vidrio borosilicato",
+        "250 ml / 350 ml / 450 ml",
+        "Iced Matcha Latte y latte caliente en casa",
+        "Muy bueno / Cero condensación",
+        "18 € – 28 € (pack 2)"
+      ],
+      [
+        "Fellow Carter Move Mug",
+        "Acero inoxidable + revestimiento cerámico",
+        "355 ml / 473 ml",
+        "Llevar matcha fuera de casa",
+        "Máximo (horas) / Opaco",
+        "32 € – 38 €"
+      ],
+      [
+        "Jade Leaf Glass Matcha Bowl",
+        "Vidrio borosilicato con pico",
+        "450 ml",
+        "Batir usucha con chasen y verter",
+        "Pared simple / Sin aislamiento",
+        "24 € – 30 €"
+      ],
+      [
+        "Vaso de cristal convencional",
+        "Vidrio sódico-cálcico",
+        "300 ml",
+        "Bebida fría rápida",
+        "Bajo / Suda y moja la mesa",
+        "6 € – 12 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bodum Pavina Vasos Doble Pared (350 ml, Pack de 2)",
+      "badge": "Producto Analizado",
+      "bestFor": "Servir Iced Matcha Latte en capas y lattes calientes sin quemarse los dedos",
+      "category": "Cristalería Térmica para Matcha",
+      "originOrMaterial": "Vidrio borosilicato soplado a boca",
+      "gradeOrType": "Doble pared con válvula de silicona",
+      "weightOrCapacity": "350 ml (talla L) / también 250 ml y 450 ml",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "19 € – 28 €",
+      "keySpecs": [
+        "Vidrio borosilicato ligero resistente a choques térmicos",
+        "Válvula de silicona hidrofóbica en la base para igualar presión",
+        "Aptos para lavavajillas, microondas y congelador",
+        "Diseño curvo ergonómico sin asa que cabe bajo cafeteras"
+      ],
+      "pros": [
+        "Cero sudoración exterior con hielo, incluso en pleno verano",
+        "Realza el degradado verde del matcha sobre la leche vegetal",
+        "No quema la mano al sujetar un matcha latte recién hecho a 65 °C"
+      ],
+      "cons": [
+        "El vidrio fino requiere cuidado con cucharas metálicas o golpes en el fregadero",
+        "No tiene tapa ni sirve para batir directamente con chasen de bambú"
+      ],
+      "analysis": "Quien prepara Iced Matcha Latte a diario sobre el escritorio de trabajo conoce lo molesto que resulta un vaso normal goteando agua de condensación sobre documentos o el teclado. Bodum Pavina elimina ese problema gracias a su doble cámara de borosilicato: la pared exterior permanece seca y a temperatura ambiente mientras el interior conserva el frío del hielo. El tamaño de 350 ml es el punto dulce exacto para añadir cuatro cubitos grandes, 180 ml de leche fría y 50 ml de concentrado de matcha, dejando ver las capas en suspensión como si la bebida flotara en el aire.",
+      "queryES": "Bodum Pavina vasos doble pared 350ml",
+      "queryUS": "Bodum Pavina double wall glasses 12oz"
+    },
+    {
+      "name": "Fellow Carter Move Mug (355 ml)",
+      "badge": "Mejor para llevar fuera de casa",
+      "bestFor": "Transportar matcha frío o caliente en mochila sin alterar el sabor",
+      "category": "Termos y Vasos de Viaje",
+      "originOrMaterial": "Acero inoxidable con interior cerámico",
+      "gradeOrType": "Termo hermético de viaje",
+      "weightOrCapacity": "355 ml (12 oz)",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "32 € – 38 €",
+      "keySpecs": [
+        "Recubrimiento interior cerámico True Taste sin sabor metálico",
+        "Tapa hermética a prueba de fugas con rejilla anti-hielo",
+        "Mantiene frío 24 horas y calor hasta 12 horas",
+        "Compatible con la mayoría de portavasos de coche"
+      ],
+      "pros": [
+        "Protege el matcha de la luz solar y conserva intacto el aroma",
+        "Irrompible para trayectos diarios en metro, bici o coche",
+        "Rejilla superior que evita que los hielos golpeen al beber"
+      ],
+      "cons": [
+        "Al ser opaco no permite ver las capas de la bebida",
+        "Precio elevado para un solo vaso térmico"
+      ],
+      "analysis": "Los vasos Bodum Pavina reinan en la mesa de casa o la oficina, pero no están diseñados para viajar en una mochila. Cuando necesitas llevarte tu Iced Matcha o matcha latte al trabajo, el Fellow Carter Move Mug resuelve el principal defecto de los termos baratos: su interior cerámico evita ese regusto metálico que arruina los matices vegetales del té verde japonés. Mantiene el hielo entero durante toda la jornada y su tapa a prueba de salpicaduras lo hace totalmente seguro junto al portátil.",
+      "queryES": "Fellow Carter Move Mug 355ml",
+      "queryUS": "Fellow Carter Move Mug 12oz"
+    },
+    {
+      "name": "Jade Leaf Matcha Glass Bowl con Pico (Chawan de Vidrio)",
+      "badge": "Complemento para batir",
+      "bestFor": "Batir el concentrado de matcha con chasen y verterlo limpio al vaso Pavina",
+      "category": "Tazones Chawan",
+      "originOrMaterial": "Vidrio borosilicato grueso",
+      "gradeOrType": "Bol batidor con pico vertedor (Katakuchi)",
+      "weightOrCapacity": "450 ml",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "24 € – 30 €",
+      "keySpecs": [
+        "Fondo ancho y plano optimizado para el movimiento en W del chasen",
+        "Pico vertedor preciso para no derramar al servir sobre hielo",
+        "Vidrio borosilicato transparente para controlar disolución",
+        "Apto para lavavajillas"
+      ],
+      "pros": [
+        "Hace pareja perfecta con los vasos Bodum Pavina en Iced Matcha",
+        "Permite comprobar al instante que no quedan grumos en el fondo",
+        "Vertido limpio sin goteos por el borde"
+      ],
+      "cons": [
+        "Pared simple: se calienta al tacto si usas agua muy caliente",
+        "Menos tradicional en estética que un chawan de cerámica japonesa"
+      ],
+      "analysis": "Un error frecuente es intentar meter el batidor de bambú dentro de un vaso alto Bodum Pavina: chocarás las puntas contra las paredes curvas y acabarás rompiendo el chasen. Para preparar la base antes de verterla sobre la leche con hielo, un bol katakuchi de vidrio con pico vertedor como el de Jade Leaf es el compañero ideal. Su fondo ancho deja espacio al movimiento de muñeca y su pico permite depositar el matcha verde esmeralda suavemente sobre los hielos del Pavina para crear el efecto degradado perfecto.",
+      "queryES": "bol matcha cristal con pico vertedor",
+      "queryUS": "Jade Leaf glass matcha bowl spout"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-borosilicato-doble-pared-funciona-en-matcha",
+      "heading": "Por qué el vidrio borosilicato de doble pared marca diferencia",
+      "paragraphs": [
+        "El vidrio convencional transmite el frío del hielo directamente al exterior, provocando que la humedad del aire se condense en gotas que resbalan por el vaso y manchan la mesa. Con bebidas calientes ocurre lo contrario: el cristal quema las manos y el té pierde temperatura en pocos minutos.",
+        "La doble pared de Bodum Pavina encierra una cámara de aire sellada entre dos capas finas de borosilicato. Esto bloquea la transferencia térmica en ambos sentidos: el Iced Matcha Latte conserva los hielos firmes sin aguar la leche demasiado rápido y el matcha latte caliente se sujeta cómodamente sin asas."
+      ]
+    },
+    {
+      "id": "que-tamano-elegir-250-350-o-450-ml",
+      "heading": "Qué capacidad elegir: 250 ml, 350 ml o 450 ml",
+      "paragraphs": [
+        "Bodum fabrica la serie Pavina en varios volúmenes que conviene elegir según tu receta habitual. El de 250 ml (talla M) resulta ideal para un flat white de matcha caliente o un usucha doble sin hielo, pero se queda justo si añades cubitos grandes.",
+        "El tamaño de 350 ml (talla L) es el estándar todoterreno para Iced Matcha Latte, Coconut Cloud Matcha o Strawberry Matcha Latte en capas. El de 450 ml (talla XL) solo compensa si preparas bebidas muy largas con abundante hielo picado o smoothies."
+      ],
+      "bullets": [
+        "250 ml: perfecto para matcha latte caliente corto o cortes tipo cortado/flat white.",
+        "350 ml: medida ideal para recetas virales en frío con 180 ml de leche, hielo y 50 ml de matcha.",
+        "450 ml: pensado para mocktails largos, agua de coco con matcha o batidos de verano."
+      ]
+    },
+    {
+      "id": "la-valvula-de-silicona-y-uso-en-lavavajillas",
+      "heading": "El pequeño punto de silicona en la base: qué es y por qué no debe quitarse",
+      "paragraphs": [
+        "En el fondo exterior de cada vaso Bodum Pavina verás un pequeño círculo translúcido de silicona. Muchos compradores creen erróneamente que es un defecto o una pegatina y tratan de arrancarlo con la uña.",
+        "Se trata de una membrana hidrofóbica patentada que permite igualar la presión del aire entre las dos paredes cuando el vidrio se dilata en el lavavajillas o en el microondas, impidiendo a la vez que entre agua dentro de la cámara."
+      ],
+      "callout": {
+        "label": "Regla de oro para que duren años",
+        "text": "Nunca remueves el matcha con una cuchara metálica golpeando el fondo del vaso ni eches cubitos de hielo duros dejándolos caer desde arriba sobre el vidrio seco. Pon primero la leche o desliza los hielos suavemente inclinando el vaso."
+      }
+    },
+    {
+      "id": "como-lograr-efecto-capas-perfecto-en-pavina",
+      "heading": "Cómo montar un Iced Matcha Latte en capas sin enturbiarlo",
+      "paragraphs": [
+        "La transparencia del borosilicato convierte al Pavina en el escaparate perfecto para el contraste blanco y verde. Empieza llenando el vaso de 350 ml con cuatro o cinco cubitos de hielo grandes y vierte 180 ml de leche entera o bebida de avena fría hasta dos dedos por debajo del borde.",
+        "Por separado, bate 2 gramos de matcha tamizado con 45 ml de agua a 75 °C en un bol con pico vertedor. Vierte el concentrado despacio directamente sobre uno de los cubitos que sobresalen en la superficie: el hielo frena la caída y deja el verde flotando arriba en una capa nítida."
+      ]
+    },
+    {
+      "id": "cuidados-y-alternativas-si-eres-descuidado",
+      "heading": "Puntos débiles del diseño y cuándo mirar otras opciones",
+      "paragraphs": [
+        "Al ser vidrio soplado ligero, la pared interior del Bodum Pavina es fina. Si tienes costumbre de lavar los vasos con prisa apilándolos en el fregadero o si buscas batir directamente dentro del vaso con un espumador eléctrico metálico sin cuidado, corres riesgo de astillar el cristal.",
+        "Para batir dentro del mismo recipiente con espumador eléctrico o llevar la bebida en la mochila, un vaso de pared simple gruesa o un termo cerámico como Fellow Carter ofrece mucha mayor resistencia a golpes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué pack de Bodum Pavina merece la pena",
+    "paragraphs": [
+      "El pack de 2 vasos Bodum Pavina de 350 ml es la compra más equilibrada si preparas Iced Matcha Latte o latte caliente en casa: tiene el volumen exacto para hielo y leche, mantiene la mesa seca sin posavasos y hace lucir cada bebida como en una cafetería de especialidad.",
+      "Si en casa tomáis matcha dos personas a diario, los packs de 4 o 6 unidades suelen salir bastante más económicos por vaso en Amazon. Recuerda combinarlos con un bol katakuchi con pico vertedor si bates tu té con chasen tradicional."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede batir el matcha con un chasen de bambú dentro del vaso Bodum Pavina?",
+      "answer": "No es recomendable. La boca estrecha y el fondo curvo impiden el movimiento amplio en W del chasen y pueden dañar tanto las puntas de bambú como la pared interior fina del vidrio. Bate el matcha en un bol y viértelo después."
+    },
+    {
+      "question": "¿Los vasos Bodum Pavina pueden ir al lavavajillas?",
+      "answer": "Sí, son aptos para lavavajillas y microondas gracias al vidrio borosilicato y a la válvula de silicona de la base. Colócalos separados en la bandeja superior para que no choquen entre sí durante el lavado."
+    },
+    {
+      "question": "¿Por qué a veces entra agua entre las dos paredes del vaso?",
+      "answer": "Ocurre únicamente si se daña o despega la válvula de silicona inferior o si el vidrio sufre una microfisura por golpe. No retires nunca ese pequeño sello de silicona del fondo."
+    },
+    {
+      "question": "¿Qué tamaño es mejor para Iced Matcha Latte: 250 ml o 350 ml?",
+      "answer": "El de 350 ml sin duda. En el de 250 ml apenas cabe hielo junto con la leche y el concentrado de matcha."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-preparacion-te-matcha",
+    "mejores-tazones-chawan-ceramica-matcha",
+    "mejores-tamices-coladores-furui-matcha",
+    "mejores-kits-matcha-para-regalar",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

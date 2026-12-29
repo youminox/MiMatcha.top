@@ -1,0 +1,194 @@
+{
+  "id": 320,
+  "slug": "que-es-la-granulometria-micras-te-matcha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "matcha-ceremonial-origenes",
+  "title": "Granulometría del Matcha (5–10 Micras): Por Qué Importa",
+  "metaDescription": "Cómo el tamaño microscópico de la partícula determina si el matcha queda suspendido en espuma sedosa o decanta arenoso en el fondo.",
+  "primaryKeyword": "granulometria micras te matcha",
+  "secondaryKeywords": [
+    "granulometria micras te matcha guia",
+    "te matcha japones granulometria micras te",
+    "matcha ceremonial origenes"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver granulometria micras te matcha con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Molienda en Piedra (5–10 µm)",
+    "waterTemp": "70–75 °C",
+    "gramsPerCup": "2 g / 65 ml agua",
+    "costPerCup": "Guía técnica de molienda"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La granulometría del té matcha mide el tamaño medio de sus partículas en micras (µm). Un auténtico matcha ceremonial molido lentamente en piedra de granito alcanza entre 5 y 10 micras —unas diez veces más fino que la harina de trigo—, lo que permite que el polvo quede en suspensión coloidal estable dentro del agua, forme microespuma sedosa y no deje poso arenoso al beber. Por encima de 20–30 micras, el té decanta rápido en el fondo del chawan y raspa en el paladar.",
+  "products": [
+    {
+      "name": "Ippodo Tea Sayaka-no-Mukashi (40 g)",
+      "badge": "Estándar de Molienda en Piedra",
+      "bestFor": "Experimentar la textura sedosa real de una molienda de 5–10 micras en usucha",
+      "category": "Matcha Ceremonial Superior",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g",
+      "costPerCupEstimate": "~1,85 € / taza",
+      "priceRange": "34 € – 42 €",
+      "keySpecs": [
+        "Molienda lenta en molinos tradicionales de granito en Kioto",
+        "Partícula ultrafina que forma crema densa y uniforme",
+        "Suspensión prolongada sin sensación terrosa al final de la taza",
+        "Lata metálica hermética de 40 g"
+      ],
+      "pros": [
+        "Sensación en boca aterciopelada prácticamente sin sedimento",
+        "Microespuma brillante y compacta con apenas 15 segundos de chasen",
+        "Cero recalentamiento durante el molido, conservando el aroma fresco"
+      ],
+      "cons": [
+        "Por su finura tiende a apelmazarse por estática: requiere tamizado",
+        "Precio elevado para usar en recetas con leche"
+      ],
+      "analysis": "La diferencia entre un polvo molido en piedra a 30–40 gramos por hora y un polvo industrial triturado en masa se nota literalmente en la lengua. Ippodo Sayaka ofrece una granulometría tan fina que, al batirse con agua a 72 °C, parece fundirse en una emulsión cremosa continua hasta el último sorbo, sin ese poso arenoso grisáceo típico de los tés verdes pulverizados de bajo coste.",
+      "queryES": "Ippodo Tea Sayaka matcha 40g",
+      "queryUS": "Ippodo Tea Sayaka matcha 40g"
+    },
+    {
+      "name": "Colador Tamizador de Malla Fina de Acero Inoxidable",
+      "badge": "Aliado de los Polvos Ultrafinos",
+      "bestFor": "Romper los grumos por electricidad estática propios de un matcha de 5–10 micras",
+      "category": "Accesorios de Matcha",
+      "originOrMaterial": "Acero inoxidable",
+      "gradeOrType": "Malla fina (30–40 mesh)",
+      "weightOrCapacity": "Portátil para bol",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "8 € – 14 €",
+      "keySpecs": [
+        "Malla fina que airea el polvo justo antes de añadir el agua",
+        "Mango largo para apoyar sobre el chawan o vaso",
+        "Acero inoxidable que no absorbe olores ni humedad",
+        "Fácil lavado bajo el grifo"
+      ],
+      "pros": [
+        "Elimina el 100 % de los grumos antes de batir",
+        "Acelera la formación de espuma con el chasen",
+        "Accesorio económico que dura toda la vida"
+      ],
+      "cons": [
+        "Añade 10 segundos extra a la preparación",
+        "Si el matcha está húmedo puede costar pasarlo por la malla"
+      ],
+      "analysis": "Paradójicamente, cuanto más fina es la granulometría de un matcha (5–10 micras), mayor tendencia tiene a formar bolitas por fuerzas electrostáticas y humedad ambiental. Pasar los 2 gramos por un tamiz de malla fina antes de verter el agua es el paso más sencillo para garantizar una taza completamente lisa y sin grumos flotantes.",
+      "queryES": "tamizador matcha acero inoxidable malla fina",
+      "queryUS": "stainless steel fine mesh matcha sifter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-matcha-no-se-disuelve-se-suspende",
+      "heading": "Física básica en el cuenco: el matcha no se disuelve, queda en suspensión",
+      "paragraphs": [
+        "A diferencia del azúcar o del café soluble, la fibra celulósica de la hoja de té verde no es hidrosoluble. Cuando bates matcha en agua, en realidad estás creando una suspensión coloidal temporal: millones de partículas sólidas microscópicas flotando entre las moléculas de agua y atrapadas en la microespuma.",
+        "Según la ley de Stokes, la velocidad a la que una partícula cae al fondo depende del cuadrado de su radio. Reducir el tamaño de partícula de 30 micras a 5–8 micras multiplica drásticamente el tiempo que el té permanece suspendido en el líquido, cambiando por completo la textura en boca."
+      ]
+    },
+    {
+      "id": "comparativa-metodos-de-molienda",
+      "heading": "Molino de piedra (ishiusu) frente a molinos industriales de aire y bolas",
+      "paragraphs": [
+        "Lograr una granulometría de 5 a 10 micras sin quemar el té es uno de los mayores cuellos de botella de la industria del matcha. En Japón coexisten principalmente tres tecnologías de molienda con resultados muy distintos."
+      ],
+      "table": {
+        "caption": "Impacto del método de molienda en la granulometría y calidad del matcha",
+        "headers": [
+          "Método de molienda",
+          "Tamaño típico",
+          "Producción / hora",
+          "Efecto en taza"
+        ],
+        "rows": [
+          [
+            "Molino de piedra de granito (Ishiusu)",
+            "5–10 micras",
+            "30–40 g/h",
+            "Espuma densa, textura sedosa, aroma intacto"
+          ],
+          [
+            "Molino de chorro de aire (Jet mill)",
+            "10–20 micras",
+            "Varios kg/h",
+            "Buena finura para latte, menor complejidad aromática"
+          ],
+          [
+            "Molino de bolas metálicas / cuchillas",
+            "25–60 micras",
+            "Decenas de kg/h",
+            "Decanta rápido, tacto arenoso y tono más apagado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-enemigo-oculto-la-friccion-termica",
+      "heading": "Por qué moler rápido arruina el color y el sabor del tencha",
+      "paragraphs": [
+        "Pulverizar una hoja seca genera calor por fricción. Si un molino industrial gira a miles de revoluciones por minuto para producir kilos por hora, la temperatura interna sube con rapidez, degradando la clorofila verde brillante y evaporando los compuestos aromáticos volátiles de primavera.",
+        "Los molinos tradicionales de granito giran despacio (unas 30 vueltas por minuto) en salas climatizadas a baja humedad y temperatura controlada, produciendo apenas 30 o 40 gramos por hora. Ese ritmo lento explica por qué el auténtico matcha ceremonial tiene un precio elevado."
+      ],
+      "callout": {
+        "label": "Prueba casera de granulometría",
+        "text": "Prepara una taza con agua sola, déjala reposar 3 minutos sin mover y bebe despacio. Si al final queda una capa gruesa arenosa y sientes polvillo rasposo en la garganta, la molienda supera las 20 micras."
+      }
+    },
+    {
+      "id": "por-que-los-matchas-finos-hacen-grumos",
+      "heading": "La paradoja de la finura: por qué un buen matcha se apelmaza más",
+      "paragraphs": [
+        "Muchos compradores novatos piensan que si su matcha forma bolitas en la lata es porque está malo. Ocurre exactamente lo contrario: cuanto menor es el tamaño de partícula (5–10 micras), mayor es la superficie específica de contacto y la atracción electrostática entre partículas.",
+        "Por eso los matchas ceremoniales auténticos siempre deben tamizarse antes de batirse y nunca deben guardarse en ambientes húmedos."
+      ],
+      "bullets": [
+        "Tamiza siempre en seco sobre el cuenco justo antes de añadir el agua.",
+        "Usa un batidor chasen de 80 o 100 varillas: la densidad de púas rompe mejor la tensión superficial."
+      ]
+    },
+    {
+      "id": "cuando-importa-mas-la-granulometria",
+      "heading": "Cuándo es crítica la granulometría y cuándo importa menos",
+      "paragraphs": [
+        "Si tomas usucha o koicha solo con agua, una granulometría de 5–10 micras es irrenunciable: define la espuma y el placer táctil en boca. En cambio, en un bizcocho horneado o un smoothie triturado con batidora, la diferencia entre 8 y 18 micras resulta prácticamente imperceptible."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo moler hojas de té verde sencha en un molinillo de café para hacer matcha?",
+      "answer": "No. Un molinillo de café doméstico apenas baja de 150–300 micras, dejando fragmentos gruesos arenosos que flotan y raspan la garganta, además de que el sencha no está sombreado ni desnervado como el tencha."
+    },
+    {
+      "question": "¿Las marcas indican las micras en la lata?",
+      "answer": "Muy pocas marcas comerciales imprimen el dato exacto de micras, aunque las casas japonesas tradicionales suelen especificar que usan molinos de piedra de granito (ishiusu)."
+    },
+    {
+      "question": "¿El espumador eléctrico sustituye al chasen para suspender partículas de 5 micras?",
+      "answer": "Consigue una buena suspensión rápida en lattes, aunque el chasen de bambú genera una microespuma más fina y uniforme en usucha con poca agua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-ceremonial-calidad-precio",
+    "mejores-marcas-te-matcha-japones-amazon",
+    "mejores-te-matcha-ecologicos-certificados-bio",
+    "ippodo-tea-sayaka-matcha-ceremonial",
+    "mejores-te-matcha-latte-culinario"
+  ]
+}

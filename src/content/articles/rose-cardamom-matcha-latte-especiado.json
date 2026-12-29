@@ -1,0 +1,218 @@
+{
+  "id": 150,
+  "slug": "rose-cardamom-matcha-latte-especiado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Rose & Cardamom Matcha Latte: Infusión Floral Especiada",
+  "metaDescription": "Receta aromática de matcha latte con agua de rosas alimentaria y cardamomo recién molido, ideal caliente o sobre hielo.",
+  "primaryKeyword": "rose matcha latte receta",
+  "secondaryKeywords": [
+    "rose matcha latte receta guia",
+    "te matcha japones rose matcha latte",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver rose matcha latte receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial Diario o Latte Premium",
+    "waterTemp": "75 °C",
+    "gramsPerCup": "2,5 g / vaso 250 ml",
+    "costPerCup": "~1,15 € en casa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Rose & Cardamom Matcha Latte combina el umami vegetal del té matcha con el aroma floral del agua de rosas alimentaria (máximo 1/4 de cucharadita) y el toque cítrico-especiado del cardamomo verde recién machacado. La clave para que no sepa a perfume ni tape al té está en infusionar dos vainas de cardamomo en la leche tibia y añadir el agua de rosas al final, fuera del fuego.",
+  "products": [
+    {
+      "name": "Ippodo Tea Ikuyo-no-Mukashi (30 g / 100 g)",
+      "badge": "Matcha ideal para especias",
+      "bestFor": "Mantener la presencia del té verde frente a aromas florales y leche",
+      "category": "Matcha Ceremonial Diario",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial de intensidad media",
+      "weightOrCapacity": "30 g / 100 g",
+      "costPerCupEstimate": "0,90 € – 1,35 € / taza",
+      "priceRange": "20 € – 48 €",
+      "keySpecs": [
+        "Carácter vegetal firme que no desaparece con especias",
+        "Color verde vibrante que contrasta con pétalos de rosa",
+        "Molienda fina de rápida integración",
+        "Disponible en lata de 30 g y bolsa económica de 100 g"
+      ],
+      "pros": [
+        "Equilibra la dulzura floral de la rosa sin quedar plano",
+        "Excelente espuma y textura en versión caliente o fría",
+        "Sin regusto amargo pesado"
+      ],
+      "cons": [
+        "Stock intermitente en formatos grandes",
+        "Conviene medir bien la rosa para no tapar sus matices de Uji"
+      ],
+      "analysis": "Cuando introduces ingredientes aromáticos potentes como el cardamomo y el agua de rosas, un matcha demasiado delicado queda sepultado y un culinario barato vuelve la mezcla terrosa. Ippodo Ikuyo funciona de maravilla en esta receta porque posee la estructura justa para sostener las especias mientras aporta un color esmeralda limpio y frescura vegetal.",
+      "queryES": "Ippodo Tea Ikuyo matcha",
+      "queryUS": "Ippodo Tea Ikuyo matcha"
+    },
+    {
+      "name": "Agua de Rosas Alimentaria Pura (Grado Culinario)",
+      "badge": "Ingrediente clave",
+      "bestFor": "Aromatizar lattes y repostería sin notas químicas artificiales",
+      "category": "Esencias e Hidrolatos Culinarios",
+      "originOrMaterial": "Destilado de pétalos de Rosa damascena",
+      "gradeOrType": "Apto para consumo alimentario",
+      "weightOrCapacity": "250 ml (rinde decenas de bebidas)",
+      "costPerCupEstimate": "< 0,05 € / taza",
+      "priceRange": "6 € – 11 €",
+      "keySpecs": [
+        "Destilación natural de pétalos sin colorantes sintéticos",
+        "Etiquetado explícito de uso alimentario (no cosmético)",
+        "Aroma limpio y persistente con apenas unas gotas",
+        "Botella de cristal oscuro para proteger el aroma"
+      ],
+      "pros": [
+        "Un frasco dura meses porque se usan gotas por taza",
+        "Aporta aroma elegante de cafetería sin añadir azúcar",
+        "Versátil para repostería, limonadas y tés fríos"
+      ],
+      "cons": [
+        "Pasarse por media cucharadita arruina la bebida con sabor a jabón",
+        "Hay que verificar que no sea agua de rosas cosmética"
+      ],
+      "analysis": "El éxito o el fracaso de un Rose Matcha Latte depende casi por completo de usar agua de rosas de grado alimentario auténtico y dosificarla con precisión. A diferencia de los siropes industriales cargados de azúcar y colorante rosa, el hidrolato culinario puro de Rosa damascena perfuma la leche con apenas un cuarto de cucharadita, permitiéndote controlar exactamente el dulzor aparte con miel o sirope de arce.",
+      "queryES": "agua de rosas alimentaria uso culinario",
+      "queryUS": "food grade rose water culinary"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-funcionan-rosa-cardamomo-matcha",
+      "heading": "Por qué casan tan bien el matcha, el cardamomo y la rosa",
+      "paragraphs": [
+        "En coctelería y gastronomía de autor, el cardamomo verde actúa como puente aromático entre el perfil herbáceo del té verde japonés y las notas florales de la rosa. Sus aceites esenciales —ricos en cineol y terpineol— aportan frescura cítrica y un punto mentolado que evita que el agua de rosas resulte empalagosa.",
+        "Al mismo tiempo, el dulzor lácteo de la bebida de avena o la leche entera redondea la mezcla, convirtiendo una taza cotidiana en una bebida reconfortante inspirada en las infusiones de Oriente Medio y la pastelería japonesa moderna."
+      ]
+    },
+    {
+      "id": "ingredientes-y-dosificacion-exacta",
+      "heading": "Ingredientes exactos y control de dosis para no pasarte",
+      "paragraphs": [
+        "El mayor riesgo de esta receta es el exceso: tanto el cardamomo como el agua de rosas son ingredientes muy concentrados. Respeta estas proporciones para una taza o vaso de 250 ml."
+      ],
+      "table": {
+        "caption": "Proporciones exactas para Rose & Cardamom Matcha Latte (1 ración)",
+        "headers": [
+          "Ingrediente",
+          "Cantidad exacta",
+          "Función en la receta",
+          "Sustitución válida"
+        ],
+        "rows": [
+          [
+            "Té matcha tamizado",
+            "2,5 g (1 cdita colmada)",
+            "Base vegetal y energía limpia",
+            "2 g si prefieres sabor más suave"
+          ],
+          [
+            "Agua a 75 °C",
+            "50 ml",
+            "Disolver el matcha sin grumos",
+            "No sustituir por leche directa"
+          ],
+          [
+            "Leche entera o avena barista",
+            "180 ml",
+            "Cuerpo cremoso e infusión",
+            "Leche de almendra sin azúcar"
+          ],
+          [
+            "Vainas de cardamomo verde",
+            "2 vainas machacadas",
+            "Puente cítrico-especiado",
+            "1 pizca mínima de cardamomo molido"
+          ],
+          [
+            "Agua de rosas alimentaria",
+            "1/4 cucharadita (1–1,5 ml)",
+            "Aroma floral limpio",
+            "1 cdita sirope de rosas (sin añadir miel)"
+          ],
+          [
+            "Miel o sirope de arce",
+            "1 cucharadita (5 ml)",
+            "Realza las notas florales",
+            "Sirope de agave o dátil"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-paso-a-paso-caliente-o-frio",
+      "heading": "Preparación paso a paso (versión caliente e iced en capas)",
+      "paragraphs": [
+        "Abre dos vainas de cardamomo verde aplastándolas ligeramente con el plano de un cuchillo para liberar las semillas negras interiores. Pon los 180 ml de leche en un cazo pequeño junto con las vainas y la miel, y calienta a fuego suave hasta que esté bien caliente (65–70 °C) sin dejar que hierva. Apaga el fuego, tapa y deja infusionar 3 minutos; después cuela la leche para retirar las semillas y añade entonces el 1/4 de cucharadita de agua de rosas.",
+        "Mientras infusiona la leche, tamiza los 2,5 gramos de matcha en un bol y bátelos con los 50 ml de agua a 75 °C hasta lograr una espuma fina. Para la versión caliente, espuma la leche aromatizada con un espumador de mano y viértela sobre el matcha. Si prefieres versión fría, deja enfriar la leche colada, viértela en un vaso con hielo grande y corona con el concentrado de matcha."
+      ],
+      "callout": {
+        "label": "Cuándo añadir el agua de rosas",
+        "text": "Añade el agua de rosas siempre después de apartar la leche del fuego. El hervor evapora sus compuestos florales volátiles y puede dejar un regusto amargo."
+      }
+    },
+    {
+      "id": "errores-tipicos-y-decoracion",
+      "heading": "Errores comunes y cómo lograr un acabado visual de cafetería",
+      "paragraphs": [
+        "Nunca utilices agua de rosas de farmacia o cosmética aunque ponga «natural» en la etiqueta: suelen incluir conservantes, alcoholes o fragancias no aptas para ingesta. Revisa siempre que indique uso alimentario o culinario.",
+        "Si quieres elevar la presentación, puedes espolvorear sobre la espuma un pellizco de pétalos de rosa comestibles secos triturados o una pizca minúscula de cardamomo recién molido."
+      ],
+      "bullets": [
+        "Usa vainas enteras recién machacadas en lugar de polvo viejo para un aroma fresco.",
+        "La bebida de avena barista combina especialmente bien con el cardamomo por su dulzor natural de cereal.",
+        "Si empleas sirope comercial de rosas, omite la miel adicional para no saturar la bebida."
+      ]
+    },
+    {
+      "id": "variante-sin-lacteos-y-baja-en-azucar",
+      "heading": "Ajustes para versión sin azúcar añadido o fría de verano",
+      "paragraphs": [
+        "Si sigues una dieta baja en azúcares, puedes omitir la miel por completo y aprovechar el dulzor natural de una leche de almendra y coco o avena sin azúcares añadidos; el propio cardamomo genera sensación dulce en nariz.",
+        "En verano, puedes preparar una jarra de leche infusionada con cardamomo para dos días en la nevera y añadir el agua de rosas justo al servir cada vaso frío con hielo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar esencia de rosas en lugar de agua de rosas?",
+      "answer": "Sí, pero ten mucho cuidado porque las esencias concentradas son entre cinco y diez veces más potentes que el agua de rosas. Usa literalmente una o dos gotas con palillo o gotero."
+    },
+    {
+      "question": "¿Sirve el cardamomo ya molido de bote?",
+      "answer": "Funciona en caso de apuro usando una pizca muy pequeña (1/8 de cucharadita), aunque tiende a dejar poso arenoso en el fondo de la taza y pierde rápido sus aceites aromáticos frente a las vainas enteras."
+    },
+    {
+      "question": "¿Qué leche vegetal combina mejor con rosa y cardamomo?",
+      "answer": "La bebida de avena barista es la favorita por su cremosidad y sabor neutro-dulce; la de almendra también encaja de maravilla con las notas florales de la rosa."
+    },
+    {
+      "question": "¿Cuánto dura la leche infusionada con cardamomo en la nevera?",
+      "answer": "Bien colada y guardada en un tarro de cristal cerrado, se conserva fresca entre 48 y 72 horas para preparar iced matcha lattes al instante."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

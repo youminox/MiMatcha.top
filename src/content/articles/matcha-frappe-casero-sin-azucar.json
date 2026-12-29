@@ -1,0 +1,200 @@
+{
+  "id": 118,
+  "slug": "matcha-frappe-casero-sin-azucar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Matcha Frappé Casero Cremoso (Estilo Starbucks Mejorado)",
+  "metaDescription": "Prepara un frappé helado de té matcha con textura de granizado fino sin jarabes ultraprocesados, controlando calorías y cantidad real de matcha.",
+  "primaryKeyword": "matcha frappe receta casera",
+  "secondaryKeywords": [
+    "matcha frappe receta casera guia",
+    "te matcha japones matcha frappe receta",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver matcha frappe receta casera con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Latte Premium / Culinario Alto",
+    "waterTemp": "Batido con hielo en batidora",
+    "gramsPerCup": "3 g / vaso 350 ml",
+    "costPerCup": "~0,95 € vs 5,80 € en cafetería"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El secreto para un Matcha Frappé casero con textura cremosa de cafetería (sin cristales gruesos de hielo ni 50 gramos de azúcar) consiste en triturar 160 ml de leche fría, 120 g de hielo, 3 g de matcha japonés disuelto en 20 ml de agua tibia y un cuarto de cucharadita de goma xantana o medio plátano congelado. Así consigues una emulsión estable que no se separa en dos capas a los dos minutos.",
+  "products": [
+    {
+      "name": "Jade Leaf Matcha Culinary Grade / Latte (100 g)",
+      "badge": "Ideal para frappés helados",
+      "bestFor": "Lograr sabor potente a té verde incluso con hielo picado y leche fría",
+      "category": "Matcha Culinario / Latte",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Culinario Ecológico Japonés",
+      "weightOrCapacity": "100 g (33 frappés de 3 g)",
+      "costPerCupEstimate": "~0,65 € / frappé",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Sabor firme que no queda aguado al triturar con 120 g de hielo",
+        "Certificación ecológica JAS / USDA",
+        "Color verde intenso sin colorantes artificiales",
+        "Formato económico de 100 g con cierre zip"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que un ceremonial y sabe mejor con hielo y leche",
+        "Aporta carácter auténtico a té verde japonés frente a polvos premezclados con azúcar",
+        "Rinde más de 30 vasos grandes en casa"
+      ],
+      "cons": [
+        "Conviene disolverlo antes en un chorrito de agua tibia para evitar motas en la batidora",
+        "Demasiado intenso para beberlo solo con agua caliente"
+      ],
+      "analysis": "En un frappé triturado con abundante hielo, el frío intenso adormece parcialmente las papilas gustativas y el agua del hielo diluye la bebida. Por eso un matcha ceremonial muy delicado queda soso, mientras que Jade Leaf Culinary Grade (usando 3 gramos) aporta el cuerpo vegetal y el color verde vibrante necesarios para que el vaso sepa a auténtico matcha japonés sin necesidad de añadir azúcar en exceso.",
+      "queryES": "Jade Leaf Matcha Culinary Grade 100g",
+      "queryUS": "Jade Leaf Matcha Culinary Grade 100g"
+    },
+    {
+      "name": "Batidora de Vaso Individual / Smoothie Maker (600W+)",
+      "badge": "Clave para granizado fino",
+      "bestFor": "Picar hielo sin dejar trozos grandes ni separar el líquido",
+      "category": "Pequeño Electrodoméstico",
+      "originOrMaterial": "Cuchillas de acero inoxidable + vaso Tritan",
+      "gradeOrType": "Batidora pica-hielo compacta",
+      "weightOrCapacity": "Vaso de 500–600 ml",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "35 € – 65 €",
+      "keySpecs": [
+        "Potencia mínima recomendada de 500–600 W para picar hielo compacto",
+        "Vaso estrecho que crea vórtice rápido en 20 segundos",
+        "Fácil limpieza bajo el grifo en medio minuto",
+        "Útil también para smoothies proteicos con matcha"
+      ],
+      "pros": [
+        "Consigue textura de granizado sedoso sin trozos de hielo",
+        "No requiere sacar un robot de cocina enorme para un solo vaso",
+        "Prepara la bebida en menos de un minuto"
+      ],
+      "cons": [
+        "Las mini batidoras USB de viaje no suelen tener fuerza para hielo duro",
+        "Hace ruido durante 20 segundos al picar"
+      ],
+      "analysis": "El éxito de un frappé casero depende tanto de la receta como de la velocidad de corte de las cuchillas. Una batidora individual de vaso con al menos 500–600 W pulveriza los cubitos de hielo en microcristales uniformes en 20 segundos antes de que el líquido se caliente por fricción, evitando el típico efecto granizado aguado.",
+      "queryES": "batidora vaso individual pica hielo 600w",
+      "queryUS": "personal blender ice crushing 600w"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-frappe-de-cafeteria-tiene-tanto-azucar",
+      "heading": "Qué lleva realmente el Matcha Frappuccino comercial (y cómo mejorarlo)",
+      "paragraphs": [
+        "Un frappé grande de matcha en una cadena comercial suele superar las 400 kcal y los 55 gramos de azúcar por un motivo sencillo: muchas cafeterías no usan té matcha japonés puro, sino una premezcla en polvo donde el primer ingrediente es azúcar glas seguido de leche en polvo y apenas un pequeño porcentaje de té verde.",
+        "Al prepararlo en casa con matcha japonés real, tú controlas dos variables clave: multiplicas la dosis real de té verde (3 gramos completos ricos en L-teanina y catequinas) y eliges si lo prefieres sin azúcar añadido, con eritritol o con apenas una cucharadita de sirope de arce o dátiles."
+      ]
+    },
+    {
+      "id": "el-truco-de-la-emulsion-para-que-no-se-separe",
+      "heading": "El secreto de cafetería para que el hielo y la leche no se separen",
+      "paragraphs": [
+        "Si alguna vez has metido leche, hielo y matcha en una batidora, habrás visto que a los tres minutos el hielo triturado flota arriba como nieve granulosa y abajo queda un líquido aguado. Las cafeterías evitan esto usando una base estabilizante.",
+        "En casa puedes replicar exactamente esa textura cremosa y homogénea sin aditivos raros eligiendo cualquiera de estas tres opciones naturales:"
+      ],
+      "table": {
+        "caption": "Comparativa de estabilizantes caseros para textura cremosa de frappé",
+        "headers": [
+          "Opción estabilizante",
+          "Dosis por vaso",
+          "Aporte calórico",
+          "Textura y sabor final"
+        ],
+        "rows": [
+          [
+            "Goma xantana (uso culinario)",
+            "1/4 cucharadita (0,6 g)",
+            "0 kcal",
+            "Idéntica a cafetería, espesa y sin sabor"
+          ],
+          [
+            "Medio plátano congelado",
+            "40–50 g",
+            "~42 kcal",
+            "Muy cremosa, aporta dulzor suave frutal"
+          ],
+          [
+            "Leche de coco de lata + cubitos de leche",
+            "30 ml crema + hielo de leche",
+            "~65 kcal",
+            "Rica, untuosa y sin aguarse al derretirse"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "receta-paso-a-paso-matcha-frappe",
+      "heading": "Receta paso a paso en dos minutos (1 vaso de 350 ml)",
+      "paragraphs": [
+        "Disuelve primero 3 gramos de té matcha tamizado en 25 ml de agua tibia (70–75 °C) removiendo con un tenedor o espumador de mano hasta formar una pasta verde lisa sin grumos. Este paso previo evita que el polvo se pegue a las paredes del vaso de la batidora.",
+        "Coloca en la batidora 160 ml de tu leche favorita bien fría (avena barista, soja o leche entera), 120 gramos de hielo en cubitos (unos 6–7 cubos medianos), el concentrado de matcha, unas gotas de extracto de vainilla natural, tu endulzante preferido al gusto (opcional) y 1/4 de cucharadita de goma xantana (o medio plátano congelado). Tritura a máxima potencia durante 20–25 segundos hasta lograr un granizado uniforme."
+      ],
+      "bullets": [
+        "Sirve inmediatamente en un vaso alto frío.",
+        "Si quieres un acabado gourmet sin nata montada industrial, corona con 2 cucharadas de espuma fría de leche batida con espumador.",
+        "Para un extra proteico post-entreno, añade 15 g de proteína neutra o de vainilla antes de triturar."
+      ],
+      "callout": {
+        "label": "Truco cero-aguado",
+        "text": "Congela una cubitera con leche de avena o de almendra el día anterior. Si sustituyes la mitad de los cubitos de agua por cubitos de leche congelada, tu frappé quedará el doble de cremoso incluso sin usar goma xantana."
+      }
+    },
+    {
+      "id": "versiones-sin-azucar-y-bajas-en-calorias",
+      "heading": "Cómo endulzarlo sin picos de glucosa",
+      "paragraphs": [
+        "Para una versión estrictamente sin azúcar, combina 1 cucharadita de eritritol pulverizado (o unas gotas de stevia pura sin regusto amargo) con 1/2 cucharadita de extracto puro de vainilla. La vainilla engaña al cerebro potenciando la percepción de dulzor sin añadir calorías.",
+        "Si buscas un dulzor natural suave sin edulcorantes, un solo dátil Medjool deshuesado (o medio plátano congelado) integrado en la batidora redondea el amargor del matcha culinario manteniendo la fibra de la fruta."
+      ]
+    },
+    {
+      "id": "errores-habituales-en-batidora",
+      "heading": "Dos fallos que arruinan la textura del frappé",
+      "paragraphs": [
+        "El primer error es batir durante demasiado tiempo (más de 45 segundos): el calor del motor derrite el hielo y convierte el frappé en un simple batido líquido tibio. El segundo es usar cubitos gigantes recién salidos de un congelador a -20 °C en una batidora poco potente; deja los hielos 3 minutos en la encimera antes de triturar para que las cuchillas los pulvericen al instante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas calorías tiene este Matcha Frappé casero sin azúcar?",
+      "answer": "Usando 160 ml de bebida de almendra sin azúcar, hielo, matcha y goma xantana, el vaso entero aporta apenas 35–45 kcal. Con leche de avena barista o leche semidesnatada ronda las 85–110 kcal, frente a las más de 400 kcal de las versiones comerciales."
+    },
+    {
+      "question": "¿Puedo usar matcha ceremonial en lugar de culinario para el frappé?",
+      "answer": "Sí puedes, pero no notarás la diferencia de matices por el frío del hielo y pagarás el doble por vaso. Un buen matcha grado latte o culinario japonés da mejor sabor y color en bebidas trituradas."
+    },
+    {
+      "question": "¿Dónde se compra la goma xantana y es segura?",
+      "answer": "Se vende en herbolarios, tiendas de repostería sin gluten y Amazon. Es una fibra soluble natural fermentada muy usada en cocina sin gluten para dar cuerpo a salsas y helados; con un cuarto de cucharadita basta para todo un vaso."
+    },
+    {
+      "question": "¿Se puede preparar sin batidora?",
+      "answer": "Sin batidora eléctrica no lograrás textura de granizado fino triturado, pero puedes hacer un «Shaken Iced Matcha» agitando hielo, leche y matcha en un tarro con tapa hermética."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

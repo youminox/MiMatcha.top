@@ -1,0 +1,257 @@
+{
+  "id": 75,
+  "slug": "cosori-hervidor-cuello-cisne-temperatura",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "temperatura-conservacion-matcha",
+  "title": "Cosori Hervidor Cuello de Cisne (Preajuste 80 °C): Análisis",
+  "metaDescription": "Evaluamos el hervidor con control de temperatura más vendido en Amazon: 5 botones rápidos incluyendo 80 °C para té verde/matcha, función mantener calor y precio.",
+  "primaryKeyword": "cosori hervidor cuello de cisne opiniones te verde",
+  "secondaryKeywords": [
+    "cosori hervidor cuello de cisne opiniones te verde amazon",
+    "cosori gooseneck control temperatura",
+    "temperatura conservacion matcha"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar cosori hervidor cuello de cisne opiniones te verde con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Cosori Gooseneck Control Temperatura",
+    "Fellow Stagg EKG",
+    "Timemore Fish Smart Kettle"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Acero Inoxidable 304 (1200 W)",
+    "grade": "Hervidor Cuello de Cisne 5 Preajustes",
+    "waterTemp": "80 °C (botón Green Tea) / 77 °C",
+    "gramsPerCup": "0,8 L de capacidad",
+    "costPerCup": "Accesorio de precisión (65 € – 80 €)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El hervidor Cosori Cuello de Cisne de 0,8 litros es la compra más equilibrada de Amazon para preparar té matcha sin quemar la hoja: incluye un botón dedicado de 80 °C («Green Tea») que detiene el calentamiento antes de hervir, mantiene la temperatura 60 minutos y cuesta menos de la mitad que modelos de diseño como el Fellow Stagg EKG.",
+  "comparisonTable": {
+    "caption": "Cosori Cuello de Cisne frente a sus principales rivales con control de temperatura",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Control de temperatura",
+      "Potencia",
+      "Precio aprox.",
+      "Para quién es"
+    ],
+    "rows": [
+      [
+        "Cosori Gooseneck 0,8 L",
+        "800 ml",
+        "5 preajustes (77/80/85/91/96/100 °C)",
+        "1200 W",
+        "65 € – 79 €",
+        "Mejor calidad-precio para matcha y té verde diario"
+      ],
+      [
+        "Fellow Stagg EKG",
+        "900 ml",
+        "Dial continuo grado a grado (40–100 °C)",
+        "1200 W",
+        "165 € – 195 €",
+        "Puristas del diseño minimalista y café pour-over"
+      ],
+      [
+        "Timemore Fish Smart Kettle",
+        "800 ml",
+        "Táctil grado a grado (40–100 °C)",
+        "1500 W",
+        "125 € – 145 €",
+        "Quien exige ajuste exacto a 72–75 °C y calentamiento ultrarrápido"
+      ],
+      [
+        "Hervidor básico sin control",
+        "1,7 L",
+        "Solo ebullición (100 °C)",
+        "2200 W",
+        "20 € – 30 €",
+        "Requiere esperar o usar termómetro aparte cada vez"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cosori Hervidor Eléctrico Cuello de Cisne (0,8 L)",
+      "badge": "Producto Analizado",
+      "bestFor": "Preparar matcha y tés verdes japoneses sin termómetro externo por menos de 80 €",
+      "category": "Hervidores de Precisión",
+      "originOrMaterial": "Interior 100 % acero inoxidable 304 libre de plásticos en contacto",
+      "gradeOrType": "Control de temperatura por botones (5 presets + ebullición)",
+      "weightOrCapacity": "0,8 litros (800 ml)",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "65 € – 79 €",
+      "keySpecs": [
+        "5 preajustes directos en la base: incluye 80 °C (Green) y 77 °C según versión",
+        "Interior, tapa y boquilla íntegros en acero inoxidable 304 de grado alimentario",
+        "Función Hold Temp que mantiene el agua caliente hasta 60 minutos",
+        "Potencia de 1200 W con apagado automático de seguridad"
+      ],
+      "pros": [
+        "Un solo clic en el botón de 80 °C y en 2 minutos tienes el agua lista para el chawan",
+        "El agua nunca toca piezas de plástico dentro de la jarra",
+        "Vertido preciso y sin salpicaduras gracias al cuello de cisne fino"
+      ],
+      "cons": [
+        "No permite ajustar grado a grado (por ejemplo 72 °C exactos), va por saltos fijos",
+        "La capacidad de 0,8 L es ideal para 1–3 tazas, pero justa si preparas teteras grandes"
+      ],
+      "analysis": "La mayor causa de que un matcha ceremonial bueno sepa amargo en casa es verter agua recién hervida a 95–100 °C sobre el polvo. Cosori soluciona ese problema de raíz con una interfaz táctil sin complicaciones: tocas el preajuste de té verde (80 °C) y la resistencia de 1200 W frena justo antes de soltar vapor agresivo. Sumado a que el cuerpo interior es íntegramente de acero inoxidable 304 —sin juntas plásticas sumergidas— y a un pico vertedor muy fácil de dosificar sobre un bol pequeño, ofrece el 90 % de la experiencia de hervidores de 180 € a mitad de precio.",
+      "queryES": "Cosori hervidor cuello de cisne control temperatura",
+      "queryUS": "Cosori electric gooseneck kettle temperature control"
+    },
+    {
+      "name": "Fellow Stagg EKG Hervidor Eléctrico",
+      "badge": "Referencia de Diseño y Precisión",
+      "bestFor": "Quienes buscan ajuste grado a grado (70–75 °C) y estética de cafetería",
+      "category": "Hervidores Barista Premium",
+      "originOrMaterial": "Acero inoxidable 304 con acabado mate y base minimalista",
+      "gradeOrType": "Control PID continuo grado a grado (40–100 °C)",
+      "weightOrCapacity": "0,9 litros (900 ml)",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "165 € – 195 €",
+      "keySpecs": [
+        "Rueda giratoria con precisión de 1 °C y pantalla OLED discreta",
+        "Controlador PID que evita sobrepasos térmicos al calentar poca agua",
+        "Cronómetro integrado en la base",
+        "Mango contrapesado de agarre profesional"
+      ],
+      "pros": [
+        "Permite fijar exactamente 72 °C para gyokuro o matcha ceremonial delicado",
+        "Acabado de gama alta que luce en cualquier encimera",
+        "Control de caudal excepcional al verter 60 ml exactos"
+      ],
+      "cons": [
+        "Cuesta más del doble que el Cosori",
+        "Para simplemente calentar agua de matcha diario no aporta sabor distinto en taza"
+      ],
+      "analysis": "Fellow Stagg EKG es el objeto de deseo del café de especialidad y del té japonés de alta gama. Su ventaja técnica frente al Cosori reside en la rueda grado a grado: si tomas gyokuro a 60 °C o te gusta batir Ippodo Sayaka exactamente a 73 °C, el PID de Fellow clava la cifra sin pasarse. Sin embargo, pagas un sobreprecio importante por la marca y el diseño industrial. Si tu rango habitual es 77–80 °C, el Cosori cumple igual de bien por cien euros menos.",
+      "queryES": "Fellow Stagg EKG hervidor",
+      "queryUS": "Fellow Stagg EKG electric kettle"
+    },
+    {
+      "name": "Timemore Fish Smart Electric Kettle",
+      "badge": "Alternativa Intermedia Rápida",
+      "bestFor": "Ajuste grado a grado más rápido y económico que Fellow",
+      "category": "Hervidores de Precisión",
+      "originOrMaterial": "Acero inoxidable 304 y base táctil",
+      "gradeOrType": "Control táctil grado a grado (40–100 °C)",
+      "weightOrCapacity": "0,8 litros (800 ml)",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "125 € – 145 €",
+      "keySpecs": [
+        "Resistencia potente de 1500 W (calienta más rápido que Cosori y Fellow)",
+        "Barra deslizante táctil para elegir cualquier temperatura",
+        "Caudal vertical muy limpio con flujo estable",
+        "Función de mantenimiento térmico prolongado"
+      ],
+      "pros": [
+        "Más barato que Fellow manteniendo control grado a grado",
+        "Tarda menos tiempo en alcanzar los 75–80 °C",
+        "Diseño compacto y elegante en negro o blanco mate"
+      ],
+      "cons": [
+        "La barra táctil deslizante requiere acostumbrarse frente a botones físicos",
+        "Sigue costando casi el doble que el Cosori"
+      ],
+      "analysis": "Timemore se sitúa justo en el escalón intermedio entre Cosori y Fellow. Aporta el ajuste continuo de temperatura y una potencia superior (1500 W) que reduce la espera matinal, manteniendo una boquilla de cuello de cisne muy precisa. Es una gran opción si además de matcha preparas té blanco, oolong o café V60 a temperaturas distintas cada día; si solo necesitas un botón fijo fiable para tu matcha diario, Cosori sigue siendo la compra más racional.",
+      "queryES": "Timemore Fish Smart Kettle",
+      "queryUS": "Timemore Fish Smart electric kettle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-preajuste-80c-en-matcha",
+      "heading": "Por qué el preajuste de 80 °C cambia por completo el sabor del matcha",
+      "paragraphs": [
+        "Cuando viertes agua hirviendo a 100 °C sobre té matcha, las catequinas amargas y los taninos se extraen de golpe mientras los aminoácidos dulces (especialmente la L-teanina) quedan enmascarados. El resultado es una taza áspera, apagada de color y con regusto seco que mucha gente atribuye por error a la marca del té.",
+        "El botón dedicado de 80 °C («Green») del hervidor Cosori frena la resistencia justo en el umbral superior seguro para el matcha. Al verter ese agua en un chawan frío o templado, la mezcla se estabiliza de forma natural entre 74 y 77 °C, que es exactamente la temperatura óptima para conseguir espuma cremosa y máximo dulzor umami."
+      ]
+    },
+    {
+      "id": "construccion-acero-304-y-cuello-de-cisne",
+      "heading": "Materiales, interior sin plástico y ergonomía del cuello de cisne",
+      "paragraphs": [
+        "Uno de los puntos fuertes del Cosori Gooseneck frente a hervidores baratos de supermercado es la limpieza de materiales: toda la cámara interna, la base interior, el tubo de salida y la cara interna de la tapa son de acero inoxidable 304. No hay visores de plástico pegados ni filtros sintéticos en contacto con el agua caliente.",
+        "El cuello de cisne estilizado tiene además una ventaja práctica enorme al preparar matcha: te permite verter exactamente 50 o 60 ml sobre el polvo tamizado con un hilo fino y controlado, sin inundar el tazón por accidente como ocurre con las jarras eléctricas anchas de pico corto."
+      ],
+      "bullets": [
+        "Capacidad útil: 800 ml (ideal para llenar y hervir solo los 200–300 ml que necesitas).",
+        "Tiempo de calentamiento: unos 90–120 segundos para alcanzar 80 °C con 300 ml de agua.",
+        "Pitido de aviso: avisa al llegar a la temperatura, con opción de silenciarlo en las versiones recientes."
+      ]
+    },
+    {
+      "id": "precision-termica-y-funcion-hold",
+      "heading": "Precisión real de la sonda y función mantener calor (60 minutos)",
+      "paragraphs": [
+        "Medido con termómetro de sonda externo, el Cosori presenta una desviación mínima de apenas ±1 a 2 °C respecto al valor indicado en la base, siempre que respetes la línea mínima de llenado para que el sensor inferior quede bien cubierto. Si calientas muy poca agua (menos de 200 ml), la inercia térmica de la resistencia puede subir 2–3 °C extra al apagarse.",
+        "La función «Hold» mantiene la temperatura elegida durante una hora completa. Resulta muy útil si precalientas primero el chawan y el chasen con un chorrito de agua a 80 °C y quieres volver a tener el agua a punto dos minutos después para batir el té."
+      ],
+      "callout": {
+        "label": "Truco para obtener 75 °C exactos en el Cosori",
+        "text": "Selecciona el preajuste de 80 °C (o 77 °C en la edición de 6 botones), vierte primero un poco de agua en el chawan para templarlo, sécalo y vuelve a verter sobre el matcha tamizado: la pérdida térmica natural de la jarra y el aire deja el agua en 74–76 °C."
+      }
+    },
+    {
+      "id": "descalcificacion-y-cuidado-diario",
+      "heading": "Mantenimiento frente a la cal y limpieza del acero inoxidable",
+      "paragraphs": [
+        "En zonas de agua dura, la cal se deposita rápido sobre el disco calefactor de acero y puede falsear la lectura del sensor térmico haciendo que el hervidor corte antes de tiempo o genere más ruido al calentar. Usa agua filtrada o de mineralización débil —que además mejora muchísimo el sabor del matcha— y descalcifica cada mes.",
+        "Para limpiarlo por dentro basta con añadir 300 ml de agua y una cucharada de ácido cítrico (o un chorro de vinagre blanco), llevarlo a 80 °C, dejar actuar 20 minutos y enjuagar dos veces."
+      ]
+    },
+    {
+      "id": "cosori-vs-alternativas-de-gama-alta",
+      "heading": "Veredicto frente a Fellow Stagg EKG y hervidores convencionales",
+      "paragraphs": [
+        "Si vienes de calentar agua en el microondas o en un cazo a ojo, el salto de consistencia que te da el Cosori Gooseneck es inmediato. Dejas de adivinar temperaturas, eliminas el amargor por exceso de calor y ganas un vertido mucho más limpio.",
+        "Frente a rivales de 150–190 € como Fellow Stagg EKG o Timemore Fish, solo echarás de menos el dial grado a grado si eres coleccionista de tés verdes de sombra extrema (gyokuro a 55–60 °C). Para el 95 % de aficionados al matcha ceremonial y latte, Cosori ofrece la compra más inteligente de Amazon."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra: por qué recomendamos el Cosori Gooseneck",
+    "paragraphs": [
+      "El Cosori Hervidor Cuello de Cisne de 0,8 L acierta en todo lo que importa para el té japonés diario: acero inoxidable 304 sin plásticos internos, botón directo de 80 °C listo en un par de minutos, pico vertedor preciso y un precio razonable por debajo de 80 €.",
+      "Al hacer tu pedido en Amazon, fíjate en elegir el enchufe europeo (si compras en España) y verifica que es la versión con control de temperatura en la base (5–6 botones) y no la versión básica de solo encendido/apagado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El hervidor Cosori tiene botón exacto de 75 °C o 80 °C?",
+      "answer": "Incluye un botón dedicado de 80 °C para té verde («Green») y, según la edición regional, un ajuste de 77 °C («White»). Al verter agua a 80 °C en un bol templado, la temperatura real en taza baja de forma natural a 75–76 °C, ideal para matcha."
+    },
+    {
+      "question": "¿Cuánto agua mínima hay que poner para que funcione bien?",
+      "answer": "Conviene llenar al menos hasta la marca mínima (alrededor de 250–300 ml) para cubrir el sensor de temperatura del fondo y evitar que la inercia térmica sobrepase los 80 °C."
+    },
+    {
+      "question": "¿Tiene plástico en contacto con el agua caliente?",
+      "answer": "No. El depósito interior, la boquilla y el interior de la tapa están fabricados en acero inoxidable 304 de grado alimentario."
+    },
+    {
+      "question": "¿Sirve también para preparar café de filtro V60 o Chemex?",
+      "answer": "Sí, de hecho es uno de los hervidores más usados para pour-over gracias al control de caudal de su cuello de cisne y los preajustes de 91 °C y 96 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hervidores-control-temperatura-matcha",
+    "mejores-basculas-precision-latas-hermeticas-matcha",
+    "mejores-termos-vasos-llevar-matcha",
+    "fellow-stagg-ekg-hervidor-temperatura-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

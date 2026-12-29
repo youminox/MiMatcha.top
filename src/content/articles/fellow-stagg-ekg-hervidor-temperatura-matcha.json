@@ -1,0 +1,256 @@
+{
+  "id": 19,
+  "slug": "fellow-stagg-ekg-hervidor-temperatura-matcha",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "temperatura-conservacion-matcha",
+  "title": "Fellow Stagg EKG PID: Análisis para Té Matcha a 75 °C",
+  "metaDescription": "Reseña del icónico hervidor cuello de cisne Fellow Stagg EKG con control grado a grado y modo Hold 60 min: precisión térmica real para no amargar el matcha.",
+  "primaryKeyword": "fellow stagg ekg hervidor te matcha opiniones",
+  "secondaryKeywords": [
+    "fellow stagg ekg hervidor te matcha opiniones amazon",
+    "fellow stagg ekg",
+    "temperatura conservacion matcha"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar fellow stagg ekg hervidor te matcha opiniones con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Fellow Stagg EKG",
+    "Cosori Gooseneck Control Temperatura",
+    "Timemore Fish Smart Kettle"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Acero inox 304 + Control PID",
+    "grade": "Control 1 °C (40–100 °C)",
+    "waterTemp": "70–75 °C exactos",
+    "gramsPerCup": "Capacidad 900 ml",
+    "costPerCup": "Inversión única 165 € – 195 €"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1450,
+  "requiresImage": true,
+  "image": "/images/articles/fellow-stagg-ekg-hervidor-temperatura-matcha.webp",
+  "imageAlt": "Hervidor eléctrico cuello de cisne Fellow Stagg EKG negro mate sobre base con selector digital de temperatura junto a cuenco cerámico de té matcha",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Fellow Stagg EKG es el hervidor eléctrico con control de temperatura más preciso y equilibrado para preparar té matcha ceremonial sin amargor: su controlador PID detiene el calentamiento justo en 72–75 °C sin pasarse por inercia térmica, su boquilla cuello de cisne permite verter 70 ml exactos sin salpicar el polvo del cuenco y su modo Hold mantiene la temperatura estable durante 60 minutos.",
+  "comparisonTable": {
+    "caption": "Comparativa de Fellow Stagg EKG frente a Cosori Gooseneck y Timemore Fish Smart",
+    "headers": [
+      "Modelo",
+      "Control térmico",
+      "Capacidad",
+      "Modo Hold",
+      "Potencia",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Fellow Stagg EKG",
+        "PID grado a grado (40–100 °C)",
+        "900 ml",
+        "Sí (60 min)",
+        "1200 W",
+        "165 € – 195 €"
+      ],
+      [
+        "Cosori Gooseneck",
+        "5 presets (77 °C mín. té verde)",
+        "800 ml",
+        "Sí (60 min)",
+        "1200 W",
+        "75 € – 89 €"
+      ],
+      [
+        "Timemore Fish Smart",
+        "PID grado a grado táctil",
+        "600 ml / 800 ml",
+        "Sí (60 min)",
+        "1000–1200 W",
+        "110 € – 140 €"
+      ],
+      [
+        "Hervidor estándar sin control",
+        "Solo 100 °C (ebullición)",
+        "1500–1700 ml",
+        "No",
+        "2000 W",
+        "25 € – 40 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fellow Stagg EKG (900 ml PID)",
+      "badge": "Protagonista · Referencia en precisión",
+      "bestFor": "Amantes del matcha ceremonial y café de filtro que exigen 70–75 °C exactos y diseño de autor",
+      "category": "Hervidor Cuello de Cisne PID",
+      "originOrMaterial": "Acero inoxidable 304 grado alimentario con recubrimiento mate",
+      "gradeOrType": "Controlador PID grado a grado (40 °C a 100 °C)",
+      "weightOrCapacity": "900 ml",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "165 € – 195 €",
+      "keySpecs": [
+        "Controlador PID que regula la potencia al acercarse al objetivo sin sobrepasar los 75 °C",
+        "Boquilla cuello de cisne de flujo lento y controlado para verter 60–70 ml con exactitud",
+        "Interruptor trasero Hold para sostener la temperatura durante 60 minutos",
+        "Cronómetro integrado (Brew Stopwatch) y pantalla OLED discreta"
+      ],
+      "pros": [
+        "Precisión térmica real: no hierve por error ni oscila más de ±1 °C",
+        "Mango contrapesado que hace comodísimo el vertido lento sobre el chawan",
+        "Estética minimalista y acabados premium (negro mate, blanco o nogal)"
+      ],
+      "cons": [
+        "Precio muy superior a hervidores con presets fijos como Cosori",
+        "El flujo del cuello de cisne es intencionadamente lento si buscas llenar una tetera de 1 litro rápido"
+      ],
+      "analysis": "En el té matcha ceremonial, la diferencia entre agua a 74 °C y agua a 90 °C es la diferencia entre una taza dulce llena de L-teanina y un caldo áspero cargado de catequinas amargas. Muchos hervidores baratos «con control de temperatura» aplican potencia máxima hasta el último segundo y, por inercia térmica de la resistencia, suben 6 u 8 grados por encima de lo marcado cuando llenas poca agua. El Fellow Stagg EKG evita ese problema gracias a su algoritmo PID: reduce gradualmente los vatios al aproximarse a 74 °C para clavarse en el grado elegido. Además, su asa contrapesada y la boquilla estrecha permiten verter 70 ml exactos sin levantar polvo seco del fondo del cuenco, haciendo innecesario usar termómetros de cocina.",
+      "queryES": "Fellow Stagg EKG hervidor",
+      "queryUS": "Fellow Stagg EKG electric kettle"
+    },
+    {
+      "name": "Cosori Hervidor Eléctrico Cuello de Cisne",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Quienes buscan precisión térmica aceptable por menos de la mitad de precio",
+      "category": "Hervidor Cuello de Cisne Presets",
+      "originOrMaterial": "Acero inoxidable 304",
+      "gradeOrType": "5 temperaturas preestablecidas (desde 77 °C)",
+      "weightOrCapacity": "800 ml",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "75 € – 89 €",
+      "keySpecs": [
+        "5 botones físicos preconfigurados: 77 °C, 82 °C, 88 °C, 93 °C y 100 °C",
+        "Función Hold de mantenimiento durante 60 minutos",
+        "Interior 100 % acero inoxidable sin plásticos en contacto con el agua",
+        "Calentamiento rápido de 1200 W"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que el Fellow Stagg EKG",
+        "Muy fiable, rápido y fácil de usar sin menús",
+        "Incluye función de mantenimiento térmico de una hora"
+      ],
+      "cons": [
+        "No permite bajar de 77 °C ni elegir 72 °C o 75 °C grado a grado",
+        "Flujo de vertido algo más rápido y menos preciso que Fellow"
+      ],
+      "analysis": "Cosori ofrece la alternativa más sensata para presupuestos ajustados. Aunque su preset mínimo para té verde está fijado en 77 °C —dos grados por encima del ideal de 75 °C para matcha ceremonial delicado—, funciona muy bien en la práctica porque el cuenco cerámico absorbe unos 2 o 3 °C al recibir el agua. Si no preparas café pour-over ni necesitas ajustar cada grado manualmente, ahorras casi 100 € frente al Fellow sin sacrificar acero inoxidable ni modo Hold.",
+      "queryES": "Cosori hervidor cuello de cisne temperatura",
+      "queryUS": "Cosori electric gooseneck kettle"
+    },
+    {
+      "name": "Timemore Fish Smart Kettle",
+      "badge": "Alternativa PID intermedia",
+      "bestFor": "Entusiastas del té y café que quieren control grado a grado por ~120 €",
+      "category": "Hervidor Cuello de Cisne PID",
+      "originOrMaterial": "Acero inoxidable 304",
+      "gradeOrType": "Control grado a grado con barra táctil deslizante",
+      "weightOrCapacity": "600 ml / 800 ml",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "110 € – 140 €",
+      "keySpecs": [
+        "Base minimalista con barra táctil para fijar temperatura exacta",
+        "Versión compacta de 600 ml ideal para 1–2 tazas",
+        "Boquilla patentada de corte vertical limpio",
+        "Función Hold hasta 1 hora"
+      ],
+      "pros": [
+        "Más económico que Fellow manteniendo control grado a grado",
+        "El formato de 600 ml calienta poca agua muy rápido para una taza de matcha"
+      ],
+      "cons": [
+        "El control táctil deslizante requiere más atención que la rueda mecánica de Fellow",
+        "Disponibilidad de repuestos y garantía más limitada en Europa que Fellow"
+      ],
+      "analysis": "Timemore Fish Smart se sitúa justo a medio camino entre Cosori y Fellow. Permite seleccionar 72 °C o 75 °C grado a grado con buena estabilidad térmica y destaca por su versión compacta de 600 ml, muy práctica cuando solo calientas 250 ml de agua para precalentar el cuenco y preparar un usucha. Sin embargo, la rueda giratoria de Fellow es más intuitiva y duradera que el deslizador táctil de Timemore.",
+      "queryES": "Timemore Fish Smart hervidor",
+      "queryUS": "Timemore Fish Smart electric kettle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-control-pid-en-matcha",
+      "heading": "Por qué un hervidor PID evita el amargor en el té matcha",
+      "paragraphs": [
+        "El té matcha no se infusiona y se retira: te bebes la hoja entera en suspensión. Cuando el agua supera los 80 °C, las catequinas (polifenoles astringentes) se extraen de forma acelerada y tapan por completo el dulzor natural de la L-teanina.",
+        "Con un hervidor convencional de 100 °C tienes que esperar a ojo entre cinco y ocho minutos con la tapa abierta o mezclar agua fría y caliente sin saber si estás a 65 °C o a 85 °C. El controlador PID del Fellow Stagg EKG calienta hasta 74 °C exactos en menos de dos minutos y mantiene esa cifra estable."
+      ],
+      "bullets": [
+        "70–72 °C: ideal para matchas ceremoniales de Uji ricos en umami (Ippodo Sayaka).",
+        "74–75 °C: punto estándar versátil para usucha diario y buena espuma.",
+        "78–80 °C: útil solo para disolver bases de matcha latte con leche fría."
+      ]
+    },
+    {
+      "id": "boquilla-cuello-de-cisne-y-ergonomia",
+      "heading": "Ventajas del cuello de cisne y el mango contrapesado al servir",
+      "paragraphs": [
+        "Aunque el cuello de cisne nació para el café de filtro (V60 o Chemex), aporta una ventaja inesperada en el ritual del matcha: permite precalentar el chawan con un hilo fino y verter luego exactamente 70 ml sobre el polvo tamizado sin salpicar los bordes.",
+        "El contrapeso en la base del asa de Fellow hace que la muñeca no cargue con todo el peso delantero del agua. Al inclinarse, el chorro cae vertical y silencioso."
+      ],
+      "callout": {
+        "label": "Truco de precalentado",
+        "text": "Calienta 300 ml a 75 °C: usa un chorro para templar el cuenco y humedecer el chasen, sécalo con un paño y vierte 70 ml exactos a 75 °C reales sobre el matcha."
+      }
+    },
+    {
+      "id": "modo-hold-y-cronometro",
+      "heading": "Modo Hold de 60 minutos y cronómetro integrado",
+      "paragraphs": [
+        "Si preparas una segunda taza de matcha media hora después o sueles distraerte mientras desayunas, el interruptor trasero Hold mantiene los 75 °C durante una hora completa sin volver a hervir el agua ni consumir apenas energía.",
+        "Además, manteniendo pulsado el dial giratorio durante dos segundos aparece un cronómetro en la pantalla OLED, práctico para controlar los 20 segundos de batido o las infusiones de otros tés japoneses como gyokuro (60 °C, 2 minutos) y sencha (75 °C, 60 segundos)."
+      ]
+    },
+    {
+      "id": "fellow-stagg-ekg-vs-cosori-y-timemore",
+      "heading": "Fellow Stagg EKG vs Cosori y Timemore: dónde está la diferencia de precio",
+      "paragraphs": [
+        "¿Cuesta el Fellow Stagg EKG el doble que el Cosori solo por estética? En parte pagas diseño industrial californiano y materiales pesados, pero también pagas un control PID real que baja hasta 40 °C y una rueda mecánica muy precisa frente a cinco botones fijos que empiezan en 77 °C.",
+        "Si tomas matcha todos los días y también preparas té gyokuro (que exige 55–60 °C) o café de especialidad, el Fellow amortiza su precio en versatilidad diaria. Si solo quieres agua caliente rápida para matcha latte, Cosori cumple sin gastar tanto."
+      ]
+    },
+    {
+      "id": "cuidado-cal-y-nivel-minimo",
+      "heading": "Mantenimiento antical y volumen mínimo de agua",
+      "paragraphs": [
+        "Como cualquier hervidor de precisión con sensor de temperatura en la base, la cal acumulada actúa como aislante y falsea la lectura térmica. Usa siempre agua mineral de mineralización débil o filtrada (además mejora muchísimo el sabor del matcha).",
+        "Para que el sensor lea correctamente sin dispararse, llena al menos 250–300 ml en cada calentamiento, incluso si solo vas a usar 70 ml para tu taza; el agua restante sirve para precalentar el cuenco y remojar el batidor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿vale la pena el Fellow Stagg EKG para matcha?",
+    "paragraphs": [
+      "El Fellow Stagg EKG es una inversión de largo plazo pensada para quien valora el ritual preciso, prepara matcha ceremonial o tés verdes japoneses sensibles a la temperatura (gyokuro, sencha) y quiere un objeto duradero y silencioso en la encimera.",
+      "Si tu presupuesto es más contenido o solo preparas matcha latte con leche, el Cosori Gooseneck (75–89 €) te dará un resultado muy cercano por menos de la mitad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿A qué temperatura debo programar el Fellow Stagg EKG para matcha ceremonial?",
+      "answer": "Entre 72 °C y 75 °C es el punto óptimo para extraer L-teanina dulce y espuma densa sin liberar amargor excesivo."
+    },
+    {
+      "question": "¿Sirve también para té gyokuro o sencha?",
+      "answer": "Sí, su rango baja hasta los 40 °C grado a grado, lo que permite preparar gyokuro a 55–60 °C o sencha a 70–75 °C con exactitud."
+    },
+    {
+      "question": "¿Cuánto tarda en calentar agua a 75 °C?",
+      "answer": "Con unos 350 ml de agua a temperatura ambiente, alcanza los 75 °C en aproximadamente 90 segundos gracias a su resistencia de 1200 W."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Fellow Stagg EKG normal y la versión Pro?",
+      "answer": "El EKG estándar tiene dial mecánico, pantalla OLED básica y modo Hold de 60 min: todo lo necesario para matcha. El Pro añade pantalla a color, programación horaria y avisos sonoros por un precio bastante mayor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hervidores-control-temperatura-matcha",
+    "mejores-basculas-precision-latas-hermeticas-matcha",
+    "mejores-termos-vasos-llevar-matcha",
+    "marca-fellow-accesorios-te-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

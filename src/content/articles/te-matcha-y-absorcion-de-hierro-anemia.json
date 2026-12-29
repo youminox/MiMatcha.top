@@ -1,0 +1,171 @@
+{
+  "id": 67,
+  "slug": "te-matcha-y-absorcion-de-hierro-anemia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "beneficios-salud-cafeina-matcha",
+  "title": "Té Matcha y Absorción de Hierro: Cómo Tomarlo si Tienes Anemia",
+  "metaDescription": "Por qué las catequinas reducen la absorción del hierro no hemo y la regla sencilla de separar tu taza 60 minutos de las comidas principales.",
+  "primaryKeyword": "te matcha absorcion de hierro anemia",
+  "secondaryKeywords": [
+    "te matcha absorcion de hierro anemia guia",
+    "te matcha japones te matcha absorcion",
+    "beneficios salud cafeina matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver te matcha absorcion de hierro anemia con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial (Consumo entre comidas)",
+    "waterTemp": "75 °C",
+    "gramsPerCup": "1,5–2 g (separado 60 min de comidas)",
+    "costPerCup": "~1,10 € en casa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El té matcha no «destruye» el hierro que ya tienes almacenado en el cuerpo (ferritina), pero sus polifenoles (catequinas y taninos) se unen al hierro de origen vegetal (hierro no hemo) en el estómago cuando se toman juntos, reduciendo su absorción intestinal entre un 40 % y un 70 %. Si tienes anemia ferropénica o ferritina baja, no necesitas renunciar al matcha: basta con aplicar la regla de los 60 minutos y tomarlo separado de las comidas ricas en hierro y de tus suplementos.",
+  "products": [
+    {
+      "name": "Matcha & CO Té Matcha Ceremonial Ecológico (30 g)",
+      "badge": "Dosis moderada entre horas",
+      "bestFor": "Disfrutar de una taza a media mañana o media tarde lejos de las comidas principales",
+      "category": "Matcha Ceremonial Bio",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "30 g",
+      "costPerCupEstimate": "~1,25 € / taza",
+      "priceRange": "19 € – 24 €",
+      "keySpecs": [
+        "Mayor proporción de L-teanina y menor astringencia tánica que un grado culinario",
+        "Cultivo ecológico sin aditivos",
+        "Fácil de preparar con agua sola o bebida vegetal entre horas"
+      ],
+      "pros": [
+        "Sabor suave que no exige tomarlo acompañado de desayuno copioso",
+        "Lata pequeña fácil de llevar al trabajo para tomar a media mañana",
+        "Calidad controlada en laboratorio"
+      ],
+      "cons": [
+        "Debe evitarse junto a la toma de pastillas de hierro"
+      ],
+      "analysis": "Para personas con ferritina baja o dietas vegetarianas que vigilan su hierro, elegir un matcha ceremonial de primera cosecha como Matcha & CO frente a tés culinarios muy cargados de taninos tiene una ventaja práctica: resulta tan agradable y ligero que puedes tomarlo solo a media mañana (a las 11:00 h, dos horas después del desayuno y dos horas antes de comer) sin sentir pesadez estomacal ni interferir con los nutrientes de tus platos principales.",
+      "queryES": "Matcha and CO te matcha ceremonial 30g",
+      "queryUS": "Matcha and CO ceremonial matcha 30g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanismo-catequinas-y-hierro-no-hemo",
+      "heading": "Por qué el té matcha reduce la absorción de hierro (y qué tipo de hierro afecta)",
+      "paragraphs": [
+        "El hierro presente en los alimentos se divide en dos formas químicas: el hierro hemo (procedente de carnes rojas, pescados, mariscos y vísceras, que se absorbe con facilidad por una vía propia) y el hierro no hemo (presente en legumbres, espinacas, frutos secos, cereales integrales y suplementos orales de sulfato o bisglicinato ferroso).",
+        "Las catequinas y polifenoles del té verde y del matcha —al igual que los taninos del té negro o el ácido clorogénico del café— actúan como agentes quelantes en el tubo digestivo: se enlazan químicamente al hierro no hemo formando complejos insolubles que el intestino delgado no puede absorber y que se eliminan directamente por las heces."
+      ],
+      "bullets": [
+        "Hierro no hemo (vegetal y suplementos): su absorción cae de forma notable si coincide en el estómago con té matcha.",
+        "Hierro hemo (origen animal): sufre una interferencia mucho menor.",
+        "Reservas actuales (ferritina): el matcha no «roba» el hierro que ya está en tu sangre o hígado; solo bloquea parte del que entra en esa digestión."
+      ]
+    },
+    {
+      "id": "la-regla-de-los-60-minutos",
+      "heading": "La regla de los 60 minutos: cómo organizar tus horarios sin dejar el matcha",
+      "paragraphs": [
+        "La interacción entre los polifenoles del matcha y el hierro ocurre exclusivamente por contacto directo en el estómago y el duodeno mientras ambos se digieren al mismo tiempo. Una vez que el vaciado gástrico ha avanzado, la interferencia desaparece casi por completo.",
+        "Por ello, los nutricionistas clínicos recomiendan separar el consumo de té o café al menos 60 minutos (idealmente 90 minutos si tomas suplemento médico de hierro o tienes anemia diagnosticada) antes y después de las comidas ricas en hierro."
+      ],
+      "table": {
+        "caption": "Planificación horaria segura para combinar matcha y hierro en el día a día",
+        "headers": [
+          "Momento del día",
+          "Qué tomar",
+          "Por qué funciona"
+        ],
+        "rows": [
+          [
+            "08:00 h (Desayuno)",
+            "Suplemento de hierro o desayuno + zumo cítrico (Vitamina C)",
+            "La vitamina C multiplica la absorción del hierro sin té presente"
+          ],
+          [
+            "10:30–11:30 h (Media mañana)",
+            "Tu taza de té matcha (1,5–2 g)",
+            "El estómago ya vació el hierro del desayuno (margen > 2 h)"
+          ],
+          [
+            "14:00 h (Almuerzo)",
+            "Comida principal (legumbres, carne, verduras) con agua",
+            "Máxima absorción de nutrientes sin polifenoles bloqueadores"
+          ],
+          [
+            "16:00 h (Merienda temprana)",
+            "Opcional: 2.ª taza ligera de matcha",
+            "Separada 2 horas de la comida y 8 horas antes de dormir"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-pasa-con-el-matcha-y-los-suplementos-de-hierro",
+      "heading": "Suplementos de hierro y té matcha: error frecuente en el desayuno",
+      "paragraphs": [
+        "Un error muy habitual en personas con anemia ferropénica es tomar la pastilla de hierro en ayunas con un vaso de agua y, diez minutos después, prepararse un matcha latte para desayunar. Ese margen es demasiado corto: la pastilla y las catequinas se encuentran directamente en el estómago.",
+        "Si tu médico te ha pautado hierro oral por la mañana, tómalo con agua o un poco de vitamina C (naranja, kiwi o pimiento) y espera al menos entre una hora y media y dos horas antes de beber tu matcha. Otra opción muy cómoda es tomar el suplemento de hierro por la noche antes de acostarte o antes de la cena, dejando toda la mañana libre para tu matcha."
+      ],
+      "callout": {
+        "label": "Vitamina C como contrapeso",
+        "text": "El ácido ascórbico (vitamina C) es el potenciador más potente de la absorción de hierro no hemo y ayuda a contrarrestar parcialmente el efecto inhibidor de los fitatos y polifenoles en dietas vegetarianas o veganas."
+      }
+    },
+    {
+      "id": "matcha-latte-con-leche-de-vaca-doble-bloqueo",
+      "heading": "Ojo al matcha latte con leche de vaca si tienes anemia severa",
+      "paragraphs": [
+        "Además de los polifenoles del propio té, conviene recordar que el calcio abundante de la leche de vaca y los yogures también compite con la absorción tanto del hierro hemo como del no hemo en la misma comida. Si acompañas un plato de lentejas o un filete de ternera con un matcha latte de leche entera, sumas dos inhibidores distintos.",
+        "De nuevo, la solución no es prohibir nada, sino el orden horario: disfruta de tu matcha latte a media mañana o a primera hora de la tarde, lejos de tu comida principal rica en hierro."
+      ]
+    },
+    {
+      "id": "cuando-conviene-reducir-o-pausar-el-te",
+      "heading": "Cuándo conviene limitar la dosis a 1 taza al día",
+      "paragraphs": [
+        "Si tus analíticas muestran una anemia ferropénica marcada (hemoglobina baja y ferritina por debajo de 15–20 ng/mL) y estás en fase de recuperación rápida con suplementación, lo más prudente es limitar el consumo a 1 taza diaria de matcha (1,5–2 gramos) tomada siempre entre horas y comentar tu rutina con tu médico de cabecera o nutricionista.",
+        "Una vez normalizados los depósitos de ferritina, mantener el hábito de separar el té una hora de las comidas principales es suficiente para prevenir recaídas sin renunciar a los antioxidantes del té verde japonés."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El té matcha produce anemia por sí solo?",
+      "answer": "No en personas sanas con una dieta variada que lo toman en cantidades moderadas (1–2 tazas al día). Solo contribuye a empeorar el déficit en personas con reservas bajas que beben mucho té justo durante todas las comidas ricas en hierro."
+    },
+    {
+      "question": "¿Cuántos minutos debo esperar después de comer para tomar matcha?",
+      "answer": "El mínimo recomendable es 60 minutos. Si tienes anemia diagnosticada o has tomado un suplemento de hierro, amplía el margen a 90–120 minutos para mayor seguridad."
+    },
+    {
+      "question": "¿El matcha tiene hierro en su composición?",
+      "answer": "Las hojas de té verde contienen pequeñas trazas de hierro vegetal, pero como sus propias catequinas bloquean parte de la absorción, el matcha nunca debe considerarse una fuente nutricional de hierro."
+    },
+    {
+      "question": "¿Puedo tomar matcha con leche de avena enriquecida con hierro?",
+      "answer": "El hierro añadido en bebidas vegetales suele ser no hemo, por lo que el matcha reducirá parte de su absorción en esa taza concreta. Úsalo como bebida de placer entre horas, no como fuente principal de hierro."
+    }
+  ],
+  "relatedSlugs": [
+    "matcha-vs-cafe-cafeina-l-teanina-energia",
+    "cuanta-cafeina-tiene-una-taza-de-te-matcha",
+    "que-es-la-l-teanina-del-matcha-ondas-alfa",
+    "antioxidantes-egcg-matcha-vs-te-verde",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

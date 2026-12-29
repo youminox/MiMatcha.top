@@ -1,0 +1,200 @@
+{
+  "id": 182,
+  "slug": "tarta-queso-vasca-matcha-cremosa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Tarta de Queso Vasca de Té Matcha (Basque Cheesecake)",
+  "metaDescription": "Cómo lograr un centro fundente y vibrante de matcha en la tarta de queso al horno sin que el calor de 210 °C oxide el polvo.",
+  "primaryKeyword": "tarta de queso de matcha receta",
+  "secondaryKeywords": [
+    "tarta de queso de matcha receta guia",
+    "te matcha japones tarta de queso",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver tarta de queso de matcha receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Japón (Grado Culinario Premium)",
+    "grade": "Culinario / Barista (alto en color)",
+    "waterTemp": "Horno 210 °C (24–26 min)",
+    "gramsPerCup": "18–22 g por tarta (8–10 raciones)",
+    "costPerCup": "~1,10 € por porción"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El secreto de una tarta de queso vasca (estilo La Viña) con té matcha de centro fundente y color verde esmeralda intacto está en diluir primero 20 g de matcha culinario japonés en 60 ml de nata tibia (no añadirlo en seco a la crema fría) y hornear a 210 °C durante 24–26 minutos en molde de 20 cm. Así carameliza el exterior sin superar los 72 °C en el corazón cremoso, protegiendo la clorofila.",
+  "products": [
+    {
+      "name": "Jade Leaf Matcha Culinary Grade (100 g)",
+      "badge": "Color firme en horno",
+      "bestFor": "Tartas de queso, bizcochos y cremas donde la grasa láctea pide potencia de té",
+      "category": "Matcha Culinario",
+      "originOrMaterial": "Uji / Kagoshima (Japón)",
+      "gradeOrType": "Culinario Japonés Orgánico",
+      "weightOrCapacity": "100 g (para 5 tartas)",
+      "costPerCupEstimate": "~0,40 € / 2 g",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Intensidad vegetal diseñada para destacar frente a queso crema y nata",
+        "Bolsa zip de 100 g con excelente precio por receta",
+        "Certificación orgánica USDA/JAS",
+        "Buena estabilidad cromática en horneados cortos"
+      ],
+      "pros": [
+        "No desaparece bajo 600 g de queso crema y 300 ml de nata",
+        "Equilibra el dulzor de la tarta con un toque herbal elegante",
+        "Coste muy contenido usando 20 g por tarta"
+      ],
+      "cons": [
+        "Demasiado astringente para tomar solo con agua",
+        "Debe tamizarse y pre-disolverse en nata para evitar grumos"
+      ],
+      "analysis": "En una tarta de queso vasca conviven ingredientes muy grasos y densos (queso crema tipo Philadelphia, nata 35 % MG, huevos y azúcar). Si utilizas un matcha ceremonial suave, su sabor queda sepultado y habrás gastado un té carísimo en vano. El grado culinario japonés de Jade Leaf tiene justo la fuerza aromática necesaria para perfumar cada cucharada cremosa manteniendo un coste razonable.",
+      "queryES": "Jade Leaf Matcha culinary grade 100g",
+      "queryUS": "Jade Leaf culinary grade matcha 100g"
+    },
+    {
+      "name": "Molde Desmontable de Acero Antiadherente 20 cm",
+      "badge": "Tamaño ideal estilo La Viña",
+      "bestFor": "Conseguir altura generosa y centro tembloroso sin que se reseque la tarta",
+      "category": "Utensilios de Repostería",
+      "originOrMaterial": "Acero al carbono antiadherente",
+      "gradeOrType": "Molde desmontable 20 × 7 cm",
+      "weightOrCapacity": "20 cm diámetro",
+      "costPerCupEstimate": "Utensilio permanente",
+      "priceRange": "14 € – 22 €",
+      "keySpecs": [
+        "Diámetro de 20 cm que da el grosor necesario para el centro fluido",
+        "Cierre lateral desmontable para desmoldar sin romper los bordes",
+        "Resiste horneados altos a 210–220 °C",
+        "Fácil de forrar con papel vegetal arrugado"
+      ],
+      "pros": [
+        "Evita que la masa quede fina y se pase de cocción",
+        "Desmoldado limpio sin deformar la corteza caramelizada",
+        "Uso universal para tartas frías y horneadas"
+      ],
+      "cons": [
+        "Siempre requiere forrar con papel de horno húmedo para que no fugue crema",
+        "No cortar directamente con cuchillo metálico sobre la base"
+      ],
+      "analysis": "El diámetro del molde define el éxito de una Basque Cheesecake de matcha: si usas un molde ancho de 26 cm con la misma cantidad de masa, la tarta quedará baja, se cocinará demasiado rápido hasta el centro y perderás tanto la textura fundente como el verde brillante interior. Un molde alto de 20 cm mantiene el corazón protegido del calor directo.",
+      "queryES": "molde desmontable tarta 20 cm alto",
+      "queryUS": "8 inch springform cake pan high"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-tarta-vasca-protege-el-matcha",
+      "heading": "Por qué la técnica de tarta vasca es ideal para conservar el color del matcha",
+      "paragraphs": [
+        "A primera vista parece contradictorio hornear té verde a 210 °C cuando siempre insistimos en que el calor excesivo oxida la clorofila. Sin embargo, la tarta de queso vasca funciona por choque térmico breve: la superficie exterior carameliza y se tuesta en apenas 25 minutos formando la clásica costra dorada, mientras el interior denso de queso y nata apenas alcanza los 68–72 °C.",
+        "Al retirarla del horno con el centro todavía tembloroso como un flan, cortas la cocción a tiempo. Cuando enfría, el corazón revela un verde esmeralda brillante y sedoso que contrasta visualmente con la corteza tostada."
+      ]
+    },
+    {
+      "id": "ingredientes-exactos-molde-20-cm",
+      "heading": "Ingredientes exactos para molde de 20 cm (8–10 raciones)",
+      "paragraphs": [
+        "Usa todos los lácteos y huevos a temperatura ambiente (sácalos de la nevera una hora antes) para que emulsionen sin necesidad de batir aire en exceso."
+      ],
+      "bullets": [
+        "600 g de queso crema tipo Philadelphia (a temperatura ambiente).",
+        "300 ml de nata líquida para montar (35 % materia grasa).",
+        "4 huevos talla L (a temperatura ambiente).",
+        "180 g de azúcar blanco (o 160 g si prefieres menos dulce).",
+        "20 g de té matcha grado culinario japonés.",
+        "15 g de harina de trigo o maicena + 1 pizca de sal fina."
+      ]
+    },
+    {
+      "id": "truco-pre-disolver-matcha-en-nata-tibia",
+      "heading": "El paso clave: cómo integrar el matcha sin un solo grumo",
+      "paragraphs": [
+        "El fallo más frecuente al hacer tarta de queso de matcha es volcar los 20 gramos de polvo directamente sobre el queso crema frío. La grasa del queso encapsula el polvo creando decenas de motitas verdes imposibles de deshacer con las varillas.",
+        "La solución infalible consiste en separar 60 ml de los 300 ml de nata, templarlos 20 segundos (sin hervir, unos 55–60 °C), tamizar encima los 20 g de matcha y batir con un espumador de mano o chasen hasta obtener una pasta verde brillante y homogénea. Reserva esa pasta mientras mezclas el queso."
+      ],
+      "table": {
+        "caption": "Control de temperatura y tiempos para lograr centro fundente",
+        "headers": [
+          "Fase del horneado",
+          "Tiempo / Temperatura",
+          "Señal visual para actuar"
+        ],
+        "rows": [
+          [
+            "Precalentado del horno",
+            "210 °C calor arriba y abajo (sin aire)",
+            "Horno estable 15 min antes de meter el molde"
+          ],
+          [
+            "Horneado en altura media-baja",
+            "24–26 minutos exactos",
+            "Bordes firmes y tostados; centro de 8 cm aún muy tembloroso"
+          ],
+          [
+            "Reposo a temperatura ambiente",
+            "2 horas fuera del horno",
+            "La tarta baja ligeramente y estabiliza la estructura"
+          ],
+          [
+            "Reposado en nevera",
+            "Mínimo 4 horas (ideal toda la noche)",
+            "Corte limpio pero cremoso; sacar 20 min antes de servir"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mezclado-suave-sin-incorporar-aire",
+      "heading": "Montaje de la masa sin aire para que no suba y se hunda",
+      "paragraphs": [
+        "Bate suavemente el queso crema con el azúcar y la sal con varillas manuales (o robot a velocidad mínima) solo hasta ablandar. Añade los huevos de uno en uno integrando lo justo. Vierte la pasta de nata y matcha junto con el resto de la nata fría y la harina tamizada.",
+        "Forra el molde desmontable de 20 cm con dos hojas de papel de horno humedecidas y arrugadas para que se adapten bien a las esquinas, vierte la mezcla colándola si ves alguna burbuja grande y hornea al momento."
+      ],
+      "callout": {
+        "label": "No te pases de tiempo en el horno",
+        "text": "Si esperas a que el centro deje de temblar por completo dentro del horno, al enfriarse en la nevera te quedará una tarta seca y más apagada de color. Confía en el temblor central de gelatina al sacarla."
+      }
+    },
+    {
+      "id": "como-servir-y-conservar",
+      "heading": "Cómo servirla y conservar el color verde en la nevera",
+      "paragraphs": [
+        "Saca la tarta de la nevera 20 minutos antes de cortar cada porción para que el corazón recupere esa textura fundente de crema pastelera. Limpia el cuchillo con agua caliente y sécalo entre corte y corte para que las porciones queden impecables.",
+        "Conserva los restos tapados con film o en portatartas opaco en el frigorífico hasta 4 días: así evitas que absorba olores y proteges el verde de la luz interior de la nevera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos de matcha lleva una tarta de queso vasca?",
+      "answer": "Para un molde de 20 cm con 600 g de queso crema, la dosis equilibrada son 18 a 22 gramos de matcha culinario japonés. Con menos de 12 g el sabor a té queda tapado por el queso."
+    },
+    {
+      "question": "¿Por qué mi tarta de matcha quedó verde pálido o marrón?",
+      "answer": "Suele deberse a hornear más de 30 minutos (se cocina demasiado el centro), usar aire forzado muy fuerte o utilizar un té matcha de baja calidad ya oxidado antes de hornear."
+    },
+    {
+      "question": "¿Puedo hacerla sin gluten?",
+      "answer": "Sí. Basta con sustituir los 15 gramos de harina de trigo por 15 gramos de maicena (almidón de maíz); el resto de ingredientes son naturalmente libres de gluten."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

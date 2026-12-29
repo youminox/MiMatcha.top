@@ -1,0 +1,171 @@
+{
+  "id": 68,
+  "slug": "a-que-hora-dejar-de-tomar-matcha-para-dormir",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "beneficios-salud-cafeina-matcha",
+  "title": "A Qué Hora Dejar de Tomar Té Matcha para No Afectar el Sueño",
+  "metaDescription": "Vida media de la cafeína (5–6 horas) y margen recomendado de 8 horas antes de acostarte para proteger la arquitectura del sueño profundo.",
+  "primaryKeyword": "a que hora tomar te matcha para dormir bien",
+  "secondaryKeywords": [
+    "a que hora tomar te matcha para dormir bien guia",
+    "te matcha japones a que hora",
+    "beneficios salud cafeina matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver a que hora tomar te matcha para dormir bien con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial (Mañana) / Hojicha (Tarde-noche)",
+    "waterTemp": "75 °C",
+    "gramsPerCup": "2 g (~65 mg cafeína)",
+    "costPerCup": "~1,10 € en casa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes dejar de tomar té matcha al menos 8 horas antes de acostarte (por ejemplo, antes de las 15:00 h si te duermes a las 23:00 h), y hasta 10 horas antes si eres metabolizador lento de cafeína. Aunque la L-teanina suaviza el nerviosismo, una taza estándar sigue aportando 60–70 mg de cafeína con una vida media de 5–6 horas en sangre, suficiente para reducir la duración del sueño profundo si la bebes a última hora de la tarde.",
+  "products": [
+    {
+      "name": "Té Hojicha Japonés en Polvo (Té Verde Tostado Bajo en Cafeína)",
+      "badge": "Alternativa nocturna al matcha",
+      "bestFor": "Disfrutar de un latte cremoso estilo matcha después de las 16:00 h sin afectar el sueño",
+      "category": "Té Japonés Tostado",
+      "originOrMaterial": "Uji / Shizuoka (Japón)",
+      "gradeOrType": "Hojicha molido fino (7–10 mg cafeína/taza)",
+      "weightOrCapacity": "50–100 g",
+      "costPerCupEstimate": "~0,75 € / taza",
+      "priceRange": "15 € – 24 €",
+      "keySpecs": [
+        "Hojas de té verde japonés tostadas lentamente al carbón o tambor",
+        "Contenido mínimo de cafeína (entre 5 y 10 mg por ración de 2 g)",
+        "Notas aromáticas de avellana tostada, caramelo y cacao suave",
+        "Se bate exactamente igual que el matcha con chasen o espumador"
+      ],
+      "pros": [
+        "Permite mantener el ritual del latte caliente por la tarde o noche",
+        "Cero amargor y muy digestivo tras la cena",
+        "Apto para personas muy sensibles a la cafeína"
+      ],
+      "cons": [
+        "Color marrón tostado en lugar de verde esmeralda",
+        "Aporta menos catequinas EGCG que el matcha sin tostar"
+      ],
+      "analysis": "Muchos aficionados al té japonés echan de menos un latte caliente a las seis o siete de la tarde, pero temen perder horas de descanso si preparan matcha. La solución tradicional en Japón es el hojicha en polvo: hojas de té verde sometidas a un tueste suave a alta temperatura que volatiliza gran parte de la cafeína y transforma el sabor vegetal en un perfil reconfortante de frutos secos y caramelo tostado. Se prepara en 30 segundos con leche de avena igual que un matcha latte y te deja dormir sin interferencias.",
+      "queryES": "hojicha en polvo te japones tostado",
+      "queryUS": "japanese hojicha powder roasted green tea"
+    }
+  ],
+  "sections": [
+    {
+      "id": "vida-media-de-la-cafeina-del-matcha",
+      "heading": "La farmacocinética real: cuánto tarda en eliminarse la cafeína del matcha",
+      "paragraphs": [
+        "La vida media de la cafeína en un adulto sano es de entre 5 y 6 horas. Esto significa que si te tomas un matcha de 2 gramos (~65 mg de cafeína) a las 17:00 de la tarde, a las 22:30 o 23:00 h todavía tendrás alrededor de 32 mg de cafeína circulando activamente por tu torrente sanguíneo, ocupando receptores de adenosina en el cerebro.",
+        "Incluso si eres de las personas que «se duermen rápido» tras tomar té o café por la tarde, los registros polisomnográficos demuestran que la cafeína residual reduce el porcentaje de sueño profundo de ondas lentas (fase N3) y fragmenta los ciclos nocturnos, haciendo que te despiertes menos descansado al día siguiente."
+      ],
+      "bullets": [
+        "Vida media estándar: 5 a 6 horas en adultos sanos.",
+        "Eliminación casi completa: entre 10 y 12 horas en personas sensibles (genotipo CYP1A2 lento).",
+        "Embarazo o anticonceptivos orales: pueden alargar la vida media de la cafeína hasta 8–10 horas."
+      ]
+    },
+    {
+      "id": "tabla-hora-limite-segun-tu-horario-de-sueno",
+      "heading": "Tabla horaria: a qué hora cortar el matcha según cuándo te acuestes",
+      "paragraphs": [
+        "Como regla general basada en estudios sobre arquitectura del sueño, conviene dejar un margen mínimo de 8 horas entre tu última dosis de cafeína y la hora a la que apagas la luz. Si notas despertares nocturnos o sueño ligero, amplía ese colchón a 10 horas."
+      ],
+      "table": {
+        "caption": "Hora límite recomendada para la última taza de matcha (2 g / ~65 mg cafeína)",
+        "headers": [
+          "Hora de acostarse",
+          "Límite estándar (8 h antes)",
+          "Límite si eres sensible (10 h antes)",
+          "Alternativa fuera de hora"
+        ],
+        "rows": [
+          [
+            "22:00 h",
+            "14:00 h",
+            "12:00 h",
+            "Hojicha latte o infusión sin teína"
+          ],
+          [
+            "23:00 h",
+            "15:00 h",
+            "13:00 h",
+            "Hojicha latte o rooibos"
+          ],
+          [
+            "00:00 h",
+            "16:00 h",
+            "14:00 h",
+            "Hojicha en polvo o manzanilla"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-la-l-teanina-no-anula-el-efecto-despertador",
+      "heading": "El mito de la L-teanina: por qué no compensa la cafeína por la noche",
+      "paragraphs": [
+        "Algunas guías afirman que el matcha puede tomarse antes de dormir porque contiene L-teanina relajante. Es un error importante: la L-teanina atenúa los picos de ansiedad y nerviosismo de la cafeína, pero no bloquea los receptores de adenosina ni acelera el metabolismo hepático de la cafeína.",
+        "Por la noche, tu cerebro necesita acumular adenosina para sentir presión natural de sueño y entrar en fases reparadoras. Mantener 30 o 40 mg de cafeína activos a medianoche sabotea esa señal biológica aunque no sientas taquicardia ni agitación."
+      ],
+      "callout": {
+        "label": "Mejor ventana para el matcha matinal",
+        "text": "Si quieres optimizar tu energía natural, espera entre 45 y 60 minutos tras despertarte antes de tomar tu primer matcha: así dejas que el pico natural de cortisol matinal haga su trabajo y evitas el bajón de media tarde."
+      }
+    },
+    {
+      "id": "sensibilidad-individual-y-factores-que-cambian-el-margen",
+      "heading": "Por qué a un amigo no le afecta a las 18:00 h y a ti sí",
+      "paragraphs": [
+        "La velocidad a la que el hígado degrada la cafeína depende principalmente de la enzima hepática CYP1A2, cuya actividad varía notablemente por genética. Quienes tienen la variante rápida eliminan la cafeína en 3–4 horas y pueden tomar un té a media tarde sin notar impacto subjetivo; los metabolizadores lentos tardan el doble.",
+        "Otros factores cotidianos también alargan la permanencia de la cafeína: el consumo de alcohol por la noche (que compite en el hígado y fragmenta el sueño REM), el uso de ciertos fármacos y el estrés acumulado."
+      ]
+    },
+    {
+      "id": "que-tomar-por-la-tarde-si-te-apetece-el-ritual",
+      "heading": "Qué beber a partir de las 16:00 h si echas de menos el ritual del matcha",
+      "paragraphs": [
+        "Muchas veces lo que buscas a las cinco de la tarde no es más cafeína, sino el gesto reconfortante de batir una bebida cremosa caliente. En lugar de preparar un segundo matcha a deshora, pásate al hojicha en polvo (té verde japonés tostado con apenas 7 mg de cafeína) o a un rooibos vainilla batido con leche de avena caliente.",
+        "Si alguna tarde necesitas sí o sí un empujón puntual para estudiar o conducir tarde, reduce la dosis de matcha a 1 gramo (~32 mg de cafeína) en lugar de una taza cargada de 3 gramos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor tomar matcha en ayunas o después de desayunar?",
+      "answer": "Aunque el matcha es menos ácido que el café, tomarlo después de desayunar o acompañado de algo sólido reduce cualquier molestia gástrica en estómagos sensibles y ofrece una energía aún más estable."
+    },
+    {
+      "question": "¿Puedo tomar matcha por la tarde si entreno a las 18:00 h?",
+      "answer": "Si te acuestas a las 23:00 h, tomar matcha a las 17:30 h puede ayudarte a rendir en el entrenamiento, pero es muy probable que retrase tu descanso nocturno. Si entrenas tarde, prioriza tomarlo antes de las 15:00 h o usa una dosis mínima de 1 g."
+    },
+    {
+      "question": "¿El matcha descafeinado existe y sirve para la noche?",
+      "answer": "Es muy raro encontrar matcha auténtico japonés descafeinado y su sabor pierde mucha calidad durante el proceso industrial. El hojicha en polvo (tostado natural) es una opción japonesa auténtica mucho mejor para la noche."
+    },
+    {
+      "question": "¿Cuántas horas antes de dormir hay que dejar el matcha si tomas 2 tazas al día?",
+      "answer": "La cafeína se acumula en sangre: si tomas una taza a las 09:00 h y otra a las 15:00 h, a las 23:00 h todavía tendrás una pequeña fracción sumada de ambas. Mantener la última taza antes de las 14:30–15:00 h es la pauta más segura."
+    }
+  ],
+  "relatedSlugs": [
+    "matcha-vs-cafe-cafeina-l-teanina-energia",
+    "cuanta-cafeina-tiene-una-taza-de-te-matcha",
+    "que-es-la-l-teanina-del-matcha-ondas-alfa",
+    "antioxidantes-egcg-matcha-vs-te-verde",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

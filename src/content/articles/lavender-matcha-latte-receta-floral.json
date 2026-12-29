@@ -1,0 +1,204 @@
+{
+  "id": 142,
+  "slug": "lavender-matcha-latte-receta-floral",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Lavender Matcha Latte: Sirope Casero de Lavanda y Matcha",
+  "metaDescription": "Aprende a infusionar flores de lavanda culinaria en la proporción exacta para no invadir el aroma fresco del té verde japonés.",
+  "primaryKeyword": "lavender matcha latte receta",
+  "secondaryKeywords": [
+    "lavender matcha latte receta guia",
+    "te matcha japones lavender matcha latte",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver lavender matcha latte receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial Diario",
+    "waterTemp": "75 °C (shot matcha)",
+    "gramsPerCup": "2 g + 10 ml sirope de lavanda",
+    "costPerCup": "~1,15 € en casa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El secreto para que un Lavender Matcha Latte sepa a cafetería de especialidad y no a jabón o ambientador está en la dosis exacta de flor de lavanda culinaria (Lavandula angustifolia): basta 1 cucharada sopera rasa (aprox. 3 g) de flores secas por cada 240 ml de agua y 200 g de azúcar, infusionadas fuera del fuego durante exactamente 10 minutos. Para el vaso final, combina 10 ml de ese sirope casero con 160 ml de leche de avena o entera y 2 g de matcha batido.",
+  "products": [
+    {
+      "name": "Naoki Matcha Superior Blend (40 g)",
+      "badge": "Matcha suave ideal para florales",
+      "bestFor": "Acompañar notas florales delicadas sin chocar con amargor fuerte",
+      "category": "Matcha Ceremonial",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~0,95 € / taza",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Perfil dulce y cremoso bajo en astringencia",
+        "Color verde vibrante que contrasta genial en vaso",
+        "Molienda fina de rápida disolución",
+        "Origen japonés verificado"
+      ],
+      "pros": [
+        "No compite con el aroma floral de la lavanda",
+        "Mantiene un verde limpio tanto en frío como en caliente",
+        "Muy fácil de conseguir en Amazon"
+      ],
+      "cons": [
+        "Conviene guardar la bolsa en un bote opaco bien cerrado"
+      ],
+      "analysis": "En bebidas aromáticas con flores como la lavanda o el azahar, un matcha culinario amargo crea un choque desagradable en boca. Naoki Superior Blend aporta justo lo contrario: un fondo sedoso, ligeramente dulce y con cero aspereza que envuelve las notas herbales de la lavanda y deja una bebida equilibrada y relajante.",
+      "queryES": "Naoki Matcha Superior Blend",
+      "queryUS": "Naoki Matcha Superior Blend"
+    },
+    {
+      "name": "Flores de Lavanda Culinaria Seca Ecológica (100 g)",
+      "badge": "Ingrediente clave sin químicos",
+      "bestFor": "Preparar sirope casero de lavanda de grado alimentario seguro",
+      "category": "Ingredientes y Botánicos",
+      "originOrMaterial": "Lavandula angustifolia ecológica",
+      "gradeOrType": "Uso alimentario / Infusión",
+      "weightOrCapacity": "100 g (rinde decenas de litros de sirope)",
+      "costPerCupEstimate": "~0,05 € / bebida",
+      "priceRange": "8 € – 13 €",
+      "keySpecs": [
+        "100 % flores secas de lavanda culinaria aptas para consumo",
+        "Sin pesticidas ni aceites esenciales añadidos",
+        "Aroma dulce floral suave (variedad angustifolia)",
+        "Bolsa resellable de larga duración"
+      ],
+      "pros": [
+        "Mucho más natural y sutil que los siropes industriales con colorantes",
+        "Sirve también para limonadas, tés e infusiones nocturnas",
+        "Cunde muchísimo con apenas 3 gramos por tanda de sirope"
+      ],
+      "cons": [
+        "El paquete de 100 g dura muchísimo si solo haces sirope de vez en cuando"
+      ],
+      "analysis": "Nunca uses flores de lavanda ornamentales de floristería ni saquitos aromáticos para armarios, ya que suelen llevar pesticidas o aceites sintéticos no comestibles. Elegir lavanda culinaria ecológica de la especie Lavandula angustifolia garantiza un perfume dulce y limpio, libre de alcanfor excesivo, para infusionar tu propio sirope en diez minutos.",
+      "queryES": "flores de lavanda seca ecologica uso alimentario",
+      "queryUS": "organic culinary lavender flowers dried food grade"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-anti-jabon-en-sirope-lavanda",
+      "heading": "Cómo evitar que el sirope de lavanda sepa a perfume o jabón",
+      "paragraphs": [
+        "El fallo clásico con la lavanda en cocina es hervir demasiada flor durante mucho tiempo. El exceso de ebullición extrae terpenos amargos y alcanfor que saturan el paladar y tapan por completo el aroma delicado del matcha.",
+        "La técnica correcta consiste en hacer un sirope simple 1:1 (240 ml de agua + 200 g de azúcar blanco o de caña claro), retirar el cazo del fuego en cuanto se disuelva el azúcar y añadir 1 cucharada sopera rasa (3 g) de flores de lavanda culinaria seca. Tapa el cazo, deja infusionar exactamente 10 minutos y cuela con colador fino."
+      ],
+      "bullets": [
+        "No añadas colorante morado: no aporta sabor y enturbia el verde del matcha al mezclarse.",
+        "Conservación: guarda el sirope en un frasco de cristal limpio en la nevera hasta 3 semanas.",
+        "Versión sin azúcar: puedes infusionar la lavanda en agua y añadir eritritol o miel al final (dura 5 días en nevera)."
+      ]
+    },
+    {
+      "id": "proporciones-bebida-fria-y-caliente",
+      "heading": "Proporciones exactas para iced y hot Lavender Matcha Latte",
+      "paragraphs": [
+        "Una vez tienes tu sirope de lavanda en la nevera, preparar la bebida diaria lleva menos de dos minutos tanto en versión fría con hielo como en taza caliente."
+      ],
+      "table": {
+        "caption": "Ingredientes y medidas para un Lavender Matcha Latte (250–300 ml)",
+        "headers": [
+          "Ingrediente",
+          "Versión Iced (Fría)",
+          "Versión Caliente"
+        ],
+        "rows": [
+          [
+            "Matcha ceremonial tamizado",
+            "2 g",
+            "2 g"
+          ],
+          [
+            "Agua a 75 °C",
+            "50 ml",
+            "50 ml"
+          ],
+          [
+            "Sirope casero de lavanda",
+            "10–12 ml (2 cdtas)",
+            "8–10 ml (1,5–2 cdtas)"
+          ],
+          [
+            "Leche de avena barista o entera",
+            "160 ml fría",
+            "180 ml vaporizada a 60 °C"
+          ],
+          [
+            "Hielo",
+            "Cubos grandes hasta arriba",
+            "No aplica"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "montaje-paso-a-paso-en-casa",
+      "heading": "Montaje paso a paso para lograr capas limpias",
+      "paragraphs": [
+        "Para la versión fría, vierte primero los 10–12 ml de sirope de lavanda en el fondo del vaso, llena con cubitos de hielo grandes y añade 160 ml de bebida de avena barista fría o leche entera.",
+        "Bate los 2 gramos de matcha tamizado con 50 ml de agua a 75 °C usando tu chasen o espumador eléctrico durante 20 segundos y viértelo despacio sobre los hielos superiores. Al remover con la pajita o cuchara se integrará el perfume floral con la crema verde del té."
+      ],
+      "callout": {
+        "label": "Toque opcional de cafetería: Lavender Cold Foam",
+        "text": "Si quieres un contraste espectacular, sustituye el sirope del fondo por 50 ml de nata ligera + leche fría batidos con 10 ml de sirope de lavanda hasta formar una espuma blanca floral sobre el iced matcha."
+      }
+    },
+    {
+      "id": "eleccion-de-leche-para-lavanda",
+      "heading": "Qué leche combina mejor con lavanda y matcha",
+      "paragraphs": [
+        "La bebida de avena barista y la leche de almendra barista son las parejas más naturales para la lavanda porque sus notas suaves de cereal o fruto seco potencian el perfil botánico sin pesadez. En frío, la avena barista aporta además un dulzor natural que permite reducir la cantidad de sirope.",
+        "La leche entera de vaca también funciona muy bien en versión caliente, aportando una cremosidad extra que redondea la bebida como postre ligero de media tarde. Evita en cambio bebidas de coco muy intensas si no quieres que el coco eclipse el aroma floral."
+      ]
+    },
+    {
+      "id": "errores-que-arruinan-la-receta",
+      "heading": "Tres errores habituales que conviene evitar",
+      "paragraphs": [
+        "El primero es usar aceite esencial de lavanda en gotas pensando que es más rápido: casi todos los aceites esenciales comerciales no son aptos para ingestión y una sola gota excede la intensidad recomendada, dejando un gusto químico muy desagradable.",
+        "El segundo error es usar más de 15 ml de sirope por vaso, lo que convierte la bebida en un jarabe empalagoso; empieza por 10 ml y ajusta a tu gusto. El tercero es utilizar agua hirviendo a 95 °C sobre el matcha: el amargor resultante choca frontalmente con los terpenos florales de la lavanda."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar flores de lavanda de mi jardín o de floristería?",
+      "answer": "Solo si estás 100 % seguro de que es Lavandula angustifolia cultivada sin pesticidas ni abonos químicos. Las flores de floristería suelen llevar tratamientos no comestibles."
+    },
+    {
+      "question": "¿Cuánto dura el sirope casero de lavanda en la nevera?",
+      "answer": "En un tarro de cristal esterilizado y bien cerrado, un sirope 1:1 con azúcar se conserva en perfecto estado entre 2 y 3 semanas en el frigorífico."
+    },
+    {
+      "question": "¿Puedo comprar el sirope de lavanda ya hecho?",
+      "answer": "Sí, marcas como Monin o Torani venden sirope de lavanda, aunque suelen llevar aromas artificiales y colorante violeta. El casero con flor seca tarda 10 minutos y tiene un sabor muchísimo más natural."
+    },
+    {
+      "question": "¿La lavanda del latte da sueño?",
+      "answer": "La cantidad de flor infusionada en 10 ml de sirope es puramente aromática y no tiene efecto sedante notable frente a los 60 mg de cafeína del matcha, aunque sí aporta una sensación muy relajante junto a la L-teanina."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

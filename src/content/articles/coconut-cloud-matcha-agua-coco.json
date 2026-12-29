@@ -1,0 +1,207 @@
+{
+  "id": 71,
+  "slug": "coconut-cloud-matcha-agua-coco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Coconut Cloud Matcha: Agua de Coco y Nube de Crema",
+  "metaDescription": "La bebida viral más ligera del verano: agua de coco bien fría coronada con una nube aireada de crema de coco y matcha batido.",
+  "primaryKeyword": "coconut cloud matcha receta",
+  "secondaryKeywords": [
+    "coconut cloud matcha receta guia",
+    "te matcha japones coconut cloud matcha",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver coconut cloud matcha receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial Primera Cosecha",
+    "waterTemp": "70–75 °C (base matcha)",
+    "gramsPerCup": "2 g / vaso 300 ml",
+    "costPerCup": "~1,25 € en casa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1241,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Coconut Cloud Matcha combina una base refrescante de agua de coco pura con mucho hielo y una capa superior espesa de crema de coco montada con matcha batido. La clave técnica para que la nube flote sin hundirse está en usar crema de coco fría con al menos un 20–24 % de materia grasa y batir el matcha en apenas 30 ml de agua antes de integrarlo.",
+  "products": [
+    {
+      "name": "Naoki Matcha Superior Blend (40 g)",
+      "badge": "Ideal para bebidas frías y Cloud",
+      "bestFor": "Lograr un verde intenso y sabor dulce en la espuma de coco",
+      "category": "Matcha Ceremonial Blend",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g (20 raciones)",
+      "costPerCupEstimate": "~0,95 € / ración",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Mezcla de hojas de Uji y Kagoshima",
+        "Color verde esmeralda muy vivo en frío",
+        "Bajo amargor incluso sin endulzantes",
+        "Molienda fina rápida de dispersar"
+      ],
+      "pros": [
+        "Teñido espectacular de la nube de crema de coco",
+        "Notas suaves de fruto seco que combinan genial con el coco",
+        "Excelente relación calidad-precio en Amazon"
+      ],
+      "cons": [
+        "Si compras el formato bolsa conviene guardarlo en lata opaca",
+        "No incluye cuchara chashaku"
+      ],
+      "analysis": "En el Coconut Cloud Matcha, el té concentra todo su color y sabor en la espuma superior, por lo que conviene elegir un matcha de primera cosecha con brillo cromático alto y poca astringencia. Naoki Superior Blend aporta un verde esmeralda intenso que tiñe la crema de coco en tono pastel vibrante y equilibra el dulzor natural del agua de coco sin amargar.",
+      "queryES": "Naoki Matcha Superior Blend ceremonial",
+      "queryUS": "Naoki Matcha Superior Blend ceremonial"
+    },
+    {
+      "name": "Espumador de Leche Eléctrico de Mano en Acero Inoxidable",
+      "badge": "Imprescindible para la nube",
+      "bestFor": "Montar la crema de coco fría con el matcha en 25 segundos",
+      "category": "Accesorios de Coctelería y Matcha",
+      "originOrMaterial": "Acero inoxidable 304",
+      "gradeOrType": "Motor de alta velocidad",
+      "weightOrCapacity": "Portátil",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "10 € – 18 €",
+      "keySpecs": [
+        "Cabezal espiral de acero inoxidable fácil de limpiar",
+        "Potencia suficiente para montar crema fría densa",
+        "Soporte vertical para encimera",
+        "Funciona con pilas o batería USB según modelo"
+      ],
+      "pros": [
+        "Monta la nube de crema de coco en la mitad de tiempo que un batidor manual",
+        "Útil también para iced matcha latte y capuchinos",
+        "Muy económico y duradero"
+      ],
+      "cons": [
+        "No sustituye al chasen tradicional para el usucha clásico con agua",
+        "Conviene enjuagar la varilla justo después de usar crema grasa"
+      ],
+      "analysis": "Aunque para batir matcha tradicional con agua el chasen de bambú sigue siendo el rey, montar una nube densa de crema de coco fría exige velocidad constante. Un espumador eléctrico de mano permite airear la crema de coco junto con el concentrado de matcha hasta conseguir esa textura aterciopelada de «cold foam» que flota intacta sobre el agua de coco y cae lentamente en cascada al primer sorbo.",
+      "queryES": "espumador de leche electrico mano acero",
+      "queryUS": "handheld electric milk frother stainless steel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-coconut-cloud-matcha",
+      "heading": "Por qué funciona tan bien el contraste entre agua de coco y crema",
+      "paragraphs": [
+        "A diferencia de un matcha latte convencional, donde la leche envuelve toda la bebida, el Coconut Cloud Matcha divide la experiencia en dos texturas opuestas: un cuerpo inferior ligero, hidratante y cristalino a base de agua de coco con hielo, y una corona densa y fría de crema de coco batida con matcha.",
+        "Al beber sin pajita (o mezclando suavemente), primero recibes la espuma cremosa con el umami del té verde japonés y enseguida pasa el agua de coco fría que limpia el paladar. El resultado tiene muchas menos calorías que un latte entero y resulta mucho más refrescante en días calurosos."
+      ]
+    },
+    {
+      "id": "ingredientes-y-eleccion-de-coco",
+      "heading": "Ingredientes exactos y qué tipo de crema de coco elegir",
+      "paragraphs": [
+        "El error más repetido en esta receta es usar bebida de coco de brik (la que se vende en cartón junto a la leche de avena). Esa bebida tiene más de un 90 % de agua y nunca montará en espuma estable: se hundirá al instante tiñendo el vaso de verde turbio.",
+        "Necesitas crema de coco de lata (o leche de coco entera en lata refrigerada toda la noche para usar la parte sólida superior), combinada con un toque de bebida vegetal o nata ligera para ajustar la fluidez."
+      ],
+      "table": {
+        "caption": "Comparativa de bases para preparar la nube de matcha (Cold Foam)",
+        "headers": [
+          "Base utilizada",
+          "Grasa aprox.",
+          "Estabilidad de la nube",
+          "Textura final"
+        ],
+        "rows": [
+          [
+            "Crema de coco de lata fría",
+            "22–24 %",
+            "Muy alta (flota 15+ min)",
+            "Espesa, aterciopelada, 100 % vegana"
+          ],
+          [
+            "Leche de coco entera de lata (parte densa)",
+            "17–19 %",
+            "Alta",
+            "Ligera pero con buena densidad"
+          ],
+          [
+            "Nata líquida para montar + leche (50/50)",
+            "18–20 %",
+            "Muy alta",
+            "Clásica de cafetería (versión láctea)"
+          ],
+          [
+            "Bebida de coco de cartón",
+            "1,5–2 %",
+            "Nula (se mezcla al instante)",
+            "No forma nube"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-paso-a-paso-coconut-cloud",
+      "heading": "Receta paso a paso en cuatro minutos",
+      "paragraphs": [
+        "Enfría previamente el vaso en el congelador o llénalo hasta el borde con cubitos de hielo grandes y compactos. Vierte 180 ml de agua de coco 100 % natural (sin azúcares añadidos ni concentrados) hasta cubrir aproximadamente dos tercios del vaso.",
+        "Por otro lado, tamiza 2 gramos de matcha ceremonial en un bol pequeño y bátelo con solo 25–30 ml de agua a 75 °C hasta disolverlo por completo. Deja que temple diez segundos. En un vaso alto aparte, pon 50 ml de crema de coco bien fría, añade una cucharadita de sirope de arce o agave si te gusta un punto dulce, vierte el concentrado de matcha y monta con el espumador eléctrico durante 25–30 segundos hasta que doble su volumen con consistencia de crema semi-montada."
+      ],
+      "bullets": [
+        "Vierte la nube de matcha despacio sobre los hielos superiores para que repose en la superficie.",
+        "Si la crema de coco está demasiado sólida al salir de la lata, añade 10 ml de leche de avena fría para aligerarla antes de espumar.",
+        "Sirve al momento para disfrutar del efecto visual en dos capas."
+      ],
+      "callout": {
+        "label": "Clave de temperatura",
+        "text": "Tanto el agua de coco como la crema de coco deben estar bien frías de nevera (4–6 °C). Si la grasa del coco está tibia, la espuma perderá aire en segundos."
+      }
+    },
+    {
+      "id": "variaciones-y-ajustes-saludables",
+      "heading": "Variaciones ligeras y trucos si buscas versión proteica",
+      "paragraphs": [
+        "Si prefieres evitar la grasa saturada de la crema de coco de lata, sustituye los 50 ml de crema por 40 ml de bebida de soja barista fría con 15 ml de yogur griego o de coco denso.",
+        "También puedes añadir un chorrito de lima al agua de coco antes del hielo: realza las notas frescas del matcha japonés."
+      ]
+    },
+    {
+      "id": "consejos-conservacion-y-servicio",
+      "heading": "Cómo servirlo y conservar los ingredientes",
+      "paragraphs": [
+        "Sirve el Coconut Cloud Matcha en vaso transparente alto de 300–350 ml para apreciar el contraste entre el agua cristalina y la nube verde. Evita removerlo del todo antes de probar el primer sorbo.",
+        "Si abres una lata de crema de coco y solo usas 50 ml, guarda el resto en un tarro de cristal hermético en la nevera durante un máximo de cuatro días."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué agua de coco es mejor para el Coconut Cloud Matcha?",
+      "answer": "Elige agua de coco 100 % pura (no procedente de concentrado) y sin azúcar añadido. Las variedades de coco verde joven suelen ser naturalmente más dulces y suaves, lo que reduce la necesidad de añadir siropes a la espuma."
+    },
+    {
+      "question": "¿Por qué se me hunde la espuma de matcha en el agua de coco?",
+      "answer": "Ocurre por dos motivos: o usaste bebida de coco de cartón con muy poca grasa, o no llenaste el vaso con suficiente hielo para frenar la caída de la espuma al verterla. Apoyar el vertido sobre un cubito de hielo superior ayuda a que la nube se quede arriba."
+    },
+    {
+      "question": "¿Puedo preparar la mezcla de matcha con agua fría directamente?",
+      "answer": "Sí, aunque disolverlo primero en 25 ml de agua tibia (70–75 °C) garantiza cero grumos y libera mejor el color clorofila. Como es muy poco volumen de agua, al mezclarse con la crema fría de nevera no calienta la espuma."
+    },
+    {
+      "question": "¿Cuántas calorías tiene un Coconut Cloud Matcha?",
+      "answer": "Con 180 ml de agua de coco natural (unas 35 kcal) y 50 ml de crema de coco ligera o semi-montada sin sirope extra (unas 85–100 kcal), el vaso completo ronda entre 120 y 140 kcal."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

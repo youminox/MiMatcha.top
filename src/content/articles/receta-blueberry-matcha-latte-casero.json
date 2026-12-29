@@ -1,0 +1,206 @@
+{
+  "id": 40,
+  "slug": "receta-blueberry-matcha-latte-casero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Blueberry Matcha Latte: Compota de Arándanos y Capas",
+  "metaDescription": "Receta equilibrada de matcha helado con arándanos macerados y toque cítrico: proporciones para que la fruta no opaque el umami del té verde.",
+  "primaryKeyword": "blueberry matcha latte receta",
+  "secondaryKeywords": [
+    "blueberry matcha latte receta guia",
+    "te matcha japones blueberry matcha latte",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver blueberry matcha latte receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial Primera Cosecha",
+    "waterTemp": "75 °C (shot de matcha)",
+    "gramsPerCup": "2,5 g / vaso 350 ml",
+    "costPerCup": "~1,50 € en casa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer un blueberry matcha latte equilibrado en capas, prepara una compota rápida cociendo 75 g de arándanos con 10 g de azúcar y unas gotas de limón durante 4 minutos; déjala enfriar en el fondo del vaso, añade hielo abundante, 160 ml de leche de avena o vaca fría y corona con 2,5 g de matcha ceremonial batido en 45 ml de agua a 75 °C.",
+  "products": [
+    {
+      "name": "Ippodo Tea Sayaka-no-Mukashi (40 g)",
+      "badge": "Máximo umami frente al arándano",
+      "bestFor": "Que el sabor del té verde japonés destaque con nitidez sobre la compota",
+      "category": "Matcha Ceremonial Premium",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g (16–20 raciones)",
+      "costPerCupEstimate": "~1,85 € / ración",
+      "priceRange": "34 € – 42 €",
+      "keySpecs": [
+        "Alto contenido en L-teanina y dulzor umami",
+        "Color verde jade eléctrico que contrasta con el violeta",
+        "Cero amargor al combinarse con toques cítricos",
+        "Lata sellada al vacío de casa histórica japonesa"
+      ],
+      "pros": [
+        "Mantiene presencia aromática incluso mezclado con frutas del bosque",
+        "Textura sedosa que redondea el vaso al remover",
+        "No deja poso arenoso en el hielo"
+      ],
+      "cons": [
+        "Precio superior a blends diarios",
+        "Conviene tamizarlo siempre para aprovechar todo el polvo"
+      ],
+      "analysis": "El arándano cocido tiene un perfil aromático profundo y floral que puede tapar con facilidad a un matcha flojo. Ippodo Sayaka-no-Mukashi aporta suficiente densidad umami y frescor vegetal como para mantener el protagonismo del té verde incluso tras remover las capas, ofreciendo una experiencia de cafetería de especialidad en casa.",
+      "queryES": "Ippodo Tea Sayaka matcha 40g",
+      "queryUS": "Ippodo Tea Sayaka matcha 40g"
+    },
+    {
+      "name": "Colador Tamiz de Acero Inoxidable Malla Fina",
+      "badge": "Cero grumos en bebidas frías",
+      "bestFor": "Tamizar el matcha en seco y colar la compota si prefieres textura lisa",
+      "category": "Accesorios Matcha",
+      "originOrMaterial": "Acero inoxidable 304",
+      "gradeOrType": "Malla fina (80 mesh)",
+      "weightOrCapacity": "Diámetro 7–8 cm",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "8 € – 13 €",
+      "keySpecs": [
+        "Malla ultrafina que deshace bolitas electrostáticas del matcha",
+        "Apto para lavavajillas",
+        "Mango largo estable sobre cuencos o vasos",
+        "Doble uso para té y repostería"
+      ],
+      "pros": [
+        "Evita que aparezcan motas sin disolver flotando en la capa superior",
+        "Prácticamente eterno al ser de acero inoxidable",
+        "Ocupa muy poco espacio en el cajón"
+      ],
+      "cons": [
+        "Debe secarse bien tras lavarlo antes de tamizar polvo seco",
+        "Solo incluye el colador sin cuchara dosificadora"
+      ],
+      "analysis": "En bebidas frías por capas cualquier grumo mal disuelto se queda flotando en la superficie verde y resulta desagradable al pasar por la pajita. Pasar los 2,5 gramos de matcha por un tamiz de malla fina tarda cinco segundos y garantiza una emulsión lisa y brillante.",
+      "queryES": "tamiz colador matcha acero inoxidable",
+      "queryUS": "matcha sifter fine mesh stainless steel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-arandano-fresa-maceracion",
+      "heading": "Por qué el arándano necesita cocción ligera (a diferencia de la fresa)",
+      "paragraphs": [
+        "Si intentas machacar arándanos crudos en el fondo del vaso como harías con fresas, notarás que apenas sueltan jugo morado y dejan pieles duras que taponan la pajita. El arándano concentra sus antocianinas y pectina en la piel, por lo que necesita un golpe rápido de calor de tres o cuatro minutos para romperse.",
+        "Al cocerlos brevemente con un poco de azúcar y unas gotas de zumo de limón, liberas un sirope violeta brillante y espeso que se fija en el fondo del vaso sin teñir la leche hasta que tú decidas remover."
+      ],
+      "bullets": [
+        "Arándanos frescos o congelados: ambos sirven igual para la compota.",
+        "Toque de limón (4–5 gotas): aviva el color morado y equilibra el dulzor.",
+        "Pectina natural: al enfriarse espesa ligeramente sin necesidad de maicena."
+      ]
+    },
+    {
+      "id": "tabla-ingredientes-blueberry-matcha",
+      "heading": "Ingredientes y proporciones exactas (1 vaso de 350 ml)",
+      "paragraphs": [
+        "Estas cantidades están calibradas para que el arándano no empalague ni tape el carácter vegetal del matcha japonés."
+      ],
+      "table": {
+        "caption": "Proporciones exactas del Blueberry Matcha Latte en capas",
+        "headers": [
+          "Elemento",
+          "Ingrediente",
+          "Cantidad",
+          "Nota clave"
+        ],
+        "rows": [
+          [
+            "Compota base",
+            "Arándanos + azúcar + limón",
+            "75 g arándanos + 10 g azúcar + 1 cdta agua",
+            "Cocer 4 min y enfriar por completo"
+          ],
+          [
+            "Hielo",
+            "Cubos grandes compactos",
+            "6 – 8 cubos",
+            "Llenar 3/4 del vaso sobre la compota fría"
+          ],
+          [
+            "Leche",
+            "Leche entera o Avena Barista",
+            "160 ml (fría de nevera)",
+            "Verter despacio para no arrastrar el morado"
+          ],
+          [
+            "Shot verde",
+            "Matcha ceremonial + agua 75 °C",
+            "2,5 g + 45 ml agua",
+            "Tamizar y batir 20 s hasta espumar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-compota-y-montaje",
+      "heading": "Paso a paso: de la compota violeta al degradado tricolor",
+      "paragraphs": [
+        "Pon los 75 g de arándanos, el azúcar (o miel), una cucharadita de agua y unas gotas de limón en un cazo pequeño a fuego medio. Remueve mientras los frutos se ablandan y ve aplastándolos suavemente con el dorso de una cuchara. En cuatro minutos tendrás una salsa densa y aromática.",
+        "Deja enfriar la compota por completo (puedes pasarla a un cuenco frío o meterla diez minutos en la nevera). Cuando esté fría, colócala en el fondo del vaso, añade hielo hasta casi arriba, vierte la leche fría con suavidad y remata vertiendo el shot de matcha sobre un cubo de hielo superior."
+      ],
+      "callout": {
+        "label": "Ahorra tiempo toda la semana",
+        "text": "Puedes preparar el triple de compota de arándanos y guardarla en un tarro de cristal en la nevera hasta 6 días; así montarás tu blueberry matcha latte en apenas dos minutos."
+      }
+    },
+    {
+      "id": "como-equilibrar-sabor-y-no-tapar-el-matcha",
+      "heading": "Cómo evitar que el arándano opaque el umami del té verde",
+      "paragraphs": [
+        "El error más común en esta receta es usar demasiada compota o añadir sirope de vainilla adicional. El arándano ya es aromático y dulce; si pones más de dos o tres cucharadas soperas de puré por vaso, el resultado sabrá a batido de frutas del bosque con un leve recuerdo verde.",
+        "Limita la base de arándanos a unos 60–75 gramos en crudo (equivalente a unas dos cucharadas de compota fría) y sube la dosis de matcha a 2,5 gramos completos. Así cada sorbo mantiene el contraste limpio entre la frescura del té japonés y el matiz frutal."
+      ]
+    },
+    {
+      "id": "alternativas-leche-y-version-sin-azucar",
+      "heading": "Mejores leches y versión sin azúcar añadido",
+      "paragraphs": [
+        "La bebida de avena barista y la leche entera de vaca son las dos bases que mejor armonizan con el arándano, ya que su cremosidad suaviza las notas ácidas de la fruta. La leche de soja sin azúcar también funciona bien y aporta un perfil proteico interesante.",
+        "Si prefieres evitar el azúcar refinado en la compota, sustitúyelo por una cucharadita de sirope de arce puro o por eritritol al gusto. El arce, en particular, refuerza los matices tostados del té verde."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer la compota de arándanos en el microondas?",
+      "answer": "Sí. Mezcla los arándanos con el azúcar y una cucharadita de agua en un cuenco apto, tápalos parcialmente y calienta 60–90 segundos a máxima potencia; aplasta con un tenedor y deja enfriar antes de montar el vaso."
+    },
+    {
+      "question": "¿Qué hago si no quiero encontrar pieles de arándano en la pajita?",
+      "answer": "Pasa la compota tibia por un colador de malla presionando con una cuchara para extraer solo el sirope espeso y la pulpa fina, descartando las pieles enteras."
+    },
+    {
+      "question": "¿Sirven los arándanos congelados para esta receta?",
+      "answer": "Perfectamente. De hecho, los arándanos congelados suelen romperse incluso más rápido al cocerse y sueltan un color violeta muy intenso."
+    },
+    {
+      "question": "¿Cuánto matcha debo usar para que se note el sabor?",
+      "answer": "Usa 2,5 gramos (o hasta 3 gramos si te gusta el té intenso) de matcha ceremonial de primera cosecha disueltos en 45 ml de agua a 75 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-mango-matcha-latte-helado",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

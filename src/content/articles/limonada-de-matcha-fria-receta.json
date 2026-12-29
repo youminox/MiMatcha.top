@@ -1,0 +1,212 @@
+{
+  "id": 87,
+  "slug": "limonada-de-matcha-fria-receta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Limonada de Matcha Fría (Matcha Lemonade): Receta Rápida",
+  "metaDescription": "Bebida isotónica y antioxidante con zumo de limón recién exprimido, agua fría y matcha batido: proporciones exactas de dulzor y acidez.",
+  "primaryKeyword": "limonada de matcha receta",
+  "secondaryKeywords": [
+    "limonada de matcha receta guia",
+    "te matcha japones limonada de matcha",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver limonada de matcha receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial Diario o Latte Premium",
+    "waterTemp": "75 °C (disolución previa)",
+    "gramsPerCup": "2 g / vaso 300 ml",
+    "costPerCup": "~0,95 € en casa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La limonada de matcha fría combina el frescor cítrico del zumo de limón recién exprimido (30 ml) con un toque de sirope (15 ml), agua muy fría con hielo (180 ml) y un shot de 2 gramos de matcha batido en 40 ml de agua. Además de ser mucho más ligera que un latte, el ácido ascórbico (vitamina C) del limón mejora significativamente la estabilidad y absorción intestinal de las catequinas antioxidantes (EGCG) del té verde japonés.",
+  "products": [
+    {
+      "name": "Ippodo Tea Ikuyo-no-Mukashi (Bolsa 100 g)",
+      "badge": "El mejor matcha para limonada",
+      "bestFor": "Conservar sabor vegetal fresco frente a la acidez del limón sin amargar",
+      "category": "Matcha Ceremonial Diario",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial clásico versátil",
+      "weightOrCapacity": "100 g (50 bebidas)",
+      "costPerCupEstimate": "~0,90 € / vaso",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Color verde esmeralda que no se apaga al mezclarse con cítricos",
+        "Carácter vegetal firme capaz de equilibrar la acidez del limón",
+        "Molienda fina de Kioto sin textura arenosa en frío",
+        "Formato económico de 100 g para consumo frecuente"
+      ],
+      "pros": [
+        "No desaparece bajo el zumo de limón como ocurre con polvos muy suaves",
+        "Cero notas amargas de baja calidad al tomarlo sin leche",
+        "Coste por bebida por debajo de un euro"
+      ],
+      "cons": [
+        "El formato bolsa debe pasarse a una lata hermética al abrirlo",
+        "Disponibilidad variable en Amazon según importación"
+      ],
+      "analysis": "En bebidas ácidas como la limonada de matcha, el grado culinario barato deja un sabor terroso muy desagradable porque no hay grasa láctea que lo maquille, mientras que los matchas ultra-dulces de koicha quedan tapados por el limón. Ippodo Ikuyo-no-Mukashi está justo en el punto óptimo: mantiene un verde vibrante frente al zumo cítrico y aporta una frescura herbal limpia que casa de maravilla con el limón y la menta.",
+      "queryES": "Ippodo Tea Ikuyo matcha 100g",
+      "queryUS": "Ippodo Tea Ikuyo matcha 100g"
+    },
+    {
+      "name": "Botella Shaker o Coctelera de Cristal Borosilicato (400 ml)",
+      "badge": "Preparación en 30 segundos",
+      "bestFor": "Agitar matcha frío y limonada directamente sin usar varios recipientes",
+      "category": "Accesorios para Matcha Frío",
+      "originOrMaterial": "Vidrio borosilicato + tapa acero inoxidable",
+      "gradeOrType": "Apta para frío y choque térmico",
+      "weightOrCapacity": "400 ml",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "14 € – 22 €",
+      "keySpecs": [
+        "Cierre hermético a rosca sin fugas al agitar con hielo",
+        "Vidrio borosilicato que no retiene olores de cítricos ni té",
+        "Escala medidora lateral para clavar las proporciones",
+        "Apta para lavavajillas"
+      ],
+      "pros": [
+        "Disuelve el matcha con hielo y limón en 15 segundos de agitado",
+        "Crea una espuma natural ligera en la parte superior del vaso",
+        "Perfecta para llevar al gimnasio o a la oficina"
+      ],
+      "cons": [
+        "Sin tamiz previo puede dejar algún microgrumo si el polvo está apelmazado",
+        "Más frágil frente a golpes que un shaker de plástico Tritan"
+      ],
+      "analysis": "Si preparas limonada de matcha varios días a la semana en verano, agitar en una coctelera o botella de cristal borosilicato es mucho más rápido que sacar el bol y el chasen. Basta con añadir el polvo tamizado, un poco de agua fría y hielo, agitar con fuerza diez segundos y verter encima el agua con limón. El vidrio no absorbe aromas cítricos y permite comprobar visualmente que no quedan grumos en el fondo.",
+      "queryES": "botella cristal borosilicato coctelera matcha frio",
+      "queryUS": "borosilicate glass shaker bottle matcha 400ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-combinar-matcha-y-limon",
+      "heading": "Sinergia real: por qué el limón mejora los antioxidantes del matcha",
+      "paragraphs": [
+        "Más allá de su sabor refrescante, mezclar té verde matcha con zumo de limón tiene un respaldo bioquímico claro. Las catequinas del té verde —especialmente la epigalocatequina galato (EGCG)— son relativamente inestables en ambientes alcalinos como el intestino delgado, donde una parte importante se degrada antes de absorberse.",
+        "Estudios sobre biodisponibilidad de polifenoles muestran que añadir ácido ascórbico (vitamina C) y ácido cítrico reduce esa oxidación digestiva y multiplica la fracción de catequinas disponibles para el organismo. Además, frente a un refresco comercial o un café con hielo azucarado, obtienes hidratación real, cero grasas y una liberación suave de energía."
+      ]
+    },
+    {
+      "id": "proporciones-exactas-y-equilibrio",
+      "heading": "Proporciones exactas de limón, dulzor y matcha para que no amargue",
+      "paragraphs": [
+        "El fallo más frecuente al improvisar una limonada de matcha es pasarse con el zumo de limón o intentar disolver el polvo directamente dentro del agua ácida. El ácido cítrico dificulta la dispersión inicial del polvo y, si no compensas la acidez con un punto mínimo de dulzor, la mezcla resulta demasiado agresiva.",
+        "La fórmula equilibrada para un vaso de 300 ml utiliza 30 ml de zumo de limón recién exprimido (aproximadamente medio limón grande), 15 ml de sirope simple o miel líquida, 180 ml de agua mineral fría con mucho hielo y 2 gramos de matcha disueltos aparte en 40 ml de agua."
+      ],
+      "table": {
+        "caption": "Ajuste de receta según tu objetivo (Clásica vs. Sin Azúcar vs. Con Gas)",
+        "headers": [
+          "Variante",
+          "Zumo limón",
+          "Endulzante",
+          "Base líquida (180 ml)",
+          "Calorías aprox."
+        ],
+        "rows": [
+          [
+            "Clásica equilibrada",
+            "30 ml",
+            "15 ml sirope de agave o miel",
+            "Agua mineral fría",
+            "~65 kcal"
+          ],
+          [
+            "Isotónica sin azúcar",
+            "25 ml",
+            "Gotas de stevia o eritritol",
+            "Agua fría + pizca sal marina",
+            "~12 kcal"
+          ],
+          [
+            "Matcha Tonic / Con gas",
+            "25 ml",
+            "10 ml sirope de yuzu o azúcar",
+            "Agua con gas muy fría",
+            "~45 kcal"
+          ],
+          [
+            "Versión con agua de coco",
+            "20 ml",
+            "0 ml (dulzor natural del coco)",
+            "Agua de coco pura 100 %",
+            "~40 kcal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-efecto-bicolor",
+      "heading": "Preparación paso a paso con efecto bicolor en capas",
+      "paragraphs": [
+        "Empieza preparando la base cítrica directamente en un vaso alto transparente: exprime 30 ml de limón fresco (colando las pepitas), añade 15 ml de sirope líquido y remueve bien para que el endulzante se disuelva antes de enfriarlo. Llena el vaso hasta arriba con cubitos de hielo grandes y vierte 180 ml de agua muy fría.",
+        "Aparte, tamiza 2 gramos de matcha en un bol pequeño y bátelo con 40 ml de agua a 75 °C (o agua fría agitada en shaker durante 15 segundos) hasta obtener un shot verde homogéneo. Vierte el shot despacio sobre los hielos superiores: la diferencia de densidad mantendrá el verde arriba y la limonada amarilla debajo hasta que lo remuevas con una cuchara larga."
+      ],
+      "callout": {
+        "label": "Regla para no oxidar el color",
+        "text": "Nunca prepares la limonada de matcha con horas de antelación en una jarra: el contacto prolongado con el ácido del limón va apagando gradualmente el verde clorofila hacia un tono oliva. Prepárala al momento y bébela en los siguientes 20 minutos."
+      }
+    },
+    {
+      "id": "version-gas-y-hierbas-aromaticas",
+      "heading": "Variaciones con agua con gas, menta o jengibre",
+      "paragraphs": [
+        "Si sustituyes el agua mineral sin gas por agua con gas bien fría o sifón, obtienes una alternativa sin alcohol mucho más compleja que cualquier refresco comercial. En ese caso, vierte el shot de matcha muy despacio sobre el hielo para no perder la efervescencia.",
+        "También puedes machacar suavemente dos hojas de hierbabuena o albahaca fresca en el fondo del vaso junto al zumo de limón antes de añadir el hielo, o incorporar dos rodajas finas de jengibre fresco para un perfil más picante y digestivo."
+      ],
+      "bullets": [
+        "Usa siempre limón recién exprimido; el zumo de bote comercial aporta sabor metálico.",
+        "Si buscas una bebida post-entreno, añade una pizca mínima de sal marina sin refinar para reponer electrolitos.",
+        "Evita grados culinarios económicos en esta receta porque no hay leche que tape su amargor."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-prepararla",
+      "heading": "Tres errores que estropean la limonada de matcha",
+      "paragraphs": [
+        "El primero es echar el polvo de matcha directamente sobre el agua con hielo y limón esperando que se disuelva con una cuchara: el polvo hidrofóbico formará grumos imposibles de deshacer en frío sin agitación vigorosa o batido previo.",
+        "El segundo error es usar agua hirviendo para disolver el matcha y volcarla enseguida sobre pocos hielos, derritiendo el vaso y dejando la bebida tibia. Usa poca agua (40 ml a 70–75 °C) o bate directamente en frío en una coctelera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede disolver el matcha directamente en agua fría para la limonada?",
+      "answer": "Sí, siempre que tamices primero el polvo y lo agites en un tarro o shaker cerrado durante 15 segundos con agua fría antes de juntarlo con el limón. Si solo usas cuchara, quedará con grumos."
+    },
+    {
+      "question": "¿Es mejor usar lima o limón amarillo para el matcha?",
+      "answer": "Ambos funcionan muy bien. El limón amarillo ofrece un perfil más clásico y redondo, mientras que la lima aporta un aroma más tropical y punzante que combina genial con hierbabuena o agua de coco."
+    },
+    {
+      "question": "¿Cuánta cafeína tiene una limonada de matcha de 2 gramos?",
+      "answer": "Alrededor de 55 a 70 mg de cafeína natural modulada por L-teanina, similar a un espresso suave pero con hidratación completa."
+    },
+    {
+      "question": "¿Puedo hacer limonada de matcha con matcha culinario?",
+      "answer": "No es lo más recomendable. Como no lleva leche ni nata que suavicen los taninos, un grado culinario básico resaltará demasiado su amargor junto al ácido del limón. Usa un ceremonial diario o grado latte de buena calidad."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

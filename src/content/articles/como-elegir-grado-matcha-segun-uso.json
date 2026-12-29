@@ -1,0 +1,206 @@
+{
+  "id": 81,
+  "slug": "como-elegir-grado-matcha-segun-uso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "matcha-latte-culinario",
+  "title": "Qué Grado de Matcha Elegir Según Cómo lo Vas a Tomar",
+  "metaDescription": "Árbol de decisión rápido para no gastar de más en ceremonial si haces bizcochos ni arruinar un té con agua usando polvo culinario.",
+  "primaryKeyword": "que grado de matcha elegir segun uso",
+  "secondaryKeywords": [
+    "que grado de matcha elegir segun uso guia",
+    "te matcha japones que grado de",
+    "matcha latte culinario"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver que grado de matcha elegir segun uso con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Nishio / Kagoshima (Japón)",
+    "grade": "Ceremonial vs Latte vs Culinario",
+    "waterTemp": "70–80 °C según grado",
+    "gramsPerCup": "2–3 g según receta",
+    "costPerCup": "0,35 € – 1,85 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1160,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elegir el grado de matcha correcto depende exclusivamente de si lo vas a beber solo con agua o mezclado con leche, fruta o harina: usa grado ceremonial de primera cosecha para usucha o koicha solo con agua (70–75 °C), grado latte o ceremonial diario para matcha latte sin azúcar, y grado culinario japonés en bolsa de 100 g para smoothies, repostería y lattes endulzados.",
+  "products": [
+    {
+      "name": "Ippodo Tea Ikuyo-no-Mukashi (30 g / 100 g)",
+      "badge": "El todoterreno Ceremonial / Latte",
+      "bestFor": "Alternar usucha solo con agua y matcha latte premium sin cambiar de lata",
+      "category": "Matcha Ceremonial Diario",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial diario versátil",
+      "weightOrCapacity": "30 g / 100 g",
+      "costPerCupEstimate": "0,90 € – 1,35 € / taza",
+      "priceRange": "20 € – 48 €",
+      "keySpecs": [
+        "Elaborado en Uji con perfil equilibrado entre umami y frescura vegetal",
+        "Mantiene el color verde vivo tanto en agua como en leche de avena",
+        "Bolsa de 100 g muy rentable para consumo diario",
+        "Astringencia controlada que no molesta en usucha"
+      ],
+      "pros": [
+        "Evita tener dos latas abiertas si tomas unos días té solo y otros latte",
+        "Calidad japonesa auténtica muy superior a blends genéricos",
+        "Espuma rápida y aroma fresco"
+      ],
+      "cons": [
+        "Demasiado caro para gastarlo horneando bizcochos",
+        "Stock irregular en Amazon según importaciones"
+      ],
+      "analysis": "Si solo quieres tener un único envase en la despensa que resuelva bien tanto el té tradicional con agua de la mañana como un iced matcha latte de media tarde, Ippodo Ikuyo-no-Mukashi es el ejemplo perfecto de grado ceremonial diario. Tiene suficiente suavidad para beberse solo a 74 °C y suficiente cuerpo vegetal para no perderse dentro de la leche.",
+      "queryES": "Ippodo Tea Ikuyo matcha",
+      "queryUS": "Ippodo Tea Ikuyo matcha"
+    },
+    {
+      "name": "Jade Leaf Matcha Organic Culinary Grade (100 g)",
+      "badge": "Mejor grado culinario diario",
+      "bestFor": "Matcha latte con sirope, batidos verdes, avena nocturna y repostería",
+      "category": "Matcha Culinario Orgánico",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Culinario orgánico JAS/USDA",
+      "weightOrCapacity": "100 g (35–50 raciones)",
+      "costPerCupEstimate": "~0,38 € / taza",
+      "priceRange": "16 € – 22 €",
+      "keySpecs": [
+        "100 % té verde japonés ecológico",
+        "Sabor intenso pensado para atravesar leche, fruta y harinas",
+        "Ahorro superior al 60 % por gramo frente a latas ceremoniales",
+        "Bolsa zip opaca de 100 gramos"
+      ],
+      "pros": [
+        "Imbatible en coste por ración para batidos y repostería",
+        "Conserva buen tono verde en cremas frías y horneados moderados",
+        "No desperdicia compuestos aromáticos delicados en mezclas pesadas"
+      ],
+      "cons": [
+        "Astringente y amargo si intentas beberlo solo con agua",
+        "Requiere tamizado cuidadoso para evitar grumos"
+      ],
+      "analysis": "Cuando tu uso principal son los smoothies de plátano, los bizcochos o el iced latte endulzado con vainilla, comprar grado ceremonial es pagar por matices de L-teanina que el azúcar y el horno destruyen al instante. Jade Leaf Culinary 100 g ofrece intensidad vegetal japonesa real a menos de cuarenta céntimos la taza.",
+      "queryES": "Jade Leaf Organic Culinary Matcha 100g",
+      "queryUS": "Jade Leaf Organic Culinary Matcha 100g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-verdad-sobre-las-etiquetas-ceremonial-y-culinario",
+      "heading": "Por qué en Japón no existe una ley oficial de «grado ceremonial»",
+      "paragraphs": [
+        "Un dato que sorprende a muchos aficionados es que en Japón las casas históricas de Kioto no dividen el té en «ceremonial» y «culinario». Esa clasificación nació en Occidente para ayudar al consumidor a distinguir qué polvo se puede beber solo con agua y cuál está pensado para mezclar en cocina o coctelería.",
+        "Como no es una denominación legal regulada, cualquier marca puede imprimir «Ceremonial Grade» en un té verde chino amarillento. Por eso, más allá de la etiqueta frontal, debes fijarte en el uso real que le vas a dar y en cuatro pistas objetivas: cosecha (primavera/Ichibancha), origen japonés, días de sombreado y color verde vibrante."
+      ]
+    },
+    {
+      "id": "arbol-de-decision-segun-tu-bebida",
+      "heading": "Árbol de decisión rápido según cómo vas a tomar el matcha",
+      "paragraphs": [
+        "Antes de elegir lata o bolsa en Amazon, identifica cuál representa el 80 % de tus preparaciones semanales. Esa respuesta decide tu grado ideal y evita tanto el sabor amargo por quedarte corto de calidad como el gasto innecesario por pasarte."
+      ],
+      "table": {
+        "caption": "Guía directa para elegir grado de matcha según la receta",
+        "headers": [
+          "Cómo lo vas a tomar",
+          "Grado recomendado",
+          "Temperatura agua",
+          "Rango de precio lógico"
+        ],
+        "rows": [
+          [
+            "Solo con agua (usucha / koicha)",
+            "Ceremonial 1.ª cosecha (Uji / Yame)",
+            "70–75 °C",
+            "0,75 € – 1,50 € / gramo"
+          ],
+          [
+            "Matcha latte sin azúcar o Matcha Tonic",
+            "Ceremonial diario / Latte Grade",
+            "75–78 °C",
+            "0,40 € – 0,75 € / gramo"
+          ],
+          [
+            "Matcha latte con sirope, fruta o frío",
+            "Culinario japonés premium",
+            "75–80 °C",
+            "0,16 € – 0,35 € / gramo"
+          ],
+          [
+            "Bizcochos, galletas, helados, smoothies",
+            "Culinario japonés (bolsa 100 g+)",
+            "N/A (mezcla seca)",
+            "0,14 € – 0,25 € / gramo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-necesitas-grado-ceremonial-puro",
+      "heading": "Cuándo merece la pena pagar por grado ceremonial de primera cosecha",
+      "paragraphs": [
+        "Si vas a batir 2 gramos de matcha únicamente con 60 ml de agua caliente, no hay leche, grasa ni azúcar que disfracen defectos. En ese escenario necesitas hojas jóvenes de primera cosecha de primavera (Ichibancha) sombreadas más de tres semanas, ricas en L-teanina y bajas en taninos ásperos.",
+        "Un ceremonial auténtico tiene textura sedosa en el centro de la lengua, aroma fresco a crema o alga dulce y deja un retrogusto limpio sin sequedad. Usarlo en usucha justifica pagar entre 25 y 45 € por una lata de 30–40 gramos."
+      ],
+      "bullets": [
+        "Usucha clásico (2 g + 65 ml de agua): ceremonial diario o superior.",
+        "Koicha espeso (4 g + 35 ml de agua): exige ceremonial de gama alta sin nada de amargor.",
+        "Matcha en ayunas con estómago sensible: mejor ceremonial suave bajo en taninos."
+      ]
+    },
+    {
+      "id": "el-punto-dulce-del-grado-latte-y-culinario",
+      "heading": "Por qué el grado latte o culinario japonés gana en recetas con leche y horno",
+      "paragraphs": [
+        "El error contrario —igual de frecuente— es comprar un ceremonial carísimo de 1,50 € el gramo para hacer un bizcocho de limón y matcha o un batido con plátano, espinacas y proteína. El calor del horno destruye los aromas sutiles de la primera cosecha, y la grasa de la leche o la dulzura de la fruta tapan por completo el matiz umami.",
+        "En esas preparaciones, un buen grado latte o culinario japonés de segunda cosecha rinde mejor porque tiene más catequinas: su carácter vegetal firme atraviesa la leche de avena o la masa del bizcocho para que el resultado siga sabiendo claramente a té verde."
+      ],
+      "callout": {
+        "label": "Regla de oro del ahorro en casa",
+        "text": "Si alternas ambos mundos, ten dos envases: una lata pequeña de 30 g de ceremonial japonés para beber solo con agua los fines de semana, y una bolsa de 100 g de culinario japonés para lattes diarios y repostería."
+      }
+    },
+    {
+      "id": "senales-de-que-elegiste-mal-el-grado",
+      "heading": "Tres señales claras de que estás usando el grado equivocado",
+      "paragraphs": [
+        "Si al beber tu matcha solo con agua sientes una astringencia seca que te raspa la garganta y el líquido tiene un tono verde oliva apagado, estás usando un polvo culinario o de cosecha tardía que no sirve para usucha.",
+        "Por el contrario, si preparas un matcha latte con un ceremonial ultra-suave y notas que el vaso sabe únicamente a leche tibia verde pálido sin rastro de carácter de té, necesitas subir ligeramente la dosis o pasarte a un grado latte con mayor intensidad vegetal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar matcha ceremonial para hacer matcha latte?",
+      "answer": "Sí, técnicamente puedes y quedará muy suave y verde vibrante, especialmente si lo tomas sin nada de azúcar. El único inconveniente es el coste por taza y que en lattes con mucha leche o sirope sus matices delicados pasan desapercibidos."
+    },
+    {
+      "question": "¿Qué diferencia hay entre «Latte Grade» y «Culinary Grade»?",
+      "answer": "El «Latte Grade» o «Barista Grade» suele situarse un peldaño por encima del culinario estándar: conserva mejor color esmeralda y menor amargor para beberse con leche sin endulzar, mientras que el culinario está optimizado para repostería, smoothies y bebidas endulzadas."
+    },
+    {
+      "question": "¿Un matcha culinario tiene menos antioxidantes que uno ceremonial?",
+      "answer": "No necesariamente: de hecho, al recibir más luz solar antes de la cosecha, las hojas destinadas a grado culinario suelen tener igual o mayor concentración de catequinas (EGCG), aunque bastante menos L-teanina relajante y clorofila."
+    },
+    {
+      "question": "¿Cómo sé si un matcha ceremonial de Amazon es auténtico?",
+      "answer": "Comprueba que indique región japonesa específica (Uji, Nishio, Yame o Kagoshima), cosecha de primavera (First Harvest), tenga color verde esmeralda intenso y no incluya azúcares ni maltodextrina en la lista de ingredientes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-latte-culinario",
+    "mejores-te-matcha-con-colageno-funcionales",
+    "jade-leaf-matcha-culinary-grade-100g",
+    "encha-matcha-organico-grado-latte",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

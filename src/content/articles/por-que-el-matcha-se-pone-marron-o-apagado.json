@@ -1,0 +1,201 @@
+{
+  "id": 180,
+  "slug": "por-que-el-matcha-se-pone-marron-o-apagado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "temperatura-conservacion-matcha",
+  "title": "Por Qué el Té Matcha Se Vuelve Marrón o Verde Oliva",
+  "metaDescription": "Explicación química de la degradación de clorofila a feofitina por calor, luz UV y oxígeno, y cómo frenarla desde el día 1.",
+  "primaryKeyword": "por que el te matcha se pone marron",
+  "secondaryKeywords": [
+    "por que el te matcha se pone marron guia",
+    "te matcha japones por que el",
+    "temperatura conservacion matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver por que el te matcha se pone marron con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Conservación de Clorofila a/b",
+    "grade": "Aplicable a todo matcha japonés",
+    "waterTemp": "< 80 °C (almacenado a 4–18 °C)",
+    "gramsPerCup": "Consumo ideal < 60 días tras abrir",
+    "costPerCup": "Evita desperdiciar latas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El té matcha se vuelve verde oliva apagado, amarillento o marrón porque su clorofila natural se degrada químicamente en feofitina (un pigmento parduzco) al exponerse a cuatro enemigos: luz ultravioleta, oxígeno, calor superior a 25 °C en almacenaje (o agua > 85 °C en la taza) y humedad ambiental. Si el polvo ya llega marrón en el paquete nuevo, indica cosecha tardía de baja calidad o mal almacenaje en tienda.",
+  "products": [
+    {
+      "name": "Fellow Atmos Bote Hermético al Vacío (0,4 L opaco)",
+      "badge": "Máxima protección anti-oxidación",
+      "bestFor": "Guardar bolsas de 100 g o varias latas de matcha sin entrada de oxígeno ni luz",
+      "category": "Conservación de Té y Café",
+      "originOrMaterial": "Acero inoxidable / Vidrio opaco con bomba integrada",
+      "gradeOrType": "Bote de vacío manual sin pilas",
+      "weightOrCapacity": "0,4 litros",
+      "costPerCupEstimate": "Inversión duradera",
+      "priceRange": "32 € – 42 €",
+      "keySpecs": [
+        "Tapa giratoria que extrae el aire interior creando vacío real",
+        "Cuerpo opaco que bloquea el 100 % de la radiación UV",
+        "Junta de silicona hermética contra humedad y olores de cocina",
+        "Tamaño compacto ideal para despensa o frigorífico"
+      ],
+      "pros": [
+        "Frena drásticamente la pérdida de color y aroma en bolsas grandes",
+        "No requiere bombas externas ni electricidad",
+        "Estética sobria y materiales libres de olores"
+      ],
+      "cons": [
+        "Precio elevado para un solo bote",
+        "Hay que girar la tapa varias veces tras cada uso para rehacer el vacío"
+      ],
+      "analysis": "Cuando compras un paquete grande de 100 gramos de matcha de calidad, el mayor riesgo es que los últimos 30 gramos acaben amarillentos y planos al cabo de dos meses. El bote Fellow Atmos elimina dos de los cuatro factores de degradación a la vez: la luz (en su versión opaca) y el oxígeno atmosférico gracias a su bomba de vacío integrada en la tapa. Es la mejor solución si consumes matcha en formato ahorro.",
+      "queryES": "Fellow Atmos bote vacio 0.4l opaco",
+      "queryUS": "Fellow Atmos vacuum canister 0.4l matte black"
+    },
+    {
+      "name": "Lata Metálica Doble Tapa Hermética para Té Matcha (100 ml)",
+      "badge": "Solución económica",
+      "bestFor": "Trasvasar 30 g de una bolsa grande para uso diario hermético",
+      "category": "Latas para Té",
+      "originOrMaterial": "Hojalata / Aluminio con tapa interior",
+      "gradeOrType": "Lata opaca de doble cierre",
+      "weightOrCapacity": "30–50 g de matcha",
+      "costPerCupEstimate": "Accesorio económico",
+      "priceRange": "8 € – 13 €",
+      "keySpecs": [
+        "Doble tapa (tapa interior de presión + tapa exterior)",
+        "Opacidad total frente a la luz de la cocina",
+        "Tamaño ajustado para minimizar la cámara de aire sobrante",
+        "Ligera y fácil de guardar en la puerta de la nevera"
+      ],
+      "pros": [
+        "Muy barata y práctica para dividir bolsas de 100 g",
+        "Reduce el aire atrapado gracias a su volumen pequeño",
+        "Protege eficazmente de la humedad"
+      ],
+      "cons": [
+        "No hace vacío activo como Fellow Atmos",
+        "Requiere secarla bien si se lava antes de rellenar"
+      ],
+      "analysis": "No hace falta gastar mucho para proteger el verde esmeralda de tu matcha. Una lata pequeña opaca con doble tapa de presión permite guardar la ración de dos semanas (unos 30 g) reduciendo al mínimo el espacio libre de aire, mientras mantienes el resto de la bolsa sellada en lugar fresco.",
+      "queryES": "lata hermetica doble tapa te matcha",
+      "queryUS": "airtight double lid matcha tea tin canister"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-de-la-clorofila-a-feofitina",
+      "heading": "Qué pasa exactamente en el polvo: de clorofila verde a feofitina marrón",
+      "paragraphs": [
+        "El color verde eléctrico del buen té matcha japonés se debe a una alta concentración de clorofila a y clorofila b acumulada durante el sombreado previo a la cosecha. En el centro de cada molécula de clorofila hay un átomo de magnesio.",
+        "Cuando el polvo sufre exposición a la luz, calor o ambiente ácido/húmedo, ese átomo central de magnesio se desprende y es sustituido por átomos de hidrógeno, transformando la clorofila en feofitina. El cambio visual es inmediato: el verde esmeralda pasa a verde oliva apagado, luego a tono paja y finalmente a marrón."
+      ]
+    },
+    {
+      "id": "los-cuatro-enemigos-del-color-del-matcha",
+      "heading": "Los cuatro factores que apagan tu matcha (y cómo actúa cada uno)",
+      "paragraphs": [
+        "A diferencia de una hoja entera de té verde, el matcha tiene una superficie de contacto gigantesca al estar molido en partículas de apenas 5–10 micras. Eso lo hace decenas de veces más vulnerable al entorno."
+      ],
+      "table": {
+        "caption": "Factores de degradación del matcha y su efecto en color y sabor",
+        "headers": [
+          "Factor",
+          "Velocidad de daño",
+          "Efecto visual y en taza",
+          "Cómo evitarlo"
+        ],
+        "rows": [
+          [
+            "Luz UV / solar directa",
+            "Muy rápida (días)",
+            "Decolora a verde pálido y sabor a heno",
+            "Nunca usar tarros de cristal transparente"
+          ],
+          [
+            "Oxígeno (aire)",
+            "Media (semanas)",
+            "Pérdida de aroma dulce y oxidación a marrón",
+            "Latas pequeñas ajustadas o bote al vacío"
+          ],
+          [
+            "Calor (> 25 °C o agua > 85 °C)",
+            "Rápida",
+            "Tono oliva apagado y amargor marcado",
+            "Almacenar en fresco; batir a 72–78 °C"
+          ],
+          [
+            "Humedad",
+            "Rápida",
+            "Grumos compactos y pérdida de frescura",
+            "Usar chashaku siempre seco y cierre hermético"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-viene-ya-marron-de-fabrica",
+      "heading": "Qué significa si el matcha ya está amarillento o marrón recién abierto",
+      "paragraphs": [
+        "Si acabas de abrir un paquete nuevo y el polvo tiene un tono verde militar, caqui o marrón claro, el problema no es tuyo: ese té ya llegó degradado o nunca tuvo calidad ceremonial.",
+        "Las hojas maduras de segunda o tercera cosecha (verano u otoño), los tés cultivados a pleno sol sin sombreado suficiente o el té verde chino pulverizado con demasiado calor en la molienda presentan ese color apagado desde el primer día y saben notablemente más amargos."
+      ],
+      "callout": {
+        "label": "Prueba rápida de frescura en papel blanco",
+        "text": "Pon una pizca de matcha sobre un folio blanco y arrástralo suavemente con el dedo limpio: un buen matcha japonés deja una estela sedosa de color verde vivo brillante, nunca granulosa ni parduzca."
+      }
+    },
+    {
+      "id": "como-conservar-matcha-despensa-vs-nevera",
+      "heading": "Despensa oscura frente a nevera: el error de la condensación",
+      "paragraphs": [
+        "Guardar latas cerradas (sin abrir) en la nevera o incluso en el congelador es una práctica excelente para preservar la clorofila durante meses. El problema aparece cuando metes y sacas la lata de uso diario de la nevera cada mañana.",
+        "Al abrir una lata fría a 4 °C en una cocina húmeda a 22 °C, el vapor de agua del ambiente condensa al instante sobre el polvo helado de matcha, humedeciéndolo y acelerando su deterioro."
+      ],
+      "bullets": [
+        "Lata en uso diario (que consumes en 3–5 semanas): guárdala en un armario oscuro, fresco y alejado del horno o cafetera.",
+        "Reserva sin abrir o bolsa de 100 g sellada: guárdala en nevera dentro de una bolsa hermética sin olores, y deja que temple 30 minutos antes de abrirla por primera vez."
+      ]
+    },
+    {
+      "id": "se-puede-beber-un-matcha-que-se-ha-puesto-apagado",
+      "heading": "¿Es peligroso beber matcha oxidado o solo pierde sabor?",
+      "paragraphs": [
+        "Si el matcha simplemente ha perdido color por haber estado abierto cuatro meses en una lata seca, no es tóxico ni peligroso: únicamente habrá perdido gran parte de su aroma fresco, dulzor umami y parte de su vitamina C y catequinas más sensibles.",
+        "Puedes aprovechar ese polvo algo apagado para repostería (bizcochos o batidos con fruta), siempre que no haya cogido humedad, moho ni olor rancio. Si presenta olor a humedad o grumos duros por agua, deséchalo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se vuelve marrón el matcha después de prepararlo?",
+      "answer": "Si preparas un matcha latte y lo dejas varias horas al sol o si usaste agua casi hirviendo (> 90 °C), la clorofila se degrada rápidamente a feofitina y la bebida pasa de verde vivo a verde oliva o marrón."
+    },
+    {
+      "question": "¿Cuánto dura el té matcha una vez abierta la lata?",
+      "answer": "Su punto álgido de color esmeralda y aroma fresco dura entre 4 y 8 semanas tras abrirlo. Bien cerrado y protegido de luz y calor sigue siendo apto varios meses más, pero perdiendo viveza."
+    },
+    {
+      "question": "¿Es bueno guardar el matcha en tarros de cristal?",
+      "answer": "Solo si el tarro de cristal se guarda dentro de un armario completamente oscuro. Si queda sobre la encimera expuesto a la luz del día, la radiación UV decolorará el té en pocas semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hervidores-control-temperatura-matcha",
+    "mejores-basculas-precision-latas-hermeticas-matcha",
+    "mejores-termos-vasos-llevar-matcha",
+    "fellow-stagg-ekg-hervidor-temperatura-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

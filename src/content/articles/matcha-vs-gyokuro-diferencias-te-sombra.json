@@ -1,0 +1,201 @@
+{
+  "id": 250,
+  "slug": "matcha-vs-gyokuro-diferencias-te-sombra",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "matcha-ceremonial-origenes",
+  "title": "Matcha vs Gyokuro: Los Dos Reyes Japoneses del Cultivo en Sombra",
+  "metaDescription": "Comparativa entre el té de hoja entera infusionado a 50–60 °C y el polvo de tencha batido: cafeína, L-teanina y perfil en boca.",
+  "primaryKeyword": "diferencia matcha y gyokuro",
+  "secondaryKeywords": [
+    "diferencia matcha y gyokuro guia",
+    "te matcha japones diferencia matcha y",
+    "matcha ceremonial origenes"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver diferencia matcha y gyokuro con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji, Yame y Kagoshima (Japón)",
+    "grade": "Cultivo en sombra (20–28 días)",
+    "waterTemp": "50–60 °C (Gyokuro) / 72–78 °C (Matcha)",
+    "gramsPerCup": "5 g hoja / 2 g polvo",
+    "costPerCup": "0,90 € – 1,80 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto el matcha como el gyokuro se cultivan bajo mallas de sombra durante tres a cuatro semanas antes de la cosecha para disparar su clorofila y L-teanina, pero se diferencian en el procesado y el consumo: el gyokuro se enrolla en agujas de hoja entera para infusionar a 50–60 °C (se bebe el licor), mientras que el matcha procede de hojas de tencha sin nervios molidas en polvo que se ingiere por completo batido en agua.",
+  "products": [
+    {
+      "name": "Ippodo Tea Ikuyo-no-Mukashi Matcha (Lata 30 g)",
+      "badge": "Referente en Matcha de Kioto",
+      "bestFor": "Experimentar el perfil clásico de tencha molido de Uji",
+      "category": "Matcha Ceremonial Diario",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Matcha ceremonial equilibrado",
+      "weightOrCapacity": "30 g (15 tazas)",
+      "costPerCupEstimate": "~1,35 € / taza",
+      "priceRange": "22 € – 28 €",
+      "keySpecs": [
+        "Hojas cultivadas a la sombra y molidas en piedra en Kioto",
+        "Color verde jade intenso y espuma cremosa",
+        "Ideal tanto en usucha solo como en latte",
+        "Lata hermética protectora"
+      ],
+      "pros": [
+        "Muestra al instante la densidad y cuerpo del polvo ingerido entero",
+        "Gran consistencia de la casa Ippodo desde 1717",
+        "Aporte completo de antioxidantes y L-teanina"
+      ],
+      "cons": [
+        "Requiere batidor chasen o espumador",
+        "Stock variable en importadores de Amazon"
+      ],
+      "analysis": "Si quieres comprobar en casa la diferencia sensorial frente a un té de hoja entera, Ippodo Ikuyo representa con fidelidad lo que aporta el tencha molido a la piedra: textura opaca, cuerpo aterciopelado y energía sostenida al consumir la hoja completa en suspensión.",
+      "queryES": "Ippodo Tea matcha 30g",
+      "queryUS": "Ippodo Tea Ikuyo matcha 30g"
+    },
+    {
+      "name": "Té Verde Gyokuro Japonés en Hoja Suelta (Uji / Yame)",
+      "badge": "El rey de la infusión en hoja",
+      "bestFor": "Degustar un licor cristalino con umami extremo sin batidor",
+      "category": "Té Verde Japonés de Hoja",
+      "originOrMaterial": "Uji o Yame (Japón)",
+      "gradeOrType": "Gyokuro sombreado tradicional",
+      "weightOrCapacity": "50 g – 100 g",
+      "costPerCupEstimate": "~1,10 € / sesión (3 infusiones)",
+      "priceRange": "20 € – 38 €",
+      "keySpecs": [
+        "Hojas enrolladas en agujas finas de color verde oscuro brillante",
+        "Se infusiona a baja temperatura (50–60 °C) en tetera kyusu",
+        "Permite 3 o 4 reinfusiones sucesivas con matices cambiantes",
+        "Aroma marino intenso tipo caldo dashi"
+      ],
+      "pros": [
+        "Concentración espectacular de umami dulce en boca",
+        "Las hojas hidratadas pueden comerse después con un poco de salsa ponzu",
+        "No deja polvo en suspensión"
+      ],
+      "cons": [
+        "Muy sensible a la temperatura: si usas agua a 80 °C amarga rápido",
+        "No sirve para preparar lattes ni recetas"
+      ],
+      "analysis": "El gyokuro es la experiencia más cercana al caldo umami dentro del mundo del té en hoja. Al infusionar 5 gramos en apenas 60 ml de agua templada a 55 °C durante 90 segundos, obtienes un elixir concentrado, dulce y sedoso que muestra el lado más elegante del sombreado japonés.",
+      "queryES": "te verde gyokuro japones hoja suelta",
+      "queryUS": "japanese gyokuro loose leaf green tea"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-tienen-en-comun-sombreado",
+      "heading": "El origen común: por qué ambos se cubren del sol durante semanas",
+      "paragraphs": [
+        "A diferencia del sencha convencional —que crece a pleno sol—, tanto el gyokuro como el tencha (la materia prima del matcha) se cubren con toldos oscuros entre 20 y 28 días antes de la recolección de primavera.",
+        "Al reducir la luz solar directa hasta en un 85–90 %, la planta Camellia sinensis reacciona produciendo más clorofila para captar luz y frena la conversión de L-teanina en catequinas amargas. Por eso ambos tés comparten un color verde profundo y un sabor dulce y sabroso (umami) muy superior al de otros tés verdes."
+      ]
+    },
+    {
+      "id": "diferencias-procesado-tencha-vs-gyokuro",
+      "heading": "Tabla comparativa: procesado, temperatura, cafeína y sabor",
+      "paragraphs": [
+        "Tras la cosecha y el vaporizado inicial (para detener la oxidación), sus caminos se separan por completo. Las hojas destinadas a gyokuro se amasan y enrollan en finas agujas oscuras para liberar su esencia en agua. Las destinadas a matcha (tencha) se secan planas sin enrollar, se les retiran los tallos y venas, y se muelen lentamente en molinos de granito."
+      ],
+      "table": {
+        "caption": "Diferencias técnicas entre Matcha Ceremonial y Gyokuro",
+        "headers": [
+          "Parámetro",
+          "Matcha (Tencha molido)",
+          "Gyokuro (Hoja enrollada)"
+        ],
+        "rows": [
+          [
+            "Formato de consumo",
+            "Polvo en suspensión (ingieres la hoja)",
+            "Infusión de hoja entera (se cuela la hoja)"
+          ],
+          [
+            "Temperatura del agua",
+            "72–78 °C",
+            "50–60 °C"
+          ],
+          [
+            "Cafeína por ración",
+            "60–75 mg (en 2 g)",
+            "45–65 mg (en 5 g / infusión)"
+          ],
+          [
+            "Perfil en boca",
+            "Cremoso, opaco, vegetal dulce",
+            "Cristalino, denso, muy marino (dashi)"
+          ],
+          [
+            "Reinfusiones",
+            "No (se consume todo en una toma)",
+            "Sí (3 a 4 infusiones)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cafeina-y-antioxidantes-comparados",
+      "heading": "Cafeína, L-teanina y antioxidantes: cuál aporta más",
+      "paragraphs": [
+        "Al ingerir el polvo completo de la hoja en suspensión, el matcha entrega prácticamente el 100 % de los polifenoles, clorofila, fibra y cafeína presentes en esos 2 gramos de tencha. Es la razón por la que ofrece una energía tan estable y sostenida durante horas.",
+        "El gyokuro, por su parte, aporta una proporción altísima de L-teanina soluble en el agua tibia de la primera infusión, generando una sensación de calma atenta muy placentera con un impacto algo más suave si solo tomas una o dos tazas pequeñas."
+      ],
+      "callout": {
+        "label": "Curiosidad tradicional",
+        "text": "En Japón, tras disfrutar las tres infusiones de un buen gyokuro, muchos aficionados aprovechan las hojas blandas del fondo de la tetera aliñándolas con salsa ponzu o soja como si fuera una pequeña ensalada rica en fibra."
+      }
+    },
+    {
+      "id": "diferencia-en-preparacion-y-utensilios",
+      "heading": "Cómo se prepara cada uno en casa sin estropear el sabor",
+      "paragraphs": [
+        "El matcha exige tamizar 2 gramos de polvo, añadir 60–70 ml de agua a unos 75 °C y batir enérgicamente en W con chasen o espumador hasta formar espuma. También admite leche caliente o fría.",
+        "El gyokuro requiere paciencia y tetera kyusu (o shiboridashi): se colocan unos 5 gramos de agujas en 60–80 ml de agua enfriada a 50–55 °C y se deja reposar entre 90 y 120 segundos antes de servir hasta la última gota en taza pequeña."
+      ],
+      "bullets": [
+        "Para las segunda y tercera infusiones de gyokuro, sube el agua a 65–70 °C y reduce el tiempo a 20–30 segundos.",
+        "Nunca uses leche ni azúcar con un gyokuro de calidad: anularías su delicado caldo umami."
+      ]
+    },
+    {
+      "id": "cual-elegir-segun-tu-gusto",
+      "heading": "¿Cuál deberías probar primero: matcha o gyokuro?",
+      "paragraphs": [
+        "Elige matcha si buscas versatilidad diaria (usucha por la mañana, matcha latte con hielo, recetas), mayor aporte antioxidante y un chute de concentración limpio en dos minutos.",
+        "Elige gyokuro si te apasiona el ritual lento de la tetera japonesa, disfrutas de los sabores marinos y complejos sin lácteos y quieres explorar varias infusiones seguidas de una misma dosis de hoja."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El matcha se hace a partir de hojas de gyokuro?",
+      "answer": "No exactamente. Aunque ambos se cultivan a la sombra de forma similar, el gyokuro se procesa enrollando las hojas, mientras que el matcha parte de hojas llamadas tencha que se secan planas y se desvenan antes de molerse."
+    },
+    {
+      "question": "¿Qué tiene más cafeína, el matcha o el gyokuro?",
+      "answer": "En una taza estándar, el matcha suele aportar algo más de cafeína biodisponible (60–75 mg) porque ingieres la hoja entera, aunque una sesión de gyokuro con 5 g en varias infusiones se queda muy cerca."
+    },
+    {
+      "question": "¿Puedo moler hojas de gyokuro en casa para hacer matcha?",
+      "answer": "No funciona bien: un molinillo de café o especias calienta la hoja y deja trozos gruesos que se hunden como arena, además de incluir los tallos y nervios que el tencha elimina."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-ceremonial-calidad-precio",
+    "mejores-marcas-te-matcha-japones-amazon",
+    "mejores-te-matcha-ecologicos-certificados-bio",
+    "ippodo-tea-sayaka-matcha-ceremonial",
+    "mejores-te-matcha-latte-culinario"
+  ]
+}

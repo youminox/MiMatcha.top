@@ -1,0 +1,257 @@
+{
+  "id": 117,
+  "slug": "matcha-and-co-matcha-reserve-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "matcha-ceremonial-origenes",
+  "title": "Matcha & CO Té Matcha Reserve: ¿Vale la Pena la Gama Alta?",
+  "metaDescription": "Analizamos Matcha & CO Reserve de primera cosecha frente al Ceremonial estándar de la misma marca: dulzor umami, precio por gramo y si merece el salto.",
+  "primaryKeyword": "matcha and co reserve analisis",
+  "secondaryKeywords": [
+    "matcha and co reserve analisis amazon",
+    "matcha & co matcha reserve",
+    "matcha ceremonial origenes"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar matcha and co reserve analisis con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Matcha & CO Matcha Reserve",
+    "Matcha & CO Ceremonial",
+    "Ippodo Sayaka"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Uji, Kioto (Japón)",
+    "grade": "Ceremonial Reserve (1.ª cosecha)",
+    "waterTemp": "70–75 °C",
+    "gramsPerCup": "2 g / 65 ml (usucha)",
+    "costPerCup": "~1,65 € – 1,95 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Matcha & CO Té Matcha Reserve es el escalón superior ecológico de la marca española con origen en Uji (Kioto): frente a su Ceremonial estándar, ofrece una recolección más temprana y selecta, color verde jade más intenso, mayor dulzor umami y menor astringencia al beberlo solo con agua (usucha). Compensa si tomas matcha puro sin leche; si lo mezclas con bebida vegetal o siropes, el Ceremonial clásico o un Ippodo resultan más rentables.",
+  "comparisonTable": {
+    "caption": "Matcha & CO Reserve frente a su hermano Ceremonial e Ippodo Sayaka en Amazon",
+    "headers": [
+      "Producto",
+      "Formato",
+      "Origen / Certificación",
+      "Coste / taza (2 g)",
+      "Astringencia en agua",
+      "Uso óptimo"
+    ],
+    "rows": [
+      [
+        "Matcha & CO Reserve",
+        "Lata 30 g",
+        "Uji, Kioto (Bio)",
+        "~1,75 €",
+        "Muy baja (dulce)",
+        "Usucha ceremonial puro y koicha suave"
+      ],
+      [
+        "Matcha & CO Ceremonial",
+        "Lata 30 g / 80 g",
+        "Uji, Kioto (Bio)",
+        "~1,00 € – 1,30 €",
+        "Baja-media",
+        "Usucha diario y matcha latte premium"
+      ],
+      [
+        "Ippodo Tea Sayaka-no-Mukashi",
+        "Lata 40 g",
+        "Uji, Kioto (Tradicional)",
+        "~1,85 €",
+        "Mínima (muy cremosa)",
+        "Puristas del usucha clásico japonés"
+      ],
+      [
+        "Naoki Matcha Superior Blend",
+        "Lata / Bolsa 40 g",
+        "Uji y Kagoshima",
+        "~0,95 €",
+        "Baja",
+        "Alternativa versátil en Amazon"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Matcha & CO Té Matcha Reserve (30 g)",
+      "badge": "Producto Analizado",
+      "bestFor": "Quienes beben matcha solo con agua (usucha) y exigen certificación ecológica de Uji",
+      "category": "Matcha Ceremonial Premium Bio",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Reserve Primera Cosecha Orgánico",
+      "weightOrCapacity": "30 g (15 tazas)",
+      "costPerCupEstimate": "~1,75 € / taza",
+      "priceRange": "24 € – 29 €",
+      "keySpecs": [
+        "Cultivado en Uji (Kioto) con certificación ecológica europea",
+        "Selección de los brotes más jóvenes de la primera cosecha de primavera",
+        "Sombreado prolongado previo a la recolección para maximizar L-teanina",
+        "Lata metálica opaca de 30 gramos con cierre protector"
+      ],
+      "pros": [
+        "Color verde esmeralda vibrante muy superior al de gamas medias ecológicas",
+        "Entrada sedosa en boca con amargor prácticamente nulo a 72–75 °C",
+        "Envío rápido y estable en Amazon España sin esperas de aduanas"
+      ],
+      "cons": [
+        "Precio elevado por gramo (~0,85–0,95 €/g) en lata de 30 g",
+        "Sus matices finos se pierden si lo usas con mucha leche o endulzantes"
+      ],
+      "analysis": "Dentro del mercado español y europeo, Matcha & CO ha logrado democratizar el té japonés en Amazon, pero muchos usuarios se preguntan si su edición Reserve (en lata negra/dorada de 30 g) justifica pagar casi un 40 % más que su lata verde Ceremonial estándar. En cata directa con agua a 73 °C, la diferencia es real: el Reserve presenta una molienda más sedosa, un aroma dulce más limpio y una textura en lengua notablemente más cremosa, propia de brotes Ichibancha muy tiernos. Para ser un matcha certificado ecológico —que históricamente tiende a ser algo más seco que el convencional—, consigue un equilibrio umami muy logrado.",
+      "queryES": "Matcha and CO Te Matcha Reserve 30g",
+      "queryUS": "Matcha and CO Reserve ceremonial matcha"
+    },
+    {
+      "name": "Matcha & CO Té Matcha Ceremonial (30 g / 80 g)",
+      "badge": "Mejor equilibrio diario",
+      "bestFor": "Alternar usucha diario con matcha latte sin disparar el presupuesto mensual",
+      "category": "Matcha Ceremonial Diario Bio",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Estándar Orgánico",
+      "weightOrCapacity": "30 g / 80 g",
+      "costPerCupEstimate": "~1,00 € – 1,30 € / taza",
+      "priceRange": "17 € – 38 €",
+      "keySpecs": [
+        "Origen Uji con certificación ecológica",
+        "Disponible en lata de 30 g y formato ahorro de 80 g",
+        "Sabor fresco con un punto vegetal algo más marcado que el Reserve",
+        "Muy fácil de conseguir en Amazon ES con entrega Prime"
+      ],
+      "pros": [
+        "Mucho más económico por taza en el formato de 80 g",
+        "Funciona genial tanto en usucha como en iced matcha latte",
+        "Suficiente carácter para atravesar la bebida de avena"
+      ],
+      "cons": [
+        "Ligeramente más astringente que el Reserve si se bebe solo con agua",
+        "Color un tono menos eléctrico que la gama alta"
+      ],
+      "analysis": "La comparación interna entre Matcha & CO Ceremonial y Reserve es muy clara: el Ceremonial estándar tiene un punto vegetal más vivo que agradece muchísimo la leche de avena o de vaca en lattes, mientras que el Reserve está diseñado para brillar en solitario con agua caliente. Si tomas matcha latte el 80 % de los días, quedarte en el Ceremonial (especialmente en su lata de 80 g) es la decisión más inteligente para tu bolsillo.",
+      "queryES": "Matcha and CO Ceremonial 30g 80g",
+      "queryUS": "Matcha and CO Ceremonial Organic"
+    },
+    {
+      "name": "Ippodo Tea Sayaka-no-Mukashi (40 g)",
+      "badge": "Referencia tradicional japonesa",
+      "bestFor": "Puristas que priorizan la profundidad de una casa histórica de Kioto sobre el sello Bio",
+      "category": "Matcha Ceremonial Superior",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha Tradicional",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~1,85 € / taza",
+      "priceRange": "34 € – 42 €",
+      "keySpecs": [
+        "Elaborado por Ippodo Tea Co. en Kioto (fundada en 1717)",
+        "Perfil extraordinariamente cremoso y dulce en usucha y koicha",
+        "Lata de 40 gramos (un 33 % más de cantidad que una lata de 30 g)",
+        "Cero amargor en agua a 75 °C"
+      ],
+      "pros": [
+        "Complejidad aromática y untuosidad difíciles de igualar",
+        "Rinde 20 tazas frente a las 15 de la lata de 30 g",
+        "Consistencia impecable entre lotes"
+      ],
+      "cons": [
+        "No cuenta con certificación ecológica europea",
+        "Stock irregular en Amazon España según temporada"
+      ],
+      "analysis": "En el mismo rango de precio por taza (~1,75–1,85 €), el rival natural del Matcha & CO Reserve es Ippodo Sayaka-no-Mukashi. La elección entre ambos depende de tus prioridades: Ippodo Sayaka ofrece una cremosidad ligeramente superior y esa redondez clásica de la escuela de Kioto al no estar limitado a cultivos orgánicos, mientras que Matcha & CO Reserve te garantiza certificación ecológica europea y envío inmediato desde almacenes locales en España.",
+      "queryES": "Ippodo Tea Sayaka matcha 40g",
+      "queryUS": "Ippodo Tea Sayaka matcha 40g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-cambia-en-matcha-and-co-reserve",
+      "heading": "Qué diferencia al Matcha & CO Reserve de las gamas básicas",
+      "paragraphs": [
+        "Matcha & CO estructura su catálogo en tres niveles claros: Original (pensado para empezar y lattes), Ceremonial (uso diario equilibrado) y Reserve (su tope de gama de primera cosecha). En la edición Reserve, la selección de hoja de tencha de Uji se restringe a los brotes apicales más jóvenes recogidos en primavera tras un sombreado más estricto.",
+        "Al abrir la lata se percibe enseguida en dos detalles: el polvo es extremadamente fino y ligero al tacto, y el verde jade tiene una luminosidad intensa sin reflejos amarillentos. Al batirlo con chasen forma una microespuma densa y persistente."
+      ],
+      "bullets": [
+        "Aroma en seco: dulce, cremoso, con notas de almendra tierna y alga fresca.",
+        "Sabor en usucha: entrada redonda, umami marcado y final limpio sin sequedad.",
+        "Certificación: agricultura ecológica, un plus valorado por quienes consumen la hoja entera a diario."
+      ]
+    },
+    {
+      "id": "cata-en-usucha-vs-matcha-latte",
+      "heading": "Prueba en taza: usucha solo con agua frente a matcha latte",
+      "paragraphs": [
+        "Donde el Matcha & CO Reserve justifica su precio es en el estilo usucha tradicional: 2,0 gramos tamizados batidos con 65 ml de agua a 73–75 °C. A esa temperatura no necesita ni una gota de endulzante para resultar placentero, incluso para paladares acostumbrados a cafés suaves.",
+        "Por el contrario, si preparas un iced matcha latte con 200 ml de leche de avena y hielo, la suavidad extrema del Reserve juega ligeramente en su contra: sabe rico y tiene un color verde precioso, pero no destaca lo suficiente frente al Ceremonial estándar como para pagar el sobrecoste por gramo."
+      ],
+      "callout": {
+        "label": "Temperatura recomendada para el Reserve",
+        "text": "No pases de 75 °C. Si el agua está a 85 °C quemarás parte de los aminoácidos dulces que precisamente estás pagando en esta gama alta y perderá su textura aterciopelada."
+      }
+    },
+    {
+      "id": "analisis-precio-por-taza-y-formato",
+      "heading": "Análisis de precio por taza: ¿es caro frente a marcas japonesas?",
+      "paragraphs": [
+        "La lata de 30 gramos rinde 15 tazas de 2 gramos, situando cada preparación entre 1,65 € y 1,95 € según ofertas puntuales en Amazon. Ese coste lo coloca en la misma liga que Ippodo Sayaka (lata de 40 g) y ligeramente por encima de blends mixtos como Naoki Superior.",
+        "Sigue siendo menos de la mitad de lo que cuesta pedir un matcha ceremonial en una cafetería de especialidad de Madrid o Barcelona (donde suele rondar los 4,00–5,50 €), aunque lógicamente no es un té pensado para hornear bizcochos ni batir con fruta."
+      ]
+    },
+    {
+      "id": "como-conservar-la-lata-de-30g",
+      "heading": "Cómo conservar los 30 g para no perder el umami antes de acabarlos",
+      "paragraphs": [
+        "Al ser un matcha de primera cosecha sin conservantes, su ventana de máximo esplendor tras abrir el sello interior es de 30 a 45 días. La propia lata metálica protege de la luz y es muy práctica para el día a día.",
+        "Asegúrate de presionar bien la tapa tras cada uso, guárdala en un armario oscuro lejos de fuentes de calor y tamiza siempre los 2 gramos con un colador furui antes de añadir el agua para evitar microgrumos por electricidad estática."
+      ]
+    },
+    {
+      "id": "para-quien-merece-el-salto-a-reserve",
+      "heading": "Veredicto: cuándo merece la pena pagar el extra por Reserve",
+      "paragraphs": [
+        "El salto a Matcha & CO Reserve merece totalmente la pena si ya disfrutas del matcha solo con agua, buscas un té certificado ecológico de Kioto sin tener que importar desde Japón y valoras una experiencia suave y dulce en tu ritual de mañana.",
+        "Si es tu primer matcha, si sueles añadir siropes o si lo quieres casi exclusivamente para hacer lattes diarios, ahorrarás dinero comprando el Matcha & CO Ceremonial estándar o una bolsa de Ippodo Ikuyo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿Reserve, Ceremonial o Ippodo?",
+    "paragraphs": [
+      "Elegir entre estas tres opciones se resume en cómo tomas tu té cada mañana. Si bebes usucha puro y prefieres envío Prime en España con sello ecológico europeo, Matcha & CO Reserve cumple con nota y ofrece una experiencia sensorial muy por encima de los matchas genéricos de supermercado.",
+      "Si en cambio preparas lattes con leche vegetal o alternas bebidas frías y calientes, quédate con Matcha & CO Ceremonial (o Naoki Superior Blend) y reserva el presupuesto extra para un buen batidor chasen de 100 puntas y una báscula de 0,1 g."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Matcha & CO Reserve sirve para hacer koicha (matcha espeso)?",
+      "answer": "Sí, aunque su perfil está optimizado para usucha sedoso, su baja astringencia y dulzor natural permiten preparar un koicha ligero usando 3,5–4 g de polvo con 30–35 ml de agua a 72 °C."
+    },
+    {
+      "question": "¿Es 100 % japonés y ecológico?",
+      "answer": "Sí. Matcha & CO Reserve procede de cultivos de Uji (prefectura de Kioto, Japón) y cuenta con certificación ecológica europea sin pesticidas sintéticos."
+    },
+    {
+      "question": "¿Cuántas tazas salen de la lata de 30 gramos?",
+      "answer": "Con la dosis estándar de 2 gramos por taza salen exactamente 15 tazas. Si usas 1,5 gramos para una taza suave, rinde hasta 20 tazas."
+    },
+    {
+      "question": "¿Cuál es la diferencia principal frente al bote verde Ceremonial de la misma marca?",
+      "answer": "El Reserve utiliza brotes más tiernos de primera cosecha con mayor concentración de L-teanina: sabe más dulce, menos herbáceo-astringente y tiene un color verde jade más brillante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-ceremonial-calidad-precio",
+    "mejores-marcas-te-matcha-japones-amazon",
+    "mejores-te-matcha-ecologicos-certificados-bio",
+    "ippodo-tea-sayaka-matcha-ceremonial",
+    "mejores-te-matcha-latte-culinario"
+  ]
+}

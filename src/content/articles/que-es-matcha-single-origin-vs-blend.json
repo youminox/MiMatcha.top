@@ -1,0 +1,212 @@
+{
+  "id": 206,
+  "slug": "que-es-matcha-single-origin-vs-blend",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "matcha-ceremonial-origenes",
+  "title": "Matcha Single Cultivar (Monovarietal) vs Blend: Diferencias",
+  "metaDescription": "Por qué casas como Ippodo mezclan varios cultivares para lograr estabilidad año tras año y cuándo conviene probar un single cultivar.",
+  "primaryKeyword": "matcha single origin vs blend",
+  "secondaryKeywords": [
+    "matcha single origin vs blend guia",
+    "te matcha japones matcha single origin",
+    "matcha ceremonial origenes"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver matcha single origin vs blend con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji, Yame y Kagoshima (Japón)",
+    "grade": "Ceremonial Blend vs Single Cultivar",
+    "waterTemp": "70–75 °C",
+    "gramsPerCup": "2 g / 65 ml",
+    "costPerCup": "0,95 € – 2,20 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un matcha blend (o gōgumi) combina tencha de distintos cultivares o fincas para garantizar un perfil sensorial estable cada cosecha, equilibrando umami, cuerpo y dulzor. En cambio, un matcha single cultivar (monovarietal) procede de una sola variedad genética de Camellia sinensis —como Samidori, Okumidori o Gokou— y expresa con nitidez el terroir, el clima del año y la personalidad única de esa planta.",
+  "products": [
+    {
+      "name": "Ippodo Tea Sayaka-no-Mukashi (40 g)",
+      "badge": "Referencia en Blend de Uji",
+      "bestFor": "Disfrutar la consistencia clásica de Kioto en usucha diario",
+      "category": "Matcha Ceremonial Blend",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha (Blend)",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~1,85 € / taza",
+      "priceRange": "34 € – 42 €",
+      "keySpecs": [
+        "Mezcla maestra de la casa Ippodo (fundada en 1717)",
+        "Perfil equilibrado entre crema dulce y limpieza vegetal",
+        "Estabilidad sensorial garantizada entre cosechas",
+        "Lata metálica hermética de 40 g"
+      ],
+      "pros": [
+        "Cero sorpresas desagradables: sabe igual de redondo todo el año",
+        "Mínima astringencia incluso con batido rápido",
+        "Espuma densa y brillante con agua a 75 °C"
+      ],
+      "cons": [
+        "No especifica el porcentaje exacto de cada cultivar",
+        "Precio elevado si se usa para lattes diarios"
+      ],
+      "analysis": "Ippodo Tea Sayaka-no-Mukashi ejemplifica por qué las grandes casas de Kioto defienden el arte del blend frente a la moda del monovarietal. Mediante la mezcla cuidadosa de hojas de tencha de distintas parcelas y cultivares, los maestros de té de Ippodo compensan las variaciones de lluvia, sol y heladas de cada primavera para entregar siempre la misma taza cremosa, dulce y limpia. Para quien busca un matcha ceremonial fiable que nunca defrauda en usucha, este blend ofrece una complejidad armónica difícil de igualar por un único cultivar sin corregir.",
+      "queryES": "Ippodo Tea Sayaka matcha 40g",
+      "queryUS": "Ippodo Tea Sayaka matcha 40g"
+    },
+    {
+      "name": "Naoki Matcha Chiran Harvest / Single Origin Series (40 g)",
+      "badge": "Puerta de entrada al origen único",
+      "bestFor": "Comparar perfiles regionales puros de Kagoshima o Uji",
+      "category": "Matcha Single Origin / Cultivar",
+      "originOrMaterial": "Chiran, Kagoshima / Uji (Japón)",
+      "gradeOrType": "Ceremonial Origen Único",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~1,05 € / taza",
+      "priceRange": "20 € – 26 €",
+      "keySpecs": [
+        "Selección centrada en un terroir específico japonés",
+        "Notas diferenciadas según suelo volcánico o ribera",
+        "Molienda fina de primera cosecha",
+        "Disponibilidad cómoda en Amazon"
+      ],
+      "pros": [
+        "Permite entrenar el paladar comparando regiones concretas",
+        "Precio muy accesible frente a micro-lotes de subasta",
+        "Envase práctico para cata comparativa"
+      ],
+      "cons": [
+        "Puede variar ligeramente de dulzor entre lotes estacionales",
+        "Algunos cultivares únicos resultan más sutiles en latte"
+      ],
+      "analysis": "Cuando ya conoces el sabor estándar de un blend comercial, probar un matcha de origen único como la serie Chiran o Uji de Naoki abre una dimensión nueva en la cata. Al no haber mezcla entre prefecturas, se aprecia de inmediato cómo el suelo volcánico y las horas de sol de Kagoshima generan notas más cálidas, de fruto seco y cacao suave, frente al perfil más marino y umami de Kioto. Es una opción muy sensata para explorar el concepto de terroir japonés sin pagar los 50 € por 30 gramos que cuestan los micro-lotes de competición.",
+      "queryES": "Naoki Matcha Chiran Uji origen unico",
+      "queryUS": "Naoki Matcha Chiran single origin ceremonial"
+    }
+  ],
+  "sections": [
+    {
+      "id": "single-origin-vs-single-cultivar",
+      "heading": "Single Origin frente a Single Cultivar: no son lo mismo",
+      "paragraphs": [
+        "En el etiquetado del té verde japonés conviene distinguir dos conceptos que a menudo se confunden. Un matcha «Single Origin» (origen único) indica que todas las hojas proceden de una misma región, valle o finca concreta —por ejemplo, una plantación en Wazuka o en Yame—, pero puede combinar dos o tres variedades botánicas distintas cultivadas en esa misma propiedad.",
+        "Un «Single Cultivar» (monovarietal) va un paso más allá: el 100 % del polvo proviene de una única variedad genética de Camellia sinensis, como Samidori, Asahi, Okumidori, Saemidori o Yabukita. Igual que ocurre con el vino (Pinot Noir frente a un coupage de Burdeos) o el café de especialidad, cada cultivar aporta un equilibrio propio de L-teanina, catequinas y compuestos aromáticos."
+      ]
+    },
+    {
+      "id": "por-que-las-casas-historicas-hacen-blends",
+      "heading": "Por qué Ippodo, Marukyu Koyamaen y Horii Shichimeien mezclan cultivares",
+      "paragraphs": [
+        "El té es un cultivo agrícola vivo sometido al clima de cada primavera. Una semana extra de nubosidad o una helada tardía en abril alteran la proporción de aminoácidos en un lote concreto de tencha. Si una casa histórica dependiera de un solo cultivar para su té insignia, cada año tendría un sabor distinto.",
+        "El arte japonés del gōgumi (ensamblaje de té) consiste en catar decenas de micro-lotes y combinar un cultivar muy rico en umami (como Gokou o Asahi), otro que aporte color verde eléctrico (como Saemidori) y un tercero que dé estructura y aroma limpio (como Samidori u Okumidori). Así, el consumidor recibe exactamente el mismo perfil en diciembre que en mayo."
+      ]
+    },
+    {
+      "id": "principales-cultivares-de-matcha",
+      "heading": "Mapa de los principales cultivares japoneses de matcha",
+      "paragraphs": [
+        "Si decides dar el salto a los monovarietales, conocer los rasgos sensoriales de cada cultivar te ahorrará compras a ciegas y te ayudará a elegir según prefieras dulzor cremoso o frescura herbal."
+      ],
+      "table": {
+        "caption": "Perfiles sensoriales de los cultivares de tencha más apreciados",
+        "headers": [
+          "Cultivar",
+          "Región habitual",
+          "Perfil en taza",
+          "Mejor uso recomendado"
+        ],
+        "rows": [
+          [
+            "Samidori",
+            "Uji, Kioto",
+            "Crema dulce, notas marinas sutiles, equilibrio clásico",
+            "Usucha ceremonial y koicha"
+          ],
+          [
+            "Okumidori",
+            "Kioto, Shizuoka, Kagoshima",
+            "Herbal limpio, nuez fresca, muy baja astringencia",
+            "Usucha diario y lattes finos"
+          ],
+          [
+            "Saemidori",
+            "Kagoshima y Yame",
+            "Color verde neón, umami dulce, cuerpo sedoso",
+            "Cata pura sin azúcar"
+          ],
+          [
+            "Gokou",
+            "Uji (tradicional)",
+            "Umami profundo tipo caldo dashi, aroma intenso",
+            "Koicha y cata experta"
+          ],
+          [
+            "Yabukita",
+            "Todo Japón",
+            "Frescor vegetal vivaz, punto astringente marcado",
+            "Blends diarios y cocina"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-elegir-blend-y-cuando-monovarietal",
+      "heading": "Cuándo conviene comprar un blend y cuándo un single cultivar",
+      "paragraphs": [
+        "Elige un blend si tomas matcha a diario, si preparas matcha latte con frecuencia o si quieres un sabor redondo y predecible sin complicaciones. Los blends están diseñados por maestros catadores precisamente para corregir los puntos débiles de cada cultivar individual.",
+        "Apuesta por un single cultivar cuando bebas usucha solo con agua a 70–75 °C y disfrutes explorando matices específicos: la cremosidad floral de un Asahi o el frescor alpino de un Okumidori de montaña. También es un ejercicio fascinante para catar dos latas en paralelo con el mismo chawan y la misma temperatura."
+      ],
+      "bullets": [
+        "Para matcha latte: casi siempre rinde mejor un blend con cuerpo que un monovarietal delicado.",
+        "Para cata pura (usucha / koicha): un single cultivar de primavera ofrece una experiencia irrepetible.",
+        "Para regalo: un blend ceremonial reconocido garantiza acierto seguro."
+      ],
+      "callout": {
+        "label": "Cuidado con el marketing",
+        "text": "Que una lata ponga «Single Origin» no la convierte automáticamente en superior a un buen blend. Un monovarietal de cultivar Yabukita de segunda cosecha será mucho más amargo que un blend de primera cosecha de Uji."
+      }
+    },
+    {
+      "id": "como-catar-dos-matchas-en-paralelo",
+      "heading": "Cómo hacer una cata comparativa en casa en cinco minutos",
+      "paragraphs": [
+        "La forma más rápida de entender la diferencia entre un blend y un single cultivar es preparar dos cuencos pequeños en paralelo. Pesa exactamente 1,5 gramos de cada té en dos vasos o boles idénticos y añade 50 ml de agua mineral blanda a 73 °C.",
+        "Bate ambos durante 15 segundos y compáralos en tres pasos: primero el color de la crema bajo luz natural, después el aroma húmedo al acercar la nariz y finalmente la sensación en el centro de la lengua y el retrogusto tras tragar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un matcha blend es de menor calidad que un single origin?",
+      "answer": "No. En la tradición japonesa de Uji, los tés más caros y premiados de casas centenarias suelen ser blends maestros diseñados para alcanzar una armonía imposible con una sola variedad."
+    },
+    {
+      "question": "¿Cuál es el mejor cultivar si no soporto el amargor?",
+      "answer": "Saemidori, Okumidori y Asahi destacan por su altísimo contenido en L-teanina y mínima astringencia, ofreciendo un sorbo dulce y cremoso."
+    },
+    {
+      "question": "¿Por qué los single cultivar suelen ser más caros?",
+      "answer": "Porque proceden de lotes pequeños que no pueden diluirse con otras parcelas, y variedades delicadas como Asahi o Gokou tienen rendimientos agrícolas mucho más bajos por hectárea."
+    },
+    {
+      "question": "¿Se nota la diferencia de cultivar dentro de un matcha latte?",
+      "answer": "Muy poco. La grasa y el dulzor de la leche cubren los matices florales y marinos sutiles, dejando solo el cuerpo y el color, donde un buen blend resulta más rentable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-ceremonial-calidad-precio",
+    "mejores-marcas-te-matcha-japones-amazon",
+    "mejores-te-matcha-ecologicos-certificados-bio",
+    "ippodo-tea-sayaka-matcha-ceremonial",
+    "mejores-te-matcha-latte-culinario"
+  ]
+}

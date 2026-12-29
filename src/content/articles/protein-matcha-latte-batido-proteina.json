@@ -1,0 +1,206 @@
+{
+  "id": 166,
+  "slug": "protein-matcha-latte-batido-proteina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Protein Matcha Latte: Cómo Mezclar Proteína Whey o Vegana",
+  "metaDescription": "Evita que la proteína se corte o haga grumos con agua caliente: orden correcto de mezclado para conseguir 25 g de proteína y energía sostenida.",
+  "primaryKeyword": "protein matcha latte receta",
+  "secondaryKeywords": [
+    "protein matcha latte receta guia",
+    "te matcha japones protein matcha latte",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver protein matcha latte receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Matcha Latte / Diario",
+    "waterTemp": "75 °C (base) / < 55 °C (whey)",
+    "gramsPerCup": "2,5 g + 30 g proteína",
+    "costPerCup": "~1,35 € (25 g proteína)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El secreto para preparar un Protein Matcha Latte con 25 g de proteína sin grumos ni textura cortada está en no mezclar nunca el polvo de proteína directamente con agua muy caliente (> 60 °C), ya que la proteína whey se desnaturaliza formando coágulos gomosos. Disuelve primero el matcha en 40 ml de agua a 75 °C aparte, agita aparte la proteína en 200 ml de leche o agua fría en shaker y únelos al final (en versión fría con hielo o tibia por debajo de 55 °C).",
+  "products": [
+    {
+      "name": "Naoki Matcha Superior Blend (40 g) o Jade Leaf Culinary",
+      "badge": "Matcha limpio para proteína",
+      "bestFor": "Conseguir sabor real a té verde japonés frente al dulzor de la proteína de vainilla",
+      "category": "Matcha para Lattes y Batidos",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Ceremonial Diario / Latte",
+      "weightOrCapacity": "40 g / 100 g",
+      "costPerCupEstimate": "0,50 € – 0,95 € / ración",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Color verde esmeralda que no queda grisáceo en el batido",
+        "Buen equilibrio entre sabor vegetal y suavidad",
+        "Cero azúcares añadidos para controlar macros",
+        "Molienda fina rápida de integrar"
+      ],
+      "pros": [
+        "Equilibra el dulzor habitual de las proteínas saborizadas",
+        "Aporta 60–75 mg de cafeína limpia pre-entreno o desayuno",
+        "Sin grumos si se disuelve previamente"
+      ],
+      "cons": [
+        "Si usas proteína con sabor muy fuerte a chocolate, el matcha queda oculto",
+        "Requiere un shaker o espumador para quedar sedoso"
+      ],
+      "analysis": "En un batido proteico, la proteína en polvo suele llevar espesantes y edulcorantes potentes. Si usas un té verde barato amarillento, el resultado sabe solo a batido dulce con color pardo. Combinar 2,5 gramos de un matcha limpio de Uji/Kagoshima como Naoki Superior Blend (o Jade Leaf en formato económico de 100 g) garantiza color verde vivo y sabor auténtico a matcha latte.",
+      "queryES": "Naoki Matcha Superior Blend 40g",
+      "queryUS": "Naoki Matcha Superior Blend 40g"
+    },
+    {
+      "name": "Shaker Mezclador con Rejilla o Bola de Acero (500 ml)",
+      "badge": "Cero grumos en 15 s",
+      "bestFor": "Emulsionar proteína whey o vegana en leche fría antes de añadir el matcha",
+      "category": "Accesorios de Nutrición y Bebidas",
+      "originOrMaterial": "Tritán libre de BPA o acero inoxidable",
+      "gradeOrType": "Shaker con bola mezcladora",
+      "weightOrCapacity": "500–600 ml",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "9 € – 16 €",
+      "keySpecs": [
+        "Bola espiral o rejilla interior que rompe grumos de proteína al instante",
+        "Cierre hermético antigoteo para llevar al gimnasio o trabajo",
+        "Marcas de volumen en mililitros",
+        "Apto para lavavajillas"
+      ],
+      "pros": [
+        "Disuelve incluso proteínas veganas de guisante más densas",
+        "Sirve también para preparar iced matcha latte rápido en frío",
+        "Muy fácil de lavar"
+      ],
+      "cons": [
+        "No debe agitarse cerrado con líquidos calientes por la presión del vapor",
+        "Conviene lavarlo pronto para que la proteína no coja olor"
+      ],
+      "analysis": "Intentar disolver un cazo de 30 gramos de proteína en un vaso con cuchara suele dejar grumos pegados al borde. Un shaker con bola mezcladora de acero resuelve la base láctea proteica en 15 segundos de agitación en frío, dejándola lista para recibir el concentrado de matcha o unos cubitos de hielo.",
+      "queryES": "shaker mezclador bola acero inoxidable",
+      "queryUS": "protein shaker bottle stainless steel ball"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-corta-la-proteina-con-matcha-caliente",
+      "heading": "Por qué se corta la proteína con el agua caliente del matcha",
+      "paragraphs": [
+        "El error número uno al preparar un Protein Matcha Latte caliente es echar el cazo de proteína en la taza junto con el matcha y verter encima agua a 80 °C o leche hirviendo. La proteína de suero lácteo (whey) comienza a coagular y desnaturalizarse a partir de los 60–65 °C, formando grumos gomosos imposibles de deshacer que flotan en la superficie.",
+        "Las proteínas vegetales (guisante, soja, arroz) no se cuajan igual que la whey, pero sí absorben mucha agua de golpe y forman una pasta arenosa si se hidratan en líquido muy caliente sin agitación previa."
+      ]
+    },
+    {
+      "id": "orden-correcto-para-iced-y-caliente",
+      "heading": "El orden exacto de mezclado (versión iced fría y versión caliente segura)",
+      "paragraphs": [
+        "La regla de oro es separar el calor del matcha de la hidratación de la proteína. Para la versión Iced Protein Matcha Latte (la más fácil y deliciosa): disuelve 2,5 g de matcha tamizado en 40 ml de agua a 75 °C en un bol pequeño. Aparte, en un shaker o con espumador, mezcla 200 ml de leche fría (vaca, soja o almendra) con 30 g de proteína neutra o de vainilla hasta que quede homogénea. Llena un vaso grande con hielo, vierte la leche proteica y corona con el concentrado de matcha.",
+        "Si lo prefieres caliente en invierno: disuelve la proteína primero en 80 ml de leche a temperatura ambiente hasta formar una crema sin grumos; calienta otros 120 ml de leche a unos 60–65 °C (caliente pero sin hervir), viértelos removiendo sobre la proteína ya hidratada (la mezcla quedará en unos templados 50–55 °C, segura para la whey) y añade al final el concentrado de matcha."
+      ],
+      "callout": {
+        "label": "Sabor de proteína recomendado",
+        "text": "Usa proteína sin sabor (unflavored) o de vainilla suave. Los sabores intensos de chocolate, galleta o frutos rojos chocan con el perfil vegetal del té verde japonés."
+      }
+    },
+    {
+      "id": "whey-vs-aislada-vs-vegana-en-matcha",
+      "heading": "Comparativa de proteínas para combinar con matcha: Whey, Isolada y Vegana",
+      "paragraphs": [
+        "Cada tipo de proteína cambia drásticamente la textura, la dulzura y el comportamiento térmico de tu matcha latte."
+      ],
+      "table": {
+        "caption": "Comportamiento de distintos tipos de proteína en un Protein Matcha Latte",
+        "headers": [
+          "Tipo de proteína",
+          "Proteína por cazo (30 g)",
+          "Textura en matcha latte",
+          "Precaución clave"
+        ],
+        "rows": [
+          [
+            "Whey Concentrada (WPC)",
+            "22–24 g",
+            "Muy cremosa y láctea",
+            "No superar 55–60 °C o se corta"
+          ],
+          [
+            "Whey Aislada (Isolate)",
+            "25–27 g",
+            "Más ligera y fluida, menos lactosa",
+            "Disolver siempre en líquido frío primero"
+          ],
+          [
+            "Proteína Vegana (Guisante/Arroz)",
+            "21–24 g",
+            "Más espesa y algo terrosa",
+            "Añadir 30 ml extra de leche y vainilla"
+          ],
+          [
+            "Péptidos de Colágeno",
+            "27 g (no completa)",
+            "Totalmente transparente y líquida",
+            "Se disuelve directo incluso en caliente (80 °C)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternativa-proteica-con-colageno-o-leche-alta-proteina",
+      "heading": "Truco si buscas comodidad máxima en caliente: colágeno o leche proteica",
+      "paragraphs": [
+        "Si tomas el matcha muy caliente y te da pereza controlar temperaturas con la whey, tienes dos atajos limpios: usar leche filtrada alta en proteínas (que aporta unos 10–12 g de proteína natural por vaso de 200 ml sin polvos añadidos) o añadir un cazo de péptidos de colágeno hidrolizado sin sabor, que resisten el agua a 75–80 °C sin coagular.",
+        "Ten en cuenta nutricionalmente que el colágeno carece de triptófano y no sustituye a una proteína completa como la whey o la soja para síntesis muscular, por lo que para post-entreno completo sigue ganando la versión iced con whey o proteína vegetal."
+      ],
+      "bullets": [
+        "Un cazo de 30 g de whey aislada + 200 ml de leche de soja/vaca aporta entre 28 y 33 g de proteína total.",
+        "El matcha aporta ~70 mg de cafeína limpia y antioxidantes EGCG ideales como pre-entreno suave.",
+        "Si usas proteína vegana sin edulcorar, añade un dátil triturado o 1 cdita de sirope de arce."
+      ]
+    },
+    {
+      "id": "errores-que-arruinan-el-batido",
+      "heading": "Errores comunes al preparar Protein Matcha Latte",
+      "paragraphs": [
+        "Evita echar el matcha en polvo dentro del shaker junto con la leche fría y la proteína sin haberlo tamizado o disuelto antes: la proteína forma espuma espesa muy rápido al agitar y atrapa bolitas secas de matcha en las paredes del vaso.",
+        "Tampoco dejes preparado el batido con whey y matcha desde la mañana para la tarde a temperatura ambiente: se oxidará el té y la proteína láctea fermentará rápido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El té matcha bloquea la absorción de la proteína?",
+      "answer": "No. Puedes tomar proteínas lácteas, vegetales o colágeno junto con matcha sin ningún problema de absorción proteica; lo único que pueden reducir ligeramente los polifenoles del té es la absorción de hierro no hemo en comidas ricas en hierro."
+    },
+    {
+      "question": "¿Es mejor tomar el Protein Matcha Latte antes o después de entrenar?",
+      "answer": "Funciona genial en ambos momentos: 45 minutos antes de entrenar aprovechas los 60–75 mg de cafeína del matcha y la L-teanina para enfocarte sin nerviosismo, y después de entrenar te aporta 25+ g de proteína rápida junto con hidratación."
+    },
+    {
+      "question": "¿Puedo usar proteína de chocolate con matcha?",
+      "answer": "Aunque nutricionalmente es válido, el sabor intenso del cacao tapa casi por completo el té verde y deja un color marrón poco apetecible. Para disfrutar del matcha, elige proteína sin sabor o de vainilla."
+    },
+    {
+      "question": "¿Cuántas calorías tiene un Protein Matcha Latte?",
+      "answer": "Preparado con 2,5 g de matcha (~8 kcal), 30 g de proteína aislada (~110 kcal) y 200 ml de leche de almendra sin azúcar (~30 kcal), ronda unas 150 kcal con 26 gramos de proteína."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

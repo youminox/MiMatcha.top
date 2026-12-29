@@ -1,0 +1,205 @@
+{
+  "id": 134,
+  "slug": "iced-salted-maple-matcha-latte",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Salted Maple Matcha Latte: Sirope de Arce y Sal en Escamas",
+  "metaDescription": "Por qué una pizca de sal marina en escamas potencia el dulzor natural del sirope de arce y elimina cualquier nota astringente del matcha.",
+  "primaryKeyword": "salted maple matcha latte receta",
+  "secondaryKeywords": [
+    "salted maple matcha latte receta guia",
+    "te matcha japones salted maple matcha",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver salted maple matcha latte receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial Diario / Latte",
+    "waterTemp": "75 °C (shot) sobre hielo",
+    "gramsPerCup": "2,5 g / vaso 300 ml",
+    "costPerCup": "~1,20 € en casa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Salted Maple Matcha Latte combina el umami vegetal del té matcha con sirope de arce puro grado A y una pizca mínima de sal marina en escamas. La sal actúa como modulador sensorial: suprime los receptores de amargor en la lengua y realza las notas tostadas de caramelo del arce, permitiendo usar menos endulzante. Para un vaso frío de 300 ml, mezcla 10 ml de sirope de arce con 0,3 g de sal en escamas y 160 ml de leche de avena sobre hielo antes de verter 2,5 g de matcha batido.",
+  "products": [
+    {
+      "name": "Ippodo Tea Ikuyo-no-Mukashi (30 g / 100 g)",
+      "badge": "Matcha ideal para esta receta",
+      "bestFor": "Aportar carácter vegetal firme que contraste con el arce y la sal marina",
+      "category": "Matcha Ceremonial Diario",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial de intensidad media",
+      "weightOrCapacity": "30 g / 100 g",
+      "costPerCupEstimate": "0,90 € – 1,35 € / taza",
+      "priceRange": "20 € – 48 €",
+      "keySpecs": [
+        "Cuerpo medio con ligero nervio que no se apaga en hielo",
+        "Molienda tradicional en piedra de Uji",
+        "Verde esmeralda intenso para efecto en capas",
+        "Disponible en lata de 30 g y bolsa ahorro de 100 g"
+      ],
+      "pros": [
+        "Equilibra el dulzor tostado del sirope de arce sin resultar empalagoso",
+        "Mantiene un color verde brillante sobre leche de avena",
+        "Espuma rápida tanto con chasen como con espumador"
+      ],
+      "cons": [
+        "Precio superior al de un matcha culinario básico",
+        "Stock fluctuante en Amazon según temporada"
+      ],
+      "analysis": "En bebidas con siropes aromáticos como el arce, los matchas demasiado suaves quedan sepultados por el caramelo y la leche. Ippodo Ikuyo posee la estructura vegetal justa para dialogar con el sirope de arce y la sal en escamas: aporta frescura de hoja joven y deja un final limpio que convierte un latte frío sencillo en una bebida de cafetería de especialidad.",
+      "queryES": "Ippodo Tea Ikuyo matcha",
+      "queryUS": "Ippodo Tea Ikuyo matcha"
+    },
+    {
+      "name": "Sirope de Arce Puro Ecológico Grado A (Ámbar)",
+      "badge": "Endulzante protagonista",
+      "bestFor": "Conseguir notas naturales de caramelo y vainilla sin azúcar refinado",
+      "category": "Ingredientes de Repostería y Bebidas",
+      "originOrMaterial": "Savia pura de arce canadiense",
+      "gradeOrType": "Grado A Ámbar (sabor rico)",
+      "weightOrCapacity": "Botella de cristal 250 ml",
+      "costPerCupEstimate": "~0,25 € / bebida",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "100 % savia de arce pura sin sirope de glucosa añadido",
+        "Se disuelve al instante en leche fría sin dejar poso",
+        "Perfil ámbar equilibrado (más aromático que el dorado)",
+        "Botella de cristal reutilizable"
+      ],
+      "pros": [
+        "Integración inmediata en bebidas con hielo",
+        "Aporta complejidad aromática que no da el azúcar blanco",
+        "Apto para dietas veganas"
+      ],
+      "cons": [
+        "Debe conservarse en la nevera una vez abierto"
+      ],
+      "analysis": "No todos los siropes etiquetados como «arce» en supermercados son puros; muchos son jarabes de maíz aromatizados que saben plano. Un sirope de arce 100 % puro de grado A Ámbar aporta notas naturales de madera tostada, caramelo ligero y minerales que encajan de forma natural con el perfil umami del té verde japonés y el punto salino.",
+      "queryES": "sirope de arce puro ecologico grado A",
+      "queryUS": "pure organic maple syrup grade A amber"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-sal-mejora-el-matcha",
+      "heading": "La ciencia detrás de la sal en escamas y el sirope de arce",
+      "paragraphs": [
+        "Añadir sal a una bebida dulce con té puede sonar extraño al principio, pero en gastronomía y coctelería es un truco clásico. Los iones de sodio bloquean parcialmente los receptores gustativos del amargor en la lengua y, al mismo tiempo, amplifican la percepción del dulzor y del umami.",
+        "Cuando combinas apenas una pizca de sal marina en escamas con sirope de arce puro y matcha, desaparece cualquier rastro de astringencia del té y necesitas casi un 30 % menos de endulzante para notar la bebida redonda y equilibrada."
+      ]
+    },
+    {
+      "id": "ingredientes-y-proporciones-exactas",
+      "heading": "Ingredientes exactos y variantes de leche",
+      "paragraphs": [
+        "La proporción importa especialmente con la sal: un exceso estropea la taza, mientras que la medida justa (una pizca pequeña entre dos dedos, alrededor de 0,2–0,3 g) redondea toda la bebida."
+      ],
+      "table": {
+        "caption": "Proporciones exactas para un vaso de 300 ml de Salted Maple Matcha Latte",
+        "headers": [
+          "Ingrediente",
+          "Cantidad exacta",
+          "Función en la bebida"
+        ],
+        "rows": [
+          [
+            "Matcha ceremonial o latte",
+            "2,5 g (tamizado)",
+            "Cuerpo vegetal, color verde y L-teanina"
+          ],
+          [
+            "Agua a 75 °C",
+            "50 ml",
+            "Disolver sin quemar ni dejar grumos"
+          ],
+          [
+            "Sirope de arce puro grado A",
+            "10–12 ml (2 cdtas)",
+            "Dulzor tostado que se disuelve en frío"
+          ],
+          [
+            "Sal marina en escamas (Maldon)",
+            "1 pizca pequeña (~0,25 g)",
+            "Suprime astringencia y potencia el arce"
+          ],
+          [
+            "Leche de avena barista o entera",
+            "160 ml fría",
+            "Cremosidad y textura sedosa"
+          ],
+          [
+            "Hielo en cubos grandes",
+            "Al gusto (llenar vaso)",
+            "Enfriamiento rápido sin aguar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-paso-a-paso-en-capas",
+      "heading": "Preparación paso a paso (en capas o en espuma salada)",
+      "paragraphs": [
+        "En un vaso transparente de 300 ml, vierte los 10–12 ml de sirope de arce y añade la pizca de sal marina en escamas. Agrega 30 ml de leche y remueve cinco segundos para disolver la sal por completo. Llena el vaso con cubitos de hielo grandes y vierte el resto de la leche fría (130 ml).",
+        "Por separado, tamiza 2,5 gramos de matcha en tu chawan o vaso, añade 50 ml de agua a 75 °C y bate enérgicamente en zigzag con chasen o espumador eléctrico durante 20 segundos. Vierte el shot de matcha despacio sobre el hielo superior para crear el degradado bicolor."
+      ],
+      "callout": {
+        "label": "Versión con espuma fría salada (Salted Maple Cold Foam)",
+        "text": "Si prefieres coronar la bebida con una nube espesa, mezcla 50 ml de nata ligera o avena barista fría con 8 ml de sirope de arce y la pizca de sal, monta con espumador 25 segundos y colócala encima del iced matcha."
+      }
+    },
+    {
+      "id": "version-caliente-para-otono-e-invierno",
+      "heading": "Cómo adaptarlo a versión caliente en invierno",
+      "paragraphs": [
+        "Esta combinación funciona igual de bien en taza caliente durante los meses fríos. Calienta y espuma 180 ml de leche entera o de avena barista a unos 60–65 °C junto con el sirope de arce y la pizca de sal marina. Evita llevar la leche a ebullición, ya que por encima de 70 °C las proteínas de la leche se desnaturalizan y el dulzor natural del arce se vuelve plano.",
+        "Prepara el concentrado de 2 g de matcha en 50 ml de agua a 75 °C en tu taza amplia y vierte encima la leche vaporizada salada. Si te gusta una textura aún más aterciopelada, reserva dos cucharadas de la microespuma superior para coronar la taza y añade encima tres o cuatro cristales diminutos de sal en escamas justo antes de servir: el contraste térmico y el aroma tostado del arce caliente junto al té verde recién batido resultan muy reconfortantes."
+      ]
+    },
+    {
+      "id": "consejos-para-elegir-sal-y-leche",
+      "heading": "Qué tipo de sal y leche dan mejor resultado",
+      "paragraphs": [
+        "Evita la sal de mesa yodada refinada, ya que resulta demasiado agresiva y metálica en bebidas dulces. Utiliza sal marina en escamas (tipo Maldon) o flor de sal: sus cristales se disuelven limpiamente y tienen un perfil mineral mucho más amable.",
+        "En cuanto a la leche, la bebida de avena barista y la leche entera de vaca son las dos ganadoras indiscutibles por su dulzor natural de cereales o lactosa, que armoniza con el arce mucho mejor que la leche de almendra aguada. Si buscas una versión más ligera en calorías, la leche semidesnatada o la bebida de soja barista mantienen buena cremosidad sin tapar el carácter del té japonés."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sabe salado el Salted Maple Matcha Latte?",
+      "answer": "No, si respetas la dosis de una pizca pequeña (aprox. 0,25 g) no sabrá salado. La sal actúa en segundo plano redondeando el caramelo del arce y suavizando el toque herbal del té."
+    },
+    {
+      "question": "¿Puedo usar sirope de agave o miel en lugar de sirope de arce?",
+      "answer": "Sí, aunque cambiará el perfil aromático. El agave aporta un dulzor neutro y la miel da notas florales, mientras que el arce ofrece ese toque tostado otoñal característico que combina tan bien con la sal."
+    },
+    {
+      "question": "¿Se disuelve bien la sal en escamas en la leche fría?",
+      "answer": "Sí, sobre todo si la mezclas primero con el sirope de arce y un chorrito pequeño de leche antes de añadir los cubitos de hielo."
+    },
+    {
+      "question": "¿Qué grado de matcha es mejor para esta receta?",
+      "answer": "Un matcha ceremonial diario (como Ippodo Ikuyo o Matcha & CO) o un grado latte japonés de primera cosecha ofrecen el mejor color verde y cuerpo frente al sirope."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

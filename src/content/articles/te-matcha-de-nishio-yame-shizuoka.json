@@ -1,0 +1,257 @@
+{
+  "id": 314,
+  "slug": "te-matcha-de-nishio-yame-shizuoka",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "matcha-ceremonial-origenes",
+  "title": "Matcha de Nishio, Yame y Shizuoka: Comparativa de Regiones",
+  "metaDescription": "Explora las alternativas regionales a Uji en Amazon: el dulzor tostado de Yame (Naoki), el cuerpo de Nishio (aiiya) y la frescura accesible de Shizuoka (Vahdam).",
+  "primaryKeyword": "te matcha de nishio yame shizuoka",
+  "secondaryKeywords": [
+    "te matcha de nishio yame shizuoka amazon",
+    "naoki yame blend",
+    "matcha ceremonial origenes"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar te matcha de nishio yame shizuoka con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Naoki Yame Blend",
+    "aiiya Nishio Ceremonial",
+    "Vahdam Shizuoka"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Yame / Nishio / Shizuoka (Japón)",
+    "grade": "Ceremonial y Latte Regional",
+    "waterTemp": "72–78 °C",
+    "gramsPerCup": "2 g / 65 ml o latte",
+    "costPerCup": "0,75 € – 1,30 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque Uji acapara la fama histórica, tres regiones japonesas ofrecen perfiles excelentes —y a menudo mejor relación calidad-precio— en Amazon: Yame (Fukuoka) destaca por su dulzor tostado y cremoso sin amargor (Naoki Yame Blend), Nishio (Aichi) aporta cuerpo profundo y gran color verde para usucha o latte premium (aiiya Nishio Ceremonial), y Shizuoka lidera en frescura diaria accesible (Vahdam Shizuoka).",
+  "comparisonTable": {
+    "caption": "Comparativa de regiones productoras de matcha alternativas a Uji en Amazon",
+    "headers": [
+      "Producto / Marca",
+      "Región de Japón",
+      "Formato",
+      "Coste / taza (2 g)",
+      "Perfil sensorial distintivo",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "Naoki Matcha Yame Blend",
+        "Yame (Fukuoka, Kyushu)",
+        "40 g",
+        "~1,15 €",
+        "Dulce, nuez tostada, chocolate blanco",
+        "Usucha sin azúcar para paladares golosos"
+      ],
+      [
+        "aiiya Matcha Nishio Ceremonial",
+        "Nishio (Aichi, Honshu)",
+        "30 g / 50 g",
+        "~1,30 €",
+        "Umami sólido, cuerpo medio-alto, equilibrado",
+        "Usucha diario y lattes de especialidad"
+      ],
+      [
+        "Vahdam Japanese Matcha",
+        "Shizuoka (Monte Fuji)",
+        "50 g",
+        "~0,80 €",
+        "Herbáceo vivo, limpio, ligero toque seco",
+        "Matcha latte caliente o frío a diario"
+      ],
+      [
+        "Comparativa de referencia (Uji)",
+        "Kioto",
+        "30–40 g",
+        "~1,50 €+",
+        "Marino, crema densa, floral",
+        "Ceremonia tradicional solo con agua"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Naoki Matcha Yame First Harvest Blend (40 g)",
+      "badge": "El Más Dulce y Cremoso",
+      "bestFor": "Quienes buscan un matcha ceremonial naturalmente dulce sin notas de alga marina",
+      "category": "Matcha Regional de Yame",
+      "originOrMaterial": "Yame, Fukuoka (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~1,15 € / taza",
+      "priceRange": "22 € – 26 €",
+      "keySpecs": [
+        "Cosecha primaveral en la comarca de Yame (prefectura de Fukuoka)",
+        "Notas características de almendra tostada, crema y chocolate blanco",
+        "Baja astringencia incluso con agua a 75 °C",
+        "Testado independientemente frente a contaminantes"
+      ],
+      "pros": [
+        "Perfil dulce y reconfortante que encanta a quien empieza con usucha puro",
+        "Menor nota marina (alga) que los tés clásicos de Kioto",
+        "Muy buen precio para una región tan premiada en concursos japoneses"
+      ],
+      "cons": [
+        "En matcha latte con mucha leche puede resultar algo sutil",
+        "Disponibilidad más intermitente en Amazon España que Superior Blend"
+      ],
+      "analysis": "Yame, en la isla de Kyushu, acumula año tras año los máximos galardones en el Concurso Nacional de Té de Japón gracias a sus nieblas fluviales y suelos fértiles. Naoki Yame Blend captura exactamente esa firma regional: en lugar de la frescura punzante de otros orígenes, ofrece una taza cálida, sedosa y con un regusto dulce que recuerda a fruto seco tostado y cacao blanco. Si has probado algún matcha de Uji y te resultó demasiado «marino» o vegetal, Yame suele ser el descubrimiento que te enamora del usucha sin leche.",
+      "queryES": "Naoki Matcha Yame Blend 40g",
+      "queryUS": "Naoki Matcha Yame Blend 40g"
+    },
+    {
+      "name": "aiiya Matcha Nishio Ceremonial",
+      "badge": "Productor Histórico de Nishio",
+      "bestFor": "Amantes del cuerpo sólido y el color verde profundo para usucha o latte premium",
+      "category": "Matcha Regional de Nishio",
+      "originOrMaterial": "Nishio, Aichi (Japón)",
+      "gradeOrType": "Ceremonial Tradicional",
+      "weightOrCapacity": "30 g / 50 g",
+      "costPerCupEstimate": "~1,30 € / taza",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "Elaborado por Aiya, casa japonesa fundada en 1888 en Nishio",
+        "Molienda en piedra de granito en instalaciones propias",
+        "Lata metálica con cierre hermético de alta barrera",
+        "Color verde esmeralda intenso y espuma muy densa"
+      ],
+      "pros": [
+        "Control total de la cadena desde el cultivo en Nishio hasta el molino",
+        "Cuerpo excelente tanto en agua sola como en cortado matcha",
+        "Marca proveedora de muchas cafeterías de especialidad internacionales"
+      ],
+      "cons": [
+        "Algo más difícil de encontrar con envío Prime barato en España",
+        "Presenta una ligera astringencia clásica si pasas de 78 °C"
+      ],
+      "analysis": "Nishio, en la prefectura de Aichi, es uno de los mayores productores de tencha para matcha de todo Japón, con una tradición centenaria centrada casi exclusivamente en té molido. Aiya (comercializada como aiiya) es su casa más emblemática. Su matcha ceremonial de Nishio destaca por un cuerpo firme, una microespuma espesa y un sabor equilibrado entre umami y frescura herbal. Tiene suficiente estructura para brillar solo en chawan y también aguanta de maravilla en un matcha latte corto.",
+      "queryES": "aiiya matcha Nishio ceremonial",
+      "queryUS": "Aiya Matcha ceremonial Nishio"
+    },
+    {
+      "name": "Vahdam Japanese Ceremonial / Daily Matcha (Shizuoka)",
+      "badge": "Frescura Accesible de Shizuoka",
+      "bestFor": "Consumo diario en latte o batidos con buena relación calidad-precio",
+      "category": "Matcha Regional de Shizuoka",
+      "originOrMaterial": "Shizuoka (Japón)",
+      "gradeOrType": "Diario / Latte Japonés",
+      "weightOrCapacity": "50 g (25 tazas)",
+      "costPerCupEstimate": "~0,80 € / taza",
+      "priceRange": "18 € – 23 €",
+      "keySpecs": [
+        "Procedente de plantaciones de Shizuoka al pie del monte Fuji",
+        "Lata metálica sellada para preservar frescura",
+        "Certificación Climate Neutral y Plastic Neutral",
+        "Formato generoso de 50 g frente a las latas de 30 g"
+      ],
+      "pros": [
+        "Precio por gramo muy competitivo en lata metálica",
+        "Sabor fresco y directo que destaca bien con leche vegetal",
+        "Buena disponibilidad en Amazon ES y Amazon US"
+      ],
+      "cons": [
+        "Más astringente y menos cremoso que Naoki Yame o aiiya Nishio",
+        "No está pensado para usucha purista sin leche"
+      ],
+      "analysis": "Shizuoka aporta aproximadamente el 40 % de todo el té verde de Japón y destaca por su perfil limpio, vivaz y accesible. Vahdam aprovecha esa capacidad productiva para ofrecer una lata de 50 gramos a precio contenido. En boca es un té enérgico, con notas herbáceas directas y un ligero punto seco al final que lo hace especialmente indicado para matcha latte caliente, iced matcha con bebida de avena o smoothies matinales donde otros tés suaves se diluyen.",
+      "queryES": "Vahdam Matcha te verde japones 50g",
+      "queryUS": "Vahdam Japanese Matcha green tea powder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mapa-regiones-matcha-japon",
+      "heading": "Más allá de Uji: por qué explorar Yame, Nishio y Shizuoka",
+      "paragraphs": [
+        "La enorme demanda mundial de matcha de Uji ha disparado los precios de las fincas pequeñas de Kioto y ha multiplicado las etiquetas engañosas. Mirar hacia otras regiones históricas japonesas te permite acceder a tés de primera cosecha auténticos con perfiles sensoriales fascinantes y menos sobreprecio por nombre.",
+        "Cada prefectura imprime un carácter propio en la hoja gracias al clima, la altitud, el suelo y los cultivares dominantes: conocer estas diferencias convierte la compra en Amazon en una elección mucho más precisa."
+      ],
+      "bullets": [
+        "Yame (Fukuoka): famosa por el gyokuro y el matcha dulce, cremoso y con notas a fruto seco tostado.",
+        "Nishio (Aichi): especializada en tencha sombreado, ofrece cuerpo redondo y verde intenso.",
+        "Shizuoka (Honshu): líder en volumen, entrega tés frescos, herbáceos y muy rentables para uso diario."
+      ]
+    },
+    {
+      "id": "yame-dulzor-de-kyushu",
+      "heading": "Yame: el secreto mejor guardado para quienes odian el amargor",
+      "paragraphs": [
+        "Ubicada al sur de Fukuoka, Yame combina veranos cálidos con inviernos frescos y nieblas densas que envuelven los valles del río Yabe. Muchos productores locales sombreados utilizan técnicas tradicionales con paja natural, logrando niveles altísimos de aminoácidos dulces.",
+        "El resultado en taza es un matcha sorprendentemente suave, con menos astringencia y un matiz cálido de nuez o crema que gusta casi de inmediato a cualquier paladar."
+      ]
+    },
+    {
+      "id": "nishio-cuerpo-y-estabilidad",
+      "heading": "Nishio: la capital industrial-artesanal del tencha desde el siglo XIX",
+      "paragraphs": [
+        "A diferencia de otras zonas que reparten su producción entre sencha y matcha, Nishio dedica casi toda su superficie agrícola al tencha destinado a molienda. Sus suelos arenosos y su clima templado junto a la bahía de Mikawa producen hojas gruesas ricas en clorofila.",
+        "En taza se traduce en un matcha con mucho cuerpo, espuma espesa y gran estabilidad aromática, razón por la que casas como Aiya abastecen tanto a ceremonias como a pastelería fina."
+      ],
+      "callout": {
+        "label": "Dato útil de compra",
+        "text": "Si ves «Nishio, Aichi» o «Yame, Fukuoka» claramente impreso en una lata japonesa, es muy buena señal de trazabilidad regional real frente a etiquetas genéricas."
+      }
+    },
+    {
+      "id": "shizuoka-versatilidad-diaria",
+      "heading": "Shizuoka: frescura accesible para matcha latte diario",
+      "paragraphs": [
+        "Alrededor del monte Fuji, las laderas volcánicas bien drenadas de Shizuoka producen tés vibrantes, limpios y con un carácter vegetal más marcado que el sur de Kyushu.",
+        "Aunque tradicionalmente Shizuoka ha sido reina del sencha, sus productores elaboran hoy excelentes matchas diarios ideales para combinar con leche de avena, almendra o hielo sin gastar 40 € por lata."
+      ]
+    },
+    {
+      "id": "como-elegir-tu-region-ideal",
+      "heading": "Cómo elegir región según tu bebida favorita",
+      "paragraphs": [
+        "Elegir región es mucho más sencillo si piensas en tu taza habitual. Para beber solo con agua caliente a 72 °C buscando dulzor suave, Yame gana por goleada.",
+        "Si alternas usucha con cortados de matcha y buscas textura densa, Nishio es tu punto medio ideal. Y si preparas un gran vaso de iced matcha latte cada mañana, Shizuoka ofrece la frescura más económica."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto regional: qué lata pedir en Amazon",
+    "paragraphs": [
+      "Si quieres probar un matcha ceremonial diferente a Uji que sorprenda por su dulzor natural y notas de fruto seco tostado al batirlo solo con agua, Naoki Yame Blend es la compra más gratificante.",
+      "Si buscas la solvencia de un productor histórico de tencha con cuerpo sólido para usucha o latte corto, apuesta por aiiya Nishio Ceremonial. Y si tu prioridad es un té japonés fresco en lata de 50 g para lattes diarios a buen precio, Vahdam Shizuoka cumple con creces."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El matcha de Yame o Nishio es de menor calidad que el de Uji?",
+      "answer": "En absoluto. De hecho, los tencha de Yame ganan con frecuencia los primeros premios nacionales en Japón frente a Kioto. Simplemente tienen perfiles aromáticos distintos."
+    },
+    {
+      "question": "¿Por qué el matcha de Shizuoka suele costar menos?",
+      "answer": "Shizuoka cuenta con mayor escala productiva y terrenos más amplios, lo que reduce los costes unitarios frente a las microparcelas históricas de Uji."
+    },
+    {
+      "question": "¿Qué temperatura de agua va mejor para el matcha de Yame?",
+      "answer": "Entre 70 °C y 74 °C. Esa temperatura suave resalta al máximo sus notas dulces de nuez y crema sin extraer taninos."
+    },
+    {
+      "question": "¿Se puede usar aiiya Nishio Ceremonial para matcha latte?",
+      "answer": "Sí, su cuerpo firme y color verde intenso hacen que destaque muy bien incluso mezclado con bebida vegetal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-ceremonial-calidad-precio",
+    "mejores-marcas-te-matcha-japones-amazon",
+    "mejores-te-matcha-ecologicos-certificados-bio",
+    "ippodo-tea-sayaka-matcha-ceremonial",
+    "mejores-te-matcha-latte-culinario"
+  ]
+}

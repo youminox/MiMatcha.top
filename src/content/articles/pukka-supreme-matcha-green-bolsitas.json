@@ -1,0 +1,244 @@
+{
+  "id": 260,
+  "slug": "pukka-supreme-matcha-green-bolsitas",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "matcha-latte-culinario",
+  "title": "Pukka Supreme Matcha Green Bio: Análisis en Bolsitas",
+  "metaDescription": "Aclaramos qué lleva realmente Pukka Supreme Matcha Green (Sencha + ~2% matcha): cuándo tiene sentido frente al polvo puro y coste por infusión.",
+  "primaryKeyword": "pukka supreme matcha green opiniones",
+  "secondaryKeywords": [
+    "pukka supreme matcha green opiniones amazon",
+    "pukka supreme matcha green",
+    "matcha latte culinario"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar pukka supreme matcha green opiniones con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Pukka Supreme Matcha Green",
+    "Ito En Oi Ocha Matcha",
+    "Clearspring Matcha"
+  ],
+  "matchaSpecBadge": {
+    "origin": "China, Corea, India y Japón (Mezcla Bio)",
+    "grade": "Bolsitas de Té Verde + ~2 % Matcha",
+    "waterTemp": "80 °C (infusión 3–5 min)",
+    "gramsPerCup": "1 bolsita (1,5 g)",
+    "costPerCup": "~0,22 € por bolsita"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Pukka Supreme Matcha Green no es matcha puro en polvo, sino una infusión ecológica en bolsitas compuesta mayoritariamente por hojas de té verde Sencha, Pin Ho Wild Jade y Oothu con apenas un 2 % de matcha japonés en polvo. Tiene todo el sentido como infusión diaria limpia, barata y sin utensilios en la oficina, pero no sirve para batir matcha latte cremoso ni aporta la dosis antioxidante del polvo puro.",
+  "comparisonTable": {
+    "caption": "Pukka Supreme Matcha Green frente a Ito En Oi Ocha y Clearspring Matcha puro",
+    "headers": [
+      "Producto",
+      "Formato",
+      "% real de Matcha",
+      "Certificación Bio",
+      "Coste / taza",
+      "Uso adecuado"
+    ],
+    "rows": [
+      [
+        "Pukka Supreme Matcha Green",
+        "20 bolsitas individuales",
+        "~2 % (base té verde en hoja)",
+        "Sí (Ecológico / FairWild)",
+        "~0,22 €",
+        "Infusión ligera diaria sin batidor"
+      ],
+      [
+        "Ito En Oi Ocha + Matcha",
+        "20 bolsitas de filtro",
+        "Sencha japonés + polvo matcha",
+        "No",
+        "~0,35 €",
+        "Infusión con perfil japonés más umami"
+      ],
+      [
+        "Clearspring Matcha Orgánico",
+        "Lata 40 g polvo puro",
+        "100 % matcha japonés de Uji",
+        "Sí (JAS / UE Bio)",
+        "~1,00 €",
+        "Usucha batido y matcha latte auténtico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pukka Herbs Supreme Matcha Green Bio (20 Bolsitas)",
+      "badge": "Producto Analizado",
+      "bestFor": "Beber una infusión ecológica suave de té verde en el trabajo sin chasen",
+      "category": "Té Verde en Bolsitas con Matcha",
+      "originOrMaterial": "Mezcla orgánica de tés verdes de comercio justo",
+      "gradeOrType": "Bolsitas compostables (98 % hoja + 2 % matcha)",
+      "weightOrCapacity": "20 bolsitas (30 g neto)",
+      "costPerCupEstimate": "~0,22 € / taza",
+      "priceRange": "4 € – 6 €",
+      "keySpecs": [
+        "Composición: té verde Sencha (34 %), Pin Ho Wild Jade (32 %), té verde indio (32 %) y matcha en polvo (2 %)",
+        "100 % ingredientes ecológicos certificados y bolsitas sin plásticos",
+        "Sobres individuales sellados que conservan el aroma en el bolso",
+        "Sabor ligero y poco amargo si se infusiona a 80 °C"
+      ],
+      "pros": [
+        "Precio muy económico (~22 céntimos por taza)",
+        "Cero preparación: sumerges la bolsita en agua caliente y listo",
+        "Marca con fuerte compromiso ético y certificación ecológica"
+      ],
+      "cons": [
+        "Solo contiene un 2 % de matcha real; no esperes textura ni color de matcha batido",
+        "No sirve para preparar matcha latte ni recetas de repostería"
+      ],
+      "analysis": "La transparencia evita decepciones con Pukka Supreme Matcha Green: su caja destaca la palabra Matcha en grande, pero en realidad estás comprando un excelente té verde ecológico en bolsitas enriquecido con un 2 % de polvo de matcha. Como infusión diaria para hidratarse frente al ordenador, resulta mucho más suave, aromático y agradable que un té verde básico de supermercado, con un toque fresco gracias a su mezcla de hojas chinas, vietnamitas e indias. Simplemente no lo compres pensando que sustituye a un bote de matcha japonés puro.",
+      "queryES": "Pukka Supreme Matcha Green 20 bolsitas",
+      "queryUS": "Pukka Supreme Matcha Green tea bags"
+    },
+    {
+      "name": "Ito En Oi Ocha Té Verde Japonés con Matcha (20 Bolsitas)",
+      "badge": "Alternativa 100 % japonesa en bolsita",
+      "bestFor": "Quienes buscan bolsitas prácticas pero con sabor auténtico a té verde de Japón",
+      "category": "Té Verde en Bolsitas con Matcha",
+      "originOrMaterial": "Japón",
+      "gradeOrType": "Sencha japonés recubierto con matcha",
+      "weightOrCapacity": "20 bolsitas (40 g)",
+      "costPerCupEstimate": "~0,35 € / taza",
+      "priceRange": "6 € – 10 €",
+      "keySpecs": [
+        "100 % hojas de té verde japonés y matcha de Japón",
+        "Infusión rápida en 30 segundos",
+        "Color verde más vivo en taza que las mezclas occidentales",
+        "Apto para preparar frío en botella (cold brew)"
+      ],
+      "pros": [
+        "Perfil mucho más cercano al auténtico té japonés (umami limpio)",
+        "Mayor proporción visual de matcha disperso en el agua",
+        "Rápido de infusionar sin amargar"
+      ],
+      "cons": [
+        "No cuenta con sello ecológico europeo",
+        "Tampoco sirve para batir un matcha latte espeso"
+      ],
+      "analysis": "Si comparamos bolsita contra bolsita, Ito En Oi Ocha ofrece un perfil mucho más japonés que Pukka. Mientras Pukka combina tés verdes de varios países con un sabor más herbal y ligero, Ito En utiliza sencha japonés al vapor mezclado con matcha japonés que tiñe la taza de un verde brillante al instante. Cuesta un par de euros más por caja, pero si valoras el gusto clásico de Japón en formato bolsita, la diferencia se nota.",
+      "queryES": "Ito En Oi Ocha matcha bolsitas",
+      "queryUS": "Ito En Oi Ocha green tea matcha bags"
+    },
+    {
+      "name": "Clearspring Matcha Japonés Orgánico Ceremonial (40 g)",
+      "badge": "Si buscas matcha puro de verdad",
+      "bestFor": "Preparar auténtico usucha espumoso o matcha latte ecológico en polvo",
+      "category": "Matcha Puro Orgánico",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "100 % Matcha Ceremonial Bio",
+      "weightOrCapacity": "40 g (lata)",
+      "costPerCupEstimate": "~1,00 € / taza",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "100 % té verde tencha molido a la piedra en Uji",
+        "Certificación ecológica europea y japonesa",
+        "Lata metálica opaca protectora",
+        "Apto para ceremonia usucha, latte y recetas"
+      ],
+      "pros": [
+        "Ingieres la hoja completa con todo su aporte de L-teanina y catequinas",
+        "Espuma cremosa y color verde esmeralda intenso",
+        "Calidad real de Uji disponible en Amazon y herbolarios"
+      ],
+      "cons": [
+        "Requiere tamiz y batidor (chasen o espumador)",
+        "Cuesta unas cuatro veces más por taza que una bolsita de Pukka"
+      ],
+      "analysis": "Incluimos Clearspring Matcha como referencia obligada para quien llegó buscando un «matcha bio» y duda entre bolsitas y polvo. Si quieres los beneficios completos del matcha japonés —energía sostenida, textura cremosa y posibilidad de hacer matcha latte—, necesitas un bote de polvo 100 % puro como Clearspring. Pukka y Clearspring no compiten en la misma liga: uno es una infusión ligera y el otro es matcha auténtico.",
+      "queryES": "Clearspring matcha organico 40g",
+      "queryUS": "Clearspring organic japanese matcha 40g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-lleva-exactamente-pukka-supreme-matcha",
+      "heading": "Desglose de ingredientes: qué compras en realidad con Pukka",
+      "paragraphs": [
+        "En la sección de tés de supermercados y Amazon es muy habitual encontrar cajas con la palabra «Matcha» en tipografía protagonista que en letra pequeña revelan ser infusiones de té verde normal con un porcentaje mínimo de matcha. Pukka Supreme Matcha Green es el ejemplo más conocido.",
+        "Su fórmula combina un 98 % de hojas de té verde orgánico (Sencha, Pin Ho Wild Jade y Oothu indio) con un 2 % de polvo de matcha japonés. Lejos de ser un defecto oculto, Pukka lo detalla en su etiqueta: busca ofrecer el frescor del té verde en hoja con un ligero matiz dulce y colorista del matcha."
+      ],
+      "bullets": [
+        "Contenido real de matcha por bolsita de 1,5 g: aproximadamente 0,03 gramos.",
+        "Cafeína aproximada por taza: 25–35 mg (menos de la mitad que un matcha puro batido)."
+      ]
+    },
+    {
+      "id": "diferencia-nutricional-bolsita-vs-polvo",
+      "heading": "Diferencia en antioxidantes y cafeína frente al matcha puro",
+      "paragraphs": [
+        "Cuando infusionas una bolsita de Pukka, tiras el 98 % de la materia vegetal a la basura o al compost; solo bebes los compuestos hidrosolubles que pasan al agua durante los 3 minutos de reposo.",
+        "Al batir 2 gramos de matcha puro en polvo (como Clearspring o Naoki), ingieres la hoja entera pulverizada, multiplicando la dosis de EGCG, clorofila, fibra y L-teanina. Por eso el efecto de alerta calmada es mucho más perceptible con el polvo puro."
+      ],
+      "callout": {
+        "label": "Regla para no amargar la bolsita de Pukka",
+        "text": "Aunque la caja indique agua recién hervida, deja reposar el agua 3–4 minutos hasta unos 80 °C antes de meter la bolsita de Pukka y no la dejes más de 3 minutos: evitarás el sabor áspero del sencha sobre-infusionado."
+      }
+    },
+    {
+      "id": "como-sabe-pukka-supreme-matcha-green",
+      "heading": "Notas de cata: a qué sabe en taza caliente y fría",
+      "paragraphs": [
+        "En caliente a 80 °C ofrece un licor dorado-verdoso transparente, aroma limpio a hierba seca y hoja verde fresca, con un cuerpo ligero y muy poca astringencia si respetas el tiempo de infusión.",
+        "No tiene ese dulzor espeso ni esa crema densa del matcha batido, pero resulta muy superior a las bolsitas comerciales de té verde blanqueado gracias a la calidad de sus hojas ecológicas."
+      ]
+    },
+    {
+      "id": "cuando-tiene-sentido-comprarlo",
+      "heading": "Cuándo compensa Pukka Supreme Matcha frente a un bote en polvo",
+      "paragraphs": [
+        "Pukka tiene muchísimo sentido como bebida de hidratación diaria en la oficina, después de comer o de viaje, cuando solo tienes una taza y un hervidor y buscas algo suave con poca cafeína por unos 20 céntimos la taza.",
+        "También es ideal para quienes quieren reducir el café de la tarde sin pasar a una dosis alta de cafeína a las cinco."
+      ]
+    },
+    {
+      "id": "cuando-evitarlo-y-pasar-al-polvo",
+      "heading": "Cuándo deberías evitarlo y comprar matcha puro",
+      "paragraphs": [
+        "Evita comprar Pukka Supreme Matcha Green si tu objetivo es hacer iced matcha latte con leche de avena, preparar recetas verdes de desayuno o experimentar el sabor umami característico del ceremonial japonés.",
+        "En cualquiera de esos casos, una bolsita de infusión te sabrá aguada y te obligará a comprar igualmente un bote de matcha en polvo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra: bolsitas Pukka o matcha puro",
+    "paragraphs": [
+      "Si buscas una infusión ecológica en bolsitas cómoda, barata y suave para beber varias tazas al día sin ensuciar nada, Pukka Supreme Matcha Green cumple muy bien —y si prefieres un perfil más japonés en bolsita, prueba Ito En Oi Ocha—.",
+      "Pero si lo que quieres es auténtico matcha batido con espuma, color verde esmeralda y energía duradera, invierte directamente en un polvo 100 % puro como Clearspring Matcha Orgánico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Pukka Supreme Matcha Green sirve para hacer matcha latte?",
+      "answer": "No. Al ser una infusión de té verde en bolsita con solo un 2 % de matcha, al mezclarlo con leche queda aguado y sin cuerpo."
+    },
+    {
+      "question": "¿Cuánta cafeína tiene una bolsita de Pukka Supreme Matcha Green?",
+      "answer": "Aporta alrededor de 25 a 35 mg de cafeína por taza, una cantidad moderada, bastante inferior a los 60–75 mg de una taza de matcha puro batido."
+    },
+    {
+      "question": "¿Las bolsitas de Pukka llevan plástico o grapas metálicas?",
+      "answer": "No. Pukka utiliza bolsitas compostables cosidas con hilo de algodón orgánico y sin grapas metálicas ni pegamentos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-latte-culinario",
+    "mejores-te-matcha-con-colageno-funcionales",
+    "jade-leaf-matcha-culinary-grade-100g",
+    "encha-matcha-organico-grado-latte",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

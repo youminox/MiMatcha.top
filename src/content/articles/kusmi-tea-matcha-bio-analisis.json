@@ -1,0 +1,257 @@
+{
+  "id": 230,
+  "slug": "kusmi-tea-matcha-bio-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "matcha-latte-culinario",
+  "title": "Kusmi Tea Matcha Bio en Lata: Análisis y Opiniones",
+  "metaDescription": "Evaluamos el matcha orgánico en lata de la casa parisina Kusmi Tea: calidad del polvo, precio por gramo, perfil aromático y comparativa con Clearspring.",
+  "primaryKeyword": "kusmi tea matcha bio opiniones",
+  "secondaryKeywords": [
+    "kusmi tea matcha bio opiniones amazon",
+    "kusmi tea matcha bio",
+    "matcha latte culinario"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar kusmi tea matcha bio opiniones con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Kusmi Tea Matcha Bio",
+    "Clearspring Ceremonial",
+    "Matcha & CO"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Japón (Envasado en Francia)",
+    "grade": "Orgánico Polivalente (Latte & Diario)",
+    "waterTemp": "75–80 °C",
+    "gramsPerCup": "2 g / 65–180 ml",
+    "costPerCup": "1,45 € – 1,75 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Té Matcha Bio de Kusmi Tea es un polvo japonés con certificación ecológica presentado en una cuidada lata metálica de 30 o 40 gramos según edición. Ofrece un perfil vegetal fresco, fácil de beber y muy correcto para matcha latte o regalo elegante, aunque su precio por gramo resulta elevado frente a especialistas como Clearspring o Matcha & CO, que entregan igual o mejor calidad japonesa por menos dinero.",
+  "comparisonTable": {
+    "caption": "Kusmi Tea Matcha Bio frente a las alternativas ecológicas más populares de Amazon",
+    "headers": [
+      "Producto",
+      "Formato",
+      "Origen",
+      "Coste / taza (2 g)",
+      "Perfil de sabor",
+      "Relación calidad-precio"
+    ],
+    "rows": [
+      [
+        "Kusmi Tea Matcha Bio",
+        "Lata 30 g / 40 g",
+        "Japón (marca francesa)",
+        "~1,60 €",
+        "Vegetal suave, notas herbáceas limpias",
+        "Media (pagas marca y diseño)"
+      ],
+      [
+        "Clearspring Matcha Ceremonial Bio",
+        "Lata 40 g",
+        "Uji, Kioto (Japón)",
+        "~1,05 €",
+        "Más dulce, umami equilibrado",
+        "Muy alta en ecológico"
+      ],
+      [
+        "Matcha & CO Té Matcha Orgánico",
+        "Lata 80 g",
+        "Uji, Kioto (Japón)",
+        "~0,62 €",
+        "Fresco, firme para leche y agua",
+        "Sobresaliente para consumo diario"
+      ],
+      [
+        "Encha Ceremonial Orgánico",
+        "Bolsa 30 g / 60 g",
+        "Uji, Kioto (Japón)",
+        "~1,15 €",
+        "Vibrante, cremoso y muy verde",
+        "Alta en pureza de granja única"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kusmi Tea Matcha Bio (Lata metálica)",
+      "badge": "Producto Analizado",
+      "bestFor": "Regalar una lata estética o probar un matcha ecológico suave en tienda o Amazon",
+      "category": "Matcha Orgánico de Marca Gourmet",
+      "originOrMaterial": "Japón (Certificado Bio UE)",
+      "gradeOrType": "Orgánico Polivalente",
+      "weightOrCapacity": "30 g – 40 g",
+      "costPerCupEstimate": "~1,60 € / taza",
+      "priceRange": "24 € – 32 €",
+      "keySpecs": [
+        "Certificación ecológica europea (AB / Eurohoja)",
+        "Lata metálica rígida opaca con estética icónica de Kusmi Tea",
+        "Mezcla equilibrada pensada para público europeo",
+        "Sin aromas artificiales añadidos"
+      ],
+      "pros": [
+        "Envase metálico muy robusto y atractivo ideal para regalo",
+        "Sabor accesible sin amargor agresivo ni notas marinas intensas",
+        "Disponibilidad constante en Amazon y grandes almacenes"
+      ],
+      "cons": [
+        "Precio por 100 g bastante alto para ser un matcha polivalente",
+        "No especifica prefectura exacta de cultivo ni cultivar en la lata"
+      ],
+      "analysis": "Kusmi Tea traslada su enfoque de casa gourmet parisina al mundo del té japonés con una lata de Matcha Bio muy cuidada en presentación y accesibilidad. Al abrirla encontramos un polvo fino de color verde medio-vivo, aroma vegetal agradable y un comportamiento noble tanto en usucha ligero como combinado con bebida vegetal de avena o almendra. Su punto débil aparece cuando analizamos los números con lupa: pagas alrededor de 1,60 € por cada taza de 2 gramos sin contar con trazabilidad de prefectura (como Uji o Yame) ni la profundidad umami de un ceremonial especialista. Es una compra muy digna para regalar o iniciarse, pero menos competitiva para el consumo diario.",
+      "queryES": "Kusmi Tea Matcha Bio lata",
+      "queryUS": "Kusmi Tea Organic Matcha tin"
+    },
+    {
+      "name": "Clearspring Matcha Verde Ceremonial Bio (40 g)",
+      "badge": "Mejor alternativa calidad-precio",
+      "bestFor": "Conseguir mayor dulzor japonés y mejor precio en formato lata ecológica",
+      "category": "Matcha Ceremonial Orgánico",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Ecológico",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~1,05 € / taza",
+      "priceRange": "19 € – 23 €",
+      "keySpecs": [
+        "Cultivado en las colinas de Uji con certificación orgánica",
+        "Lata de 40 g con cierre interior protector",
+        "Molienda tradicional en piedra de granito",
+        "Amplia distribución en Amazon Europa"
+      ],
+      "pros": [
+        "Cuesta notablemente menos por gramo que Kusmi Tea",
+        "Tono verde más vibrante y dulzor umami superior",
+        "Origen declarado de Uji con décadas de trayectoria"
+      ],
+      "cons": [
+        "Presentación más sobria y funcional que la lata de Kusmi",
+        "Ligeramente más delicado si lo mezclas con leches muy dulces"
+      ],
+      "analysis": "Si comparamos directamente Kusmi Tea frente a Clearspring Ceremonial Bio, la diferencia favorece claramente a Clearspring en relación calidad-precio. Por unos diez euros menos en la lata de 40 g, Clearspring entrega un matcha ecológico procedente de Uji con un color verde más luminoso, mayor frescura aromática y un final más dulce al batirlo solo con agua. Pierdes el envoltorio de lujo parisino, pero ganas un té japonés auténtico y más rentable para repetir cada mañana.",
+      "queryES": "Clearspring Matcha Ceremonial Bio 40g",
+      "queryUS": "Clearspring Organic Matcha Ceremonial 40g"
+    },
+    {
+      "name": "Matcha & CO Té Matcha Orgánico (80 g)",
+      "badge": "Mejor formato ahorro para lattes",
+      "bestFor": "Quienes toman matcha latte todos los días y buscan bajar de 0,65 €/taza",
+      "category": "Matcha Orgánico Diario",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial / Diario Ecológico",
+      "weightOrCapacity": "80 g (40 tazas)",
+      "costPerCupEstimate": "~0,62 € / taza",
+      "priceRange": "22 € – 26 €",
+      "keySpecs": [
+        "Doble de cantidad (80 g) por un precio similar a Kusmi",
+        "Lata metálica opaca con tapa hermética",
+        "Certificación ecológica europea",
+        "Fácil disolución en frío y en caliente"
+      ],
+      "pros": [
+        "Coste por taza casi tres veces menor que Kusmi Tea",
+        "Excelente cuerpo para cortar la leche de avena o soja",
+        "Envase metálico reutilizable de gran capacidad"
+      ],
+      "cons": [
+        "Menor complejidad aromática que un ceremonial puro de gama alta",
+        "Requiere tamizado previo para evitar pequeñas bolitas estáticas"
+      ],
+      "analysis": "Para el consumidor habitual de matcha latte, el formato de 80 gramos de Matcha & CO resulta mucho más práctico que las latas pequeñas de boutique. Por prácticamente el mismo desembolso total que una lata de Kusmi Tea, obtienes el doble de producto con origen en Uji y certificación bio. Su sabor firme y limpio aguanta muy bien tanto en bebidas calientes como en iced matcha con hielo, rebajando el coste diario por debajo de los 65 céntimos.",
+      "queryES": "Matcha & CO te matcha organico 80g",
+      "queryUS": "Matcha & CO organic matcha 80g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evaluacion-polvo-color-y-aroma-kusmi",
+      "heading": "Análisis sensorial: color, molienda y aroma en taza",
+      "paragraphs": [
+        "Kusmi Tea es conocida mundialmente por sus mezclas aromatizadas de té negro y verde, por lo que muchos aficionados puristas miran con recelo su matcha puro. Sin embargo, su Matcha Bio cumple con honestidad: no lleva saborizantes añadidos y utiliza polvo de té verde japonés certificado.",
+        "Visualmente presenta un verde agradable, algo menos eléctrico que las cosechas tempranas de Uji como Ippodo o Marukyu Koyamaen, pero claramente superior al de los botes económicos de supermercado. En nariz ofrece notas herbáceas limpias, ligeramente tostadas y sin rastro de olor a humedad o algas pesadas."
+      ],
+      "bullets": [
+        "Molienda: fina y homogénea, aunque se beneficia de pasarla por tamiz furui.",
+        "Espuma: levanta una capa ligera y uniforme con chasen o espumador eléctrico.",
+        "Sabor en usucha: suave, con amargor contenido si se prepara a 75 °C."
+      ]
+    },
+    {
+      "id": "kusmi-tea-en-matcha-latte-vs-usucha",
+      "heading": "Comportamiento en usucha solo con agua frente a matcha latte",
+      "paragraphs": [
+        "Tomado solo con 65 ml de agua a 75 °C, Kusmi Tea Matcha Bio resulta amable para paladares que se inician, aunque carece del umami cremoso y la persistencia dulce de los ceremoniales de especialidad japoneses.",
+        "Donde realmente rinde cómodo es en matcha latte con 180 ml de leche entera o bebida de avena barista. Conserva un tono verde pastel atractivo y un sabor a té limpio que no choca con vainilla ni sirope de arce."
+      ]
+    },
+    {
+      "id": "analisis-precio-por-gramo-y-trazabilidad",
+      "heading": "El coste real por taza y qué falta en su etiqueta",
+      "paragraphs": [
+        "El principal punto cuestionable de Kusmi Tea Matcha Bio es su posicionamiento de precio. Alrededor de 26–30 € por 30 o 40 gramos sitúa cada bebida de 2 gramos por encima de 1,50 €, una tarifa propia de matchas ceremoniales de Uji de alta escuela.",
+        "A diferencia de marcas especializadas como Encha o Clearspring, el envase de Kusmi se limita a indicar origen Japón y certificación orgánica, sin detallar región de cultivo ni fecha de cosecha. Parte evidente del precio corresponde al diseño de la lata y al posicionamiento de marca gourmet."
+      ],
+      "callout": {
+        "label": "Cuándo sí merece la pena comprarlo",
+        "text": "Si buscas un detalle elegante para regalar a alguien que ya disfruta los tés de Kusmi, o si lo encuentras con descuento por debajo de 20 € en Amazon, es una opción muy vistosa y segura."
+      }
+    },
+    {
+      "id": "como-preparar-kusmi-matcha-sin-amargor",
+      "heading": "Cómo prepararlo para evitar cualquier nota seca",
+      "paragraphs": [
+        "Tamiza 2 gramos de polvo en tu bol o taza ancha y añade 50 ml de agua a 75 °C (nunca hirviendo). Bate durante 15 segundos hasta formar una base espumosa sin grumos.",
+        "Si vas a tomarlo en latte, vierte esa base concentrada sobre 160 ml de leche tibia espumada o sobre un vaso con hielo y leche fría para lograr un contraste limpio en capas."
+      ]
+    },
+    {
+      "id": "veredicto-kusmi-vs-especialistas",
+      "heading": "Veredicto: diseño impecable frente a especialistas más rentables",
+      "paragraphs": [
+        "Kusmi Tea Matcha Bio no es un mal producto; de hecho supera en suavidad y frescura a la mayoría de marcas blancas genéricas. Su problema es estrictamente competitivo dentro de Amazon.",
+        "Por el mismo presupuesto o menos, Clearspring te ofrece origen Uji declarado y mayor dulzor en usucha, mientras que Matcha & CO duplica los gramos en lata metálica para tus lattes de toda la semana."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra: ¿Kusmi Tea o alternativa japonesa directa?",
+    "paragraphs": [
+      "Elige Kusmi Tea Matcha Bio si priorizas la estética de regalo, confías en la casa francesa y quieres un matcha ecológico suave de disponibilidad inmediata sin complicarte comparando grados japoneses.",
+      "Si en cambio compras para tu consumo habitual en casa y miras el coste real por taza y la intensidad del verde esmeralda, Clearspring Ceremonial (40 g) o Matcha & CO (80 g) representan inversiones claramente más inteligentes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El matcha de Kusmi Tea es ceremonial o culinario?",
+      "answer": "La marca lo comercializa simplemente como Matcha Bio de origen japonés. Por suavidad y molienda se sitúa en un punto intermedio equivalente a un ceremonial básico o grado latte premium."
+    },
+    {
+      "question": "¿Cuántas tazas salen de una lata de Kusmi Tea Matcha Bio?",
+      "answer": "En la lata de 30 gramos salen 15 tazas con la dosis estándar de 2 gramos; en el formato de 40 gramos rinde 20 bebidas."
+    },
+    {
+      "question": "¿Contiene azúcar o aromas añadidos?",
+      "answer": "No. Su lista de ingredientes es 100 % té verde matcha procedente de agricultura ecológica."
+    },
+    {
+      "question": "¿Cuál es mejor para matcha latte: Kusmi Tea o Matcha & CO?",
+      "answer": "Ambos funcionan muy bien en latte, pero Matcha & CO cuesta casi un tercio por gramo y ofrece una lata de 80 g mucho más práctica para uso frecuente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-latte-culinario",
+    "mejores-te-matcha-con-colageno-funcionales",
+    "jade-leaf-matcha-culinary-grade-100g",
+    "encha-matcha-organico-grado-latte",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

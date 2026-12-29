@@ -1,0 +1,255 @@
+{
+  "id": 204,
+  "slug": "espumadores-leche-modo-frio-iced-matcha",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "espumadores-electricos-matcha",
+  "title": "Espumadores con Modo Espuma Fría para Iced Matcha Latte",
+  "metaDescription": "Cómo lograr cold foam densa de cafetería sobre hielo: comparativa de jarras y varillas con función fría (Aeroccino 4, Severin Spuma 700, Cecotec Spume 5000).",
+  "primaryKeyword": "espumador espuma fria iced matcha latte",
+  "secondaryKeywords": [
+    "espumador espuma fria iced matcha latte amazon",
+    "nespresso aeroccino 4",
+    "espumadores electricos matcha"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar espumador espuma fria iced matcha latte con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Nespresso Aeroccino 4",
+    "Severin Spuma 700 Plus",
+    "Cecotec Power Moca Spume 5000"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Jarras Eléctricas con Modo Frío",
+    "grade": "Cold Foam Densa (Sin Calor)",
+    "waterTemp": "4–6 °C (Leche de nevera)",
+    "gramsPerCup": "2–3 g matcha + 150 ml leche fría",
+    "costPerCup": "Textura cafetería en 60 s"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1415,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conseguir esa «cold foam» espesa y cremosa que flota sobre el hielo en un iced matcha latte de cafetería sin encender la resistencia de calor, necesitas una jarra espumadora automática con programa específico en frío. El Nespresso Aeroccino 4 es el rey en textura sedosa y comodidad de lavado en lavavajillas; el Severin Spuma 700 Plus destaca por su jarra de acero independiente por inducción y gran capacidad; y el Cecotec Power Moca Spume 5000 ofrece modo frío por menos de la mitad de precio.",
+  "comparisonTable": {
+    "caption": "Comparativa de espumadores con modo frío (Cold Foam) para iced matcha latte",
+    "headers": [
+      "Modelo",
+      "Capacidad espuma fría",
+      "Tecnología / Limpieza",
+      "Programas totales",
+      "¿Disuelve matcha dentro?",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Nespresso Aeroccino 4",
+        "120 ml espuma",
+        "Antiadherente (apto lavavajillas)",
+        "4 modos (1 frío + 3 calientes)",
+        "Mejor disolver matcha aparte",
+        "79 € – 95 €"
+      ],
+      [
+        "Severin Spuma 700 Plus",
+        "Hasta 350 ml (espuma)",
+        "Inducción (jarra acero lavavajillas)",
+        "13 programas (frío, chocolate, etc.)",
+        "Sí (con disco mezclador)",
+        "85 € – 105 €"
+      ],
+      [
+        "Cecotec Power Moca Spume 5000",
+        "115 ml espuma",
+        "Jarra acero desmontable",
+        "4 modos (incluye frío)",
+        "Mejor batir matcha en agua aparte",
+        "32 € – 42 €"
+      ],
+      [
+        "Subminimal NanoFoamer (portátil)",
+        "Sin límite (en tu vaso)",
+        "Portátil USB-C IPX5",
+        "2 velocidades (solo giro)",
+        "Sí, disuelve y espuma",
+        "49 € – 59 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nespresso Aeroccino 4",
+      "badge": "Referencia en textura Cold Foam",
+      "bestFor": "Quienes quieren pulsar un botón y obtener en 60 segundos una espuma fría densa y brillante",
+      "category": "Jarras Espumadoras Automáticas",
+      "originOrMaterial": "Acero inoxidable con interior antiadherente",
+      "gradeOrType": "Espumador automático 4 en 1 con modo frío",
+      "weightOrCapacity": "120 ml espuma / 240 ml leche caliente",
+      "costPerCupEstimate": "Inversión duradera (~85 €)",
+      "priceRange": "79 € – 95 €",
+      "keySpecs": [
+        "Botón dedicado de espuma fría (icono copo de nieve / azul)",
+        "Un único batidor universal para los 4 modos sin cambiar piezas",
+        "Apto íntegramente para lavavajillas (jarra + tapa + batidor)",
+        "Vertido limpio con asa ergonómica"
+      ],
+      "pros": [
+        "Genera una espuma fría sorprendentemente densa y estable con leche fría o avena barista",
+        "Cero piezas que intercambiar entre frío y caliente",
+        "Muy silencioso y rápido (aprox. 60–70 segundos)"
+      ],
+      "cons": [
+        "Capacidad limitada a 120 ml si quieres preparar dos vasos grandes a la vez",
+        "Precio elevado frente a marcas genéricas"
+      ],
+      "analysis": "El Nespresso Aeroccino 4 corrigió el mayor punto débil de generaciones anteriores al incorporar asa, un único aro batidor para todos los programas y compatibilidad total con lavavajillas. En su modo frío logra en apenas un minuto una crema fría espectacular que puedes verter directamente sobre un vaso con hielo, leche fría y el concentrado de matcha, o bien usarla para coronar un Coconut Cloud Matcha. Es la opción más cómoda si buscas consistencia automática cada mañana sin tener que sujetar una varilla.",
+      "queryES": "Nespresso Aeroccino 4 espumador",
+      "queryUS": "Nespresso Aeroccino 4 milk frother"
+    },
+    {
+      "name": "Severin Spuma 700 Plus (SM 3587)",
+      "badge": "Mejor por inducción y gran capacidad",
+      "bestFor": "Hogares donde se preparan dos iced matcha lattes a la vez o también se derrite chocolate",
+      "category": "Jarras Espumadoras por Inducción",
+      "originOrMaterial": "Acero inoxidable 304 (sin revestimiento antiadherente)",
+      "gradeOrType": "Espumador por inducción de 13 programas",
+      "weightOrCapacity": "Hasta 350 ml espuma / 700 ml leche",
+      "costPerCupEstimate": "Inversión duradera (~95 €)",
+      "priceRange": "85 € – 105 €",
+      "keySpecs": [
+        "Jarra de acero inoxidable 100 % independiente lavable en lavavajillas",
+        "Modo específico para espuma fría de leche o bebidas vegetales",
+        "Tecnología de inducción que no quema la leche en el fondo",
+        "Incluye tapa con apertura para añadir matcha o cacao en marcha"
+      ],
+      "pros": [
+        "Sin recubrimientos de teflón que se rayen con el tiempo",
+        "Capacidad enorme para preparar bebidas frías para 2 o 3 personas",
+        "Permite ajustar temperatura en caliente (45–65 °C) y batir en frío"
+      ],
+      "cons": [
+        "Ocupa más espacio en la encimera que el Aeroccino 4",
+        "Precio cercano a los 100 €"
+      ],
+      "analysis": "El Severin Spuma 700 Plus juega en la liga de las jarras por inducción con jarra de acero inoxidable pura, lo que significa que nunca tendrás problemas de antiadherente desgastado tras años de uso. Su modo frío permite montar hasta 350 ml de espuma fría de golpe, y su tapa transparente incluye una abertura superior pensada para verter el polvo de matcha tamizado o un chorrito de concentrado mientras el rotor gira en frío, logrando tanto cold foam blanca como cold foam verde teñida de matcha.",
+      "queryES": "Severin Spuma 700 Plus espumador",
+      "queryUS": "Severin induction milk frother Spuma 700"
+    },
+    {
+      "name": "Cecotec Power Moca Spume 5000",
+      "badge": "Mejor opción económica con jarra desmontable",
+      "bestFor": "Conseguir espuma fría automática por menos de 45 €",
+      "category": "Jarras Espumadoras Automáticas",
+      "originOrMaterial": "Acero inoxidable y base independiente",
+      "gradeOrType": "Espumador 4 modos con función fría",
+      "weightOrCapacity": "115 ml espuma / 240 ml leche caliente",
+      "costPerCupEstimate": "Inversión única (~36 €)",
+      "priceRange": "32 € – 42 €",
+      "keySpecs": [
+        "4 funciones automáticas incluyendo modo frío sin calor",
+        "Jarra de acero desmontable de la base eléctrica",
+        "Revestimiento antiadherente interior libre de BPA",
+        "Apagado automático al finalizar el ciclo"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que Nespresso o Severin",
+        "Jarra independiente fácil de enjuagar bajo el grifo sin mojar cables",
+        "Buena densidad de espuma fría con leche entera o avena barista"
+      ],
+      "cons": [
+        "Espuma algo menos aterciopelada que el Aeroccino 4",
+        "No siempre incluye las dos varillas tan bien diferenciadas"
+      ],
+      "analysis": "Para quienes quieren automatizar la espuma fría del iced matcha sin gastar 80 o 100 euros, el Cecotec Power Moca Spume 5000 ofrece la funcionalidad esencial por unos 35–40 €. Su jarra se separa de la base eléctrica para limpiar con comodidad y su ciclo en frío consigue una corona de espuma estable sobre hielo en poco más de un minuto. Como en el resto de jarras antiadherentes, recomendamos batir el matcha en agua aparte para no dejar pigmento verde pegado al disco magnético.",
+      "queryES": "Cecotec Power Moca Spume 5000",
+      "queryUS": "automatic cold foam milk frother stainless steel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-modo-frio-sin-calor",
+      "heading": "Por qué un espumador caliente arruina un iced matcha latte",
+      "paragraphs": [
+        "Si utilizas el programa normal de un espumador automático, la resistencia calienta la leche a 65 °C mientras la bate. Al verter esa espuma caliente sobre cubitos de hielo en un iced matcha latte, el hielo se derrite de golpe, agua la bebida en dos minutos y colapsa la estructura de la espuma.",
+        "El modo frío gira el rotor magnético a alta velocidad manteniendo la resistencia completamente apagada. Así la leche o crema fría (a 4–6 °C) conserva su viscosidad natural y atrapa burbujas diminutas muy estables que flotan sobre el hielo durante 10–15 minutos."
+      ]
+    },
+    {
+      "id": "como-hacer-cold-foam-verde-de-matcha",
+      "heading": "Cómo preparar Cold Foam verde de matcha o en dos capas",
+      "paragraphs": [
+        "Tienes dos formas de lucir tu espumador con modo frío en verano. La primera (efecto capas clásico): llena un vaso alto con hielo y 150 ml de leche fría de nevera, vierte encima 50 ml de matcha batido con agua a 75 °C y corona con 60 ml de espuma fría blanca recién salida de la jarra.",
+        "La segunda (Matcha Cloud): disuelve 2 g de matcha en solo 20 ml de agua tibia, deja templar 15 segundos, viértelo junto con 80 ml de leche fría o mezcla de leche y nata dentro de la jarra y activa el modo frío. Obtendrás una espuma verde pastel espesa perfecta para coronar agua de coco o leche fría."
+      ],
+      "callout": {
+        "label": "Usa siempre leche recién sacada de la nevera",
+        "text": "La espuma fría depende directamente de la temperatura inicial de la leche. Si la leche está a temperatura ambiente (>15 °C), no montará con densidad suficiente; mantenla a 4 °C hasta el segundo antes de pulsar el botón."
+      }
+    },
+    {
+      "id": "mejores-leches-para-espuma-fria",
+      "heading": "Qué leche monta mejor en frío (vaca vs vegetales barista)",
+      "paragraphs": [
+        "No todas las leches reaccionan igual sin calor. En lácteos de vaca, la leche desnatada o semidesnatada monta un volumen altísimo y muy rígido en frío, mientras que la leche entera produce una espuma algo menos voluminosa pero mucho más cremosa y sedosa al paladar.",
+        "En opciones vegetales, la bebida de soja barista y la de avena barista (Oatly Barista, Alpro Barista) son las que mejor imitan la cold foam de cafetería. Evita bebidas de almendra o arroz estándar porque tienen demasiada agua."
+      ],
+      "bullets": [
+        "Leche entera o semi fría: equilibrio ideal entre volumen y dulzor lácteo.",
+        "Avena o soja Barista fría: la mejor alternativa 100 % vegetal para cold foam.",
+        "Truco extra cafetería: mezcla 60 ml de leche fría + 20 ml de nata líquida para montar (cold foam ultra densa)."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-cuidado-del-rotor-magnetico",
+      "heading": "Limpieza rápida del rotor para evitar olores a leche fermentada",
+      "paragraphs": [
+        "Aunque el Aeroccino 4 y la jarra del Severin Spuma 700 admiten lavavajillas, el gesto más higiénico es retirar el pequeño aro magnético del fondo justo después de servir el vaso, enjuagarlo bajo el grifo 5 segundos y secar la base de contacto antes de volver a apoyarla."
+      ]
+    },
+    {
+      "id": "jarra-automatica-vs-varilla-portatil",
+      "heading": "Jarra automática con modo frío vs espumador de mano USB-C",
+      "paragraphs": [
+        "La jarra automática te regala comodidad absoluta: echas la leche, pulsas el botón azul y mientras se hace en 60 segundos tú bates el matcha en tu chawan. El espumador de mano USB-C (como Subminimal NanoFoamer) requiere sujetarlo 30 segundos, pero a cambio te permite montar cantidades muy pequeñas directamente dentro de un vaso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué espumador con modo frío comprar hoy",
+    "paragraphs": [
+      "Si quieres la textura de espuma fría más fiable y no tener que lavar la jarra a mano nunca más, el Nespresso Aeroccino 4 sigue siendo la referencia más cómoda del mercado.",
+      "Si prefieres acero inoxidable sin antiadherentes y mucha capacidad para varias bebidas frías seguidas, apuesta por el Severin Spuma 700 Plus. Y si buscas gastar lo mínimo manteniendo una jarra independiente con modo frío eficaz, el Cecotec Power Moca Spume 5000 es la compra más económica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo echar el polvo de matcha directamente dentro del Aeroccino con leche fría?",
+      "answer": "Se puede, pero con leche fría sin batido previo en agua caliente el matcha tiende a formar pequeños grumos pegados a las paredes. Es mucho mejor disolver el matcha aparte en 30–40 ml de agua tibia y usar la jarra para la espuma fría."
+    },
+    {
+      "question": "¿Cuánto tarda el modo frío en hacer la espuma?",
+      "answer": "Entre 55 y 80 segundos en la mayoría de jarras automáticas como Aeroccino 4, Severin Spuma o Cecotec."
+    },
+    {
+      "question": "¿Sirve la leche de avena normal para hacer cold foam?",
+      "answer": "La leche de avena normal sin fórmula «Barista» genera espuma muy fina que desaparece en menos de un minuto. Para espuma fría estable busca versiones Barista."
+    },
+    {
+      "question": "¿Se puede usar nata para montar en estos espumadores en modo frío?",
+      "answer": "Sí, pero mezclada con leche (por ejemplo 50 % nata y 50 % leche fría). La nata pura al 35 % es demasiado espesa y puede bloquear el giro magnético del rotor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-espumadores-electricos-matcha",
+    "mejores-jarras-espumadoras-leche-matcha-latte",
+    "subminimal-nanofoamer-lithium-espumador-matcha",
+    "zulay-kitchen-milk-boss-espumador-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

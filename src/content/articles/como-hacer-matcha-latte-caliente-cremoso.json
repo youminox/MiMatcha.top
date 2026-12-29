@@ -1,0 +1,207 @@
+{
+  "id": 37,
+  "slug": "como-hacer-matcha-latte-caliente-cremoso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Cómo Hacer Matcha Latte Caliente Cremoso Estilo Cafetería",
+  "metaDescription": "Receta paso a paso con gramos exactos (2–3 g), temperatura del agua a 75 °C y técnica de espuma de leche para un matcha latte sin grumos ni amargor.",
+  "primaryKeyword": "como hacer matcha latte caliente",
+  "secondaryKeywords": [
+    "como hacer matcha latte caliente guia",
+    "te matcha japones como hacer matcha",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver como hacer matcha latte caliente con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial o Latte Premium",
+    "waterTemp": "75 °C (agua) / 60–65 °C (leche)",
+    "gramsPerCup": "2,5 g / 240 ml totales",
+    "costPerCup": "~1,10 € en casa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1225,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer un matcha latte caliente cremoso y sin grumos, tamiza 2,5 gramos de matcha ceremonial, bátelo con 50 ml de agua a 75 °C hasta lograr una espuma brillante y vierte encima 180 ml de leche o bebida de avena barista vaporizada a 60–65 °C. Nunca hiervas ni el agua ni la leche: el exceso de calor amarga el té y rompe la microespuma.",
+  "products": [
+    {
+      "name": "Matcha & CO Té Matcha Ceremonial Ecológico (30 g / 80 g)",
+      "badge": "Recomendado para Latte Diario",
+      "bestFor": "Lograr color verde vivo y sabor suave en bebidas con leche",
+      "category": "Matcha Ceremonial Bio",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha Bio",
+      "weightOrCapacity": "30 g / 80 g",
+      "costPerCupEstimate": "~1,15 € / taza",
+      "priceRange": "19 € – 44 €",
+      "keySpecs": [
+        "Primera cosecha sombreada de Uji",
+        "Certificación ecológica europea",
+        "Molienda fina fácil de emulsionar",
+        "Lata metálica opaca reutilizable"
+      ],
+      "pros": [
+        "No requiere azúcar añadido para resultar agradable con leche de avena",
+        "Color verde intenso que no se apaga al mezclarlo",
+        "Entrega rápida en Amazon España"
+      ],
+      "cons": [
+        "Si el agua supera los 80 °C aparece un ligero toque vegetal seco",
+        "Conviene tamizarlo antes para evitar bolitas"
+      ],
+      "analysis": "El éxito de un matcha latte casero depende en gran parte del polvo base. Si empleas un té culinario amarillento, la leche apenas teñirá de verde y necesitarás siropes para tapar el amargor. Matcha & CO Ceremonial resuelve ese problema: al proceder de primera cosecha de Uji mantiene un color vibrante y una dulzura vegetal limpia que combina de forma natural con leche entera o bebida de avena barista. El formato de 80 g rinde más de treinta lattes.",
+      "queryES": "Matcha and CO te matcha ceremonial ecologico",
+      "queryUS": "Matcha and CO ceremonial matcha organic"
+    },
+    {
+      "name": "Set de Batidor Chasen de Bambú 100 Púas + Tamiz",
+      "badge": "Herramienta esencial",
+      "bestFor": "Disolver el matcha sin grumos y crear microespuma en 20 segundos",
+      "category": "Accesorios Matcha",
+      "originOrMaterial": "Bambú natural y acero inoxidable (tamiz)",
+      "gradeOrType": "100 varillas (Hyakubon-date)",
+      "weightOrCapacity": "Estándar",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "14 € – 22 €",
+      "keySpecs": [
+        "100 púas finas de bambú para airear rápido",
+        "Incluye cuchara medidora chashaku",
+        "Tamiz de malla fina para eliminar grumos en seco",
+        "Soporte cerámico opcional para conservar la forma"
+      ],
+      "pros": [
+        "Logra una emulsión mucho más fina que una cuchara normal",
+        "El tamiz elimina el 100 % de los grumos antes de mojar el polvo",
+        "Durabilidad de varios meses con aclarado rápido tras cada uso"
+      ],
+      "cons": [
+        "No puede meterse en el lavavajillas",
+        "Necesita hidratarse 10 segundos en agua tibia antes de batir"
+      ],
+      "analysis": "Disolver matcha con una cucharilla metálica genera grumos flotantes y poso arenoso al final de la taza, porque el matcha es hoja molida en suspensión. Un chasen de bambú de 100 púas con tamiz transforma la textura: tamizar rompe las bolitas en seco y batir en zigzag con agua a 75 °C introduce aire fino, logrando una crema verde lista para recibir la leche.",
+      "queryES": "batidor matcha chasen bambu tamiz",
+      "queryUS": "bamboo matcha whisk chasen sifter set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ingredientes-y-proporciones-exactas",
+      "heading": "Ingredientes y proporciones exactas para una taza de 240 ml",
+      "paragraphs": [
+        "La diferencia entre un matcha latte aguado y uno de cafetería de especialidad está en la relación entre gramos de té, mililitros de agua para la base y volumen de leche. Si añades demasiada agua inicial (por ejemplo, media taza), el resultado final perderá cuerpo y cremosidad.",
+        "Para una taza estándar de unos 230–240 ml, utiliza entre 2 y 2,5 gramos de matcha (aproximadamente una cucharadita rasa de café o dos chashaku colmadas), 50 ml de agua mineral a 75 °C y 180 ml de leche o bebida vegetal."
+      ],
+      "bullets": [
+        "Matcha ceremonial o grado latte de primera cosecha: 2,5 g.",
+        "Agua caliente a 75 °C (nunca hirviendo): 50 ml.",
+        "Leche entera fresca o bebida de avena barista: 180 ml.",
+        "Endulzante opcional (miel suave, sirope de arce o nada): 1 cucharadita."
+      ]
+    },
+    {
+      "id": "tabla-proporciones-y-leches",
+      "heading": "Cómo ajustar temperatura y leche según tu preferencia",
+      "paragraphs": [
+        "No todas las leches reaccionan igual al calor ni montan la misma espuma. La leche entera de vaca y la bebida de avena en versión «barista» son las que mejor imitan la textura sedosa de cafetería, mientras que la leche de almendra tiende a cortarse o quedar más líquida si supera los 65 °C."
+      ],
+      "table": {
+        "caption": "Guía rápida de temperaturas y proporciones según el tipo de leche",
+        "headers": [
+          "Tipo de leche",
+          "Temperatura ideal",
+          "Dosis de matcha",
+          "Resultado en taza"
+        ],
+        "rows": [
+          [
+            "Leche entera fresca",
+            "60–65 °C",
+            "2,5 g",
+            "Muy cremosa, dulzor lácteo natural"
+          ],
+          [
+            "Avena Barista",
+            "60–62 °C",
+            "2,5 g",
+            "Espuma densa, sabor neutro y goloso"
+          ],
+          [
+            "Soja sin azúcar",
+            "58–60 °C",
+            "2,5–3 g",
+            "Buena espuma, requiere algo más de matcha"
+          ],
+          [
+            "Coco o Almendra",
+            "55–60 °C",
+            "2 g",
+            "Más ligera, menor estabilidad de espuma"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-base-sin-grumos",
+      "heading": "Paso 1: prepara la base concentrada de matcha sin grumos",
+      "paragraphs": [
+        "Coloca un colador de malla fina sobre tu cuenco o taza ancha y tamiza los 2,5 gramos de matcha presionando suavemente con una cuchara. Este gesto tarda cinco segundos y evita el 100 % de los grumos.",
+        "Vierte 50 ml de agua a 75 °C. Si no tienes hervidor con termómetro, hierve el agua y déjala reposar destapada durante cuatro minutos antes de usarla. Bate enérgicamente en forma de «W» o «M» durante 20 segundos con tu chasen de bambú (o con un espumador eléctrico pequeño) hasta obtener un concentrado denso y cubierto de microespuma verde."
+      ],
+      "callout": {
+        "label": "Truco de barista en casa",
+        "text": "Si usas endulzante (como media cucharadita de sirope de agave o miel), mézclalo ahora con la base de matcha caliente antes de añadir la leche; se integrará de manera uniforme."
+      }
+    },
+    {
+      "id": "paso-a-paso-espuma-de-leche",
+      "heading": "Paso 2: texturiza la leche para conseguir crema de cafetería",
+      "paragraphs": [
+        "Calienta los 180 ml de leche a unos 60–65 °C: debe estar muy caliente al tacto pero sin llegar a hervir ni formar nata en la superficie. Si la calientas por encima de 70 °C las proteínas se desnaturalizan, aparece sabor a leche cocida y la espuma se deshace rápido.",
+        "Espuma la leche con la lanza de vapor de una cafetera espresso, un espumador eléctrico automático o una prensa francesa (subiendo y bajando el émbolo 15 veces). Golpea suavemente la jarra contra la encimera para explotar las burbujas grandes y vierte la leche sedosa en el centro de la base de matcha."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-matcha-latte",
+      "heading": "Por qué tu matcha latte sabe amargo o queda aguado",
+      "paragraphs": [
+        "El amargor excesivo casi siempre tiene dos culpables: agua por encima de 85 °C o polvo de grado culinario pensado para repostería. El té matcha no necesita agua hirviendo para infusionar porque no hay hojas que extraer; te estás bebiendo la hoja entera molida en suspensión.",
+        "Por otro lado, si tu bebida sabe aguada aunque hayas usado buena leche, revisa la proporción de agua inicial. Usar 120 ml de agua para disolver el matcha y luego añadir solo 100 ml de leche rompe el equilibrio cremoso. Mantén siempre la base concentrada en 40–50 ml."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer matcha latte caliente sin batidor de bambú (chasen)?",
+      "answer": "Sí. Un espumador de mano a pilas funciona muy bien para disolver el matcha tamizado en los 50 ml de agua caliente. Otra opción de emergencia es agitar el matcha con agua tibia (no muy caliente por la presión) dentro de un tarro de cristal bien cerrado durante 15 segundos."
+    },
+    {
+      "question": "¿Qué grado de matcha es mejor para hacer latte?",
+      "answer": "Un ceremonial de primera cosecha diario o un grado latte japonés auténtico. Evita los matchas culinarios baratos de color verde apagado, ya que amargan y obligan a añadir mucho azúcar para tapar el sabor."
+    },
+    {
+      "question": "¿Cuál es la mejor leche vegetal para el matcha latte caliente?",
+      "answer": "La bebida de avena en versión Barista es la favorita de la mayoría de cafeterías porque aporta un dulzor natural de cereal, emulsiona con facilidad y no tapa las notas umami del té verde japonés."
+    },
+    {
+      "question": "¿Cuántas calorías tiene un matcha latte casero sin azúcar?",
+      "answer": "El té matcha en sí apenas aporta unas 6–8 kcal por ración de 2,5 gramos. El total depende de la leche: con 180 ml de leche entera ronda las 115 kcal, mientras que con bebida de avena barista sin azúcares añadidos se sitúa entre 85 y 100 kcal."
+    }
+  ],
+  "relatedSlugs": [
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "receta-mango-matcha-latte-helado",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

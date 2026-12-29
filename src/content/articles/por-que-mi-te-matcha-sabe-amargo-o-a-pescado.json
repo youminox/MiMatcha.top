@@ -1,0 +1,204 @@
+{
+  "id": 61,
+  "slug": "por-que-mi-te-matcha-sabe-amargo-o-a-pescado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "temperatura-conservacion-matcha",
+  "title": "Por Qué Mi Té Matcha Sabe Amargo o a Algas y Cómo Arreglarlo",
+  "metaDescription": "Los 4 culpables reales (agua hirviendo, matcha oxidado, grado culinario bebido solo o exceso de dosis) y correcciones inmediatas.",
+  "primaryKeyword": "por que el te matcha sabe amargo o a pescado",
+  "secondaryKeywords": [
+    "por que el te matcha sabe amargo o a pescado guia",
+    "te matcha japones por que el",
+    "temperatura conservacion matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver por que el te matcha sabe amargo o a pescado con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial Primera Cosecha",
+    "waterTemp": "72–76 °C (máx. 80 °C)",
+    "gramsPerCup": "2 g / 70 ml (medido)",
+    "costPerCup": "~1,10 € en casa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1075,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un té matcha sabe amargo, astringente o recuerda a pescado y algas viejas, el origen está casi siempre en cuatro factores concretos: agua por encima de 85 °C que extrae catequinas amargas, polvo oxidado por luz o aire, uso de grado culinario bebido solo con agua, o exceso de gramos por taza. Bajar el agua a 75 °C y cambiar a un ceremonial fresco de primera cosecha en lata opaca elimina el amargor de raíz.",
+  "products": [
+    {
+      "name": "Ippodo Tea Sayaka Ceremonial Matcha (40 g)",
+      "badge": "Cero amargor en usucha",
+      "bestFor": "Quienes buscan un matcha japonés dulce, cremoso y sin notas marinas agresivas",
+      "category": "Matcha Ceremonial Japonés",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g en lata sellada",
+      "costPerCupEstimate": "~1,65 € / taza",
+      "priceRange": "32 € – 38 €",
+      "keySpecs": [
+        "Mezcla equilibrada de cultivares de Kioto",
+        "Envasado en lata metálica hermética con doble tapa",
+        "Color verde esmeralda brillante y molienda en molino de piedra",
+        "Perfil rico en L-teanina dulce y baja astringencia"
+      ],
+      "pros": [
+        "Sabor limpio y redondo incluso para beber solo con agua",
+        "Sin regusto metálico ni olor a pescado",
+        "Conservación superior gracias al doble cierre"
+      ],
+      "cons": [
+        "Precio por gramo más alto que marcas de supermercado",
+        "Stock a veces limitado en distribuidores europeos"
+      ],
+      "analysis": "Muchas personas creen que odian el matcha cuando en realidad solo han probado un polvo barato de segunda o tercera cosecha mal conservado en bolsa transparente. Ippodo Sayaka demuestra lo contrario desde el primer sorbo: al provenir de hojas tiernas sombreadas en Kioto y molerse bajo demanda antes de sellarse en lata metálica, mantiene un perfil cremoso de almendra dulce y vegetales frescos, sin rastro de amargor punzante. Es la referencia más fiable para reconciliarse con el matcha bebido solo en agua.",
+      "queryES": "Ippodo matcha ceremonial lata",
+      "queryUS": "Ippodo Sayaka ceremonial matcha"
+    },
+    {
+      "name": "Lata Hermética Opaca para Matcha con Doble Tapa + Báscula 0,1 g",
+      "badge": "Conservación y dosis",
+      "bestFor": "Evitar que el polvo se oxide y clavar siempre los 2 gramos exactos",
+      "category": "Almacenamiento y Medición",
+      "originOrMaterial": "Acero inoxidable / aluminio grado alimentario",
+      "gradeOrType": "Doble cierre estanco a luz y oxígeno",
+      "weightOrCapacity": "Capacidad para 50–80 g de matcha",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "15 € – 24 €",
+      "keySpecs": [
+        "Bloqueo total de radiación UV que degrada la clorofila",
+        "Tapa interior de presión para expulsar el aire sobrante",
+        "Báscula de bolsillo con precisión de 0,1 g para no pasarse de dosis"
+      ],
+      "pros": [
+        "Frena la oxidación que vuelve el té marrón y rancio",
+        "Evita echar 4 gramos por error cuando la receta pide 2 gramos",
+        "Tamaño compacto ideal para guardar en la nevera o despensa fresca"
+      ],
+      "cons": [
+        "Debe secarse bien por fuera si se guarda en frigorífico para evitar condensación"
+      ],
+      "analysis": "Incluso el mejor matcha japonés empieza a saber plano, terroso o ligeramente rancio a las tres semanas si se deja dentro de una bolsa zip mal cerrada junto a la ventana. Una lata opaca con doble tapa protege la clorofila y los aminoácidos del oxígeno y la humedad ambiental. Si la combinas con una pequeña báscula de 0,1 g, eliminas también el error clásico de echar una cucharada sopera colmada (4–5 gramos) en poca agua, que satura la taza de astringencia.",
+      "queryES": "lata hermetica te matcha bascula 0.1g",
+      "queryUS": "airtight matcha tin canister digital scale 0.1g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-sabe-a-pescado-o-algas",
+      "heading": "Por qué un matcha sabe a «pescado» o algas marinas intensas",
+      "paragraphs": [
+        "La nota marina del té verde japonés sombreado tiene una explicación agronómica precisa: el sombreado de 20 a 30 días antes de la cosecha dispara la acumulación de aminoácidos (L-teanina) y compuestos azufrados volátiles como el sulfuro de dimetilo (DMS), el mismo compuesto aromático presente en algas nori y mariscos. En un ceremonial fresco, ese aroma se percibe como un umami agradable, cálido y mantecoso.",
+        "El problema aparece cuando ese compuesto se desequilibra por mala calidad de la hoja, cosecha tardía (bancha/otoño) o degradación oxidativa. Si el matcha lleva meses expuesto al calor y la luz, los lípidos de la hoja molida se oxidan y generan aldehídos rancios que transforman el umami marino en un olor desagradable a pescado pasado o estanque."
+      ],
+      "bullets": [
+        "Color verde oliva, amarillento o parduzco: señal clara de oxidación o cosecha baja.",
+        "Olor a hierba seca o cartón al abrir el bote: pérdida de compuestos aromáticos frescos.",
+        "Sabor a alga salada muy agresiva: suele ocurrir en matchas baratos de China o cosechas tardías sin equilibrio dulce."
+      ]
+    },
+    {
+      "id": "los-4-culpables-y-como-corregirlos",
+      "heading": "Diagnóstico rápido: los 4 culpables del amargor y su solución",
+      "paragraphs": [
+        "Antes de tirar tu bote de matcha, identifica qué está fallando exactamente en tu taza. En la mayoría de los casos, el problema se corrige en el mismo momento ajustando la preparación o destinando ese polvo concreto a recetas con leche y repostería."
+      ],
+      "table": {
+        "caption": "Guía de diagnóstico según el defecto sensorial que notas en taza",
+        "headers": [
+          "Síntoma en taza",
+          "Causa probable",
+          "Solución inmediata",
+          "¿Se puede aprovechar el té?"
+        ],
+        "rows": [
+          [
+            "Amargor punzante y lengua seca",
+            "Agua a más de 85–90 °C",
+            "Bajar agua a 72–76 °C",
+            "Sí, totalmente recuperable"
+          ],
+          [
+            "Sabor muy intenso y áspero",
+            "Exceso de dosis (4–5 g en 60 ml)",
+            "Pesar 2 g en 70 ml de agua",
+            "Sí, ajusta gramos y agua"
+          ],
+          [
+            "Amargo aunque uses agua fría",
+            "Grado culinario bebido solo",
+            "Añadir leche de avena o usar en cocina",
+            "Sí, ideal para latte o bizcochos"
+          ],
+          [
+            "Olor a pescado rancio y color marrón",
+            "Polvo oxidado o muy viejo",
+            "Descartar y comprar lata opaca fresca",
+            "No recomendable para beber solo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-entre-umami-y-rancio",
+      "heading": "Cómo distinguir el buen umami del matcha de un té en mal estado",
+      "paragraphs": [
+        "Quien prueba el matcha japonés por primera vez esperando un sabor neutro como el del té verde en bolsita suele sorprenderse por su potencia vegetal. Un ceremonial auténtico tiene cuerpo, un punto salino-dulce parecido al caldo dashi o a las espinacas tiernas al vapor, y un final limpio que invita a otro sorbo.",
+        "En cambio, un té en mal estado raspa la garganta (astringencia agresiva), deja una película polvorienta amarga en el centro de la lengua y huele a heno viejo. Si al abrir la lata ves un polvo verde eléctrico vibrante (tono jade o esmeralda) y huele fresco y ligeramente dulce, el té está perfecto: el fallo está en tu agua o en la dosis."
+      ],
+      "callout": {
+        "label": "Prueba del algodón en 10 segundos",
+        "text": "Pon una pizca de tu matcha en un plato blanco bajo luz natural. Si el color es verde vivo brillante, tu té es fresco y solo necesitas bajar la temperatura del agua a 75 °C. Si es verde amarillento o caqui apagado, está oxidado o es culinario básico."
+      }
+    },
+    {
+      "id": "como-salvar-un-matcha-demasiado-fuerte",
+      "heading": "Cómo aprovechar un bote de matcha que te resulta demasiado amargo",
+      "paragraphs": [
+        "Si compraste por error un matcha culinario o un ceremonial de perfil muy intenso que no disfrutas solo con agua, no hace falta tirarlo. Las grasas y proteínas de la leche entera, la leche de avena barista o la leche de coco neutralizan parte de los polifenoles responsables de la astringencia.",
+        "Otra salida excelente es la extracción en frío (cold brew o iced matcha) con agua a 10–15 °C y un toque de limón o zumo de yuzu, o bien integrarlo en repostería (bizcochos, tortitas, pudin de chía o crema pastelera), donde la mantequilla y el dulzor de la masa redondean su carácter vegetal."
+      ]
+    },
+    {
+      "id": "conservacion-para-evitar-que-se-oxide",
+      "heading": "Cómo conservar el matcha abierto para que mantenga su dulzor",
+      "paragraphs": [
+        "El matcha molido tiene una superficie de exposición al oxígeno miles de veces mayor que la hoja entera de sencha. Desde que rompes el sello hermético, tienes unos 45 a 60 días de frescura máxima si lo guardas en su lata opaca bien cerrada, en un armario fresco y seco lejos de los fogones.",
+        "Si compras latas grandes de 80–100 gramos y tardas más de dos meses en acabarlas, guarda las bolsas cerradas en el frigorífico, pero recuerda sacar la lata unos 20 minutos antes de abrirla para evitar que la humedad del aire condense sobre el polvo frío y forme grumos permanentes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El matcha ecológico sabe más amargo o más a algas?",
+      "answer": "Algunas cosechas ecológicas tienen menos L-teanina y algo más de catequinas que los cultivos convencionales intensivos, por lo que resultan ligeramente más herbales y secos. Sin embargo, un buen matcha bio de primera cosecha preparado a 74 °C no debe saber a pescado."
+    },
+    {
+      "question": "¿Por qué mi matcha de supermercado sabe amargo aunque lo haga con leche?",
+      "answer": "Muchos matchas económicos de gran superficie proceden de hojas de cosecha tardía (bancha) o de origen no japonés, con muy baja L-teanina y alta carga de taninos. Solo funcionan con bastante endulzante o en repostería."
+    },
+    {
+      "question": "¿Cuánto tiempo dura el matcha sin ponerse amargo una vez abierto?",
+      "answer": "Lo ideal es consumirlo en 1 a 2 meses tras abrir el envase. A partir del tercer o cuarto mes, aunque no caduque sanitariamente, pierde el dulzor fresco y se vuelve más plano y amargo."
+    },
+    {
+      "question": "¿Añadir una pizca de sal o bicarbonato quita el amargor?",
+      "answer": "No alteres el pH del té con bicarbonato porque destruirías los antioxidantes y cambiarías el color. La forma correcta de quitar el amargor es bajar el agua a 72–75 °C y medir 2 gramos en lugar de echarlo a ojo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hervidores-control-temperatura-matcha",
+    "mejores-basculas-precision-latas-hermeticas-matcha",
+    "mejores-termos-vasos-llevar-matcha",
+    "fellow-stagg-ekg-hervidor-temperatura-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

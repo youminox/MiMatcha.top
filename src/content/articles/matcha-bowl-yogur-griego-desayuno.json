@@ -1,0 +1,195 @@
+{
+  "id": 252,
+  "slug": "matcha-bowl-yogur-griego-desayuno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Matcha Bowl con Yogur Griego, Granola y Fruta Fresca",
+  "metaDescription": "El desayuno viral saludable en 3 minutos: cómo integrar el matcha en yogur griego espeso sin grumos y mejores toppings energéticos.",
+  "primaryKeyword": "matcha bowl desayuno receta",
+  "secondaryKeywords": [
+    "matcha bowl desayuno receta guia",
+    "te matcha japones matcha bowl desayuno",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver matcha bowl desayuno receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Culinario Premium o Ceremonial Diario",
+    "waterTemp": "65–70 °C (solo 10 ml para pasta)",
+    "gramsPerCup": "2 g por 200 g de yogur",
+    "costPerCup": "~0,95 € por bowl"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar un Matcha Bowl de yogur griego en tres minutos sin que queden grumos secos, nunca espolvorees el té directamente sobre el yogur frío: tamiza 2 gramos de matcha y mézclalos primero con una cucharada (10 ml) de agua tibia o miel líquida hasta formar una pasta lisa, e intégrala después con movimientos envolventes en 200 g de yogur griego natural.",
+  "products": [
+    {
+      "name": "Naoki Matcha Superior Blend (40 g)",
+      "badge": "Ideal para yogur sin azúcar",
+      "bestFor": "Lograr un verde intenso y sabor suave que no amargue el lácteo ácido",
+      "category": "Matcha Ceremonial Blend",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g (20 desayunos)",
+      "costPerCupEstimate": "~0,95 € / bowl",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Sabor redondo con muy poca astringencia",
+        "Color verde jade brillante al mezclarse con yogur blanco",
+        "Molienda fina de rápida dispersión",
+        "Origen japonés certificado"
+      ],
+      "pros": [
+        "No requiere añadir mucha miel para equilibrar el sabor del té",
+        "Tiñe el yogur griego en un tono verde pastel espectacular",
+        "Disponible de forma estable en Amazon"
+      ],
+      "cons": [
+        "Formato pequeño de 40 g si lo usas todos los días para toda la familia",
+        "Conviene tamizarlo antes de hacer la pasta previa"
+      ],
+      "analysis": "En un matcha bowl de yogur griego el té se toma frío y apenas lleva ingredientes que tapen su sabor, más allá de la acidez láctica del yogur. Un polvo culinario barato aportaría un tono apagado y un amargor seco poco agradable, mientras que Naoki Superior Blend conserva ese verde vivo de primera cosecha y aporta notas dulces que combinan de maravilla con frutos rojos y granola.",
+      "queryES": "Naoki Matcha Superior Blend ceremonial",
+      "queryUS": "Naoki Matcha Superior Blend ceremonial"
+    },
+    {
+      "name": "MatchaDNA Tamiz Fino de Acero Inoxidable",
+      "badge": "Básico para textura sedosa",
+      "bestFor": "Tamizar los 2 g de matcha en cinco segundos sobre el bol del desayuno",
+      "category": "Accesorios de Matcha",
+      "originOrMaterial": "Acero inoxidable 304",
+      "gradeOrType": "Tamiz manual de malla fina",
+      "weightOrCapacity": "7 cm de diámetro",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Malla fina calibrada para polvo de 5–15 micras",
+        "Apto para lavavajillas",
+        "Mango corto cómodo para bols de desayuno",
+        "Durabilidad indefinida"
+      ],
+      "pros": [
+        "Elimina las bolitas compactadas antes de tocar el yogur",
+        "Ocupa el espacio de una cuchara en el cajón",
+        "Muy económico"
+      ],
+      "cons": [
+        "No incluye espátula empujadora",
+        "Requiere un gesto suave para no levantar nube"
+      ],
+      "analysis": "Cuando mezclas matcha en una base densa como el yogur griego (en lugar de batirlo en agua con chasen), tamizar el polvo antes se vuelve obligatorio: cualquier grumo seco que caiga al yogur quedará encapsulado y difícil de romper con una cuchara normal.",
+      "queryES": "MatchaDNA tamiz fino acero matcha",
+      "queryUS": "MatchaDNA stainless steel matcha sifter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-matcha-bowl-es-tan-saciante",
+      "heading": "Por qué funciona tan bien el yogur griego con matcha por la mañana",
+      "paragraphs": [
+        "Combinar 200 gramos de yogur griego auténtico (rico en proteína y grasa láctea) con 2 gramos de té matcha crea un desayuno completo en tres minutos sin encender el fuego. La proteína ralentiza el vaciado gástrico y evita picos de glucosa a media mañana.",
+        "Al mismo tiempo, las grasas del yogur ayudan a vehicular las catequinas del té verde y suavizan cualquier nota astringente en el paladar, ofreciendo una energía limpia y sostenida gracias al binomio cafeína más L-teanina."
+      ]
+    },
+    {
+      "id": "metodo-de-integracion-sin-grumos",
+      "heading": "El truco de la pasta previa para integrarlo en 15 segundos",
+      "paragraphs": [
+        "El error típico es echar la cucharadita de matcha directamente encima del yogur frío y remover con cuchara. El resultado suele ser un yogur moteado con grumos verdes amargos y polvo pegado a los bordes.",
+        "La solución toma diez segundos: tamiza 2 gramos de matcha en un vasito o en el fondo del propio bol vacío, añade solo 10 ml de agua tibia (65–70 °C) o 1 cucharadita de miel fluida y remueve con el dorso de la cuchara hasta lograr una crema verde brillante sin grumos. Añade entonces los 200 g de yogur griego frío y mezcla suavemente."
+      ],
+      "callout": {
+        "label": "Versión alta en proteína extra",
+        "text": "Si quieres llevar el bowl a 30–35 g de proteína, mezcla primero el yogur con 15 g de proteína whey neutra o de vainilla y añade la pasta de matcha al final para que no cambie el color."
+      }
+    },
+    {
+      "id": "combinaciones-de-toppings-y-calorias",
+      "heading": "Mejores combinaciones de toppings y tabla nutricional orientativa",
+      "paragraphs": [
+        "Un bowl equilibrado juega con tres elementos sobre la base verde: fruta fresca ácida para aportar frescor, un toque crujiente de granola o frutos secos, y una grasa saludable o semilla."
+      ],
+      "table": {
+        "caption": "Tres versiones de Matcha Bowl según tu objetivo de mañana",
+        "headers": [
+          "Estilo de bowl",
+          "Toppings principales",
+          "Perfil de sabor",
+          "Energía aprox."
+        ],
+        "rows": [
+          [
+            "Clásico antioxidante",
+            "Arándanos, frambuesas, 30 g granola sin azúcar",
+            "Ácido, fresco y crujiente",
+            "~340 kcal"
+          ],
+          [
+            "Post-entreno alto en proteína",
+            "Plátano en rodajas, 15 g crema de almendra, semillas de cáñamo",
+            "Cremoso y dulce natural",
+            "~430 kcal"
+          ],
+          [
+            "Tropical ligero",
+            "Mango, kiwi, lascas de coco tostado y chía",
+            "Refrescante y aromático",
+            "~310 kcal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-yogur-elegir-griego-vs-vegetal",
+      "heading": "Yogur griego tradicional frente a skyr o yogur de coco",
+      "paragraphs": [
+        "El yogur griego natural con un 8–10 % de materia grasa da la textura más sedosa y untuosa al mezclarse con el matcha, atenuando mejor la acidez. Si prefieres menos calorías y más proteína, el skyr islandés funciona genial, aunque es algo más ácido y agradece media cucharadita extra de sirope de arce.",
+        "En opción 100 % vegetal, elige un yogur de soja estilo griego espeso o un yogur de coco denso; los yogures vegetales muy líquidos pierden consistencia en cuanto añades los 10 ml de agua de la pasta previa."
+      ],
+      "bullets": [
+        "Evita yogures azucarados de sabores (fresa o limón) que chocan con las notas herbales del té.",
+        "Si usas miel o sirope de agave, mézclalo junto con la pasta de matcha para repartir el dulzor por igual."
+      ]
+    },
+    {
+      "id": "variante-bowl-con-hielo-o-preparado-noche-anterior",
+      "heading": "¿Se puede dejar preparado la noche anterior?",
+      "paragraphs": [
+        "Puedes dejar la base de yogur mezclada con el matcha en un tarro tapado en la nevera durante la noche para ganar tiempo por la mañana, aunque el color verde perderá un punto de brillo frente al recién mezclado.",
+        "Eso sí, añade siempre la granola, los frutos secos y la fruta cortada justo antes de comer para que no se reblandezcan con la humedad del yogur."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hace falta usar matcha ceremonial para un bowl de yogur?",
+      "answer": "No es obligatorio un ceremonial de gama alta, pero sí conviene usar al menos un ceremonial diario o un culinario premium de primera calidad. Los polvos culinarios muy baratos dejan un sabor amargo y terroso en frío."
+    },
+    {
+      "question": "¿Puedo mezclar el matcha directamente en el yogur sin agua?",
+      "answer": "Se puede, pero cuesta mucho más trabajo deshacer las bolitas secas con cuchara. Usar apenas una cucharadita de agua tibia o miel líquida ahorra tiempo y garantiza cero grumos."
+    },
+    {
+      "question": "¿Cuántos gramos de matcha son seguros en el desayuno?",
+      "answer": "Una dosis de 2 gramos (una cucharadita rasa) aporta unos 60–70 mg de cafeína, una cantidad moderada y muy cómoda para empezar el día."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

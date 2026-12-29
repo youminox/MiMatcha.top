@@ -1,0 +1,256 @@
+{
+  "id": 335,
+  "slug": "matcha-and-co-vs-matchaflix",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "matcha-ceremonial-origenes",
+  "title": "Matcha & CO vs Matchaflix: Comparativa Real en Amazon",
+  "metaDescription": "Enfrentamos Uji (Matcha & CO) contra Kagoshima (Matchaflix): dulzor umami, kits de iniciación, opciones con sabores y precio por gramo.",
+  "primaryKeyword": "matcha and co vs matchaflix",
+  "secondaryKeywords": [
+    "matcha and co vs matchaflix amazon",
+    "matcha & co ceremonial",
+    "matcha ceremonial origenes"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar matcha and co vs matchaflix con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Matcha & CO Ceremonial",
+    "Matchaflix Ceremonial"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Uji, Kioto vs Kagoshima (Japón)",
+    "grade": "Ceremonial Ecológico",
+    "waterTemp": "75 °C",
+    "gramsPerCup": "2 g / 65–200 ml",
+    "costPerCup": "1,00 € – 1,30 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1405,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Matcha & CO (origen Uji, Kioto) destaca por su perfil clásico más equilibrado, su mayor presencia en matcha latte y una gama funcional sólida con colágeno y accesorios. Matchaflix (origen Kagoshima) brilla por su suavidad dulce muy amable para principiantes, un precio ligeramente inferior en sus bolsas de 30 g y una oferta divertida de matcha con sabores naturales como vainilla o fresa.",
+  "comparisonTable": {
+    "caption": "Matcha & CO vs Matchaflix en Amazon España",
+    "headers": [
+      "Marca / Modelo",
+      "Origen japonés",
+      "Formato base",
+      "Coste / taza (2 g)",
+      "Perfil sensorial",
+      "Catálogo destacado"
+    ],
+    "rows": [
+      [
+        "Matcha & CO Original 30 g",
+        "Uji, Kioto",
+        "Lata 30 g",
+        "~1,25 €",
+        "Vegetal limpio, equilibrado",
+        "Matcha puro, colágeno, kits"
+      ],
+      [
+        "Matchaflix Ceremonial 30 g",
+        "Kagoshima",
+        "Lata / Doypack 30 g",
+        "~1,05 €",
+        "Suave, dulce, baja astringencia",
+        "Matcha puro, sabores, sets"
+      ],
+      [
+        "Matcha & CO Set Iniciación",
+        "Uji, Kioto",
+        "30 g + chasen + cuchara",
+        "Kit completo",
+        "Equilibrado",
+        "Caja regalo cuidada"
+      ],
+      [
+        "Matchaflix Sabores (Vainilla/Fresa)",
+        "Kagoshima + aroma natural",
+        "Bolsa 30 g",
+        "~1,15 €",
+        "Dulce aromatizado sin azúcar",
+        "Ideal iced latte rápido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Matcha & CO Té Matcha Ecológico 30 g (Uji)",
+      "badge": "Mejor perfil clásico de Uji",
+      "bestFor": "Quienes buscan un sabor japonés tradicional de Uji con lata metálica desde el primer día",
+      "category": "Matcha Ceremonial Ecológico",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Ecológico",
+      "weightOrCapacity": "30 g (15 tazas)",
+      "costPerCupEstimate": "~1,25 € / taza",
+      "priceRange": "17 € – 20 €",
+      "keySpecs": [
+        "Cultivo ecológico certificado en Uji, Kioto",
+        "Lata metálica opaca de 30 g",
+        "Buen cuerpo para combinar con leche vegetal",
+        "Marca consolidada con línea funcional y accesorios"
+      ],
+      "pros": [
+        "Sabor a té verde más complejo y estructurado en latte",
+        "Lata metálica resistente incluida en el formato básico",
+        "Muy fácil de encontrar con envío Prime en España"
+      ],
+      "cons": [
+        "Ligeramente más caro por gramo que Matchaflix en ofertas",
+        "No ofrece tanta variedad de sabores aromatizados"
+      ],
+      "analysis": "Matcha & CO representa la apuesta segura en España gracias a su origen en Uji. Ese terroir aporta una base vegetal más definida y un aroma ligeramente más profundo que permite que el té se note con claridad cuando preparas un iced matcha latte con leche de avena. Además, su lata metálica protege muy bien el polvo desde el primer uso y su catálogo paralelo (colágeno, batidores eléctricos, chawan) facilita equiparse en la misma marca.",
+      "queryES": "Matcha and CO te matcha ecologico 30g",
+      "queryUS": "Matcha and CO organic matcha 30g"
+    },
+    {
+      "name": "Matchaflix Té Matcha Ceremonial 30 g (Kagoshima)",
+      "badge": "Más suave y económico para empezar",
+      "bestFor": "Principiantes que temen el amargor o buscan opciones con sabores naturales sin azúcar",
+      "category": "Matcha Ceremonial Económico",
+      "originOrMaterial": "Kagoshima (Japón)",
+      "gradeOrType": "Ceremonial Ecológico",
+      "weightOrCapacity": "30 g (15 tazas)",
+      "costPerCupEstimate": "~1,05 € / taza",
+      "priceRange": "14 € – 18 €",
+      "keySpecs": [
+        "Origen volcánico en Kagoshima (sur de Japón)",
+        "Cultivo ecológico certificado",
+        "Perfil muy suave con mínima astringencia",
+        "Catálogo amplio con variantes de vainilla, fresa o mango"
+      ],
+      "pros": [
+        "Precio habitual algo más bajo que Matcha & CO",
+        "Entrada muy dulce y amable si vienes del café con leche",
+        "Sus versiones con sabores facilitan dejar el azúcar"
+      ],
+      "cons": [
+        "Menos carácter vegetal si lo mezclas con mucha leche",
+        "El formato básico suele venir en bolsa doypack en lugar de lata"
+      ],
+      "analysis": "Matchaflix ha crecido rápido en España gracias a una estrategia muy clara: hacer el matcha accesible y divertido para quien empieza. Su té ceremonial de Kagoshima es naturalmente más ligero y menos astringente que los perfiles de Uji, lo que reduce el rechazo inicial al sabor verde. Si además te atraen los iced lattes de vainilla o fresa sin añadir siropes calóricos, sus líneas aromatizadas funcionan sorprendentemente bien.",
+      "queryES": "Matchaflix te matcha ceremonial 30g",
+      "queryUS": "Matchaflix ceremonial matcha 30g"
+    },
+    {
+      "name": "Matcha & CO Kit de Iniciación (Matcha 30 g + Chasen + Chashaku)",
+      "badge": "Mejor set completo de regalo",
+      "bestFor": "Regalar o estrenar ceremonia completa en casa con estética cuidada",
+      "category": "Kits de Matcha",
+      "originOrMaterial": "Uji (Japón) + Bambú natural",
+      "gradeOrType": "Kit Ceremonial Completo",
+      "weightOrCapacity": "30 g + accesorios",
+      "costPerCupEstimate": "Kit completo",
+      "priceRange": "34 € – 42 €",
+      "keySpecs": [
+        "Incluye lata de 30 g de matcha ceremonial Uji",
+        "Batidor tradicional chasen de bambú",
+        "Cuchara medidora chashaku",
+        "Presentación en caja rígida lista para regalo"
+      ],
+      "pros": [
+        "Calidad homogénea en té y utensilios",
+        "Muy valorado como regalo listo para usar",
+        "Ahorra frente a comprar las piezas sueltas de marca"
+      ],
+      "cons": [
+        "No incluye cuenco chawan en el set básico de tres piezas",
+        "Si ya tienes batidor eléctrico, no necesitas el kit"
+      ],
+      "analysis": "Tanto Matcha & CO como Matchaflix venden kits de inicio en Amazon, pero el acabado de los sets de Matcha & CO suele destacar por su presentación minimalista y la lata metálica incluida. Es una compra muy cómoda si quieres empezar con el ritual del batidor de bambú sin buscar cada accesorio por separado.",
+      "queryES": "Matcha and CO kit iniciacion matcha",
+      "queryUS": "Matcha and CO matcha starter kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "uji-vs-kagoshima-diferencia-en-taza",
+      "heading": "Uji (Matcha & CO) frente a Kagoshima (Matchaflix): qué cambia en el sabor",
+      "paragraphs": [
+        "La diferencia fundamental entre ambas marcas españolas está en la región japonesa de origen. Matcha & CO trabaja con hojas de Uji (Kioto), cuna histórica del té ceremonial, que tienden a ofrecer un cuerpo vegetal más redondo, notas ligeramente marinas y un color verde esmeralda profundo.",
+        "Matchaflix apuesta por Kagoshima, en el sur volcánico de Japón. Gracias a su clima más cálido y soleado, los tés de Kagoshima suelen tener una entrada más ligera, un dulzor suave inmediato y menos astringencia seca, aunque con menor persistencia aromática."
+      ],
+      "bullets": [
+        "Matcha & CO (Uji): más cuerpo, mejor presencia en latte, perfil clásico.",
+        "Matchaflix (Kagoshima): más suave y ligero, ideal para paladares nuevos.",
+        "Ambos ofrecen certificación ecológica europea sin pesticidas."
+      ]
+    },
+    {
+      "id": "gama-de-productos-y-sabores",
+      "heading": "Catálogo: té puro y colágeno frente a matchas con sabores",
+      "paragraphs": [
+        "Aunque ambas marcas compiten en el mismo segmento de Amazon España, sus catálogos se han especializado en direcciones distintas. Matcha & CO ha desarrollado una línea funcional muy fuerte (matcha con colágeno marino/bovino, adaptógenos, espumadores eléctricos y latas de 80 g).",
+        "Matchaflix, por su parte, ha ganado muchísimo público joven con sus matchas saborizados (vainilla, fresa, coco, mango o chocolate blanco) elaborados con aromas naturales sin azúcar añadido, pensados para preparar iced lattes rápidos con un toque diferente."
+      ],
+      "callout": {
+        "label": "Si quieres sabores sin perder pureza",
+        "text": "Para beber solo con agua compra siempre la versión ceremonial 100 % pura sin aromas; reserva los matchas con sabores únicamente para bebidas frías con leche."
+      }
+    },
+    {
+      "id": "envase-y-conservacion-lata-vs-bolsa",
+      "heading": "Envase: lata metálica frente a bolsa doypack",
+      "paragraphs": [
+        "En el formato estándar de 30 gramos, Matcha & CO incluye una lata metálica opaca que protege el té frente a golpes y facilita dosificar cada mañana sin manchar cierres.",
+        "Matchaflix comercializa muchos de sus formatos de 30 gramos en bolsa doypack opaca (aunque también dispone de latas en packs y formatos superiores). La bolsa ocupa menos espacio y abarata el precio final unos 2–3 €, pero conviene guardarla bien cerrada en un armario oscuro."
+      ]
+    },
+    {
+      "id": "precio-por-gramo-y-kits",
+      "heading": "Precio por gramo y relación calidad-precio en kits",
+      "paragraphs": [
+        "En formato individual de 30 gramos, Matchaflix suele situarse entre 14 y 18 € (aprox. 1,05 € por taza), mientras que Matcha & CO se mueve entre 17 y 20 € (aprox. 1,25 € por taza).",
+        "En los kits de iniciación con chasen y cuchara ocurre algo parecido: Matchaflix suele ofrecer packs muy agresivos en precio, mientras Matcha & CO prioriza una presentación más sobria y envase metálico rígido."
+      ]
+    },
+    {
+      "id": "veredicto-matcha-and-co-o-matchaflix",
+      "heading": "Cuál comprar hoy: Matcha & CO o Matchaflix",
+      "paragraphs": [
+        "Elige Matcha & CO si valoras el origen clásico de Uji, quieres lata metálica desde el primer pedido o buscas un matcha con suficiente cuerpo para lattes sin azúcar.",
+        "Elige Matchaflix si buscas el precio más ajustado para iniciarte sin amargor gracias al perfil de Kagoshima, o si te apetece probar iced lattes aromatizados de vainilla o fresa sin calorías extra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para decidir entre Matcha & CO y Matchaflix",
+    "paragraphs": [
+      "Ambas marcas son puertas de entrada muy dignas al matcha japonés ecológico en España. Si prefieres un sabor algo más intenso y tradicional de Kioto, quédate con Matcha & CO.",
+      "Si es tu primera vez con el té verde en polvo, buscas suavidad extrema o quieres experimentar con sabores naturales en leche fría, Matchaflix te lo pondrá muy fácil gastando un poco menos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es más dulce de forma natural: Matcha & CO o Matchaflix?",
+      "answer": "Matchaflix (procedente de Kagoshima) resulta ligeramente más suave y fácil de beber para principiantes, mientras que Matcha & CO (Uji) tiene un perfil vegetal algo más profundo."
+    },
+    {
+      "question": "¿Los matchas de sabores de Matchaflix llevan azúcar?",
+      "answer": "No, sus versiones aromatizadas emplean aromas naturales sin azúcar ni edulcorantes añadidos, aunque conviene revisar la etiqueta de cada variante concreta."
+    },
+    {
+      "question": "¿Cuál se disuelve mejor?",
+      "answer": "Ambos tienen una molienda fina correcta; tamizando los 2 gramos antes de batir con agua a 75 °C se disuelven sin problemas."
+    },
+    {
+      "question": "¿Cuál compensa más en formato grande?",
+      "answer": "Ambas marcas ofrecen bolsas ahorro de 80–100 g o packs múltiples que rebajan el coste por taza por debajo del euro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-ceremonial-calidad-precio",
+    "mejores-marcas-te-matcha-japones-amazon",
+    "mejores-te-matcha-ecologicos-certificados-bio",
+    "ippodo-tea-sayaka-matcha-ceremonial",
+    "mejores-te-matcha-latte-culinario"
+  ]
+}

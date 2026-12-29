@@ -1,0 +1,208 @@
+{
+  "id": 60,
+  "slug": "como-medir-80-grados-agua-sin-termometro-yuzamashi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "temperatura-conservacion-matcha",
+  "title": "Cómo Lograr Agua a 75–80 °C sin Termómetro (Técnica Yuzamashi)",
+  "metaDescription": "Método japonés de trasvase entre tazas (cada paso baja ~8–10 °C) y tiempos exactos de reposo tras hervir en hervidor o cazo.",
+  "primaryKeyword": "como saber si el agua esta a 80 grados sin termometro",
+  "secondaryKeywords": [
+    "como saber si el agua esta a 80 grados sin termometro guia",
+    "te matcha japones como saber si",
+    "temperatura conservacion matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver como saber si el agua esta a 80 grados sin termometro con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Tradición japonesa (Uji / Kioto)",
+    "grade": "Ceremonial y Latte",
+    "waterTemp": "75–80 °C por trasvase",
+    "gramsPerCup": "2 g / 65 ml",
+    "costPerCup": "~1,00 € en casa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para bajar agua recién hervida (100 °C) hasta 75–80 °C sin termómetro, aplica la técnica japonesa del trasvase (yuzamashi): pasa el agua de un vaso a otro a temperatura ambiente y luego a tu cuenco; cada cambio de recipiente frío absorbe unos 8–10 °C, dejándola en ~80 °C tras dos trasvases o en ~75 °C tras tres. Si prefieres esperar en el mismo hervidor, deja la tapa abierta entre 4 y 5 minutos tras el hervor.",
+  "products": [
+    {
+      "name": "Jarra Enfriadora Yuzamashi de Cerámica Japonesa (250–300 ml)",
+      "badge": "Método tradicional",
+      "bestFor": "Enfriar agua de 100 °C a 75–80 °C en segundos y verter con precisión",
+      "category": "Accesorios Ceremoniales",
+      "originOrMaterial": "Cerámica gres / porcelana japonesa",
+      "gradeOrType": "Cuenco con pico vertedor (Katakuchi)",
+      "weightOrCapacity": "250–300 ml",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "18 € – 32 €",
+      "keySpecs": [
+        "Diseño abierto sin tapa para disipar vapor al instante",
+        "Paredes de cerámica que absorben calor de forma uniforme",
+        "Pico vertedor antigoteo para dosificar 60 ml",
+        "Apto también para batir matcha y servir en vaso con hielo"
+      ],
+      "pros": [
+        "Elimina la espera de 5 minutos junto al hervidor",
+        "Sirve tanto para enfriar agua como para preparar la mezcla",
+        "No lleva electrónica ni pilas que puedan fallar"
+      ],
+      "cons": [
+        "Pieza frágil si recibe golpes",
+        "El primer trasvase requiere cierta práctica para no perder demasiado calor en invierno"
+      ],
+      "analysis": "En la cultura japonesa del té verde, el yuzamashi nació siglos antes de que existieran los hervidores digitales. Es simplemente una jarrita abierta de cerámica con pico vertedor cuya función es recibir el agua hirviendo, absorber parte de su energía térmica y permitir que el vapor escape rápido por su boca ancha. Un solo trasvase desde el hervidor al yuzamashi reduce el agua de 100 °C a unos 88–90 °C; al verterla después en el chawan de cerámica, la temperatura queda clavada entre 76 °C y 80 °C. Además, resulta comodísimo para preparar iced matcha latte en verano.",
+      "queryES": "yuzamashi jarra ceramica te japones",
+      "queryUS": "japanese yuzamashi tea cooling pitcher"
+    },
+    {
+      "name": "Termómetro Digital de Lectura Instantánea para Cocina",
+      "badge": "Comprobación rápida",
+      "bestFor": "Calibrar tus tiempos y vasos la primera semana por menos de 15 €",
+      "category": "Medición y Precisión",
+      "originOrMaterial": "Sonda de acero inoxidable",
+      "gradeOrType": "Lectura en 2–3 segundos (-50 °C a 300 °C)",
+      "weightOrCapacity": "Portátil",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "11 € – 17 €",
+      "keySpecs": [
+        "Sonda fina de acero apta para agua, leche y almíbar",
+        "Pantalla retroiluminada con retención de lectura (Hold)",
+        "Imán trasero para guardarlo en la campana o nevera",
+        "Precisión de ±0,5 °C en el rango de 60–90 °C"
+      ],
+      "pros": [
+        "Te sirve igual para el agua del matcha que para la leche del latte",
+        "Inversión mínima frente a un hervidor con control PID",
+        "Te enseña exactamente cuánto enfría cada taza de tu casa"
+      ],
+      "cons": [
+        "Requiere pila de botón o AAA",
+        "Debes acordarte de medir antes de verter sobre el polvo"
+      ],
+      "analysis": "Si quieres dominar la temperatura sin gastar en un hervidor nuevo, un termómetro digital de sonda de cocina es el mejor puente de aprendizaje. Durante tres o cuatro mañanas mides cuánto tarda tu hervidor en bajar a 75 °C con la tapa abierta o cuántos grados pierde el agua al pasar por tu taza favorita. Una vez memorizas ese comportamiento (por ejemplo, «en esta jarra son dos trasvases»), ya puedes guardar el termómetro y repetir la rutina de memoria con total fiabilidad.",
+      "queryES": "termometro cocina digital lectura instantanea",
+      "queryUS": "instant read digital kitchen thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-la-tecnica-yuzamashi",
+      "heading": "La técnica japonesa del yuzamashi: bajar 10 °C por cada trasvase",
+      "paragraphs": [
+        "En Japón, la palabra yuzamashi designa tanto al recipiente enfriador como al propio gesto de pasar agua caliente de un cuenco a otro para reducir su temperatura de manera predecible. Cada vez que viertes un volumen pequeño de agua (80–150 ml) en una taza o jarra a temperatura ambiente (~20 °C), ocurren dos fenómenos físicos simultáneos: el agua cede calor a las paredes de cerámica y el chorro fino en contacto con el aire libera vapor rápidamente.",
+        "De forma práctica, cada trasvase a un recipiente vacío y seco reduce la temperatura entre 8 °C y 10 °C. Por tanto, partiendo de agua recién hervida a 100 °C, solo necesitas dos cambios de recipiente para situarte en torno a 80 °C, o tres cambios para alcanzar unos 72–75 °C ideales para matcha ceremonial."
+      ],
+      "bullets": [
+        "Paso 0 (Hervidor o cazo): agua en ebullición a 100 °C.",
+        "Trasvase 1 (a vaso o jarra auxiliar): baja a ~88–90 °C.",
+        "Trasvase 2 (a segunda taza o chawan): baja a ~78–80 °C.",
+        "Trasvase 3 (opcional para ceremonial delicado): baja a ~72–75 °C."
+      ]
+    },
+    {
+      "id": "tiempos-de-reposo-en-hervidor-o-cazo",
+      "heading": "Tiempos exactos de reposo si no quieres usar otros vasos",
+      "paragraphs": [
+        "Si prefieres no manchar recipientes adicionales, puedes dejar que el agua repose en el propio hervidor o cazo tras apagar el fuego. Eso sí, el tiempo varía mucho según la cantidad de agua que hayas calentado y según si dejas la tapa abierta o cerrada.",
+        "Un litro de agua con la tapa puesta tarda casi 12 minutos en bajar de 100 °C a 80 °C. En cambio, si hierves solo 250 ml y abres la tapa por completo nada más apagarlo, el enfriamiento se acelera drásticamente."
+      ],
+      "table": {
+        "caption": "Tiempo aproximado para bajar de 100 °C a 75–80 °C según volumen y método",
+        "headers": [
+          "Método / Volumen",
+          "Estado de la tapa",
+          "Tiempo para ~80 °C",
+          "Tiempo para ~75 °C"
+        ],
+        "rows": [
+          [
+            "Trasvase doble (100 ml)",
+            "Recipiente abierto",
+            "15–20 segundos",
+            "30–40 segundos (3.er paso)"
+          ],
+          [
+            "Cazo pequeño (250 ml)",
+            "Destapado",
+            "3 minutos",
+            "4 minutos y medio"
+          ],
+          [
+            "Hervidor eléctrico (500 ml)",
+            "Tapa abierta",
+            "5 minutos",
+            "7 minutos"
+          ],
+          [
+            "Hervidor lleno (1 litro)",
+            "Tapa cerrada",
+            "12–14 minutos",
+            "18–20 minutos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "senales-visuales-en-el-cazo-antes-de-hervir",
+      "heading": "Señales visuales en un cazo: cómo parar el fuego justo a 80 °C",
+      "paragraphs": [
+        "También puedes detener el calentamiento antes de llegar a la ebullición observando las burbujas en un cazo abierto (lo que en la tradición china y japonesa llaman «ojos de pez» y «ojos de cangrejo»). Entre los 70 °C y los 75 °C aparecen burbujas diminutas pegadas al fondo y a las paredes del cazo que aún no suben.",
+        "Cuando esas burbujas alcanzan el tamaño de la cabeza de un alfiler y empiezan a desprenderse en hilos finos hacia la superficie, acompañado de un ligero zumbido previo al hervor y vapor suave pero continuo, el agua ronda los 78–82 °C. Apaga el fuego en ese instante y úsala."
+      ],
+      "callout": {
+        "label": "Truco visual infalible",
+        "text": "En cuanto veas burbujas grandes rompiendo la superficie (hervor franco), ya estás a 100 °C. Si te pasaste, apaga el fuego y añade un chorrito de agua fría del tiempo (aproximadamente 1 parte fría por cada 3 partes hirviendo) para bajar al instante a ~78 °C."
+      }
+    },
+    {
+      "id": "metodo-de-mezcla-con-agua-fria",
+      "heading": "La regla matemática 3 a 1: mezclar agua hirviendo con agua fría",
+      "paragraphs": [
+        "Si necesitas precisión inmediata sin esperar cinco minutos ni tener tres tazas encima de la encimera, utiliza la mezcla proporcional. Agua a 100 °C mezclada con agua a temperatura ambiente (20 °C) en proporción 3:1 da como resultado matemático exacto 80 °C.",
+        "Para preparar una taza estándar de usucha (60–70 ml), echa primero 15–20 ml de agua mineral a temperatura ambiente en tu cuenco con el matcha tamizado —lo justo para formar una pasta verde sin grumos con el batidor— y añade después 50 ml de agua recién hervida. De este modo proteges el té del choque térmico inicial y obtienes 75–80 °C finales."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-enfriar-el-agua",
+      "heading": "Errores comunes que arruinan el cálculo térmico",
+      "paragraphs": [
+        "El fallo más frecuente es calentar dos litros de agua «por si acaso» en un hervidor grande y esperar tres minutos: con tanta masa térmica, el agua seguirá por encima de los 90 °C y quemará tu té matcha. Calienta siempre solo el volumen que vayas a utilizar (200–300 ml como máximo).",
+        "El segundo error es hacer el trasvase usando vasos de cristal muy fino o plástico delgado en lugar de cerámica o vidrio grueso. Los materiales muy finos apenas absorben calor, por lo que cada cambio de vaso bajará solo 4–5 °C en vez de los 8–10 °C habituales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos grados baja el agua cada vez que la cambio de taza?",
+      "answer": "En una taza o cuenco de cerámica estándar a temperatura ambiente (20 °C), cada trasvase reduce la temperatura del agua entre 8 °C y 10 °C aproximadamente."
+    },
+    {
+      "question": "¿Puedo tocar el vaso por fuera para saber si está a 80 °C?",
+      "answer": "Es un indicador poco fiable porque depende del grosor de la cerámica. Como referencia orientativa, a 75–80 °C puedes apoyar la mano en el exterior de una taza de gres durante un par de segundos antes de que queme, pero con vidrio fino quema incluso a 65 °C."
+    },
+    {
+      "question": "¿Es malo hervir el agua dos veces antes de enfriarla?",
+      "answer": "Para uso doméstico ocasional no es peligroso, pero recalentar varias veces la misma agua del hervidor concentra ligeramente las sales minerales y elimina oxígeno disuelto, dejando un sabor algo más plano en tés ceremoniales delicados."
+    },
+    {
+      "question": "¿Funciona la mezcla 3:1 si preparo un matcha latte?",
+      "answer": "Sí, incluso mejor: disuelve 2,5 gramos de matcha en 15 ml de agua del tiempo para hacer una pasta lisa sin grumos, añade 35 ml de agua muy caliente para activar el aroma y termina con la leche caliente a 60–65 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hervidores-control-temperatura-matcha",
+    "mejores-basculas-precision-latas-hermeticas-matcha",
+    "mejores-termos-vasos-llevar-matcha",
+    "fellow-stagg-ekg-hervidor-temperatura-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

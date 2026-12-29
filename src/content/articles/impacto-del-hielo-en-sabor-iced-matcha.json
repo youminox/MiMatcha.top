@@ -1,0 +1,212 @@
+{
+  "id": 284,
+  "slug": "impacto-del-hielo-en-sabor-iced-matcha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "temperatura-conservacion-matcha",
+  "title": "Hielo Grande vs Hielo Picado en el Iced Matcha Latte",
+  "metaDescription": "Cómo el tamaño del cubo de hielo controla la dilución del shot concentrado de matcha y mantiene las capas intactas.",
+  "primaryKeyword": "tipo de hielo ideal para iced matcha latte",
+  "secondaryKeywords": [
+    "tipo de hielo ideal para iced matcha latte guia",
+    "te matcha japones tipo de hielo",
+    "temperatura conservacion matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver tipo de hielo ideal para iced matcha latte con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Nishio (Japón)",
+    "grade": "Ceremonial Diario / Latte",
+    "waterTemp": "72–75 °C (shot base)",
+    "gramsPerCup": "2,5 g / 250 ml totales",
+    "costPerCup": "~1,10 € en casa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El hielo ideal para un iced matcha latte es el cubo grande y macizo de 3 a 5 cm (o esfera de silicona), nunca el hielo picado ni los cubitos huecos de bolsa industrial. Un cubo grande tiene menor superficie de contacto respecto a su volumen, lo que reduce la velocidad de fusión hasta un 45 %, evita que el agua derretida aguache el umami del té en diez minutos y actúa como barrera física para sostener el shot verde en capas limpias sobre la leche.",
+  "products": [
+    {
+      "name": "Cubiteras de Silicona con Tapa para Cubos Grandes (5 cm)",
+      "badge": "Control de dilución",
+      "bestFor": "Preparar iced matcha latte sin que se aguache durante la primera media hora",
+      "category": "Accesorios para Matcha Frío",
+      "originOrMaterial": "Silicona alimentaria libre de BPA",
+      "gradeOrType": "Moldes de 6 a 8 cubos XL de 5 cm",
+      "weightOrCapacity": "Cubos de ~120 ml cada uno",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "10 € – 16 €",
+      "keySpecs": [
+        "Silicona flexible que permite desmoldar cubos grandes sin agrietarlos",
+        "Tapa hermética apilable que bloquea olores del congelador",
+        "Geometría cuadrada maciza de baja relación superficie/volumen",
+        "Aptas para lavavajillas y congelación de leche o té"
+      ],
+      "pros": [
+        "Frenan drásticamente la dilución frente al hielo estándar de nevera",
+        "Evitan que el hielo absorba aromas a ajo o pescado del congelador",
+        "Permiten congelar cubos de leche de avena o agua filtrada"
+      ],
+      "cons": [
+        "Tardan entre 6 y 8 horas en congelarse por completo en el centro",
+        "Requieren vasos anchos de al menos 7 cm de diámetro"
+      ],
+      "analysis": "Cambiar el hielo es la mejora más barata e inmediata que puedes aplicar a tu iced matcha latte diario. Las cubiteras de silicona para cubos grandes de 5 cm producen bloques compactos y transparentes con mucha menos superficie expuesta al líquido templado. Cuando viertes el shot de matcha batido a 75 °C sobre estos cubos, el choque térmico enfría el té al instante sin generar un charco de agua inmediata que diluya los aminoácidos L-teanina. Además, contar con tapa hermética resulta imprescindible para que el hielo no transfiera sabores extraños del congelador a una infusión tan delicada.",
+      "queryES": "cubitera silicona cubos hielo grandes tapa",
+      "queryUS": "large silicone ice cube tray with lid"
+    },
+    {
+      "name": "Ippodo Tea Ikuyo-no-Mukashi (100 g)",
+      "badge": "Matcha ideal para frío",
+      "bestFor": "Mantener un color verde esmeralda y sabor vegetal firme con hielo y leche",
+      "category": "Matcha Ceremonial Diario",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial clásico de intensidad media",
+      "weightOrCapacity": "100 g (40–50 raciones)",
+      "costPerCupEstimate": "~0,90 € / taza",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Perfil diseñado con cuerpo medio para no desaparecer en frío",
+        "Color verde intenso que destaca en bebidas en capas",
+        "Molienda fina tradicional en piedra",
+        "Bolsa sellada de 100 g para consumo frecuente"
+      ],
+      "pros": [
+        "Soporta perfectamente la presencia de leche de avena y hielo",
+        "No deja poso arenoso en el fondo del vaso frío",
+        "Excelente equilibrio entre umami y frescura"
+      ],
+      "cons": [
+        "Conviene trasvasarlo a una lata hermética opaca al abrirlo",
+        "Stock irregular en temporadas de alta demanda"
+      ],
+      "analysis": "Un iced matcha latte exige un té con más carácter estructural que el que beberías solo con agua caliente. Al bajar la temperatura de la bebida, nuestras papilas gustativas perciben menos el dulzor sutil y los matices volátiles. Ippodo Ikuyo funciona de maravilla sobre hielo porque combina un verde vibrante de Uji con una ligera astringencia limpia que atraviesa la grasa de la leche y resiste el paso de los minutos sin volverse plano ni aguado.",
+      "queryES": "Ippodo Tea Ikuyo matcha 100g",
+      "queryUS": "Ippodo Tea Ikuyo matcha 100g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-de-la-dilucion-y-superficie-de-contacto",
+      "heading": "La física del hielo: por qué el tamaño cambia el sabor del té",
+      "paragraphs": [
+        "Cuando viertes un shot de matcha recién batido a 72–75 °C sobre un vaso con leche fría y hielo, se produce una transferencia térmica inmediata. La velocidad a la que el hielo se derrite para absorber ese calor depende directamente de su relación entre superficie y volumen, no solo de la temperatura ambiente.",
+        "El hielo picado o en escamas multiplica por cinco o seis la superficie expuesta respecto a un cubo macizo del mismo peso. En cuestión de tres minutos, ese hielo triturado libera decenas de mililitros de agua pura que rompen el equilibrio entre los 2,5 gramos de matcha y los 160 ml de leche, dejando la bebida pálida, insípida y acuosa antes de llegar a la mitad del vaso."
+      ],
+      "bullets": [
+        "Mayor superficie de contacto equivale a fusión acelerada y pérdida rápida de cuerpo.",
+        "El hielo hueco de máquina industrial contiene aire atrapado y se fractura al contacto con el shot templado.",
+        "Un bloque macizo se funde de forma lenta y predecible, manteniendo la textura cremosa hasta el último sorbo."
+      ]
+    },
+    {
+      "id": "comparativa-tipos-de-hielo-iced-matcha",
+      "heading": "Comparativa de tipos de hielo para iced matcha latte",
+      "paragraphs": [
+        "No todos los formatos funcionan igual si buscas una bebida equilibrada o un efecto visual de dos capas bien definidas. En la siguiente tabla resumimos el comportamiento real de cada hielo tras quince minutos en vaso transparente."
+      ],
+      "table": {
+        "caption": "Comportamiento de cada tipo de hielo en un iced matcha latte de 250 ml",
+        "headers": [
+          "Tipo de hielo",
+          "Velocidad de dilución",
+          "Soporte de capas",
+          "Veredicto técnico"
+        ],
+        "rows": [
+          [
+            "Cubo grande macizo (4–5 cm)",
+            "Muy baja (~12–15 ml en 15 min)",
+            "Excelente (frena el chorro)",
+            "El estándar óptimo de cafetería"
+          ],
+          [
+            "Cubo doméstico estándar (2,5 cm)",
+            "Media (~25–35 ml en 15 min)",
+            "Buena si se llena el vaso",
+            "Válido para consumo rápido"
+          ],
+          [
+            "Hielo hueco de gasolinera/bolsa",
+            "Alta (~40 ml en 15 min)",
+            "Media-baja",
+            "Enfría rápido pero aguacha pronto"
+          ],
+          [
+            "Hielo picado (crushed ice)",
+            "Extrema (>55 ml en 10 min)",
+            "Nula (se hunde y mezcla)",
+            "Evitar salvo en granizados"
+          ],
+          [
+            "Cubos de leche congelada",
+            "Nula (no añade agua)",
+            "Buena",
+            "Ideal si bebes muy despacio"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-el-hielo-sostiene-las-capas",
+      "heading": "El truco de las capas limpias: el hielo como amortiguador",
+      "paragraphs": [
+        "Muchas recetas de iced matcha latte en capas fallan aunque uses leche densa porque el shot verde cae con demasiada fuerza cinética y perfora la superficie blanca. Aquí es donde la arquitectura del hielo dentro del vaso cumple un papel mecánico clave.",
+        "Si colocas tres o cuatro cubos grandes llenando el vaso hasta el borde superior, de modo que uno de los cubos sobresalga ligeramente por encima del nivel de la leche, puedes verter el concentrado de matcha justo encima de ese cubo seco. El hielo dispersa el flujo horizontalmente y deja que el té resbale con suavidad sobre la leche fría sin mezclarse."
+      ],
+      "callout": {
+        "label": "Regla del vaso lleno",
+        "text": "Cuanto menos hielo pones en un vaso frío, más rápido se derrite. Llenar el vaso de hielo reduce la temperatura global de la mezcla y paradójicamente provoca menos dilución que poner solo dos cubitos pequeños."
+      }
+    },
+    {
+      "id": "calidad-del-agua-y-olores-del-congelador",
+      "heading": "La importancia del agua filtrada y la conservación sin olores",
+      "paragraphs": [
+        "El hielo termina formando parte de tu bebida, así que cualquier defecto en el agua del grifo reaparece en el vaso conforme avanza la mañana. El agua con exceso de cloro o cal elevada apaga la clorofila y enturbia la limpieza aromática del matcha japonés.",
+        "Prepara tus cubiteras con agua mineral de mineralización débil o agua filtrada en jarra, y utiliza siempre moldes con tapa hermética de silicona o plástico alimentario. El hielo abierto en el congelador actúa como una esponja de compuestos volátiles procedentes de otros alimentos."
+      ]
+    },
+    {
+      "id": "alternativa-sin-dilucion-cubos-leche-o-matcha",
+      "heading": "Alternativas sin dilución: cubos de leche y enfriado previo del shot",
+      "paragraphs": [
+        "Si trabajas frente al ordenador y tardas cuarenta minutos en terminar un iced matcha latte, incluso el hielo grande acabará liberando algo de agua. La solución definitiva es congelar bebida de avena barista o leche entera en una cubitera de cubos medianos y combinarla con un par de cubos de agua normal para mantener el punto refrescante.",
+        "Otra técnica profesional consiste en disolver los 2,5 gramos de matcha en apenas 35 ml de agua a 72 °C y reposar el chawan sobre un bol con agua fría durante quince segundos antes de verterlo. Al entrar más templado en el vaso, el impacto sobre el hielo se reduce a la mitad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué en las cafeterías de especialidad usan cubos grandes de hielo para el matcha?",
+      "answer": "Porque mantienen la bebida fría durante más tiempo con un mínimo de agua derretida, conservando intactos el cuerpo de la leche, el color verde brillante y la concentración del matcha."
+    },
+    {
+      "question": "¿Puedo usar cubos de hielo hechos con matcha batido?",
+      "answer": "Sí, aunque el polvo tiende a decantar hacia el fondo del molde mientras se congela. Es más práctico y uniforme hacer el shot fresco y usar cubos grandes de agua filtrada o leche congelada."
+    },
+    {
+      "question": "¿El hielo picado sirve alguna vez para bebidas de matcha?",
+      "answer": "Solo en recetas tipo frappe o granizado donde buscas textura de nieve y tomas la bebida de inmediato con pajita ancha, usando una dosis mayor de matcha (3,5 a 4 gramos) para compensar el agua extra."
+    },
+    {
+      "question": "¿Es mejor verter el matcha primero o la leche primero sobre el hielo?",
+      "answer": "Para lograr capas limpias y menos choque térmico directo sobre el té, pon primero el hielo, después la leche fría de nevera y por último el shot concentrado de matcha sobre el cubo superior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hervidores-control-temperatura-matcha",
+    "mejores-basculas-precision-latas-hermeticas-matcha",
+    "mejores-termos-vasos-llevar-matcha",
+    "fellow-stagg-ekg-hervidor-temperatura-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

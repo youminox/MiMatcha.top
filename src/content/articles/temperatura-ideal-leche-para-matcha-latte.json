@@ -1,0 +1,212 @@
+{
+  "id": 100,
+  "slug": "temperatura-ideal-leche-para-matcha-latte",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "espumadores-electricos-matcha",
+  "title": "Temperatura Exacta de la Leche para Matcha Latte (55–65 °C)",
+  "metaDescription": "Por qué superar los 70 °C quema la lactosa, aplasta la espuma de avena y desnaturaliza las proteínas vegetales arruinando la textura.",
+  "primaryKeyword": "temperatura ideal leche matcha latte",
+  "secondaryKeywords": [
+    "temperatura ideal leche matcha latte guia",
+    "te matcha japones temperatura ideal leche",
+    "espumadores electricos matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver temperatura ideal leche matcha latte con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Todo tipo de matcha latte",
+    "grade": "Ceremonial Diario / Grado Latte",
+    "waterTemp": "Leche 55–65 °C (máx. 65 °C)",
+    "gramsPerCup": "2,5 g + 180–200 ml leche",
+    "costPerCup": "Textura nivel cafetería"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "5 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La temperatura ideal para calentar y espumar la leche en un matcha latte se sitúa entre 55 °C y 65 °C (hasta 60 °C en bebidas vegetales de avena o almendra). Superar los 70 °C desnaturaliza las proteínas del suero, rompe la estabilidad de la microespuma, carameliza en exceso los azúcares y potencia las notas amargas y cocidas del té verde.",
+  "products": [
+    {
+      "name": "Nespresso Aeroccino 3 Espumador de Leche Automático",
+      "badge": "Corte automático a ~65 °C",
+      "bestFor": "Calentar y espumar leche a temperatura exacta con un solo botón cada mañana",
+      "category": "Espumadores Eléctricos Automáticos",
+      "originOrMaterial": "Acero inoxidable con revestimiento antiadherente",
+      "gradeOrType": "Espumador eléctrico de base magnética",
+      "weightOrCapacity": "120 ml (espuma) / 240 ml (leche caliente)",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "70 € – 85 €",
+      "keySpecs": [
+        "Termostato calibrado para detenerse en torno a 60–65 °C",
+        "Modo frío y modo caliente con un único botón",
+        "Funcionamiento silencioso en menos de 80 segundos",
+        "Espiral desmontable para ajustar la densidad de espuma"
+      ],
+      "pros": [
+        "Elimina por completo el riesgo de hervir la leche por descuido",
+        "Consistencia muy regular en leche entera y bebidas barista",
+        "Ocupa poco espacio en la encimera"
+      ],
+      "cons": [
+        "No permite regular manualmente la temperatura grado a grado",
+        "El revestimiento antiadherente debe lavarse a mano sin estropajos"
+      ],
+      "analysis": "El mayor enemigo del matcha latte casero es el cazo al fuego o el microondas sin control, donde la leche supera los 75–80 °C en segundos. Un espumador automático con termostato calibrado como el Aeroccino 3 corta el calentamiento justo en la ventana dulce de 60–65 °C, protegiendo tanto el dulzor natural de la leche como los aminoácidos del matcha.",
+      "queryES": "Nespresso Aeroccino 3 espumador",
+      "queryUS": "Nespresso Aeroccino 3 milk frother"
+    },
+    {
+      "name": "Subminimal NanoFoamer Lithium + Termómetro de Jarra",
+      "badge": "Control barista de microespuma",
+      "bestFor": "Quienes calientan leche en jarra y quieren microespuma sedosa para latte art",
+      "category": "Espumadores de Mano Premium",
+      "originOrMaterial": "Policarbonato y acero inoxidable",
+      "gradeOrType": "Impulsor con nanorejilla recargable USB-C",
+      "weightOrCapacity": "Portátil (batería integrada)",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "45 € – 59 €",
+      "keySpecs": [
+        "Dos pantallas intercambiables (Fine y Superfine) para textura de cafetería",
+        "Motor de alto par que no pierde fuerza con bebidas vegetales",
+        "Impermeable IPX5 para lavar bajo el grifo",
+        "Carga rápida USB-C sin pilas"
+      ],
+      "pros": [
+        "Crea microespuma líquida sin burbujas grandes de jabón",
+        "Permite controlar exactamente la temperatura de la leche en tu jarra",
+        "Ideal para dibujar rosetas sobre matcha latte"
+      ],
+      "cons": [
+        "No calienta la leche por sí mismo (requiere jarra o microondas previo)",
+        "Más caro que un batidor de varilla convencional"
+      ],
+      "analysis": "Si ya tienes hervidor o jarra metálica y buscas la textura cremosa de una lanza de vapor profesional sin comprar una máquina de espresso, el NanoFoamer Lithium marca una diferencia abismal frente a los espumadores baratos de muelle. Trabajando con leche a 58–62 °C consigue una crema brillante que se integra homogéneamente con el concentrado de matcha.",
+      "queryES": "Subminimal NanoFoamer Lithium",
+      "queryUS": "Subminimal NanoFoamer Lithium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-60-grados-es-el-punto-dulce",
+      "heading": "La ciencia detrás de los 55–65 °C: dulzor, proteínas y textura",
+      "paragraphs": [
+        "En barismo profesional, la ventana entre 55 °C y 65 °C no es una manía estética: responde a la química de las proteínas y los azúcares de la leche. Al calentarse hacia 60 °C, la lactosa se percibe en boca significativamente más dulce porque nuestras papilas gustativas aumentan su sensibilidad al dulzor en líquidos templados, permitiéndote disfrutar el matcha latte sin azúcar añadido.",
+        "Al mismo tiempo, las proteínas del suero lácteo (beta-lactoglobulina) comienzan a desplegarse ligeramente alrededor de los 60 °C, atrapando aire de forma estable para formar una microespuma elástica y brillante. Si te quedas por debajo de 50 °C, la bebida se enfría rápido y la grasa no emulsiona bien; si pasas de 70 °C, todo ese equilibrio se colapsa."
+      ]
+    },
+    {
+      "id": "que-pasa-si-superas-los-70-grados",
+      "heading": "Qué ocurre exactamente cuando pasas de 70 °C (o hierves la leche)",
+      "paragraphs": [
+        "Superar los 70–75 °C arruina un matcha latte por partida doble: daña la leche y daña el té. En la leche de vaca, las proteínas sufren una desnaturalización irreversible, liberando compuestos sulfurados que aportan ese sabor plano a «leche hervida» y formando una capa fina de nata en la superficie mientras la espuma se desinfla en burbujas grandes.",
+        "En cuanto al matcha, al verter leche a 75–85 °C sobre el concentrado de té disparas la extracción de catequinas amargas y apagas las notas frescas de L-teanina. El resultado es una taza que quema la lengua, sabe a espinaca cocida y pierde su dulzor natural."
+      ],
+      "callout": {
+        "label": "Prueba rápida sin termómetro",
+        "text": "Si calientas leche en jarra metálica, apaga el fuego o retira el vapor en el instante en que la base de la jarra queme demasiado para mantener la palma de la mano pegada más de 2 segundos: ahí estás justo entre 60 °C y 63 °C."
+      }
+    },
+    {
+      "id": "temperatura-segun-tipo-de-leche",
+      "heading": "Temperatura exacta según el tipo de leche o bebida vegetal",
+      "paragraphs": [
+        "Las bebidas vegetales no contienen lactosa ni caseína, por lo que reaccionan al calor de forma distinta a la leche de vaca. La bebida de avena o almendra tiende a cortarse o perder volumen mucho antes que la leche entera."
+      ],
+      "table": {
+        "caption": "Temperaturas recomendadas por base láctea o vegetal para matcha latte",
+        "headers": [
+          "Tipo de leche / bebida",
+          "Temperatura óptima",
+          "Límite máximo antes de daño",
+          "Comportamiento de espuma"
+        ],
+        "rows": [
+          [
+            "Leche entera de vaca",
+            "60–65 °C",
+            "70 °C",
+            "Muy estable, sedosa y dulce"
+          ],
+          [
+            "Leche semidesnatada",
+            "58–63 °C",
+            "68 °C",
+            "Espuma más voluminosa pero algo seca"
+          ],
+          [
+            "Bebida de avena barista",
+            "55–60 °C",
+            "65 °C",
+            "Excelente crema si no se recalienta"
+          ],
+          [
+            "Bebida de soja sin azúcar",
+            "55–60 °C",
+            "64 °C",
+            "Buena espuma; si pasa de 65 °C se corta"
+          ],
+          [
+            "Bebida de almendra o coco",
+            "52–58 °C",
+            "62 °C",
+            "Espuma ligera, muy sensible al calor"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-calentar-y-espumar-en-casa",
+      "heading": "Tres métodos fiables para clavar la temperatura en casa",
+      "paragraphs": [
+        "El método más sencillo es utilizar un espumador eléctrico automático de base magnética, cuyo termostato corta el calentamiento en torno a 60–65 °C. Solo tienes que añadir la leche fría de nevera y pulsar el botón.",
+        "Si calientas en microondas o en cazo pequeño antes de usar un espumador de mano, mide el tiempo en intervalos cortos (por ejemplo, 45–55 segundos a 800 W para 180 ml de leche de nevera suelen dejarla a ~58 °C) o usa un termómetro de cocina económico de clip en la jarra. Espuma siempre justo después de calentar, nunca antes."
+      ],
+      "bullets": [
+        "Paso 1: Bate 2,5 g de matcha con 40 ml de agua a 75 °C en tu bol.",
+        "Paso 2: Calienta 180 ml de leche a 58–62 °C y espúmala durante 15–20 segundos.",
+        "Paso 3: Vierte la leche templada sobre el matcha en la taza precalentada para obtener una temperatura de bebida perfecta (unos 60 °C en boca)."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-con-bebidas-vegetales",
+      "heading": "Por qué se separa o se corta la bebida de soja y almendra en el matcha",
+      "paragraphs": [
+        "Si alguna vez viste pequeños grumos flotando al verter bebida de soja o almendra sobre tu matcha, el culpable casi siempre fue la temperatura excesiva combinada con los polifenoles del té. Las proteínas vegetales coagulan con facilidad por encima de 65 °C.",
+        "Para evitarlo, mantén la bebida vegetal entre 55 °C y 58 °C y elige versiones etiquetadas como «Barista», que incorporan reguladores de acidez (como fosfato dipotásico) para mantener la emulsión estable al mezclarse con el té."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo preparar el matcha directamente batiéndolo en leche caliente a 60 °C sin usar agua?",
+      "answer": "Es mejor no hacerlo. La grasa y las proteínas de la leche dificultan la hidratación del polvo fino y generan grumos persistentes. Disuelve siempre el matcha primero en 30–40 ml de agua a 75 °C y añade después la leche caliente."
+    },
+    {
+      "question": "¿Por qué mi matcha latte queda frío si sigo la regla de los 60 °C?",
+      "answer": "Seguramente la taza cerámica estaba fría y absorbió parte del calor. Precalienta la taza unos segundos con agua caliente antes de verter el matcha y la leche a 62–65 °C: así llegará a la mesa a la temperatura ideal para beber de inmediato."
+    },
+    {
+      "question": "¿A qué temperatura salen los espumadores automáticos tipo Aeroccino?",
+      "answer": "La mayoría de espumadores automáticos de calidad (como Nespresso Aeroccino o Cecotec Power Moca) están calibrados para detenerse entre 60 °C y 65 °C, evitando que la leche llegue a hervir."
+    },
+    {
+      "question": "¿Cuánto tiempo hay que calentar la leche en el microondas para llegar a 60 °C?",
+      "answer": "Depende de la potencia del microondas y de la cantidad, pero para 180 ml de leche sacada de la nevera (4 °C), unos 50–60 segundos a 800 W suelen dejarla entre 58 °C y 62 °C. Remueve antes de medir porque el microondas calienta de forma desigual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-espumadores-electricos-matcha",
+    "mejores-jarras-espumadoras-leche-matcha-latte",
+    "subminimal-nanofoamer-lithium-espumador-matcha",
+    "zulay-kitchen-milk-boss-espumador-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

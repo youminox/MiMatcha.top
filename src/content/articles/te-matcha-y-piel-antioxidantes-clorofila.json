@@ -1,0 +1,177 @@
+{
+  "id": 152,
+  "slug": "te-matcha-y-piel-antioxidantes-clorofila",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "beneficios-salud-cafeina-matcha",
+  "title": "Té Matcha y Salud de la Piel: Antioxidantes, EGCG y Colágeno",
+  "metaDescription": "Qué aporta realmente el consumo constante de polifenoles frente al estrés oxidativo y el cuidado cutáneo desde el interior.",
+  "primaryKeyword": "beneficios te matcha para la piel",
+  "secondaryKeywords": [
+    "beneficios te matcha para la piel guia",
+    "te matcha japones beneficios te matcha",
+    "beneficios salud cafeina matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver beneficios te matcha para la piel con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Japón (Primera Cosecha)",
+    "grade": "Ceremonial Rico en EGCG",
+    "waterTemp": "70–75 °C (preserva catequinas)",
+    "gramsPerCup": "2 g / día",
+    "costPerCup": "~0,95 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El consumo regular de té matcha japonés contribuye al cuidado de la piel desde el interior gracias a su alta densidad de galato de epigalocatequina (EGCG), un polifenol que ayuda a neutralizar radicales libres, modular respuestas inflamatorias y proteger las fibras de colágeno frente al fotoenvejecimiento. Al ingerirse la hoja entera molida, aporta entre tres y diez veces más catequinas biodisponibles que una infusión de té verde convencional, aunque no sustituye al protector solar ni a la rutina tópica.",
+  "products": [
+    {
+      "name": "Naoki Matcha Ceremonial Ecológico / Superior Blend (40 g)",
+      "badge": "Alta pureza de catequinas",
+      "bestFor": "Consumo diario constante con control estricto de metales pesados y pesticidas",
+      "category": "Matcha Ceremonial",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~0,95 € / taza",
+      "priceRange": "18 € – 25 €",
+      "keySpecs": [
+        "Hojas de primera cosecha sombreadas en Japón",
+        "Alto contenido natural en L-teanina y clorofila",
+        "Testado en laboratorio independiente",
+        "Envasado opaco que protege los polifenoles de la luz"
+      ],
+      "pros": [
+        "Perfil limpio sin azúcar ni aditivos que promuevan glicación",
+        "Color verde vivo indicativo de clorofila intacta",
+        "Fácil de beber solo con agua para maximizar absorción"
+      ],
+      "cons": [
+        "Requiere constancia diaria para notar apoyo antioxidante",
+        "Envase pequeño de 40 g si tomas dos tazas al día"
+      ],
+      "analysis": "Si buscas los beneficios antioxidantes del matcha para la piel, la calidad y frescura del polvo importan mucho: los polifenoles como el EGCG se degradan rápido cuando el té se almacena al sol o en bolsas transparentes. Naoki protege sus lotes en latas opacas selladas y verifica mediante análisis la ausencia de contaminantes, ofreciendo una dosis limpia de catequinas y clorofila ideal para tomar solo con agua tibia a 75 °C.",
+      "queryES": "Naoki Matcha Superior Blend",
+      "queryUS": "Naoki Matcha Superior Blend"
+    }
+  ],
+  "sections": [
+    {
+      "id": "egcg-y-estres-oxidativo-cutaneo",
+      "heading": "Cómo actúa el EGCG del matcha frente al estrés oxidativo de la piel",
+      "paragraphs": [
+        "Cada día la piel enfrenta radiación ultravioleta, contaminación urbana y estrés metabólico, factores que generan especies reactivas de oxígeno (radicales libres). Estos radicales dañan lípidos de la barrera cutánea y activan enzimas llamadas metaloproteinasas (MMP) que degradan el colágeno y la elastina.",
+        "El té matcha concentra una cantidad extraordinaria de catequinas, lideradas por el galato de epigalocatequina (EGCG). Diversos estudios dermatológicos y nutricionales muestran que las catequinas del té verde ayudan a reducir la peroxidación lipídica y atenúan la inflamación de bajo grado asociada al fotoenvejecimiento y a brotes de imperfecciones."
+      ]
+    },
+    {
+      "id": "clorofila-l-teanina-y-eje-estres-piel",
+      "heading": "Clorofila, L-teanina y por qué reducir el cortisol mejora el rostro",
+      "paragraphs": [
+        "Además de los polifenoles, el sombreado tradicional de las plantas de tencha durante las tres semanas previas a la cosecha dispara la síntesis de clorofila y del aminoácido L-teanina. Aunque la clorofila ingerida no «desintoxica» mágicamente el cuerpo como afirman ciertos mitos comerciales, sí aporta compuestos antioxidantes complementarios.",
+        "El factor menos comentado —y quizá más tangible en la piel— es la L-teanina. Al favorecer un estado de alerta relajada y suavizar los picos de cortisol frente al café solo, ayuda indirectamente a las personas cuya piel reacciona al estrés crónico con exceso de sebo, rojeces o pérdida de luminosidad."
+      ]
+    },
+    {
+      "id": "compuestos-matcha-y-funcion-cutanea",
+      "heading": "Resumen de compuestos bioactivos del matcha y su papel real",
+      "paragraphs": [
+        "Para separar la evidencia fisiológica del marketing cosmético exagerado, esta tabla resume qué hace cada compuesto del matcha y qué límites tiene."
+      ],
+      "table": {
+        "caption": "Principales activos del té matcha japonés y su relación con la salud cutánea",
+        "headers": [
+          "Compuesto del matcha",
+          "Concentración aprox. (por 2 g)",
+          "Mecanismo fisiológico",
+          "Expectativa realista"
+        ],
+        "rows": [
+          [
+            "Catequinas (EGCG)",
+            "100–140 mg",
+            "Neutralización de radicales libres y modulación inflamatoria",
+            "Apoyo al fotoenvejecimiento junto a dieta y SPF"
+          ],
+          [
+            "L-teanina",
+            "30–45 mg",
+            "Regulación de respuesta al estrés y calma neuronal",
+            "Menos brotes reactivos ligados al nerviosismo"
+          ],
+          [
+            "Clorofila",
+            "15–25 mg",
+            "Pigmento vegetal antioxidante",
+            "Aporte micronutricional, sin efecto milagro"
+          ],
+          [
+            "Vitamina C y E (trazas)",
+            "1–3 mg",
+            "Cofactores en síntesis de colágeno",
+            "Complemento menor dentro de una dieta variada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-tomarlo-para-absorber-mas-antioxidantes",
+      "heading": "Cómo preparar el matcha para no bloquear la absorción de catequinas",
+      "paragraphs": [
+        "No basta con comprar buen té: la forma de prepararlo altera cuántas catequinas llegan intactas a tu organismo. En primer lugar, vigila la temperatura: el agua entre 70 °C y 75 °C preserva mejor las estructuras delicadas de los polifenoles que el agua hirviendo.",
+        "En segundo lugar, ten en cuenta que las proteínas lácteas (caseína de la leche de vaca) pueden unirse parcialmente a ciertos polifenoles en el tracto digestivo, reduciendo ligeramente su biodisponibilidad aguda, y que añadir azúcares refinados o siropes promueve la glicación del colágeno —justo el efecto contrario al que buscas—. Para fines antioxidantes, tómalo solo con agua (usucha) o con un chorrito de bebida vegetal sin azúcar y unas gotas de limón, ya que la vitamina C cítrica estabiliza las catequinas en el intestino."
+      ],
+      "callout": {
+        "label": "Truco de biodisponibilidad",
+        "text": "Añadir unas gotas de zumo de limón fresco al matcha frío (matcha limonada sin azúcar) puede multiplicar la estabilidad digestiva de las catequinas EGCG."
+      }
+    },
+    {
+      "id": "matcha-bebido-vs-mascarillas-caseras",
+      "heading": "Beber matcha vs aplicarlo en mascarillas caseras sobre la cara",
+      "paragraphs": [
+        "En redes sociales abundan las mascarillas caseras mezclando polvo de matcha con miel o yogur. Aunque tiene un suave efecto calmante superficial, el EGCG en polvo crudo oxidado al aire penetra muy mal la barrera córnea de la piel en comparación con los extractos cosméticos estandarizados de laboratorio.",
+        "El verdadero valor del té matcha para la piel es nutricional y sistémico: tomar una taza diaria de 2 gramos dentro de una alimentación rica en proteínas, grasas saludables y protección solar diaria."
+      ],
+      "bullets": [
+        "Evita combinar matcha con siropes azucarados si tu objetivo es cuidar el colágeno.",
+        "Respeta un límite de 2–4 gramos diarios para no excederte en cafeína ni interferir con la absorción de hierro en comidas principales.",
+        "Conserva el matcha en lata opaca: la luz destruye primero la clorofila y los antioxidantes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El té matcha produce acné o lo mejora?",
+      "answer": "El matcha puro tomado con agua no produce acné; al contrario, sus propiedades antiinflamatorias pueden ayudar a calmar la piel grasa. Cuando algunas personas notan brotes al empezar a tomar «matcha latte», el culpable suele ser la leche entera, el exceso de azúcar o los siropes saborizados del preparado."
+    },
+    {
+      "question": "¿Cuántas tazas de matcha al día son recomendables para la piel?",
+      "answer": "Con una taza al día preparada con 2 gramos de matcha de calidad (o dos tazas de 1,5 g separadas de las comidas principales) ya obtienes una dosis muy alta de catequinas sin sobrecargar de cafeína tu descanso nocturno."
+    },
+    {
+      "question": "¿Es mejor tomarlo caliente o frío para conservar los antioxidantes?",
+      "answer": "Tanto el usucha a 70–75 °C como el matcha preparado en frío conservan muy bien las catequinas. Lo único que debes evitar es verter agua hirviendo a 100 °C o dejar la bebida preparada oxidándose al sol durante horas."
+    },
+    {
+      "question": "¿El matcha sustituye a un suplemento de colágeno?",
+      "answer": "No: el matcha no contiene colágeno, sino antioxidantes (EGCG) que ayudan a proteger el colágeno propio frente al daño oxidativo. Ambos enfoques pueden complementarse, pero no son lo mismo."
+    }
+  ],
+  "relatedSlugs": [
+    "matcha-vs-cafe-cafeina-l-teanina-energia",
+    "cuanta-cafeina-tiene-una-taza-de-te-matcha",
+    "que-es-la-l-teanina-del-matcha-ondas-alfa",
+    "antioxidantes-egcg-matcha-vs-te-verde",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

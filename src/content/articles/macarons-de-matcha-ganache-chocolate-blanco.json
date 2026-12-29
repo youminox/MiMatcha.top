@@ -1,0 +1,215 @@
+{
+  "id": 308,
+  "slug": "macarons-de-matcha-ganache-chocolate-blanco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Macarons de Té Matcha con Ganache de Chocolate Blanco",
+  "metaDescription": "Cómo incorporar matcha tamizado al tant pour tant de almendra sin alterar el punto de macaronage ni secar las conchas.",
+  "primaryKeyword": "macarons de matcha receta",
+  "secondaryKeywords": [
+    "macarons de matcha receta guia",
+    "te matcha japones macarons de matcha",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver macarons de matcha receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Culinario Premium (color vivo)",
+    "waterTemp": "140–145 °C (horno bajo)",
+    "gramsPerCup": "8 g en conchas + 6 g en ganache",
+    "costPerCup": "~0,45 € por macaron"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1075,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Hacer macarons de té matcha sin que las conchas se agrieten ni salgan amarillentas exige respetar dos reglas técnicas: incorporar el matcha tamizado junto al tant pour tant de almendra y azúcar glas sustituyendo parte del azúcar para no resecar el merengue, y hornear a temperatura baja (140 °C) para proteger la clorofila. El relleno de ganache montada de chocolate blanco equilibra el amargor vegetal y aporta cremosidad tras 24 horas de maduración en frío.",
+  "products": [
+    {
+      "name": "Jade Leaf Matcha Culinary Grade (100 g)",
+      "badge": "Color Verde Sin Colorantes",
+      "bestFor": "Conchas de macaron vibrantes y ganache de chocolate blanco sin grumos",
+      "category": "Matcha Culinario Premium",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Culinario Primera/Segunda Cosecha",
+      "weightOrCapacity": "100 g",
+      "costPerCupEstimate": "~0,38 € / ración",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "100 % té verde japonés orgánico sin colorantes artificiales",
+        "Molienda fina que no obstruye la boquilla de la manga pastelera",
+        "Color verde esmeralda intenso en ganache blanca",
+        "Sabor firme que corta el dulzor del chocolate blanco"
+      ],
+      "pros": [
+        "Tiñe el merengue y la ganache con tono verde pastel elegante",
+        "No añade humedad extra ni altera la textura del macaronage",
+        "Gran relación calidad-precio para varias hornadas"
+      ],
+      "cons": [
+        "Debe tamizarse junto a la almendra al menos dos veces",
+        "Si se hornea por encima de 155 °C pierde brillo cromático"
+      ],
+      "analysis": "En los macarons, el matcha actúa al mismo tiempo como aromatizante, ingrediente seco absorbente y pigmento natural. Si usas un polvo barato de tono oliva, las conchas salen grisáceas y con sabor a hierba seca. Jade Leaf Culinary Grade mantiene un verde vivo muy limpio tanto en la concha horneada a 140 °C como en la ganache de chocolate blanco, donde además aporta la astringencia justa para que el macaron no resulte empalagoso.",
+      "queryES": "Jade Leaf Matcha Culinary Grade 100g",
+      "queryUS": "Jade Leaf Matcha Culinary Grade 100g"
+    },
+    {
+      "name": "Tapete de Silicona para Macarons con Círculos Guía",
+      "badge": "Conchas Idénticas y Pie Limpio",
+      "bestFor": "Escudillar macarons del mismo diámetro sin que se peguen al hornear",
+      "category": "Utensilios de Pastelería",
+      "originOrMaterial": "Silicona platino antiadherente",
+      "gradeOrType": "30–48 cavidades guía",
+      "weightOrCapacity": "Tamaño bandeja estándar",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "10 € – 16 €",
+      "keySpecs": [
+        "Círculos impresos de 3,5–4 cm para emparejar tapas iguales",
+        "Superficie antiadherente que libera la base sin roturas",
+        "Distribución uniforme del calor para formar el «pie» clásico",
+        "Lavable y reutilizable cientos de veces"
+      ],
+      "pros": [
+        "Ahorra papel de horno y asegura tamaño uniforme en todas las piezas",
+        "Evita que la base del macaron se tueste en exceso",
+        "Muy fácil de limpiar tras cada horneado"
+      ],
+      "cons": [
+        "Tarda unos 5–10 minutos más de reposo (croûtage) que el papel sulfurizado",
+        "Requiere bandeja metálica plana debajo para no deformarse"
+      ],
+      "analysis": "La regularidad visual de un macaron depende tanto del punto de macaronage como de escudillar discos idénticos sobre una superficie que transmita el calor de forma homogénea. Un tapete de silicona con guías circulares evita el desperdicio de papel y protege la base de las conchas frente a golpes de calor directo que amarillean el té verde.",
+      "queryES": "tapete silicona macarons circulos",
+      "queryUS": "silicone macaron baking mat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-afecta-el-matcha-al-macaronage",
+      "heading": "Cómo afecta el té matcha a la estructura del macaron",
+      "paragraphs": [
+        "Añadir polvo de té verde a una masa de macaron no es neutro: el matcha es altamente higroscópico y absorbe humedad del merengue con rapidez. Si simplemente añades 10 gramos extra de polvo sin ajustar los secos, la masa quedará demasiado espesa, costará alcanzar el punto de cinta en el macaronage y las conchas saldrán con picos y grietas.",
+        "La solución técnica consiste en restar el peso del matcha del azúcar glas o repartirlo equilibradamente dentro del tant pour tant (almendra molida + azúcar glas) y tamizar todo junto dos veces para airear la mezcla y eliminar grumos de té."
+      ]
+    },
+    {
+      "id": "proporciones-exactas-conchas-y-ganache",
+      "heading": "Fórmula exacta para 20 macarons completos (40 conchas)",
+      "paragraphs": [
+        "Esta receta utiliza merengue francés estabilizado, ideal para hacer en casa sin termómetro de almíbar, aunque exige pesar todos los ingredientes al gramo. Utiliza claras envejecidas o a temperatura ambiente."
+      ],
+      "table": {
+        "caption": "Ingredientes pesados para conchas de matcha y ganache de chocolate blanco",
+        "headers": [
+          "Parte de la receta",
+          "Ingrediente",
+          "Cantidad exacta"
+        ],
+        "rows": [
+          [
+            "Tant pour tant (secos)",
+            "Harina de almendra extra fina",
+            "110 g"
+          ],
+          [
+            "Tant pour tant (secos)",
+            "Azúcar glas",
+            "105 g"
+          ],
+          [
+            "Tant pour tant (secos)",
+            "Té matcha culinario premium",
+            "8 g"
+          ],
+          [
+            "Merengue francés",
+            "Claras de huevo (temp. ambiente)",
+            "90 g"
+          ],
+          [
+            "Merengue francés",
+            "Azúcar blanco común",
+            "90 g"
+          ],
+          [
+            "Ganache de relleno",
+            "Chocolate blanco de cobertura",
+            "150 g"
+          ],
+          [
+            "Ganache de relleno",
+            "Nata líquida 35 % M.G. + matcha",
+            "75 g nata + 6 g matcha"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-merengue-croutage-y-horneado",
+      "heading": "Paso a paso: macaronage, secado (croûtage) y horneado a baja temperatura",
+      "paragraphs": [
+        "Tamiza dos veces la harina de almendra, el azúcar glas y los 8 g de matcha. Aparte, bate las claras a velocidad media hasta que espumen y añade el azúcar blanco en tres tandas mientras subes la velocidad hasta obtener un merengue firme, brillante y con pico estable.",
+        "Incorpora los secos en dos veces con espátula de silicona mediante movimientos envolventes, aplastando suavemente contra las paredes del bol (macaronage) hasta que la masa caiga formando una cinta continua que se reintegra en 15–20 segundos. Escudilla discos de 3,5 cm sobre el tapete, golpea la bandeja tres veces contra la encimera para sacar burbujas y deja secar al aire 30–45 minutos hasta que al tocar suavemente con el dedo no se pegue nada."
+      ],
+      "callout": {
+        "label": "Temperatura crítica para conservar el verde",
+        "text": "Hornea a 140 °C (calor arriba y abajo, sin grill) durante 13–15 minutos. Si horneas a 160 °C como en algunos macarons de chocolate, el exterior se tostará de color marrón dorado."
+      }
+    },
+    {
+      "id": "ganache-chocolate-blanco-y-matcha",
+      "heading": "Cómo preparar la ganache de chocolate blanco sin que se corte",
+      "paragraphs": [
+        "Pica los 150 g de chocolate blanco en un bol. Calienta los 75 g de nata hasta que rompa a hervir suavemente, retira del fuego y tamiza encima los 6 g de matcha batiendo con varillas pequeñas o espumador hasta disolver por completo.",
+        "Vierte la nata verde caliente sobre el chocolate blanco, espera un minuto y emulsiona desde el centro con espátula hasta lograr una crema lisa y brillante. Cubre a piel con film y refrigera 2–3 horas hasta que adquiera consistencia de manga pastelera."
+      ],
+      "bullets": [
+        "Si ves pequeños puntos verdes en la ganache, pásala 5 segundos por batidora de brazo antes de enfriar.",
+        "No añadas mantequilla si ya usas cobertura con buen porcentaje de manteca de cacao."
+      ]
+    },
+    {
+      "id": "maduracion-24-horas-nevera",
+      "heading": "El secreto final: maduración de 24 horas antes de servir",
+      "paragraphs": [
+        "Un macaron recién relleno está crujiente por fuera y algo seco por dentro. Guarda los macarons rellenos en un táper hermético dentro de la nevera durante 24 horas: la humedad de la ganache migra hacia el interior de las conchas de almendra, logrando esa textura tierna fundente con corteza fina.",
+        "Sácalos de la nevera 20 minutos antes de comer para que el chocolate blanco recupere su cremosidad y el aroma del matcha se exprese por completo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mis macarons de matcha salieron agrietados?",
+      "answer": "Suele ocurrir por falta de secado previo (croûtage insuficiente antes de hornear) o por exceso de temperatura en el horno. Asegúrate de que la superficie esté completamente seca al tacto antes de meter la bandeja."
+    },
+    {
+      "question": "¿Puedo añadir una gota de colorante verde en gel además del matcha?",
+      "answer": "No hace falta si usas un matcha culinario de buena calidad a 140 °C, pero si buscas un verde neón muy llamativo para eventos, puedes añadir una punta de palillo de colorante en gel verde al merengue."
+    },
+    {
+      "question": "¿Cuánto duran los macarons de matcha hechos en casa?",
+      "answer": "En recipiente hermético en la nevera aguantan perfectos entre 4 y 5 días. También puedes congelar las conchas vacías o los macarons ya rellenos hasta un mes."
+    },
+    {
+      "question": "¿Se puede usar harina de almendra normal de supermercado?",
+      "answer": "Sí, pero conviene triturarla unos segundos en procesador junto con el azúcar glas (sin pasarse para que no suelte aceite) y tamizarla para que la superficie de la concha quede lisa."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

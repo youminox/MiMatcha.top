@@ -1,0 +1,211 @@
+{
+  "id": 210,
+  "slug": "como-preparar-shot-concentrado-matcha-para-latte",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "espumadores-electricos-matcha",
+  "title": "Cómo Preparar el Shot Concentrado Perfecto para Matcha Latte",
+  "metaDescription": "Proporción de 3 g de matcha en 40 ml de agua a 75–78 °C para conseguir un sabor profundo que no se pierda al añadir 200 ml de leche y hielo.",
+  "primaryKeyword": "como hacer shot de matcha para latte",
+  "secondaryKeywords": [
+    "como hacer shot de matcha para latte guia",
+    "te matcha japones como hacer shot",
+    "espumadores electricos matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver como hacer shot de matcha para latte con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial Diario / Latte",
+    "waterTemp": "75–78 °C",
+    "gramsPerCup": "3 g / 40 ml de agua",
+    "costPerCup": "~1,10 € – 1,50 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El shot concentrado perfecto para un matcha latte se prepara tamizando 3 gramos de matcha en solo 40 ml de agua a 75–78 °C y batiendo primero una pasta espesa (koicha corto) antes de añadir el resto del agua. Esta concentración 1:13 aporta el cuerpo vegetal y el contraste cromático necesarios para que el té no quede aguado al verterlo sobre 180–200 ml de leche y hielo.",
+  "products": [
+    {
+      "name": "Subminimal NanoFoamer Lithium (Espumador de Mano)",
+      "badge": "Microespuma de cafetería",
+      "bestFor": "Batir tanto el shot concentrado como la leche vegetal sin burbujas grandes",
+      "category": "Espumadores Eléctricos",
+      "originOrMaterial": "Policarbonato y acero inoxidable (batería Li-ion)",
+      "gradeOrType": "Motor alta torsión con mallas NanoScreen",
+      "weightOrCapacity": "Portátil recargable USB-C",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "45 € – 59 €",
+      "keySpecs": [
+        "Batería de litio recargable con potencia constante",
+        "Incluye mallas intercambiables para textura fina o sedosa",
+        "Resistente al agua (IPX4) para limpiar bajo el grifo",
+        "Dos velocidades regulables"
+      ],
+      "pros": [
+        "Crea una microespuma sedosa indistinguible de una lanza de vapor",
+        "Disuelve el shot de 3 g en 10 segundos si no tienes chasen a mano",
+        "Mantiene la velocidad estable sin perder fuerza como los de pilas"
+      ],
+      "cons": [
+        "Precio muy superior a un espumador básico de 12 €",
+        "Hay que enjuagar la malla justo después de usar leche"
+      ],
+      "analysis": "Un gran shot de matcha pierde la mitad de su magia si lo viertes sobre leche con burbujas gruesas que se separan en dos minutos. El Subminimal NanoFoamer Lithium destaca frente a los batidores espirales convencionales porque incorpora una malla fina (NanoScreen) que rompe las burbujas macroscópicas y las transforma en microespuma líquida y brillante, perfecta para verter encima del shot de matcha o hacer latte art sencillo. Además, su batería de litio mantiene revoluciones constantes en leche de avena barista y permite emulsionar el concentrado de té con cero grumos cuando tienes prisa.",
+      "queryES": "Subminimal NanoFoamer Lithium espumador",
+      "queryUS": "Subminimal NanoFoamer Lithium milk frother"
+    },
+    {
+      "name": "Ippodo Tea Ikuyo-no-Mukashi (100 g)",
+      "badge": "El rey del shot para latte",
+      "bestFor": "Shots intensos de 3 g que atraviesan leche de avena o hielo sin apagarse",
+      "category": "Matcha Ceremonial Diario",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial intensidad media-alta",
+      "weightOrCapacity": "100 g (33 shots de 3 g)",
+      "costPerCupEstimate": "~1,35 € / shot de 3 g",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Carácter vegetal firme diseñado para cortar la leche",
+        "Verde esmeralda intenso que crea capas muy definidas",
+        "Molienda tradicional en piedra de granito",
+        "Formato recambio de 100 g rentable para consumo diario"
+      ],
+      "pros": [
+        "Mantiene el sabor limpio a té japonés incluso con 220 ml de leche",
+        "Excelente equilibrio entre umami y ligero nervio astringente",
+        "No requiere azúcar añadido para resultar agradable"
+      ],
+      "cons": [
+        "Necesita trasvasarse a una lata hermética al abrir la bolsa",
+        "Stock irregular en temporadas altas"
+      ],
+      "analysis": "No todos los matchas sirven para preparar un shot concentrado de 3 gramos. Los grados muy suaves se pierden bajo la grasa de la leche, mientras que los culinarios baratos amargan al concentrarlos en 40 ml de agua. Ippodo Ikuyo en su bolsa de 100 g acierta de lleno con ese equilibrio: tiene la presencia vegetal y la astringencia justa para que, al caer sobre leche fría con hielo, el primer sorbo sepa claramente a té verde japonés de Kioto y no a leche tibia coloreada.",
+      "queryES": "Ippodo Tea Ikuyo matcha 100g",
+      "queryUS": "Ippodo Tea Ikuyo matcha 100g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-el-matcha-latte-casero",
+      "heading": "Por qué tu matcha latte sabe a leche aguada (el error del usucha)",
+      "paragraphs": [
+        "El fallo más habitual al preparar un matcha latte en casa es aplicar la receta del té solo con agua: 2 gramos de polvo en 70 u 80 ml de agua. Cuando luego viertes esa taza entera sobre un vaso lleno de hielo y 200 ml de leche de avena, estás diluyendo apenas 2 gramos de té en casi 300 ml de líquido total.",
+        "Igual que un cappuccino necesita un espresso corto y concentrado en lugar de un café americano largo, el matcha latte exige un «shot» denso con mayor carga de té y la mitad de agua. Así preservas la intensidad aromática y evitas que el hielo derrita y agüe la bebida."
+      ]
+    },
+    {
+      "id": "proporcion-exacta-shot-caliente-vs-frio",
+      "heading": "Proporciones exactas del shot según el tamaño de tu vaso",
+      "paragraphs": [
+        "Ajustar la dosis de matcha y el volumen de agua al tamaño real de tu vaso es lo que separa un latte mediocre de uno de cafetería de especialidad."
+      ],
+      "table": {
+        "caption": "Guía de ratios para shots concentrados de matcha latte",
+        "headers": [
+          "Tipo de bebida",
+          "Matcha tamizado",
+          "Agua (75–78 °C)",
+          "Leche + hielo",
+          "Resultado en taza"
+        ],
+        "rows": [
+          [
+            "Corto / Flat White Matcha (180 ml)",
+            "2,5 g",
+            "35 ml",
+            "140 ml leche caliente",
+            "Intenso, cremoso, sabor protagonista"
+          ],
+          [
+            "Latte Clásico Caliente (240 ml)",
+            "3,0 g",
+            "40 ml",
+            "200 ml leche vaporizada",
+            "Equilibrio perfecto entre leche y té"
+          ],
+          [
+            "Iced Matcha Latte en Capas (300 ml)",
+            "3,0 – 3,5 g",
+            "40 ml",
+            "180 ml leche fría + 80 g hielo",
+            "Resiste la dilución del hielo 20 min"
+          ],
+          [
+            "Vaso Grande Extra (400 ml)",
+            "4,0 g",
+            "50 ml",
+            "250 ml leche + hielo",
+            "Evita que el fondo sepa solo a leche"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-en-dos-fases-cero-grumos",
+      "heading": "Técnica de batido en dos fases para disolver 3 gramos sin grumos",
+      "paragraphs": [
+        "Disolver 3 gramos de matcha directamente en 40 ml de agua fría o tibia suele generar bolitas secas que flotan en la superficie. El secreto profesional heredado del koicha ceremonial consiste en hidratar el polvo en dos pasos.",
+        "Primero, tamiza los 3 gramos en el chawan y añade solo 10–15 ml de agua a 75 °C. Remueve despacio con el chasen o una cucharilla formando una pasta verde brillante y homogénea, aplastando cualquier microgrumo contra el fondo. Después, vierte los 25–30 ml de agua restantes y bate enérgicamente en zigzag (movimiento en M o W) durante 15 segundos hasta coronar con una capa fina de crema."
+      ],
+      "bullets": [
+        "Tamiza siempre el matcha justo antes de mojarlo; el polvo apelmazado por la humedad no se disuelve bien en poco agua.",
+        "Para lattes, sube la temperatura del agua a 76–78 °C: extrae un punto extra de cuerpo que combina mejor con la grasa láctea.",
+        "Si vas a servir sobre hielo, espera 15 segundos antes de verter el shot para no derretir los cubitos de golpe."
+      ],
+      "callout": {
+        "label": "Truco para capas limpias en Iced Matcha",
+        "text": "Vierte el shot concentrado lentamente sobre un cubito de hielo grande que asome por encima de la leche fría. El hielo frena la caída y mantiene la franja verde separada de la blanca durante varios minutos."
+      }
+    },
+    {
+      "id": "chasen-vs-espumador-electrico-en-el-shot",
+      "heading": "Chasen de bambú o espumador eléctrico: cuál rinde mejor en un shot",
+      "paragraphs": [
+        "En volúmenes tan pequeños como 40 ml de agua, un espumador eléctrico de varilla espiral suele salpicar fuera del vaso si el recipiente es ancho, mientras que un chasen de 80 o 100 puntas trabaja con total precisión dentro del fondo curvo de un chawan.",
+        "La combinación ganadora en casa es usar el chasen para montar el shot concentrado en el cuenco y reservar el espumador eléctrico (como el NanoFoamer o un batidor de mano) únicamente para texturizar la leche fría o caliente en una jarra alta aparte."
+      ]
+    },
+    {
+      "id": "batir-directamente-en-leche-fria-funciona",
+      "heading": "¿Se puede batir el shot directamente en leche fría sin usar agua?",
+      "paragraphs": [
+        "Aunque algunos vídeos virales baten el matcha directamente dentro de 50 ml de leche fría usando un espumador eléctrico, el resultado suele ser inferior. La grasa y las proteínas de la leche fría envuelven las partículas secas de té formando grumos pegajosos difíciles de deshacer, y el color queda más pálido porque la clorofila no se hidrata igual que con agua a 75 °C.",
+        "Disolver esos 3 gramos en apenas 40 ml de agua caliente apenas diluye la bebida y multiplica tanto el aroma como la limpieza en boca."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿3 gramos de matcha por latte no es demasiada cafeína?",
+      "answer": "Aporta aproximadamente entre 85 y 100 mg de cafeína, similar a un café espresso doble o una taza de filtro estándar, pero con liberación más gradual gracias a la L-teanina. Si prefieres menos estímulo, usa 2 g en 30 ml de agua con 150 ml de leche."
+    },
+    {
+      "question": "¿Puedo preparar varios shots concentrados y guardarlos en la nevera?",
+      "answer": "No es recomendable. El matcha empieza a oxidarse y a sedimentarse a los pocos minutos de tocar el agua; en una hora pierde frescura aromática y brillo verde. Como solo lleva 60 segundos prepararlo, haz cada shot al momento."
+    },
+    {
+      "question": "¿Sirve cualquier matcha para hacer un shot concentrado?",
+      "answer": "Evita los grados culinarios baratos de color apagado porque al concentrar 3 gramos en 40 ml saben muy amargos y terrosos. Funciona mejor un ceremonial diario o grado latte de primera cosecha."
+    },
+    {
+      "question": "¿Es mejor añadir el endulzante al shot o a la leche?",
+      "answer": "Añade el sirope de arce, miel o vainilla directamente al shot de matcha mientras aún está tibio a 75 °C: se disuelve al instante antes de tocar la leche fría con hielo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-espumadores-electricos-matcha",
+    "mejores-jarras-espumadoras-leche-matcha-latte",
+    "subminimal-nanofoamer-lithium-espumador-matcha",
+    "zulay-kitchen-milk-boss-espumador-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

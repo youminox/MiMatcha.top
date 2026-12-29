@@ -1,0 +1,208 @@
+{
+  "id": 59,
+  "slug": "temperatura-exacta-agua-para-te-matcha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "temperatura-conservacion-matcha",
+  "title": "Temperatura Exacta del Agua para Té Matcha (70–80 °C)",
+  "metaDescription": "Qué ocurre químicamente a 65 °C, 75 °C, 80 °C y 100 °C con la L-teanina y las catequinas, y tabla de temperatura según cada grado.",
+  "primaryKeyword": "temperatura agua te matcha",
+  "secondaryKeywords": [
+    "temperatura agua te matcha guia",
+    "te matcha japones temperatura agua te",
+    "temperatura conservacion matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver temperatura agua te matcha con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Nishio / Kagoshima (Japón)",
+    "grade": "Todos los grados",
+    "waterTemp": "70–80 °C (según grado)",
+    "gramsPerCup": "2 g / 60–70 ml (usucha)",
+    "costPerCup": "~1,00 € en casa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1090,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La temperatura exacta del agua para preparar té matcha está entre 70 °C y 80 °C, con 75 °C como punto dulce universal para un usucha equilibrado. Si usas agua por debajo de 65 °C el polvo cuesta más de suspender y pierde aroma; si superas los 85–100 °C se extraen de golpe las catequinas astringentes (EGCG) y los taninos, tapando el dulzor umami de la L-teanina y dejando un sabor amargo y seco.",
+  "products": [
+    {
+      "name": "Fellow Stagg EKG Hervidor Eléctrico con Control de Temperatura",
+      "badge": "Precisión grado a grado",
+      "bestFor": "Calentar el agua exactamente a 75 °C o 78 °C con función Hold",
+      "category": "Hervidores de Precisión",
+      "originOrMaterial": "Acero inoxidable 304 con recubrimiento mate",
+      "gradeOrType": "Control PID de 40 °C a 100 °C",
+      "weightOrCapacity": "0,9 litros",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "159 € – 189 €",
+      "keySpecs": [
+        "Termostato PID con precisión de 1 °C",
+        "Cuello de cisne para verter sin salpicar en el chawan",
+        "Modo Hold para mantener 75 °C durante 60 minutos",
+        "Cronómetro integrado y pantalla OLED discreta"
+      ],
+      "pros": [
+        "Clava la temperatura exacta sin tener que esperar ni adivinar",
+        "El pico estrecho controla el caudal perfecto de 60–70 ml",
+        "Construcción sólida y estética minimalista en la cocina"
+      ],
+      "cons": [
+        "Precio elevado frente a un hervidor convencional",
+        "Su capacidad de 0,9 L es justa si preparas té para mucha gente"
+      ],
+      "analysis": "Cuando pasas de usar un hervidor básico de encendido/apagado a un hervidor con controlador PID como el Fellow Stagg EKG, notas la diferencia en la primera taza de matcha ceremonial. Seleccionar 75 °C en la rueda elimina por completo la lotería térmica: ni quemas un té de primera cosecha de Uji ni te quedas corto de temperatura en invierno cuando el cuenco de cerámica está frío. Además, su caño de cuello de cisne permite dosificar exactamente los 60 ml de un usucha o los 40 ml de un koicha con total control del chorro.",
+      "queryES": "Fellow Stagg EKG hervidor temperatura",
+      "queryUS": "Fellow Stagg EKG electric kettle"
+    },
+    {
+      "name": "COSORI Hervidor Eléctrico de Cristal con 5 Temperaturas",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Preparar matcha diario a 75–80 °C sin gastar más de 60 €",
+      "category": "Hervidores Eléctricos",
+      "originOrMaterial": "Vidrio borosilicato y acero inoxidable 304",
+      "gradeOrType": "5 preajustes (70 °C, 80 °C, 90 °C, 95 °C, 100 °C)",
+      "weightOrCapacity": "1,7 litros",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "42 € – 55 €",
+      "keySpecs": [
+        "Preajuste directo de 70 °C y 80 °C con botón LED",
+        "Interior sin plásticos en contacto con el agua caliente",
+        "Resistencia oculta de 2200 W muy rápida",
+        "Filtro de acero desmontable en la boquilla"
+      ],
+      "pros": [
+        "Botón dedicado para té verde a 70 °C y 80 °C",
+        "Capacidad amplia de 1,7 L útil para toda la familia",
+        "Muy fácil de limpiar gracias a su boca ancha"
+      ],
+      "cons": [
+        "Salta de 10 en 10 grados (no permite fijar 75 °C exactos)",
+        "El vidrio requiere descalcificación periódica si vives en zona de agua dura"
+      ],
+      "analysis": "No todo el mundo necesita un hervidor de cuello de cisne de casi doscientos euros para disfrutar de un buen matcha. El hervidor de cristal COSORI ofrece preajustes directos de 70 °C y 80 °C, cubriendo exactamente la ventana segura del té verde japonés. Si eliges el botón de 80 °C y dejas pasar 30 segundos al verter en un cuenco atemperado, el agua entra en contacto con el polvo a unos 75–76 °C ideales. Es una compra práctica, higiénica y duradera para el día a día.",
+      "queryES": "COSORI hervidor electrico control temperatura",
+      "queryUS": "COSORI electric kettle temperature control"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-de-la-temperatura-en-el-matcha",
+      "heading": "Qué ocurre químicamente a 65 °C, 75 °C, 80 °C y 100 °C",
+      "paragraphs": [
+        "El sabor de una taza de matcha depende del equilibrio entre dos familias de compuestos: los aminoácidos libres (principalmente la L-teanina, responsable del umami dulce y la cremosidad) y los polifenoles o catequinas (como la EGCG, que aportan amargor, astringencia y sensación seca en el paladar). Cada molécula tiene una solubilidad distinta según la temperatura del agua.",
+        "La L-teanina se disuelve con facilidad incluso en agua templada o fría, a partir de 20–60 °C. En cambio, las catequinas amargas y la cafeína se liberan de forma mucho más agresiva cuando el agua supera los 82–85 °C. Por eso, ajustar el termómetro cinco o diez grados cambia por completo el perfil sensorial del mismo polvo."
+      ],
+      "bullets": [
+        "A 60–65 °C: extracción muy dulce y suave, pero menos aroma volátil y espuma ligeramente menos estable.",
+        "A 72–76 °C: equilibrio ideal entre umami sedoso, cuerpo redondo y espuma fina persistente.",
+        "A 80–82 °C: perfil más vivo, herbal y con un punto astringente agradable en grados latte o culinarios.",
+        "A 95–100 °C: liberación masiva de taninos amargos, color verde apagado hacia oliva y pérdida de matices florales."
+      ]
+    },
+    {
+      "id": "tabla-temperaturas-segun-grado-de-matcha",
+      "heading": "Tabla de temperatura exacta según el grado y preparación",
+      "paragraphs": [
+        "No todos los matchas piden los mismos grados. Cuanto mayor es la calidad de la cosecha y más sombreado ha estado el arbusto antes de la recolección, más L-teanina acumula la hoja y más delicada resulta frente al calor excesivo.",
+        "Utiliza esta tabla de referencia para ajustar tu hervidor según el tipo de té y la receta que vayas a preparar."
+      ],
+      "table": {
+        "caption": "Temperatura recomendada del agua según grado de matcha y estilo de preparación",
+        "headers": [
+          "Grado / Estilo",
+          "Temperatura ideal",
+          "Proporción agua/té",
+          "Perfil en taza"
+        ],
+        "rows": [
+          [
+            "Ceremonial Koicha (espeso)",
+            "70–74 °C",
+            "4 g / 35–40 ml",
+            "Muy dulce, textura de crema densa"
+          ],
+          [
+            "Ceremonial Usucha (clásico)",
+            "74–78 °C",
+            "2 g / 60–70 ml",
+            "Espuma fina, umami limpio, cero amargor"
+          ],
+          [
+            "Matcha Latte caliente",
+            "75–80 °C (base)",
+            "2,5 g / 45 ml + leche",
+            "Buen contraste verde frente a la leche"
+          ],
+          [
+            "Grado Culinario / Repostería",
+            "80 °C",
+            "Variable",
+            "Sabor intenso que resiste horno y cremas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-se-precalienta-el-chawan",
+      "heading": "El factor olvidado: la pérdida térmica del cuenco (chawan)",
+      "paragraphs": [
+        "Un error habitual al medir la temperatura es fijarse solo en el hervidor e ignorar el recipiente. Un cuenco cerámico grueso (chawan) a temperatura ambiente de cocina (18–20 °C) absorbe entre 5 °C y 8 °C en los primeros segundos tras verter apenas 65 ml de agua.",
+        "Si calientas el agua a 75 °C y la echas en un chawan frío, en realidad estarás batiendo el matcha a unos 67–68 °C. En la ceremonia japonesa se vierte primero un poco de agua caliente en el cuenco vacío para templar la cerámica y humedecer el batidor de bambú, se desecha esa agua, se seca el cuenco y entonces se tamiza el té."
+      ],
+      "callout": {
+        "label": "Regla práctica de invierno",
+        "text": "Si no precalientas tu taza o chawan en meses fríos, ajusta el hervidor a 80 °C: al tocar la cerámica fría la temperatura caerá de forma natural hasta los 74–75 °C óptimos."
+      }
+    },
+    {
+      "id": "influencia-del-agua-mineral-en-la-extraccion",
+      "heading": "Más allá de los grados: la dureza y el pH del agua",
+      "paragraphs": [
+        "Aunque claves los 75 °C, el agua del grifo muy dura (alta en calcio y magnesio) reacciona con los polifenoles del té, enturbia el color verde brillante y aplana las notas dulces. El exceso de cloro también arruina el aroma vegetal fresco del tencha.",
+        "Para obtener el mejor resultado, emplea agua mineral embotellada de mineralización débil (residuo seco por debajo de 120 mg/L y pH cercano a 6,5–7,0) o agua filtrada con jarra de carbón activo e intercambio iónico."
+      ]
+    },
+    {
+      "id": "que-pasa-si-bates-en-frio",
+      "heading": "Qué ocurre al usar agua fría o del tiempo (10–20 °C)",
+      "paragraphs": [
+        "Preparar matcha con agua fría del frigorífico (mizudashi) es perfectamente válido y da una bebida muy refrescante, casi sin nada de amargor porque las catequinas apenas se extraen en frío. Sin embargo, la suspensión cuesta más trabajo manual.",
+        "Si vas a usar agua fría, tamiza el polvo sin falta y ayúdate de una coctelera (shaker) con un par de cubitos o de un espumador eléctrico, ya que batir a mano con chasen sobre agua helada tarda bastante más en deshacer las microbolitas de té."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se destruyen los antioxidantes EGCG si el agua está hirviendo?",
+      "answer": "No se destruyen al instante por completo, pero el calor a 100 °C acelera la oxidación de parte de las catequinas más sensibles y, sobre todo, vuelve la bebida muy amarga e imbebible sin azúcar."
+    },
+    {
+      "question": "¿Cuál es la temperatura ideal para la leche en un matcha latte?",
+      "answer": "Entre 60 °C y 65 °C. Por encima de 70 °C las proteínas de la leche de vaca o de la bebida de avena pierden estabilidad, la espuma se rompe rápido y aparece un sabor a leche cocida."
+    },
+    {
+      "question": "¿Puedo calentar el agua en el microondas para el matcha?",
+      "answer": "Sí, aunque es menos preciso porque el microondas calienta de forma desigual por zonas. Si lo haces, remueve el agua con una cuchara después de sacarla y espera 1–2 minutos antes de verterla sobre el té."
+    },
+    {
+      "question": "¿Por qué algunos paquetes japoneses ponen 80 °C y otros 70 °C?",
+      "answer": "Depende del perfil de tueste y del cultivar. Los matchas muy umami (como Samidori u Okumidori de primera cosecha) brillan a 70–75 °C, mientras que mezclas más ligeras o de cosechas posteriores soportan bien los 78–80 °C para ganar cuerpo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hervidores-control-temperatura-matcha",
+    "mejores-basculas-precision-latas-hermeticas-matcha",
+    "mejores-termos-vasos-llevar-matcha",
+    "fellow-stagg-ekg-hervidor-temperatura-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

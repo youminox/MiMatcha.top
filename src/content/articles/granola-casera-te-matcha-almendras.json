@@ -1,0 +1,216 @@
+{
+  "id": 290,
+  "slug": "granola-casera-te-matcha-almendras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Granola Casera Crujiente de Matcha, Almendras y Coco",
+  "metaDescription": "Cómo añadir el matcha al final del horneado a baja temperatura para que tu granola mantenga un verde brillante y cero sabor quemado.",
+  "primaryKeyword": "granola de te matcha receta",
+  "secondaryKeywords": [
+    "granola de te matcha receta guia",
+    "te matcha japones granola de te",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver granola de te matcha receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Kagoshima / Uji (Japón)",
+    "grade": "Culinario Orgánico",
+    "waterTemp": "150 °C (horno bajo)",
+    "gramsPerCup": "10 g por 400 g de granola",
+    "costPerCup": "~0,35 € / ración"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El secreto para que la granola casera de té matcha conserve un color verde brillante y no sepa amarga ni quemada es hornear primero la avena, las almendras y la miel a 150 °C durante 20 minutos, retirar la bandeja del horno y tamizar los 10 gramos de matcha sobre la granola aún tibia (junto al coco en láminas) o en los últimos 4 minutos de horno apagado con calor residual.",
+  "products": [
+    {
+      "name": "NaturaleBio Té Matcha Orgánico Culinario (100 g)",
+      "badge": "Rentable para desayunos",
+      "bestFor": "Preparar granolas, gachas, tortitas y repostería semanal con sello Bio",
+      "category": "Matcha Culinario Orgánico",
+      "originOrMaterial": "Japón (agricultura ecológica)",
+      "gradeOrType": "Culinario Orgánico",
+      "weightOrCapacity": "100 g (10 tandas de granola)",
+      "costPerCupEstimate": "~0,20 € por gramo",
+      "priceRange": "17 € – 22 €",
+      "keySpecs": [
+        "100 % té verde matcha ecológico japonés sin aditivos",
+        "Bolsa opaca con cierre zip hermético de 100 g",
+        "Sabor intenso que destaca frente a avena y frutos secos",
+        "Excelente precio por gramo para recetas"
+      ],
+      "pros": [
+        "Coste muy ajustado para gastar 10–12 g por bandeja de granola",
+        "Aporta un tono verde bonito al mezclarse con aceite de coco y miel",
+        "Fácil de conseguir en Amazon con envío rápido"
+      ],
+      "cons": [
+        "Demasiado astringente para beber solo con agua caliente",
+        "Conviene tamizarlo bien porque tiende a compactarse en bolsas grandes"
+      ],
+      "analysis": "En recetas de desayuno como la granola casera, necesitas un volumen generoso de polvo para recubrir 300 gramos de copos de avena y frutos secos. Usar un matcha ceremonial de 1 € el gramo dispararía el coste de un tarro de granola sin aportar ventaja alguna. NaturaleBio 100 g ofrece certificación ecológica japonesa, buena intensidad vegetal frente al dulzor del sirope de arce y un precio por ración muy razonable.",
+      "queryES": "NaturaleBio te matcha organico 100g",
+      "queryUS": "Jade Leaf Matcha culinary grade 100g"
+    },
+    {
+      "name": "Tapete de Silicona para Horno Antiadherente (Pack 2 unidades)",
+      "badge": "Cero quemaduras en la base",
+      "bestFor": "Hornear granola crujiente sin que el azúcar caramelizado se pegue ni queme el matcha",
+      "category": "Accesorios de Repostería",
+      "originOrMaterial": "Silicona platino con fibra de vidrio",
+      "gradeOrType": "Apto hasta 250 °C",
+      "weightOrCapacity": "Tamaño bandeja estándar (40 × 30 cm)",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Distribuye el calor de manera uniforme sin puntos calientes",
+        "Evita gastar papel de horno desechable cada semana",
+        "Permite despegar bloques crujientes (clusters) intactos",
+        "Lavado rápido bajo el grifo con agua tibia"
+      ],
+      "pros": [
+        "Reduce el riesgo de tostar en exceso la capa inferior de la granola",
+        "Mantiene la avena en bloques compactos al enfriar",
+        "Inversión mínima muy duradera"
+      ],
+      "cons": [
+        "No se puede cortar encima con cuchillo",
+        "Requiere bandeja metálica debajo para darle soporte"
+      ],
+      "analysis": "La granola lleva miel o sirope, que caramelizan rápido en contacto con bandejas metálicas oscuras. Un tapete de silicona con malla de fibra de vidrio suaviza la transferencia térmica inferior, permitiendo tostar las almendras de forma homogénea mientras protege el recubrimiento verde de matcha.",
+      "queryES": "tapete silicona horno antiadherente",
+      "queryUS": "silicone baking mat non stick"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-quema-el-matcha-en-la-granola",
+      "heading": "El error clásico: hornear el matcha desde el minuto cero",
+      "paragraphs": [
+        "Casi todas las recetas rápidas dicen que mezcles la avena, el aceite de coco, el sirope y el té matcha en un bol y lo metas 30 minutos al horno a 175 °C. El resultado es siempre el mismo: una granola de color marrón verdoso triste y con un sabor amargo a hoja tostada.",
+        "La clorofila y los aminoácidos del matcha son muy sensibles al calor seco prolongado cuando no están protegidos dentro de una masa húmeda de bizcocho. Al quedar expuestos en la superficie de los copos de avena, se oxidan en diez minutos. La solución es separar el tostado de la avena de la aplicación del té."
+      ]
+    },
+    {
+      "id": "ingredientes-y-proporciones-granola-matcha",
+      "heading": "Ingredientes exactos para un tarro grande (400 g)",
+      "paragraphs": [
+        "Esta fórmula combina copos gruesos de avena, almendras laminadas y coco en lascas para lograr contraste crujiente y un perfil aromático limpio."
+      ],
+      "table": {
+        "caption": "Proporciones ideales para granola crujiente de matcha y almendras",
+        "headers": [
+          "Ingrediente",
+          "Cantidad",
+          "Momento de incorporación"
+        ],
+        "rows": [
+          [
+            "Copos de avena gruesos",
+            "260 g",
+            "Desde el inicio del horneado"
+          ],
+          [
+            "Almendras crudas laminadas o picadas",
+            "80 g",
+            "Desde el inicio del horneado"
+          ],
+          [
+            "Aceite de coco virgen derretido",
+            "45 ml (3 cdas.)",
+            "Mezclado en frío con la avena"
+          ],
+          [
+            "Sirope de arce puro o miel suave",
+            "65 ml",
+            "Mezclado en frío con la avena"
+          ],
+          [
+            "Sal fina y extracto de vainilla",
+            "1 pizca + 1 cdta.",
+            "Con los húmedos iniciales"
+          ],
+          [
+            "Lascas de coco tostado o sin tostar",
+            "45 g",
+            "En los últimos 5 min o al final"
+          ],
+          [
+            "Té matcha culinario tamizado",
+            "10 g (1,5 cdas.)",
+            "Fuera del horno con la granola tibia"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-tecnica-verde-brillante",
+      "heading": "Paso a paso para conseguir bloques crujientes (clusters) verde vivo",
+      "paragraphs": [
+        "Precalienta el horno a 150 °C con calor arriba y abajo. Mezcla en un bol amplio la avena, las almendras, la sal, el aceite de coco derretido, el sirope de arce y la vainilla hasta que cada copo quede ligeramente impregnado.",
+        "Extiende la mezcla en una capa uniforme sobre la bandeja con tapete de silicona o papel vegetal, presionando suavemente con el dorso de una cuchara para compactarla. Hornea durante 20–22 minutos removiendo a mitad de cocción si quieres granola suelta, o sin remover si buscas bloques grandes. A los 16 minutos puedes añadir las lascas de coco para que apenas se doren."
+      ],
+      "bullets": [
+        "Saca la bandeja del horno cuando la avena esté dorada clara y deja templar 5 minutos (el sirope empezará a espesar).",
+        "Tamiza los 10 g de matcha sobre toda la bandeja y remueve con espátula mientras sigue tibia para que el aceite y el sirope fijen el polvo verde.",
+        "Deja enfriar por completo sin tocar durante 30 minutos para que quede ultra crujiente."
+      ],
+      "callout": {
+        "label": "Truco extra de adherencia",
+        "text": "Si te gusta el matcha en capa uniforme sobre cada copo, reserva una cucharadita de aceite de coco derretido, mézclala con el matcha en un cuenco aparte formando una pasta verde y repártela sobre la granola tibia al sacarla del horno."
+      }
+    },
+    {
+      "id": "variaciones-con-chocolate-blanco-y-pistachos",
+      "heading": "Variaciones recomendadas: pistachos, semillas y chocolate blanco",
+      "paragraphs": [
+        "Una vez fría por completo, puedes añadir 40 g de gotas de chocolate blanco o arándanos deshidratados. El punto lácteo y dulce del chocolate blanco combina de maravilla con el amargor elegante del matcha.",
+        "También puedes sustituir la mitad de las almendras por pistachos crudos pelados o semillas de calabaza para reforzar el tono verde natural y sumar textura."
+      ]
+    },
+    {
+      "id": "conservacion-hermetica-y-como-servirla",
+      "heading": "Cómo guardarla para que mantenga el crujiente tres semanas",
+      "paragraphs": [
+        "Guarda la granola totalmente fría en un tarro de cristal hermético (tipo tapa de rosca o goma) dentro de un armario oscuro, nunca en un lugar donde dé el sol directo porque la luz decoloraría el matcha en pocos días.",
+        "Sírvela sobre yogur griego frío, kéfir, leche de avena o un bol de fruta fresca con fresas y frambuesas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar avena sin gluten para esta granola de matcha?",
+      "answer": "Sí, los copos de avena certificados sin gluten funcionan exactamente igual en proporciones y tiempos de horneado."
+    },
+    {
+      "question": "¿Por qué mi granola salió blanda al sacarla del horno?",
+      "answer": "Es completamente normal: la granola sale flexible cuando está caliente y se vuelve crujiente al enfriarse por completo en la bandeja durante 25–30 minutos."
+    },
+    {
+      "question": "¿Puedo sustituir el aceite de coco por aceite de oliva?",
+      "answer": "Sí, usa aceite de oliva suave (0,4°) o girasol alto oleico para que no tape el aroma del té verde, manteniendo los mismos 45 ml."
+    },
+    {
+      "question": "¿Cuánto tiempo aguanta fresca sin ponerse rancia?",
+      "answer": "En tarro de cristal hermético y sitio fresco y oscuro se mantiene crujiente y aromática entre 3 y 4 semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

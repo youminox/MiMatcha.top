@@ -1,0 +1,206 @@
+{
+  "id": 288,
+  "slug": "cuanto-matcha-comprar-al-mes-guia-consumo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "matcha-latte-culinario",
+  "title": "Cuánto Té Matcha Necesitas al Mes Según tus Tazas Diarias",
+  "metaDescription": "Planificación práctica de compra mensual para equilibrar frescura máxima y mínimo precio por gramo sin desperdiciar polvo oxidado.",
+  "primaryKeyword": "cuanto te matcha comprar al mes",
+  "secondaryKeywords": [
+    "cuanto te matcha comprar al mes guia",
+    "te matcha japones cuanto te matcha",
+    "matcha latte culinario"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver cuanto te matcha comprar al mes con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Planificación de Consumo y Frescura",
+    "waterTemp": "72–80 °C",
+    "gramsPerCup": "2 g – 3 g por bebida",
+    "costPerCup": "0,55 € – 1,35 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tomas una taza diaria estándar de 2 gramos de té matcha, necesitas exactamente 60 gramos al mes (dos latas de 30 g o una bolsa de 100 g para mes y medio). Comprar envases gigantes de 250 g para ahorrar dinero suele salir mal si consumes menos de dos tazas al día, porque a partir de las 6–8 semanas de apertura el polvo pierde su aroma dulce y se vuelve plano y amarillento.",
+  "products": [
+    {
+      "name": "Encha Matcha Orgánico Grado Latte (60 g)",
+      "badge": "Medida exacta para 1 mes",
+      "bestFor": "Consumidores de 1 matcha latte diario que quieren frescura justa para 30 días",
+      "category": "Matcha Grado Latte Orgánico",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Primera Cosecha Orgánica para Latte",
+      "weightOrCapacity": "60 g (30 tazas de 2 g)",
+      "costPerCupEstimate": "~0,95 € / taza",
+      "priceRange": "26 € – 32 €",
+      "keySpecs": [
+        "Formato de 60 g calibrado para un mes de consumo diario",
+        "Cultivo orgánico de primera cosecha en Uji",
+        "Bolsa resellable con barrera protectora contra luz y humedad",
+        "Perfil equilibrado que no amarga con leche vegetal"
+      ],
+      "pros": [
+        "Se termina antes de que empiece la oxidación notable del polvo",
+        "Mejor precio por gramo que las latas de 30 g",
+        "Color verde vibrante muy constante"
+      ],
+      "cons": [
+        "Requiere cerrar bien el zip o pasar a lata tras abrir",
+        "Algo justo si tomas dosis dobles de 3 g al día"
+      ],
+      "analysis": "El formato de 60 gramos de Encha acierta de lleno con la matemática real de un bebedor diario: treinta raciones exactas de dos gramos que se agotan justo antes de que el oxígeno degrade los compuestos aromáticos de la primera cosecha. Frente a los envases de 30 g que obligan a reponer cada dos semanas y frente a los paquetes de cuarto de kilo que se oxidan en la despensa, 60 g es el punto dulce para el consumo individual.",
+      "queryES": "Encha Matcha organico latte 60g",
+      "queryUS": "Encha Organic Matcha latte grade 60g"
+    },
+    {
+      "name": "Jade Leaf Matcha Culinario Orgánico (100 g)",
+      "badge": "Ahorro para 2+ tazas o repostería",
+      "bestFor": "Hogares donde beben dos personas o se combina latte diario con batidos y recetas",
+      "category": "Matcha Culinario Orgánico",
+      "originOrMaterial": "Kagoshima y Uji (Japón)",
+      "gradeOrType": "Culinario Orgánico Certificado",
+      "weightOrCapacity": "100 g (40–50 raciones)",
+      "costPerCupEstimate": "~0,55 € / taza",
+      "priceRange": "24 € – 32 €",
+      "keySpecs": [
+        "Bolsa de 100 g con cierre zip opaco",
+        "Certificación orgánica JAS y USDA",
+        "Perfil intenso ideal para lattes cargados y cocina",
+        "Muy alta rotación de stock en Amazon"
+      ],
+      "pros": [
+        "Reduce el coste por bebida casi a la mitad respecto a latas de 30 g",
+        "Ideal si preparas tazas dobles o cocinas con frecuencia",
+        "Sabor firme con leche de avena, almendra o vaca"
+      ],
+      "cons": [
+        "No es el más dulce para beber solo con agua caliente",
+        "Si vives solo y tomas 3 veces por semana te durará demasiado abierto"
+      ],
+      "analysis": "Cuando tu consumo supera los 100 gramos mensuales —por ejemplo en parejas que toman un latte cada mañana o si añades matcha a gachas, tortitas y repostería—, saltar a la bolsa de 100 gramos de Jade Leaf recorta el gasto mensual de forma notable sin sacrificar la frescura, siempre que la termines en menos de dos meses.",
+      "queryES": "Jade Leaf Matcha culinary 100g",
+      "queryUS": "Jade Leaf Matcha culinary grade 100g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculo-exacto-segun-tu-rutina",
+      "heading": "La matemática del matcha: cuántos gramos consumes realmente al mes",
+      "paragraphs": [
+        "La mayoría de personas calcula mal su compra de té matcha porque piensa en cucharaditas visuales en lugar de gramos reales. Una taza tradicional de usucha utiliza 2 gramos de polvo tamizado, mientras que un iced matcha latte grande en vaso de 300 ml suele pedir entre 2,5 y 3 gramos para mantener presencia frente a la leche y el hielo.",
+        "Multiplicar esa dosis por tu frecuencia semanal te da la cifra exacta que evita dos extremos habituales: quedarte sin té a mitad de mes pagando envíos sueltos caros, o acumular bolsas abiertas que pierden su verde esmeralda en el fondo del armario."
+      ],
+      "bullets": [
+        "Uso ocasional (3 tazas/semana × 2 g): unos 25 g al mes (1 lata de 30 g).",
+        "Uso diario estándar (1 taza/día × 2 g): 60 g al mes (2 latas de 30 g o 1 bolsa de 60 g).",
+        "Latte diario cargado o dos personas (4–5 g/día): 120–150 g al mes."
+      ]
+    },
+    {
+      "id": "tabla-planificacion-mensual-por-perfil",
+      "heading": "Tabla de compra mensual recomendada según tu perfil de consumo",
+      "paragraphs": [
+        "Cruza tu hábito semanal con la vida útil óptima del matcha una vez abierto el envase (entre 4 y 8 semanas a temperatura ambiente fresca) para elegir el formato más inteligente."
+      ],
+      "table": {
+        "caption": "Formato ideal de compra mensual para equilibrar precio y frescura",
+        "headers": [
+          "Perfil de consumo",
+          "Gramos al mes",
+          "Formato óptimo a comprar",
+          "Coste mensual aprox."
+        ],
+        "rows": [
+          [
+            "Ocasional (2–3 tazas/semana)",
+            "20 – 25 g",
+            "1 lata de 30 g",
+            "18 € – 28 €"
+          ],
+          [
+            "Diario individual (1 usucha o latte)",
+            "60 – 75 g",
+            "1 bolsa de 60 g o 2 latas de 30 g",
+            "28 € – 42 €"
+          ],
+          [
+            "Intensivo individual (2 tazas/día)",
+            "120 – 140 g",
+            "1 bolsa de 100 g + 1 lata de 30 g",
+            "45 € – 65 €"
+          ],
+          [
+            "Pareja / Familia + Repostería",
+            "180 – 250 g",
+            "1 bolsa de 100 g ceremonial + 100 g culinario",
+            "60 € – 85 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-no-conviene-comprar-250g-si-vives-solo",
+      "heading": "La trampa del ahorro: por qué un envase gigante puede salirte caro",
+      "paragraphs": [
+        "Es tentador comprar un paquete de 250 gramos porque el precio por kilo baja un 35 % o 40 %. Sin embargo, el té matcha es un polvo vegetal fresco y ultrafino cuya superficie expuesta al oxígeno es enorme. Cada vez que abres la bolsa, entra aire húmedo y luz ambiental.",
+        "Si consumes 2 gramos al día, una bolsa de 250 gramos te durará más de cuatro meses abiertos. A partir de la octava semana notarás que el aroma fresco a hierba dulce desaparece, la espuma cuesta más de formar y el sabor se vuelve apagado o áspero. Terminarás bebiendo dos meses de té oxidado o tirando el resto."
+      ],
+      "callout": {
+        "label": "Estrategia de división en dos envases",
+        "text": "Si compras una bolsa de 100 g para ahorrar, no la abras cada mañana. Pasa 30 g a una lata metálica pequeña para el uso semanal, saca el aire de la bolsa grande, ciérrala con pinza y guárdala en un tarro hermético en la nevera."
+      }
+    },
+    {
+      "id": "como-separar-presupuesto-ceremonial-y-culinario",
+      "heading": "Cómo combinar dos calidades si también cocinas con matcha",
+      "paragraphs": [
+        "Uno de los mayores desperdicios domésticos es gastar 12 gramos de matcha ceremonial de 40 € la lata para hacer unos bizcochos o una granola horneada. El calor del horno destruye la L-teanina y los matices delicados que pagaste en el grado ceremonial.",
+        "La planificación más eficiente consiste en mantener una lata pequeña de 30–40 g de primera cosecha exclusiva para beber, y una bolsa de 100 g de grado culinario japonés guardada aparte para smoothies, avena nocturna, bizcochos y lattes con siropes."
+      ]
+    },
+    {
+      "id": "senales-de-que-compraste-demasiado",
+      "heading": "Cómo saber si tu matcha actual ya se ha oxidado",
+      "paragraphs": [
+        "Si abriste un envase hace más de tres meses y dudas de su estado, haz una prueba visual y olfativa rápida. El matcha fresco huele a alga dulce, crema vegetal y hoja tierna, y presenta un verde eléctrico casi fluorescente.",
+        "Cuando se oxida, el color vira hacia un verde oliva apagado o amarillento, el olor recuerda a paja seca o cartón y al batirlo apenas genera microespuma. Aunque no es peligroso consumirlo, ese polvo ya solo sirve para hornear galletas o bizcochos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas tazas salen exactamente de una lata estándar de 30 gramos?",
+      "answer": "Con la medida tradicional de 2 gramos por taza (dos cucharaditas colmadas de chashaku), obtienes exactamente 15 tazas. Si haces lattes fuertes de 3 gramos, te dará para 10 bebidas."
+    },
+    {
+      "question": "¿Puedo congelar bolsas cerradas de matcha si compro para varios meses?",
+      "answer": "Sí, siempre que la bolsa esté sellada al vacío de fábrica y la metas dentro de otra bolsa hermética. Al sacarla, déjala alcanzar temperatura ambiente antes de abrirla para evitar condensación interior."
+    },
+    {
+      "question": "¿Cuánto dura el matcha sin abrir en la despensa?",
+      "answer": "Cerrado herméticamente y lejos del calor o la luz, conserva su calidad óptima entre 6 y 12 meses desde la fecha de molienda, dependiendo del tipo de envase (la lata con nitrógeno aguanta más que la bolsa simple)."
+    },
+    {
+      "question": "¿Es mejor comprar una báscula de precisión para no pasarse de dosis?",
+      "answer": "Sí. Muchas personas echan 4 o 5 gramos a ojo pensando que ponen 2 gramos, duplicando el gasto mensual y el amargor de la taza sin darse cuenta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-latte-culinario",
+    "mejores-te-matcha-con-colageno-funcionales",
+    "jade-leaf-matcha-culinary-grade-100g",
+    "encha-matcha-organico-grado-latte",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

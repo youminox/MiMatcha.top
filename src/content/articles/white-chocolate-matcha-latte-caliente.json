@@ -1,0 +1,204 @@
+{
+  "id": 110,
+  "slug": "white-chocolate-matcha-latte-caliente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "White Chocolate Matcha Latte: Receta Cremosa de Invierno",
+  "metaDescription": "Cómo fundir chocolate blanco real con manteca de cacao dentro de tu matcha latte para lograr una bebida dulce, sedosa y sin empalagar.",
+  "primaryKeyword": "white chocolate matcha latte receta",
+  "secondaryKeywords": [
+    "white chocolate matcha latte receta guia",
+    "te matcha japones white chocolate matcha",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver white chocolate matcha latte receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial Diario o Latte Premium",
+    "waterTemp": "75–78 °C (base matcha)",
+    "gramsPerCup": "2,5 g / taza 260 ml",
+    "costPerCup": "~1,15 € en casa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El secreto de un White Chocolate Matcha Latte equilibrado está en fundir 15–20 g de chocolate blanco real (con al menos un 28–32 % de manteca de cacao y sin grasas vegetales baratas) directamente en 50 ml de leche caliente antes de incorporar el matcha batido. Así consigues una textura aterciopelada con notas de vainilla que suavizan el carácter vegetal del té sin recurrir a siropes artificiales.",
+  "products": [
+    {
+      "name": "Ippodo Tea Ikuyo-no-Mukashi (100 g)",
+      "badge": "Matcha ideal para recetas con chocolate",
+      "bestFor": "Aportar carácter firme de Uji que no desaparece bajo el dulzor del chocolate blanco",
+      "category": "Matcha Ceremonial Diario",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial clásico",
+      "weightOrCapacity": "100 g (40–50 bebidas)",
+      "costPerCupEstimate": "~0,90 € / taza",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Sabor ligeramente vivaz que corta la manteca de cacao",
+        "Mantiene el verde esmeralda intenso en bebidas con leche",
+        "Bolsa económica de 100 g para consumo habitual",
+        "Molienda fina sin grumos"
+      ],
+      "pros": [
+        "Equilibra el dulzor del chocolate blanco sin quedar soso",
+        "Excelente aroma tostado y fresco en taza caliente",
+        "Rinde 40 lattes bien cargados de 2,5 g"
+      ],
+      "cons": [
+        "Requiere pasar la bolsa a una lata hermética opaca",
+        "Stock variable en Amazon según importación"
+      ],
+      "analysis": "Cuando combinas té matcha con chocolate blanco, los polvos excesivamente suaves desaparecen bajo el azúcar y la manteca de cacao. Ippodo Ikuyo tiene justo el nervio vegetal y la ligera astringencia que necesitas para que el resultado siga sabiendo claramente a auténtico matcha japonés. Al mezclarlo con 15 gramos de chocolate blanco fundido, la bebida queda redonda, dulce pero con fondo limpio.",
+      "queryES": "Ippodo Tea Ikuyo matcha 100g",
+      "queryUS": "Ippodo Tea Ikuyo matcha 100g"
+    },
+    {
+      "name": "Espumador Eléctrico Severin o Jarra Calentadora",
+      "badge": "Comodidad para emulsionar",
+      "bestFor": "Calentar y espumar la leche sin quemar el chocolate blanco",
+      "category": "Espumadores Eléctricos",
+      "originOrMaterial": "Acero inoxidable antiadherente",
+      "gradeOrType": "Control térmico 60–65 °C",
+      "weightOrCapacity": "500–700 ml",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "45 € – 85 €",
+      "keySpecs": [
+        "Calienta la leche a 60–65 °C exactos sin hervir",
+        "Espuma cremosa en 90 segundos",
+        "Fácil limpieza tras fundir chocolate",
+        "Apto para leche entera y bebidas barista vegetales"
+      ],
+      "pros": [
+        "Evita que el chocolate blanco se queme o se corte por exceso de calor",
+        "Textura de microespuma digna de cafetería",
+        "Permite preparar una o dos tazas de golpe"
+      ],
+      "cons": [
+        "Ocupa algo más de espacio que un espumador de mano",
+        "Conviene aclarar la jarra inmediatamente después de usar chocolate"
+      ],
+      "analysis": "El chocolate blanco es mucho más sensible al calor que el chocolate negro: a partir de 65–70 °C sus sólidos lácteos pueden separarse y dejar grumos aceitosos. Una jarra espumadora eléctrica con control de temperatura (como los modelos de inducción de Severin o similares) mantiene la leche exactamente en el rango de 60–65 °C, fundiendo las onzas de chocolate en una crema lisa mientras crea espuma sedosa para coronar tu matcha.",
+      "queryES": "jarra espumadora leche acero temperatura",
+      "queryUS": "electric milk frother pitcher temperature control"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-maridan-matcha-y-chocolate-blanco",
+      "heading": "Por qué el chocolate blanco y el té matcha funcionan tan bien juntos",
+      "paragraphs": [
+        "En pastelería y cafetería de especialidad, el té matcha comparte afinidad aromática con ingredientes grasos y lácteos suaves. La manteca de cacao del chocolate blanco actúa como vehículo aromático que redondea las notas herbáceas del té verde, mientras que la sutil amargura natural del matcha evita que el chocolate blanco resulte empalagoso.",
+        "La diferencia entre un brebaje excesivamente dulce de cadena comercial y una bebida gourmet casera radica en evitar los siropes saborizados de «chocolate blanco» —que en realidad son azúcar líquido con aroma artificial— y usar chocolate blanco real en tableta o gotas de cobertura."
+      ]
+    },
+    {
+      "id": "ingredientes-y-eleccion-del-chocolate",
+      "heading": "Ingredientes exactos y qué chocolate blanco elegir",
+      "paragraphs": [
+        "Revisa siempre la lista de ingredientes de la tableta antes de fundirla: el primer ingrediente debe ser azúcar o manteca de cacao, nunca aceite de palma o grasa vegetal hidrogenada. Un porcentaje del 28–32 % de manteca de cacao garantiza una emulsión cremosa con la leche sin dejar película grasa flotando."
+      ],
+      "table": {
+        "caption": "Proporciones ideales por taza (260 ml) según nivel de dulzor",
+        "headers": [
+          "Perfil buscado",
+          "Matcha (2,5 g)",
+          "Chocolate blanco",
+          "Leche / Bebida vegetal",
+          "Resultado en boca"
+        ],
+        "rows": [
+          [
+            "Equilibrado (recomendado)",
+            "2,5 g + 50 ml agua 76 °C",
+            "15 g (2–3 onzas)",
+            "180 ml (62 °C)",
+            "Dulzor sutil, protagonismo del matcha"
+          ],
+          [
+            "Goloso de invierno",
+            "2,5 g + 50 ml agua 76 °C",
+            "22 g (4 onzas)",
+            "180 ml (62 °C)",
+            "Muy cremoso, estilo postre caliente"
+          ],
+          [
+            "Versión ligera",
+            "2,0 g + 50 ml agua 76 °C",
+            "10 g (chocolate sin azúcar añadido)",
+            "180 ml avena barista",
+            "Suave, notas ligeras de vainilla"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "receta-paso-a-paso-sin-grumos",
+      "heading": "Preparación paso a paso en menos de cinco minutos",
+      "paragraphs": [
+        "Trocea 15 gramos de chocolate blanco en láminas finas o usa gotas de repostería y colócalas en el fondo de tu taza de servicio. Calienta 180 ml de leche entera (o bebida de avena/soja barista) hasta los 60–65 °C, sin dejar que hierva.",
+        "Vierte primero unos 40 ml de esa leche caliente sobre el chocolate blanco y espera 20 segundos antes de remover con cuchara o espumador de mano hasta obtener una crema blanca homogénea. Espuma el resto de la leche. Aparte, tamiza 2,5 g de matcha en tu chawan, añade 50 ml de agua a 75–78 °C y bate en W con el chasen hasta formar espuma fina. Incorpora el resto de leche espumada en la taza con chocolate y vierte el matcha batido por encima."
+      ],
+      "bullets": [
+        "Tamizar el matcha evita que queden motas secas flotando sobre la espuma láctea.",
+        "Añadir una pizca minúscula de sal fina (apenas unos cristales) al chocolate fundido potencia las notas de vainilla y umami.",
+        "Si te gusta el aroma especiado, espolvorea una pizca de cardamomo o vainilla natural, nunca canela en exceso porque tapa el té."
+      ],
+      "callout": {
+        "label": "Cuidado con el chocolate blanco vegano",
+        "text": "Si usas chocolate blanco vegano a base de bebida de arroz o coco, suele fundirse un poco más lento. Pícalo muy fino con cuchillo y bátelo con un espumador eléctrico dentro de los primeros 40 ml de bebida vegetal caliente."
+      }
+    },
+    {
+      "id": "como-convertirlo-en-version-fria",
+      "heading": "Cómo adaptar la receta a Iced White Chocolate Matcha Latte",
+      "paragraphs": [
+        "Puedes disfrutar la misma combinación en frío siguiendo exactamente la fase de fundido en caliente con apenas 35 ml de leche para disolver el chocolate blanco.",
+        "Una vez tengas esa salsa tibia y lisa de chocolate blanco en el fondo del vaso, añade hielo abundante, 150 ml de leche fría y corona con el matcha batido en 45 ml de agua. Al remover con pajita, la salsa se integra sin solidificarse en trozos duros."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-fundir-chocolate",
+      "heading": "Tres errores frecuentes que arruinan la textura",
+      "paragraphs": [
+        "El fallo número uno es echar las onzas directamente en leche helada o apenas tibia: quedan restos sin fundir en el fondo de la taza. El segundo es hervir la leche a 95 °C pensando que fundirá mejor; a esa temperatura quemas el azúcar del chocolate blanco y cortas la leche vegetal.",
+        "Por último, evita usar un matcha culinario barato muy amargo esperando que el chocolate lo tape: dará un color marrón-grisáceo apagado en lugar del contraste verde vibrante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar sirope de chocolate blanco en lugar de tableta?",
+      "answer": "Sí, aunque el sabor y la textura son muy inferiores. Si usas sirope comercial, reduce la dosis a 10–15 ml porque contiene mucha más azúcar y no aporta la cremosidad de la manteca de cacao."
+    },
+    {
+      "question": "¿Qué leche combina mejor con el chocolate blanco y el matcha?",
+      "answer": "La leche entera fresca ofrece la textura más sedosa. En opciones vegetales, la bebida de avena barista y la leche de soja sin azúcar aportan cuerpo suficiente para emulsionar la manteca de cacao sin cortarse."
+    },
+    {
+      "question": "¿Cuántas calorías tiene un White Chocolate Matcha Latte?",
+      "answer": "Con 15 g de chocolate blanco (~82 kcal) y 180 ml de leche semidesnatada (~85 kcal) o de avena (~105 kcal), la taza completa ronda entre 170 y 195 kcal, menos de la mitad que las versiones de cafetería con nata montada."
+    },
+    {
+      "question": "¿Se puede fundir el chocolate blanco directamente con el matcha y agua?",
+      "answer": "No es recomendable. La manteca de cacao emulsiona mucho mejor con las proteínas y grasas de la leche que con agua sola, donde tiende a separarse en la superficie."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

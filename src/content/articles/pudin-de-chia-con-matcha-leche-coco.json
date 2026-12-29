@@ -1,0 +1,200 @@
+{
+  "id": 245,
+  "slug": "pudin-de-chia-con-matcha-leche-coco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Pudin de Chía con Té Matcha y Leche de Coco",
+  "metaDescription": "Proporción exacta de semillas de chía por líquido y cómo disolver el matcha previamente para un pudin verde homogéneo sin motas secas.",
+  "primaryKeyword": "pudin de chia con matcha receta",
+  "secondaryKeywords": [
+    "pudin de chia con matcha receta guia",
+    "te matcha japones pudin de chia",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver pudin de chia con matcha receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Culinario Premium o Ceremonial Diario",
+    "waterTemp": "65–75 °C (para disolver el té)",
+    "gramsPerCup": "2,5 g – 3 g / ración de 200 ml",
+    "costPerCup": "~0,85 € por tarro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr un pudin de chía con matcha cremoso, sin grumos verdes ni textura aguada, la proporción exacta es de 3 cucharadas rasas de semillas de chía (unos 36 g) por cada 240 ml de leche de coco. El paso decisivo consiste en disolver primero 2,5 g de matcha tamizado en 30 ml de agua tibia antes de mezclarlo con la leche fría y las semillas.",
+  "products": [
+    {
+      "name": "Jade Leaf Matcha Orgánico Grado Culinario (100 g)",
+      "badge": "Mejor relación cantidad-precio",
+      "bestFor": "Preparar desayunos semanales de pudin de chía, avena nocturna y repostería",
+      "category": "Matcha Culinario Orgánico",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Culinario Orgánico certificado JAS y USDA",
+      "weightOrCapacity": "100 g (35–40 raciones)",
+      "costPerCupEstimate": "~0,55 € / ración",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Color verde vibrante que no se apaga al mezclarse con coco",
+        "Cultivo ecológico japonés libre de pesticidas",
+        "Perfil firme que atraviesa la grasa de la leche de coco",
+        "Bolsa con cierre hermético zip de 100 g"
+      ],
+      "pros": [
+        "Rinde casi 40 tarros de pudin de chía por menos de 25 euros",
+        "Sabor limpio sin amargor excesivo cuando se combina con sirope o fruta",
+        "Fácil de encontrar durante todo el año en Amazon"
+      ],
+      "cons": [
+        "No está pensado para beber solo con agua caliente",
+        "Conviene tamizarlo siempre porque el paquete grande compacta el polvo"
+      ],
+      "analysis": "En recetas frías con alta densidad grasa como la leche de coco, usar un matcha ceremonial carísimo de 40 euros los 30 gramos es poco práctico porque sus matices sutiles quedan cubiertos por el coco y el endulzante. Jade Leaf Culinary Grade ofrece justo lo que pide un pudin de chía: intensidad cromática verde vivo, buen aporte vegetal y un precio contenido que permite usarlo en batch cooking para toda la semana.",
+      "queryES": "Jade Leaf matcha culinario organico 100g",
+      "queryUS": "Jade Leaf organic culinary matcha 100g"
+    },
+    {
+      "name": "Tarros de Cristal Herméticos para Chía y Overnight Oats (Pack 4 × 300 ml)",
+      "badge": "Imprescindible para meal prep",
+      "bestFor": "Dejar listos cuatro desayunos en nevera con cierre a prueba de fugas",
+      "category": "Conservación y Meal Prep",
+      "originOrMaterial": "Vidrio borosilicato y tapa hermética",
+      "gradeOrType": "Boca ancha 300–350 ml",
+      "weightOrCapacity": "4 unidades",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "15 € – 22 €",
+      "keySpecs": [
+        "Vidrio transparente que permite comprobar si hay posos de chía",
+        "Tapa con junta de silicona para llevar en mochila sin derrames",
+        "Boca ancha para comer con cuchara cómodamente",
+        "Aptos para lavavajillas y nevera"
+      ],
+      "pros": [
+        "Permiten agitar la mezcla con tapa para hidratar la chía de forma uniforme",
+        "No absorben olores ni tiñen con la clorofila del matcha",
+        "Tamaño exacto para una ración saciante más toppings"
+      ],
+      "cons": [
+        "Más pesados que los envases plásticos si viajas ligero",
+        "Hay que asegurar bien la goma de la tapa al lavar"
+      ],
+      "analysis": "El éxito del pudin de chía depende tanto de la proporción como de la agitación durante los primeros diez minutos de hidratación. Un tarro de vidrio de boca ancha con tapa hermética permite cerrar el envase y sacudir con energía a los 5 y a los 15 minutos, rompiendo los bloques de semillas que suelen pegarse al fondo antes de que gelifiquen en la nevera.",
+      "queryES": "tarros cristal hermeticos overnight oats 300ml",
+      "queryUS": "glass overnight oats jars with lids 10oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "proporcion-exacta-chia-liquido",
+      "heading": "La proporción exacta entre semillas de chía, leche de coco y matcha",
+      "paragraphs": [
+        "El pudin de chía falla casi siempre por dos extremos: queda líquido como una sopa verde o se convierte en una gelatina tan densa que cuesta tragarla. La relación base que funciona con leche de coco de bebida vegetal o leche de coco ligera es de 3 cucharadas rasas de chía (36 g) por cada 240 ml de líquido total.",
+        "Si utilizas leche de coco entera de lata —mucho más rica en grasa y sólida en frío—, conviene rebajarla con un 30 % de agua o bebida de almendra para que las semillas tengan agua libre suficiente para hidratarse y formar el mucílago característico."
+      ],
+      "table": {
+        "caption": "Ajuste de textura según el tipo de leche de coco y dosis de chía (por 240 ml)",
+        "headers": [
+          "Tipo de leche de coco",
+          "Cantidad de chía",
+          "Tiempo mínimo en frío",
+          "Resultado en cuchara"
+        ],
+        "rows": [
+          [
+            "Bebida de coco de cartón",
+            "3,5 cucharadas (42 g)",
+            "4 horas",
+            "Ligero, cremoso y fresco"
+          ],
+          [
+            "Leche de coco lata + 30 % agua",
+            "3 cucharadas (36 g)",
+            "3–4 horas",
+            "Equilibrado, estilo mousse suave"
+          ],
+          [
+            "Leche de coco entera de lata pura",
+            "2,5 cucharadas (30 g)",
+            "2–3 horas",
+            "Muy denso, estilo natilla firme"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-disolver-matcha-sin-motas",
+      "heading": "El truco de la pre-disolución para cero motas secas",
+      "paragraphs": [
+        "Si echas el matcha directamente sobre la leche de coco fría junto con las semillas de chía, el polvo hidrófobo flotará en la superficie y formará grumos oscuros amargos que se quedarán pegados a las semillas gelificadas.",
+        "Para evitarlo, tamiza 2,5 gramos de matcha (una cucharadita rasa) en un bol pequeño, añade 30 ml de agua a unos 70 °C y bate enérgicamente durante 15 segundos con chasen o espumador de mano hasta crear un concentrado liso. Después, vierte esa mezcla verde sobre la leche de coco fría y remueve antes de incorporar la chía."
+      ],
+      "callout": {
+        "label": "Tip de color y antioxidantes",
+        "text": "Al disolver el matcha en un poco de agua tibia en lugar de hervir la leche, conservas intactas las catequinas y el color verde brillante hasta 72 horas dentro de la nevera."
+      }
+    },
+    {
+      "id": "receta-paso-a-paso-pudin-matcha",
+      "heading": "Preparación paso a paso en menos de cinco minutos",
+      "paragraphs": [
+        "Una vez disuelto el matcha en los 30 ml de agua tibia, añade en un tarro de 300 ml los 210 ml de leche de coco, 1 cucharadita de sirope de arce o miel suave, media cucharadita de extracto de vainilla y una pizca minúscula de sal marina para redondear el umami del té.",
+        "Incorpora las 3 cucharadas de semillas de chía y mezcla muy bien con cuchara o cierra el tarro y agita 15 segundos. Deja reposar 10 minutos sobre la encimera y vuelve a remover o agitar a conciencia: ese segundo batido evita que todas las semillas se depositen en un bloque sólido en el fondo. Tapa y refrigera al menos 3 horas o toda la noche."
+      ],
+      "bullets": [
+        "Para versión alta en proteína: sustituye 60 ml de líquido por 2 cucharadas de yogur griego o proteína neutra antes de añadir la chía.",
+        "Para textura ultra lisa: tritura todo en batidora de vaso 20 segundos antes de refrigerar si no te gusta notar la semilla entera."
+      ]
+    },
+    {
+      "id": "mejores-toppings-y-combinaciones",
+      "heading": "Toppings que equilibran el perfil terroso del té verde",
+      "paragraphs": [
+        "El dulzor lácteo del coco y el toque herbal del matcha agradecen contrastes ácidos y crujientes justo antes de servir. Añadir los ingredientes secos en el último momento mantiene la textura viva.",
+        "Las frambuesas frescas, el mango en dados o el kiwi aportan acidez que despierta el sabor del té; mientras que las lascas de coco tostado, los nibs de cacao puro o el pistacho picado añaden el punto crujiente que le falta al pudin."
+      ]
+    },
+    {
+      "id": "conservacion-en-nevera-batch-cooking",
+      "heading": "Cuánto aguanta en la nevera sin oxidarse",
+      "paragraphs": [
+        "Guardado en tarros de cristal cerrados herméticamente a 4 °C, el pudin de chía con matcha se conserva en buen estado durante 3 a 4 días. A partir del segundo día notarás que espesa un poco más porque las semillas siguen absorbiendo humedad; basta con añadir un chorrito de bebida vegetal al abrirlo.",
+        "Evita dejarlo en recipientes abiertos o transparentes bajo luz directa dentro de la nevera, ya que el oxígeno y la iluminación apagan gradualmente el tono jade hacia un verde oliva menos atractivo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo preparar el pudin de chía con matcha sin agua caliente?",
+      "answer": "Sí, puedes batir el matcha directamente con 30 ml de leche de coco usando un espumador eléctrico de mano durante 20 segundos, aunque el agua tibia a 70 °C disuelve más rápido los microgrumos."
+    },
+    {
+      "question": "¿Cuánta cafeína tiene una ración de pudin de chía con 2,5 g de matcha?",
+      "answer": "Aporta alrededor de 70 a 80 mg de cafeína, similar a una taza de café suave, pero liberada de forma gradual gracias a la L-teanina del té y la fibra soluble de las semillas de chía."
+    },
+    {
+      "question": "¿Es mejor usar chía negra o chía blanca para esta receta?",
+      "answer": "Nutricionalmente son casi idénticas. A nivel estético, la chía blanca se camufla mejor con el tono crema y verde del matcha, mientras que la chía negra crea un contraste moteado más marcado."
+    },
+    {
+      "question": "¿Se puede congelar el pudin de chía con matcha?",
+      "answer": "No es recomendable congelarlo, ya que al descongelar la estructura del mucílago de chía suelta agua y la leche de coco tiende a separarse en grumos grasos."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

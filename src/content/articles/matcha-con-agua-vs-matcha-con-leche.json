@@ -1,0 +1,211 @@
+{
+  "id": 97,
+  "slug": "matcha-con-agua-vs-matcha-con-leche",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "matcha-latte-culinario",
+  "title": "Matcha con Agua vs Matcha con Leche: Sabor y Absorción",
+  "metaDescription": "Diferencias nutricionales, calóricas y sensoriales entre tomar usucha tradicional con agua o matcha latte con leche vegetal o de vaca.",
+  "primaryKeyword": "matcha con agua vs con leche",
+  "secondaryKeywords": [
+    "matcha con agua vs con leche guia",
+    "te matcha japones matcha con agua",
+    "matcha latte culinario"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver matcha con agua vs con leche con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Nishio / Kagoshima (Japón)",
+    "grade": "Ceremonial (agua) / Latte (leche)",
+    "waterTemp": "72–78 °C",
+    "gramsPerCup": "2 g (agua) / 2,5–3 g (leche)",
+    "costPerCup": "0,75 € – 1,40 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "5 min de lectura",
+  "wordCount": 1075,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tomar matcha solo con agua (usucha) aporta menos de 10 kcal, preserva intacta la biodisponibilidad de las catequinas EGCG y permite apreciar el dulzor umami de un buen té ceremonial; prepararlo con leche (matcha latte) aporta entre 90 y 160 kcal, suaviza la astringencia mediante grasas y proteínas, pero la caseína láctea puede reducir parcialmente la absorción antioxidante si buscas máximo efecto funcional.",
+  "products": [
+    {
+      "name": "Ippodo Tea Ikuyo-no-Mukashi (30 g / 100 g)",
+      "badge": "Versátil en agua y leche",
+      "bestFor": "Quienes alternan usucha por la mañana y matcha latte a media tarde",
+      "category": "Matcha Ceremonial Diario",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial equilibrado",
+      "weightOrCapacity": "30 g / 100 g",
+      "costPerCupEstimate": "0,90 € – 1,35 € / taza",
+      "priceRange": "20 € – 48 €",
+      "keySpecs": [
+        "Perfil de Kioto con equilibrio entre umami y frescura vegetal",
+        "Mantiene el color verde vibrante incluso diluido en 180 ml de leche",
+        "Baja astringencia si se bate con agua a 75 °C",
+        "Bolsa de 100 g muy rentable para consumo diario"
+      ],
+      "pros": [
+        "No desaparece bajo la leche de avena o soja como los tés ultra-suaves",
+        "Suficientemente limpio para beberlo solo con agua sin endulzar",
+        "Consistencia de molienda superior a la media de Amazon"
+      ],
+      "cons": [
+        "Fluctuación ocasional de stock en Amazon España",
+        "La bolsa de 100 g necesita lata opaca aparte"
+      ],
+      "analysis": "Muchos aficionados cometen el error de comprar un matcha culinario barato para tomarlo con agua —y lo encuentran intomable por el amargor— o un matcha de competición carísimo para ahogarlo en leche con sirope. Ippodo Ikuyo resuelve ambos escenarios con nota: tiene la limpieza suficiente para disfrutarse en usucha y el cuerpo vegetal necesario para brillar en un latte.",
+      "queryES": "Ippodo Tea Ikuyo matcha 30g 100g",
+      "queryUS": "Ippodo Tea Ikuyo matcha 30g 100g"
+    },
+    {
+      "name": "Encha Matcha Orgánico Grado Latte (30 g / 60 g)",
+      "badge": "Especialista en leche",
+      "bestFor": "Preparar matcha latte diario con bebida de avena, almendra o vaca",
+      "category": "Matcha Grado Latte",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Orgánico Certificado USDA / JAS",
+      "weightOrCapacity": "30 g / 60 g",
+      "costPerCupEstimate": "~0,85 € / taza",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "Cultivado de forma ecológica en las colinas de Uji",
+        "Cuerpo más intenso pensado para atravesar lácteos y bebidas vegetales",
+        "Color verde vivo sin tonos pardos",
+        "Envase con cierre hermético protector"
+      ],
+      "pros": [
+        "Sabor a té verde muy presente en lattes calientes y con hielo",
+        "Certificación ecológica japonesa fiable",
+        "Precio ajustado por gramo frente a grados ceremoniales puros"
+      ],
+      "cons": [
+        "Resulta algo más astringente si se toma solo con agua",
+        "Menos cremosidad umami en usucha tradicional"
+      ],
+      "analysis": "Si el 90 % de tus tazas llevan leche o bebida vegetal, Encha Grado Latte optimiza tu presupuesto sin sacrificar origen japonés. Su mezcla de hojas ofrece mayor potencia vegetal que los grados ceremoniales más delicados, logrando que cada sorbo del latte sepa a auténtico té verde de Uji.",
+      "queryES": "Encha Matcha organico grado latte",
+      "queryUS": "Encha Organic Matcha Latte Grade"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-sensorial-usucha-vs-latte",
+      "heading": "Diferencia sensorial: qué ocurre en boca con agua y con leche",
+      "paragraphs": [
+        "Preparar matcha únicamente con agua (usucha: 2 g en 60–70 ml a 75 °C) funciona como una cata desnuda de la hoja. En ese formato percibes de inmediato la calidad del sombreado previo a la cosecha: los aminoácidos L-teanina aportan un caldo dulce y cremoso, mientras que cualquier defecto de cosecha tardía u oxidación se manifiesta como amargor seco en la lengua.",
+        "Al añadir 150–200 ml de leche caliente o fría, las grasas y los azúcares naturales (lactosa o maltosa de la avena) envuelven las papilas gustativas y amortiguan los taninos del té. Por eso un matcha que resulta demasiado intenso con agua puede quedar delicioso en latte, mientras que un matcha ceremonial ultra-suave corre el riesgo de perderse por completo."
+      ]
+    },
+    {
+      "id": "impacto-en-antioxidantes-y-caseina",
+      "heading": "Absorción de antioxidantes EGCG: el papel de la caseína y las bebidas vegetales",
+      "paragraphs": [
+        "Uno de los debates nutricionales más repetidos es si la leche bloquea los beneficios del té verde. Los estudios in vitro y ensayos clínicos muestran que las proteínas de la leche de vaca —especialmente la caseína— pueden formar complejos temporales con los polifenoles y las catequinas EGCG, reduciendo ligeramente su capacidad antioxidante inmediata en el tracto digestivo.",
+        "En la práctica, esa interacción no anula los beneficios del matcha ni impide la absorción de la cafeína y la L-teanina, pero sí marca una diferencia clara si tomas matcha por motivos estrictamente metabólicos o antioxidantes. Las bebidas vegetales como la de almendra o coco presentan mucha menos proteína ligante que la leche de vaca, y la bebida de soja se sitúa en un punto intermedio."
+      ],
+      "callout": {
+        "label": "Regla práctica si tomas ambos",
+        "text": "Reserva el matcha solo con agua para la mañana o antes de entrenar, cuando buscas máxima claridad mental y absorción limpia de catequinas; deja el matcha latte para media mañana o la merienda como bebida saciante."
+      }
+    },
+    {
+      "id": "comparativa-nutricional-agua-vs-leche",
+      "heading": "Comparativa nutricional: calorías, absorción y grado recomendado",
+      "paragraphs": [
+        "La siguiente tabla compara una ración estándar preparada con 2 g de matcha en agua frente a las tres opciones de leche más populares en casa y en cafetería."
+      ],
+      "table": {
+        "caption": "Matcha con agua vs matcha latte según la base líquida utilizada",
+        "headers": [
+          "Preparación (2–2,5 g matcha)",
+          "Calorías aprox.",
+          "Biodisponibilidad EGCG",
+          "Grado ideal de matcha",
+          "Sensación en boca"
+        ],
+        "rows": [
+          [
+            "Solo con agua (usucha, 70 ml)",
+            "6–8 kcal",
+            "Máxima (100 % libre)",
+            "Ceremonial Primera Cosecha",
+            "Limpia, umami, microespuma fina"
+          ],
+          [
+            "Con leche entera de vaca (200 ml)",
+            "135–150 kcal",
+            "Moderada (interacción caseína)",
+            "Ceremonial diario o Grado Latte",
+            "Muy cremosa, dulce natural"
+          ],
+          [
+            "Con bebida de avena barista (200 ml)",
+            "115–130 kcal",
+            "Alta (sin caseína)",
+            "Grado Latte o Ceremonial intenso",
+            "Sedosa, notas de cereal dulce"
+          ],
+          [
+            "Con bebida de almendra sin azúcar (200 ml)",
+            "35–45 kcal",
+            "Alta",
+            "Ceremonial diario",
+            "Ligera, realza notas tostadas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-leche-vegetal-combina-mejor",
+      "heading": "Qué leche o bebida vegetal respeta mejor el sabor del matcha",
+      "paragraphs": [
+        "No todas las leches vegetales tratan igual al té verde japonés. La bebida de avena versión barista es la favorita de las cafeterías porque su textura sedosa y su dulzor enzimático equilibran el toque vegetal del matcha sin necesidad de añadir azúcar; sin embargo, conviene vigilar los aceites vegetales añadidos y su mayor carga glucémica.",
+        "La bebida de soja sin azúcares añadidos aporta más proteína y buena espuma, aunque su sabor a legumbre puede chocar con matchas muy delicados. Por último, la bebida de coco ligera o la de almendra sin azúcar son excelentes si buscas mantener las calorías bajas, aunque espuman peor y dejan una textura menos densa."
+      ],
+      "bullets": [
+        "Para máximo dulzor sin azúcar añadido: leche entera fresca o bebida de avena barista.",
+        "Para bajar calorías sin perder el protagonismo del té: bebida de almendra o coco ligera.",
+        "Evita siempre calentar la leche por encima de 65 °C para no quemar azúcares ni aplastar el sabor del matcha."
+      ]
+    },
+    {
+      "id": "como-hacer-transicion-de-latte-a-agua",
+      "heading": "Cómo pasar del matcha latte al usucha con agua sin sufrir amargor",
+      "paragraphs": [
+        "Mucha gente empieza tomando matcha latte con leche de avena y, al intentar probarlo solo con agua usando el mismo bote económico del supermercado, lo rechaza por su sabor terroso. El truco para disfrutar el matcha con agua consiste en cambiar dos variables a la vez: subir a un grado ceremonial de primera cosecha de Uji o Kagoshima y bajar la temperatura del agua a 70–72 °C.",
+        "A esa temperatura reduces drásticamente la extracción de catequinas amargas y dejas que brille la L-teanina dulce, logrando una taza suave y aromática sin necesidad de leche ni edulcorantes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Engorda tomar matcha latte todos los días?",
+      "answer": "El matcha en sí aporta menos de 10 kcal por taza. Lo que suma calorías es la leche (entre 35 kcal en almendra sin azúcar y 140 kcal en leche entera o avena barista) y los posibles siropes. Sin endulzantes añadidos, un matcha latte diario encaja perfectamente en una dieta equilibrada."
+    },
+    {
+      "question": "¿La leche de vaca destruye los antioxidantes del té matcha?",
+      "answer": "No los destruye, pero la caseína de la leche de vaca se une parcialmente a las catequinas y puede reducir algo su biodisponibilidad inmediata. Si buscas el máximo aporte antioxidante, tómalo con agua o con bebida vegetal."
+    },
+    {
+      "question": "¿Puedo preparar matcha con leche fría directamente sin agua caliente?",
+      "answer": "No es recomendable echar el polvo directo en leche fría porque formará grumos difíciles de disolver. Disuelve siempre los 2–2,5 g de matcha en 30 ml de agua tibia (75 °C) con un batidor o espumador y luego vierte esa pasta sobre la leche fría con hielo."
+    },
+    {
+      "question": "¿Cuántos gramos de matcha necesito para leche frente a agua?",
+      "answer": "Para usucha con agua bastan 2 gramos en 65–70 ml. Para un matcha latte de 200 ml de leche conviene subir a 2,5 o 3 gramos para que el sabor del té no quede diluido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-latte-culinario",
+    "mejores-te-matcha-con-colageno-funcionales",
+    "jade-leaf-matcha-culinary-grade-100g",
+    "encha-matcha-organico-grado-latte",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

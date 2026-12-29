@@ -1,0 +1,256 @@
+{
+  "id": 336,
+  "slug": "ippodo-tea-vs-marukyu-koyamaen",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "matcha-ceremonial-origenes",
+  "title": "Ippodo Tea vs Marukyu Koyamaen: Duelo de Casas de Kioto",
+  "metaDescription": "Enfrentamos a las dos leyendas centenarias de Kioto y Uji (Sayaka vs Isuzu / Ummon vs Wako): umami, cremosidad y disponibilidad en Amazon.",
+  "primaryKeyword": "ippodo vs marukyu koyamaen matcha",
+  "secondaryKeywords": [
+    "ippodo vs marukyu koyamaen matcha amazon",
+    "ippodo tea sayaka",
+    "matcha ceremonial origenes"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar ippodo vs marukyu koyamaen matcha con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Ippodo Tea Sayaka",
+    "Marukyu Koyamaen Isuzu"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Kioto y Uji (Japón)",
+    "grade": "Ceremonial Centenario de Élite",
+    "waterTemp": "72–75 °C",
+    "gramsPerCup": "2 g / 65 ml",
+    "costPerCup": "1,55 € – 2,60 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1435,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Ippodo Tea (Kioto, 1717) y Marukyu Koyamaen (Uji, 1688) representan la cúspide del matcha japonés tradicional. Marukyu Koyamaen (Isuzu, Wako) ofrece un perfil ligeramente más vibrante, floral y con un umami cristalino preferido por escuelas de ceremonia; Ippodo Tea (Sayaka, Ummon) tiende a un perfil algo más redondo, cremoso y fácil de conseguir fuera de Japón gracias a su mejor distribución en Amazon.",
+  "comparisonTable": {
+    "caption": "Duelo de gamas equivalentes: Ippodo Tea vs Marukyu Koyamaen",
+    "headers": [
+      "Casa / Modelo",
+      "Nivel equivalente",
+      "Formato",
+      "Coste / taza (2 g)",
+      "Perfil sensorial",
+      "Disponibilidad Amazon"
+    ],
+    "rows": [
+      [
+        "Ippodo Ikuyo vs MK Aoarashi",
+        "Entrada / Latte premium",
+        "30–40 g / 100 g",
+        "~0,90 € – 1,45 €",
+        "Ikuyo algo más robusto; Aoarashi más fresco",
+        "Ippodo más estable"
+      ],
+      [
+        "Ippodo Sayaka",
+        "Usucha medio-alto",
+        "Lata 40 g",
+        "~1,85 €",
+        "Cremoso, dulce, muy redondo",
+        "Media-alta"
+      ],
+      [
+        "Marukyu Koyamaen Isuzu",
+        "Usucha medio-alto",
+        "Lata 40 g",
+        "~1,55 € – 1,85 €",
+        "Fresco, equilibrado, umami limpio",
+        "Limitada / fluctuante"
+      ],
+      [
+        "Ippodo Ummon vs MK Wako",
+        "Gama superior",
+        "Lata 20 g / 40 g",
+        "~2,30 € – 3,50 €",
+        "Ummon denso/koicha; Wako floral/sedoso",
+        "Baja (alta demanda)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ippodo Tea Sayaka-no-Mukashi (Lata 40 g)",
+      "badge": "Más cremoso y fácil de conseguir",
+      "bestFor": "Quienes buscan usucha dulce y untuoso con mejor logística internacional en Amazon",
+      "category": "Matcha Ceremonial Superior",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~1,85 € / taza",
+      "priceRange": "34 € – 42 €",
+      "keySpecs": [
+        "Casa fundada en Kioto en 1717",
+        "Lata de 40 g con doble cierre hermético",
+        "Perfil cremoso con notas de crema fresca",
+        "Apto para usucha diario y koicha suave"
+      ],
+      "pros": [
+        "Cremosidad y dulzor redondo muy constantes",
+        "Cero amargor incluso con mínima técnica de batido",
+        "Más fácil de encontrar en stock que Marukyu Koyamaen"
+      ],
+      "cons": [
+        "Precio elevado si lo compras a revendedores terceros",
+        "Ligeramente menos floral que Wako"
+      ],
+      "analysis": "Ippodo Sayaka es el estándar de oro para quien quiere disfrutar de Kioto en casa sin sufrir la escasez extrema de otras casas de Uji. En taza entrega un licor sedoso, dulce y envolvente, con una textura casi láctea y un final largo sin astringencia. Frente a Isuzu de Marukyu Koyamaen, Sayaka se percibe un punto más cremoso y amable, ideal para beber solo con agua a 75 °C.",
+      "queryES": "Ippodo Tea Sayaka matcha 40g",
+      "queryUS": "Ippodo Tea Sayaka matcha 40g"
+    },
+    {
+      "name": "Marukyu Koyamaen Isuzu (Lata 40 g)",
+      "badge": "Equilibrio maestro de Uji",
+      "bestFor": "Puristas de la ceremonia que buscan frescura aromática y umami nítido",
+      "category": "Matcha Ceremonial Superior",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Usucha Ceremonial Tradicional",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~1,55 € – 1,85 € / taza",
+      "priceRange": "32 € – 44 €",
+      "keySpecs": [
+        "Casa fundada en Uji en 1688, líder en concursos nacionales japoneses",
+        "Lata metálica de 40 g sellada en Uji",
+        "Equilibrio limpio entre umami dulce y frescura vegetal",
+        "Microespuma extremadamente fina y estable"
+      ],
+      "pros": [
+        "Aroma en seco más expresivo y fresco que la media",
+        "Sensación muy limpia en boca sin pesadez",
+        "Calidad de referencia para escuelas de chado"
+      ],
+      "cons": [
+        "Stock muy irregular en Amazon España y Estados Unidos",
+        "Frecuentes sobreprecios por escasez mundial"
+      ],
+      "analysis": "Isuzu es el competidor natural de Sayaka y el modelo más querido por los aficionados a Marukyu Koyamaen. Donde Ippodo apuesta por una cremosidad envolvente, Isuzu brilla por su limpieza aromática y su equilibrio entre dulzor umami y frescura viva. Al abrir la lata desprende un perfume intenso a tencha recién molido en piedra. Su único punto débil real es conseguirlo a precio justo fuera de Japón.",
+      "queryES": "Marukyu Koyamaen Isuzu matcha 40g",
+      "queryUS": "Marukyu Koyamaen Isuzu matcha 40g"
+    },
+    {
+      "name": "Ippodo Tea Ikuyo-no-Mukashi (100 g) / MK Aoarashi (40 g)",
+      "badge": "Duelo de entrada y latte premium",
+      "bestFor": "Consumo diario y matcha latte de nivel cafetería japonesa",
+      "category": "Matcha Ceremonial Diario",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Diario",
+      "weightOrCapacity": "40 g / 100 g",
+      "costPerCupEstimate": "0,90 € – 1,45 € / taza",
+      "priceRange": "24 € – 48 €",
+      "keySpecs": [
+        "Escalón de entrada ceremonial de ambas casas centenarias",
+        "Mayor carácter vegetal para sostener leche o hielo",
+        "Disponibilidad en bolsas de 100 g para ahorrar",
+        "Verde esmeralda vibrante muy superior a marcas comerciales"
+      ],
+      "pros": [
+        "Permiten tomar auténtico Uji todos los días por alrededor de 1 €",
+        "Funcionan de maravilla en iced matcha latte sin azúcar",
+        "Aroma limpio y cero sabor a alga oxidada"
+      ],
+      "cons": [
+        "Presentan una ligera astringencia si se toman solos con agua muy caliente",
+        "Aoarashi también sufre roturas de stock frecuentes"
+      ],
+      "analysis": "Si comparamos el escalón de acceso de ambas casas —Ippodo Ikuyo frente a Marukyu Koyamaen Aoarashi—, la ventaja logística vuelve a caer del lado de Ippodo gracias a su bolsa de 100 g. En taza, Aoarashi resulta un pelín más fresco y floral, mientras Ikuyo aporta algo más de cuerpo para atravesar la leche de avena. Cualquiera de los dos barre a las marcas genéricas de supermercado.",
+      "queryES": "Ippodo Tea Ikuyo matcha 100g",
+      "queryUS": "Ippodo Tea Ikuyo matcha 100g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "historia-ippodo-kioto-vs-marukyu-uji",
+      "heading": "Dos filosofías centenarias: Kioto frente a Uji",
+      "paragraphs": [
+        "Aunque ambas casas superan los tres siglos de historia y trabajan con hojas cultivadas en la región de Uji y alrededores, representan tradiciones complementarias. Ippodo Tea Co. (1717) tiene su sede emblemática en el centro de Kioto y destaca por blends accesibles, cremosos y muy consistentes durante todo el año.",
+        "Marukyu Koyamaen (1688) está asentada en la propia Uji y acumula más premios en competiciones nacionales de té de Japón que casi cualquier otro productor, siendo proveedora habitual de las principales escuelas de ceremonia del té (Urasenke, Omotesenke)."
+      ],
+      "bullets": [
+        "Ippodo: perfil más redondo, cremoso y amable para el público internacional.",
+        "Marukyu Koyamaen: perfil más nítido, aromático y tradicional de Uji.",
+        "Ambas muelen en piedra de granito y sellan en latas con anilla interior."
+      ]
+    },
+    {
+      "id": "cata-comparativa-sayaka-vs-isuzu",
+      "heading": "Cara a cara en taza: Ippodo Sayaka frente a Marukyu Koyamaen Isuzu",
+      "paragraphs": [
+        "Al preparar ambos en paralelo con 2 gramos, 65 ml de agua a 74 °C y chasen de 100 varillas, la diferencia es sutil pero clara para un paladar atento. Sayaka ofrece una textura ligeramente más untuosa y dulce desde el primer sorbo, como si tuviera un matiz de nata fresca.",
+        "Isuzu presenta un color verde igualmente espectacular y un aroma en seco más penetrante. En boca resulta algo más ligero y vivaz que Sayaka, con un equilibrio cristalino que limpia el paladar sin perder profundidad umami."
+      ],
+      "callout": {
+        "label": "Cuándo elegir cada uno",
+        "text": "Si buscas sensación cremosa y dulce sin complicaciones, elige Ippodo Sayaka. Si prefieres aroma floral intenso y ligereza tradicional de Uji, elige Marukyu Koyamaen Isuzu."
+      }
+    },
+    {
+      "id": "disponibilidad-y-precio-en-amazon",
+      "heading": "Disponibilidad real y precios en Amazon España y Estados Unidos",
+      "paragraphs": [
+        "En la práctica diaria, el factor decisivo suele ser el stock. Ippodo cuenta con tienda oficial directa en Norteamérica y mejor distribución internacional, por lo que sus latas de Ikuyo y Sayaka aparecen con mucha mayor regularidad y precios más estables.",
+        "Marukyu Koyamaen sufre una demanda mundial desbordada frente a su capacidad de molienda artesanal. Eso provoca que muchas veces Isuzu o Wako desaparezcan de Amazon durante semanas o aparezcan a precios inflados por revendedores."
+      ]
+    },
+    {
+      "id": "como-sacarles-el-maximo-partido",
+      "heading": "Cómo prepararlos para notar la diferencia centenaria",
+      "paragraphs": [
+        "Ni Sayaka ni Isuzu perdonan el agua hirviendo ni los grumos sin tamizar. Usa siempre un colador fino, pesa exactamente 2 gramos y vierte agua filtrada blanda a 72–75 °C.",
+        "Bate con energía en movimiento de zigzag (W) durante 15–20 segundos y termina girando suavemente en la superficie para alisar las burbujas grandes. Beberás un té verde que no necesita absolutamente nada de azúcar ni leche."
+      ]
+    },
+    {
+      "id": "veredicto-final-entre-ambas-casas",
+      "heading": "Veredicto: Ippodo Tea o Marukyu Koyamaen",
+      "paragraphs": [
+        "En calidad pura están empatados en lo más alto: es cuestión de matiz entre la cremosidad de Ippodo y la nitidez aromática de Marukyu Koyamaen. Sin embargo, para el comprador de Amazon, Ippodo Tea suele ganar por disponibilidad y estabilidad de precio.",
+        "Si encuentras Marukyu Koyamaen Isuzu o Aoarashi a precio razonable y con fecha fresca, no dudes en probarlo; si está agotado o inflado, Ippodo Sayaka o Ikuyo te darán una satisfacción equivalente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir entre Ippodo y Marukyu Koyamaen",
+    "paragraphs": [
+      "No pagues sobreprecios absurdos por ninguna de las dos marcas: una lata de 40 g de Sayaka o Isuzu debería moverse entre 32 € y 44 € puesta en casa. Si ves precios por encima de 60 €, espera a reposición o elige el otro fabricante.",
+      "Para matcha latte diario, quédate con Ippodo Ikuyo 100 g o Marukyu Koyamaen Aoarashi; para usucha puro sin azúcar, sube a Sayaka o Isuzu."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es más dulce, Ippodo Sayaka o Marukyu Koyamaen Isuzu?",
+      "answer": "Ippodo Sayaka se percibe ligeramente más cremoso y dulce en boca; Isuzu es igual de libre de amargor pero algo más fresco y ligero."
+    },
+    {
+      "question": "¿Cuál es mejor para matcha latte?",
+      "answer": "Dentro de ambas casas, sus modelos de entrada Ippodo Ikuyo y Marukyu Koyamaen Aoarashi son los mejores para latte porque tienen más carácter vegetal y cuestan menos."
+    },
+    {
+      "question": "¿Por qué no tienen sello orgánico sus latas famosas?",
+      "answer": "Ambas casas priorizan el perfil tradicional de umami y textura que se logra con métodos clásicos de cultivo en Uji y Kioto, aunque cumplen estrictos controles sanitarios japoneses."
+    },
+    {
+      "question": "¿Cuántas tazas rinde una lata de 40 gramos?",
+      "answer": "Con la dosis habitual de 2 gramos por taza rinden exactamente 20 tazas de usucha."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-ceremonial-calidad-precio",
+    "mejores-marcas-te-matcha-japones-amazon",
+    "mejores-te-matcha-ecologicos-certificados-bio",
+    "ippodo-tea-sayaka-matcha-ceremonial",
+    "mejores-te-matcha-latte-culinario"
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "id": 31,
+  "slug": "marca-matchaflix-te-matcha-catalogo",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "matcha-latte-culinario",
+  "title": "Matchaflix: Comparativa de Gamas, Sabores y Kits Amazon",
+  "metaDescription": "Analizamos el catálogo español de Matchaflix (Ceremonial Kagoshima, 100 g ahorro, sabores vainilla/coco/mango y kits de iniciación).",
+  "primaryKeyword": "matchaflix te matcha opiniones catalogo",
+  "secondaryKeywords": [
+    "matchaflix te matcha opiniones catalogo amazon",
+    "matchaflix ceremonial",
+    "matcha latte culinario"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) para posicionar matchaflix te matcha opiniones catalogo con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Matchaflix Ceremonial",
+    "Matchaflix 100g",
+    "Matchaflix Sabores",
+    "Matchaflix Kit"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Kagoshima / Uji (Japón)",
+    "grade": "Ceremonial Primera Cosecha / Sabores / Kits",
+    "waterTemp": "70–75 °C",
+    "gramsPerCup": "1,5–2 g / taza",
+    "costPerCup": "0,65 € – 1,25 €"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo de Matchaflix en Amazon España, el Matchaflix Ceremonial de Kagoshima en formato 100 g es la opción más rentable si tomas matcha o matcha latte a diario (~0,68 € por taza) manteniendo un color verde vivo y sabor suave. Para quienes dejan el café y buscan una transición dulce sin azúcar añadido, la gama Matchaflix Sabores (vainilla, coco o mango) funciona muy bien con bebida vegetal, mientras que el Matchaflix Kit resuelve la primera compra con espumador o chasen.",
+  "comparisonTable": {
+    "caption": "Comparativa de las principales referencias del catálogo Matchaflix en Amazon",
+    "headers": [
+      "Producto Matchaflix",
+      "Origen / Tipo",
+      "Formato habitual",
+      "Coste / taza (2 g)",
+      "Perfil de sabor",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Matchaflix Ceremonial",
+        "Kagoshima (1.ª cosecha)",
+        "Bolsa / Lata 30–50 g",
+        "~1,05 €",
+        "Suave, fresco, baja astringencia",
+        "Probar o beber en usucha/latte"
+      ],
+      [
+        "Matchaflix 100 g Ahorro",
+        "Kagoshima Ceremonial",
+        "Bolsa / Bote 100 g",
+        "~0,68 €",
+        "Mismo perfil suave diario",
+        "Consumo diario 1–2 tazas/día"
+      ],
+      [
+        "Matchaflix Sabores",
+        "Matcha + aromas naturales",
+        "Bote / Bolsa 60–100 g",
+        "~0,85 €",
+        "Vainilla, coco, mango o cacao",
+        "Lattes aromáticos sin azúcar"
+      ],
+      [
+        "Matchaflix Kit Iniciación",
+        "Ceremonial + accesorios",
+        "Set con espumador o chasen",
+        "Pack completo",
+        "Té ceremonial incluido",
+        "Regalo o primera compra"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Matchaflix Té Matcha Ceremonial (Kagoshima)",
+      "badge": "Best-seller español de entrada suave",
+      "bestFor": "Quienes dejan el café y buscan un matcha japonés amable sin amargor",
+      "category": "Matcha Ceremonial Japonés",
+      "originOrMaterial": "Prefectura de Kagoshima (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "30 g / 50 g",
+      "costPerCupEstimate": "~1,05 € / taza",
+      "priceRange": "15 € – 24 €",
+      "keySpecs": [
+        "Cultivo en suelos volcánicos de Kagoshima",
+        "Color verde esmeralda brillante sin tonos apagados",
+        "Molienda fina que emulsiona rápido con espumador o chasen",
+        "Envase opaco sellado con guía de uso en español"
+      ],
+      "pros": [
+        "Perfil muy accesible: apenas tiene notas marinas o terrosas fuertes",
+        "Funciona igual de bien solo con agua a 72 °C que en latte",
+        "Marca española con atención cercana y alta rotación de stock"
+      ],
+      "cons": [
+        "Menor profundidad umami que un matcha tradicional de Uji de gama alta",
+        "En formato de 30 g el precio por gramo sube frente al de 100 g"
+      ],
+      "analysis": "Matchaflix ha ganado terreno rápidamente en España apostando por hojas de Kagoshima pensadas para paladares occidentales acostumbrados al café con leche. Frente a tés de Uji con un perfil marino intenso que puede chocar al principio, su Ceremonial ofrece un ataque fresco, ligeramente dulce y muy limpio en garganta. Preparado con 70 ml de agua a 72 °C desarrolla buena espuma y cero sequedad; combinado con bebida de avena mantiene un color verde llamativo que no se vuelve grisáceo. El formato de 30 o 50 gramos es ideal para confirmar que encaja con tu gusto antes de pasar al envase ahorro.",
+      "queryES": "Matchaflix te matcha ceremonial 30g",
+      "queryUS": "Matchaflix ceremonial matcha tea"
+    },
+    {
+      "name": "Matchaflix Formato Ahorro 100 g",
+      "badge": "Mejor precio por taza dentro de la marca",
+      "bestFor": "Hogares con consumo diario de matcha latte o iced matcha",
+      "category": "Matcha Ceremonial 100 g",
+      "originOrMaterial": "Kagoshima (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha formato ahorro",
+      "weightOrCapacity": "100 g (50 tazas de 2 g)",
+      "costPerCupEstimate": "~0,68 € / taza",
+      "priceRange": "30 € – 36 €",
+      "keySpecs": [
+        "50 raciones completas por envase",
+        "Ahorro superior al 30 % frente a comprar latas pequeñas",
+        "Misma finura de molienda y frescura de cosecha",
+        "Cierre hermético pensado para rellenar botes pequeños"
+      ],
+      "pros": [
+        "Coste por taza muy competitivo por debajo de 70 céntimos",
+        "Evita quedarse sin té a mitad de mes",
+        "Rendimiento excelente para batidos matutinos y lattes diarios"
+      ],
+      "cons": [
+        "Exige guardarlo lejos de la luz y humedad para mantener aromas",
+        "Si tomas menos de 3 tazas a la semana, tardarás demasiado en acabarlo"
+      ],
+      "analysis": "Cuando el matcha se convierte en tu bebida diaria de la mañana, comprar botes de 30 gramos dispara el gasto mensual. El formato de 100 gramos de Matchaflix reduce el coste por taza a unos 68 céntimos manteniendo exactamente el mismo polvo verde brillante de Kagoshima. Para aprovecharlo sin que pierda frescura, conviene repartirlo en dos botes: uno pequeño de uso semanal en la cocina y el resto bien cerrado en un lugar fresco y oscuro. Es la compra más lógica para quienes ya conocen la marca y preparan iced matcha latte o bowls con frecuencia.",
+      "queryES": "Matchaflix te matcha 100g",
+      "queryUS": "Matchaflix matcha 100g ceremonial"
+    },
+    {
+      "name": "Matchaflix Sabores (Vainilla, Coco, Mango, Cacao)",
+      "badge": "Variedad aromática sin azúcares añadidos",
+      "bestFor": "Quienes buscan variedad en sus lattes fríos o calientes sin siropes",
+      "category": "Matcha Aromatizado para Latte",
+      "originOrMaterial": "Matcha japonés + aromas naturales",
+      "gradeOrType": "Mezcla funcional aromatizada sin azúcar",
+      "weightOrCapacity": "60 g / 100 g",
+      "costPerCupEstimate": "~0,85 € / taza",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Sabores naturales como vainilla, coco, mango o chocolate",
+        "Sin azúcares añadidos ni edulcorantes artificiales pesados",
+        "Pensado para disolver con bebida vegetal fría o caliente",
+        "Colores vibrantes ideales para recetas de verano"
+      ],
+      "pros": [
+        "Rompe la monotonía del matcha tradicional sin añadir calorías de siropes",
+        "El sabor a coco y vainilla combina muy bien con hielo y leche de avena",
+        "Muy fácil de aceptar para quienes rechazan el sabor vegetal puro"
+      ],
+      "cons": [
+        "No es té puro al 100 %: contiene aromas añadidos",
+        "Para beber solo con agua caliente resulta artificial frente a un ceremonial puro"
+      ],
+      "analysis": "La línea de sabores es uno de los rasgos diferenciales de Matchaflix frente a marcas japonesas clásicas. En lugar de añadir azúcar de caña o leche en polvo como hacen muchos preparados comerciales de cafetería, incorporan aromas naturales (vainilla, coco, mango o cacao) sobre la base de té verde. En bebida vegetal fría con hielo o en leche espumada caliente el resultado es sorprendentemente equilibrado: notas el punto aromático del coco o la vainilla sin empalagar. Eso sí, resérvalos estrictamente para lattes o yogures; si quieres beber usucha tradicional solo con agua, opta siempre por el Ceremonial puro.",
+      "queryES": "Matchaflix sabores vainilla coco mango",
+      "queryUS": "Matchaflix flavored matcha"
+    },
+    {
+      "name": "Matchaflix Kit de Iniciación (Con Espumador o Chasen)",
+      "badge": "Pack práctico listo para empezar en casa",
+      "bestFor": "Principiantes o regalos prácticos con acceso rápido al primer latte",
+      "category": "Kit de Iniciación Matcha",
+      "originOrMaterial": "Cerámica / acero / bambú + Matcha Ceremonial",
+      "gradeOrType": "Packs combinados según versión (bambú o eléctrico)",
+      "weightOrCapacity": "Incluye 30 g o 100 g + accesorios",
+      "costPerCupEstimate": "Ahorro en pack frente a piezas sueltas",
+      "priceRange": "34 € – 55 €",
+      "keySpecs": [
+        "Opciones con batidor eléctrico de mano para máxima rapidez",
+        "Versiones tradicionales con cuenco cerámico, chasen y chashaku",
+        "Incluye guía práctica en español paso a paso",
+        "Embalaje cuidado apto para regalo"
+      ],
+      "pros": [
+        "Permite elegir entre ritual tradicional (bambú) o rapidez (eléctrico)",
+        "Todo llega en un único envío con té ceremonial incluido",
+        "Cuchara medidora incluida para acertar con la dosis desde el día 1"
+      ],
+      "cons": [
+        "El espumador de pilas incluido en algunos packs es básico frente a un NanoFoamer",
+        "Conviene revisar qué accesorios trae exactamente la variante seleccionada"
+      ],
+      "analysis": "Matchaflix ofrece distintas configuraciones de kit para adaptarse a cómo quieres preparar tu bebida cada mañana. Si priorizas la rapidez de pulsar un botón en 15 segundos antes de salir a trabajar, sus packs con espumador eléctrico y cuchara medidora resuelven el desayuno al instante. Si prefieres el ritual pausado con tazón de cerámica y batidor de bambú chasen, también cuentan con estuches completos. Antes de comprar, verifica en la ficha de Amazon si la variante elegida incluye el paquete de 30 g o el de 100 g.",
+      "queryES": "Matchaflix kit te matcha iniciacion",
+      "queryUS": "Matchaflix matcha starter kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "matchaflix-origen-y-propuesta-espanola",
+      "heading": "Qué caracteriza a Matchaflix frente a otras marcas de Amazon",
+      "paragraphs": [
+        "Matchaflix es una marca española que ha sabido conectar con quienes buscan sustituir el exceso de café por té verde sin complicarse con términos japoneses crípticos. Su catálogo apuesta por un matcha de Kagoshima amable al paladar, formatos económicos de 100 gramos y una gama de sabores pensada para lattes.",
+        "Mientras otras marcas se centran exclusivamente en el purismo ceremonial, Matchaflix cubre tanto al consumidor diario de matcha latte con leche de avena como a quien quiere experimentar con coco o vainilla sin añadir azúcar."
+      ],
+      "bullets": [
+        "Origen principal: Kagoshima, conocido por su color verde vivo y suavidad.",
+        "Foco práctico: guías en español, cucharillas medidoras y packs listos para usar.",
+        "Relación calidad-precio: muy competitiva en su bolsa de 100 gramos."
+      ],
+      "callout": {
+        "label": "Ceremonial puro vs Sabores",
+        "text": "Si buscas los beneficios completos de la L-teanina y el sabor auténtico del té japonés, elige siempre el Ceremonial puro; deja los botes de sabores para caprichos ocasionales en latte frío."
+      }
+    },
+    {
+      "id": "kagoshima-vs-uji-perfil-matchaflix",
+      "heading": "Por qué el matcha de Kagoshima de Matchaflix resulta más suave",
+      "paragraphs": [
+        "Kagoshima, en el sur de Japón, disfruta de más horas de sol y suelos volcánicos fértiles. Sus tés suelen ofrecer un perfil más directo, dulce y ligero en boca, con menos notas marinas intensas que algunos cultivares de Uji.",
+        "Por eso muchas personas que probaron un matcha demasiado amargo o «a alga» en el pasado encuentran en Matchaflix una entrada mucho más agradable."
+      ]
+    },
+    {
+      "id": "como-preparar-matchaflix-latte-perfecto",
+      "heading": "Cómo preparar un matcha latte perfecto con Matchaflix",
+      "paragraphs": [
+        "Tamiza 2 gramos de Matchaflix Ceremonial (o sabor vainilla/coco) en un vaso o cuenco, añade 50 ml de agua a 70–75 °C y bate con chasen o espumador durante 15–20 segundos hasta lograr crema verde en superficie.",
+        "Añade 180 ml de bebida de avena barista caliente a 60 °C o viértelo sobre un vaso con hielo y leche fría."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-elegir-gama-matchaflix",
+      "heading": "Errores frecuentes al elegir dentro del catálogo Matchaflix",
+      "paragraphs": [
+        "El fallo más común es comprar un bote de sabores esperando el perfil de un té ceremonial tradicional para beber solo con agua caliente. Los aromas naturales están calibrados para brillar junto a la cremosidad de la leche.",
+        "Otro error habitual es comprar el formato pequeño de 30 g de forma repetida cuando ya tomas una taza diaria: pasar al de 100 g ahorra más de diez euros cada dos meses."
+      ]
+    },
+    {
+      "id": "conservacion-bolsa-matchaflix",
+      "heading": "Cómo conservar las bolsas y botes de Matchaflix tras abrirlos",
+      "paragraphs": [
+        "Asegúrate de expulsar el exceso de aire de la bolsa antes de cerrar el zip superior y guárdala dentro de un armario oscuro, nunca en estanterías abiertas donde dé el sol directo.",
+        "Si vives en una zona costera con mucha humedad ambiental, trasvasar el contenido a una lata hermética metálica alargará la frescura del color verde."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: qué Matchaflix elegir",
+    "paragraphs": [
+      "Si tomas matcha todos los días en casa, la compra más inteligente del catálogo es el Matchaflix Ceremonial 100 g por su equilibrio entre suavidad de Kagoshima y coste por taza inferior a 70 céntimos.",
+      "Si vas a probar la marca por primera vez o quieres regalarla, empieza por el Ceremonial de 30 g o el Matchaflix Kit Iniciación, y reserva la línea Matchaflix Sabores para iced lattes aromáticos sin azúcar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El matcha de Matchaflix es de grado ceremonial auténtico?",
+      "answer": "Su gama Ceremonial procede de primera cosecha japonesa en Kagoshima con color verde vivo y molienda fina, adecuada tanto para beber con agua como para lattes."
+    },
+    {
+      "question": "¿Los botes de Matchaflix Sabores llevan azúcar?",
+      "answer": "No llevan azúcares añadidos; utilizan aromas naturales (como vainilla, coco o mango) sobre el té verde para dar matices sin sumar calorías extra."
+    },
+    {
+      "question": "¿Cuál es el mejor sabor de Matchaflix para iced matcha latte?",
+      "answer": "Vainilla y coco son los dos más versátiles con hielo y bebida de avena o almendra, ya que suavizan el perfil vegetal del té verde sin taparlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-latte-culinario",
+    "mejores-te-matcha-con-colageno-funcionales",
+    "encha-matcha-organico-grado-latte",
+    "marca-naturalebio-te-matcha-gamas",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "id": 333,
+  "slug": "marca-marukyu-koyamaen-guia-matcha-uji",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "matcha-ceremonial-origenes",
+  "title": "Marukyu Koyamaen: Guía de Aoarashi, Isuzu y Wako",
+  "metaDescription": "Cómo entender la escala tradicional de Marukyu Koyamaen (Uji, Kioto), diferencias de sabor entre sus latas principales y consejos para evitar falsificaciones.",
+  "primaryKeyword": "marukyu koyamaen matcha guia modelos",
+  "secondaryKeywords": [
+    "marukyu koyamaen matcha guia modelos amazon",
+    "marukyu koyamaen aoarashi",
+    "matcha ceremonial origenes"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) para posicionar marukyu koyamaen matcha guia modelos con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Marukyu Koyamaen Aoarashi",
+    "Marukyu Koyamaen Isuzu",
+    "Marukyu Koyamaen Wako"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Uji, Kioto (Japón)",
+    "grade": "Ceremonia Tradicional Uji",
+    "waterTemp": "72–78 °C",
+    "gramsPerCup": "2 g usucha / 4 g koicha",
+    "costPerCup": "1,15 € – 2,60 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Marukyu Koyamaen es la casa más premiada de Uji (Kioto) y el estándar de referencia para escuelas de ceremonia del té en Japón. Dentro de su gama principal de usucha, Aoarashi (40 g / 100 g) es la puerta de entrada ideal para uso diario y lattes de lujo; Isuzu (40 g / 100 g) representa el equilibrio perfecto entre dulzor y frescura; y Wako (40 g) ofrece un umami cremoso y aterciopelado sin amargor.",
+  "comparisonTable": {
+    "caption": "Escala principal de Marukyu Koyamaen (Uji, Kioto) en Amazon",
+    "headers": [
+      "Modelo Marukyu Koyamaen",
+      "Nivel en catálogo",
+      "Formatos habituales",
+      "Coste / taza (2 g)",
+      "Perfil en taza",
+      "Uso óptimo"
+    ],
+    "rows": [
+      [
+        "Aoarashi",
+        "Usucha de entrada",
+        "Lata 40 g / Bolsa 100 g",
+        "~1,15 € – 1,45 €",
+        "Fresco, vivaz, toque astringente",
+        "Usucha diario y latte premium"
+      ],
+      [
+        "Isuzu",
+        "Usucha medio-alto",
+        "Lata 40 g / Bolsa 100 g",
+        "~1,55 € – 1,85 €",
+        "Equilibrado, crema suave, dulce",
+        "Usucha diario de alta calidad"
+      ],
+      [
+        "Wako",
+        "Usucha superior",
+        "Lata 40 g / 100 g",
+        "~2,20 € – 2,60 €",
+        "Umami intenso, cero amargor",
+        "Usucha ceremonial especial"
+      ],
+      [
+        "Ippodo Sayaka (Referencia)",
+        "Equivalente en Kioto",
+        "Lata 40 g",
+        "~1,85 €",
+        "Muy cremoso y redondo",
+        "Alternativa directa a Isuzu/Wako"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Marukyu Koyamaen Aoarashi (Lata 40 g / Bolsa 100 g)",
+      "badge": "Mejor entrada a Uji y para latte",
+      "bestFor": "Disfrutar de auténtico Uji a diario tanto en usucha fresco como en matcha latte de lujo",
+      "category": "Matcha Ceremonial Diario",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Usucha de Entrada Tradicional",
+      "weightOrCapacity": "40 g / 100 g",
+      "costPerCupEstimate": "~1,15 € – 1,45 € / taza",
+      "priceRange": "24 € – 56 €",
+      "keySpecs": [
+        "Elaborado por Marukyu Koyamaen en Uji (desde época Genroku, 1688)",
+        "Lata metálica de 40 g con anilla hermética o bolsa 100 g",
+        "Color verde jade brillante y molienda finísima",
+        "Equilibrio fresco con ligera astringencia agradable"
+      ],
+      "pros": [
+        "Calidad muy superior a la mayoría de «ceremoniales» genéricos de Amazon",
+        "Tiene suficiente carácter vegetal para lucirse en matcha latte",
+        "Espuma densa y rápida con chasen"
+      ],
+      "cons": [
+        "Sufre frecuentes roturas de stock y sobreprecios por especulación",
+        "Ligeramente más vivo/seco si lo comparas con Isuzu o Wako"
+      ],
+      "analysis": "Aoarashi es el primer escalón dentro de la línea principal de ceremonia de Marukyu Koyamaen, y ya supera con holgura a la mayoría de marcas occidentales de Amazon. En taza muestra un verde luminoso precioso, aroma fresco a hierba joven y un punto vivaz que recuerda al perfil de Ippodo Ikuyo. Ese nervio sutil hace que sea el modelo más recomendable de la casa si preparas matcha latte de cafetería o si buscas un usucha diario enérgico.",
+      "queryES": "Marukyu Koyamaen Aoarashi matcha",
+      "queryUS": "Marukyu Koyamaen Aoarashi matcha"
+    },
+    {
+      "name": "Marukyu Koyamaen Isuzu (Lata 40 g / Bolsa 100 g)",
+      "badge": "El favorito de los aficionados",
+      "bestFor": "Beber solo con agua a diario buscando equilibrio maestro entre dulzor y frescura",
+      "category": "Matcha Ceremonial Superior",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Usucha Clásico Equilibrado",
+      "weightOrCapacity": "40 g / 100 g",
+      "costPerCupEstimate": "~1,55 € – 1,85 € / taza",
+      "priceRange": "32 € – 44 €",
+      "keySpecs": [
+        "Uno de los blends más populares de la casa en todo el mundo",
+        "Menor astringencia y mayor dulzor umami que Aoarashi",
+        "Lata tradicional de 40 g sellada en Uji",
+        "Textura cremosa en usucha a 75 °C"
+      ],
+      "pros": [
+        "Balance casi perfecto entre riqueza dulce y ligereza",
+        "Cero notas ásperas o terrosas",
+        "Aroma envolvente al abrir la lata"
+      ],
+      "cons": [
+        "Donde más se notan los precios inflados de revendedores externos",
+        "No tiene sentido taparlo con leche o endulzantes"
+      ],
+      "analysis": "Isuzu ocupa el mismo lugar estratégico en Marukyu Koyamaen que Sayaka en Ippodo: es el punto dulce para el bebedor habitual de usucha. Frente a Aoarashi, reduce la astringencia al mínimo y multiplica la sensación cremosa y dulce en el centro del paladar. Batido con 65 ml de agua a 75 °C genera una espuma sedosa de color esmeralda intenso y un retrogusto limpio que invita a repetir sin añadir absolutamente nada.",
+      "queryES": "Marukyu Koyamaen Isuzu matcha 40g",
+      "queryUS": "Marukyu Koyamaen Isuzu matcha 40g"
+    },
+    {
+      "name": "Marukyu Koyamaen Wako (Lata 40 g)",
+      "badge": "Excelencia en usucha sin amargor",
+      "bestFor": "Ocasiones especiales y puristas que buscan máxima suavidad y umami floral en usucha",
+      "category": "Matcha Ceremonial Premium",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Usucha Superior / Koicha Ligero",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~2,20 € – 2,60 € / taza",
+      "priceRange": "44 € – 56 €",
+      "keySpecs": [
+        "En la cima de la línea de usucha de Marukyu Koyamaen",
+        "Alta concentración de hojas sombreadas de primera cosecha",
+        "Aroma complejo a crema dulce y alga nori fina",
+        "Prácticamente cero amargor"
+      ],
+      "pros": [
+        "Untuosidad y dulzor natural sobresalientes",
+        "Color verde jade profundo espectacular",
+        "Permite preparar un koicha ligero además de usucha de lujo"
+      ],
+      "cons": [
+        "Precio elevado y disponibilidad muy limitada fuera de Japón",
+        "Exige agua tibia (70–73 °C) para no quemar sus matices"
+      ],
+      "analysis": "Wako significa literalmente armonía, y describe con precisión lo que ocurre en el cuenco. Dentro de Marukyu Koyamaen, da un salto evidente respecto a Isuzu en densidad aromática y finura: desaparece cualquier rastro de sequedad en boca y queda una crema dulce, profunda y elegante. Es un té para disfrutar despacio, solo con agua y chasen, reservado para momentos tranquilos.",
+      "queryES": "Marukyu Koyamaen Wako matcha 40g",
+      "queryUS": "Marukyu Koyamaen Wako matcha 40g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "escala-tradicional-marukyu-koyamaen",
+      "heading": "Cómo entender la escala de Marukyu Koyamaen (del culinario al koicha)",
+      "paragraphs": [
+        "Fundada en Uji en la era Genroku (finales del siglo XVII), Marukyu Koyamaen es una de las casas más respetadas por las grandes escuelas de ceremonia del té japonesas. Su catálogo sigue un orden ascendente muy claro según la proporción de hojas tiernas sombreadas y la suavidad en boca.",
+        "Por debajo de Aoarashi existen grados específicos de cocina y pastelería (como Wakatake). A partir de Aoarashi empieza la gama de bebida ceremonial: Aoarashi → Isuzu → Chigi no Shiro → Yugen → Wako, y por encima ya entran los grandes koicha de competición como Kinrin, Unkaku y Choan."
+      ],
+      "bullets": [
+        "Aoarashi: entrada ceremonial, vivo y genial para lattes premium.",
+        "Isuzu: equilibrio diario perfecto para usucha.",
+        "Wako: cima del usucha antes de pasar a la gama de koicha."
+      ]
+    },
+    {
+      "id": "aoarashi-vs-isuzu-vs-wako-en-taza",
+      "heading": "Diferencias reales en taza entre Aoarashi, Isuzu y Wako",
+      "paragraphs": [
+        "Al probar los tres en cata paralela con agua a 75 °C, la evolución es lineal y muy fácil de notar. Aoarashi tiene un verde ligeramente más brillante y un toque refrescante con algo de sequedad final. Isuzu gana en redondez, dulzor medio y cremosidad de espuma.",
+        "Wako da un paso adelante en profundidad aromática: el olor en seco ya es más intenso y dulce, el licor se siente más denso en la lengua y el final deja un umami limpio y largo sin rastro de amargor."
+      ],
+      "callout": {
+        "label": "Regla de temperatura para Marukyu Koyamaen",
+        "text": "Usa 75–78 °C en Aoarashi (especialmente si va con leche) y baja a 70–73 °C en Isuzu y Wako para proteger su dulzor delicado."
+      }
+    },
+    {
+      "id": "cuidado-con-sobreprecios-y-falsificaciones",
+      "heading": "Cómo evitar precios abusivos y latas sospechosas en Amazon",
+      "paragraphs": [
+        "Debido a la explosión mundial de demanda de matcha de Uji, Marukyu Koyamaen aplica límites estrictos de compra incluso en Japón. Esto provoca que en marketplaces aparezcan revendedores pidiendo el doble o el triple del precio oficial por una lata de 40 g.",
+        "Verifica siempre que la lata metálica venga sellada de fábrica con su etiqueta original japonesa, anilla metálica interior intacta y fecha de consumo preferente clara (habitualmente 6–7 meses desde el envasado). Desconfía de ofertas sospechosamente baratas con envío desde almacenes sin historial o latas abolladas sin precinto."
+      ]
+    },
+    {
+      "id": "alternativas-cuando-no-hay-stock",
+      "heading": "Qué comprar si Aoarashi o Isuzu están agotados",
+      "paragraphs": [
+        "Cuando el stock de Marukyu Koyamaen desaparece o los precios se disparan por encima de lo razonable, la alternativa más cercana en perfil y origen de Kioto es Ippodo Tea: Ippodo Ikuyo equivale en espíritu a Aoarashi, e Ippodo Sayaka compite directamente con Isuzu.",
+        "Si buscas envío rápido garantizado en Amazon con buena relación calidad-precio mientras reponen stock, Naoki Uji First Spring ofrece un perfil clásico de Uji muy digno."
+      ]
+    },
+    {
+      "id": "resumen-cual-elegir",
+      "heading": "Veredicto: qué lata de Marukyu Koyamaen elegir",
+      "paragraphs": [
+        "Si es tu primera toma de contacto con la marca o te gusta alternar usucha y matcha latte de primer nivel, busca Aoarashi. Si bebes el té solo con agua todos los días y quieres el mejor equilibrio precio-placer, Isuzu es el ganador.",
+        "Reserva Wako para fines de semana o cuando quieras experimentar hasta dónde llega un gran usucha de Uji."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para comprar Marukyu Koyamaen con seguridad",
+    "paragraphs": [
+      "Antes de comprar en Amazon, revisa quién es el vendedor y la fecha estimada de entrega. Las latas auténticas de 40 gramos tienen una vida óptima de unos 6 meses desde su salida de Uji, por lo que conviene elegir vendedores especializados en té japonés con alta rotación.",
+      "Elige Aoarashi para versatilidad diaria y lattes, Isuzu para usucha sin amargor y Wako para ocasiones especiales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Marukyu Koyamaen es orgánico?",
+      "answer": "Su gama clásica tradicional (Aoarashi, Isuzu, Wako) no lleva certificación orgánica, ya que prioriza el sabor tradicional de Uji, aunque cumplen todos los controles alimentarios japoneses. Disponen de una pequeña línea orgánica aparte."
+    },
+    {
+      "question": "¿Sirve Aoarashi para matcha latte?",
+      "answer": "Sí, de hecho es el modelo de Marukyu Koyamaen más valorado por cafeterías de especialidad para matcha latte gracias a su color verde vivo y su carácter vegetal firme."
+    },
+    {
+      "question": "¿Cuántas tazas salen de una lata de 40 g?",
+      "answer": "Usando la medida estándar de 2 gramos por taza salen exactamente 20 tazas."
+    },
+    {
+      "question": "¿Por qué a veces cuesta tanto encontrar Isuzu o Wako en stock?",
+      "answer": "La molienda tradicional en piedra de granito en Uji tiene una capacidad limitada de gramos por hora, y la demanda internacional actual supera con frecuencia la producción estacional de la casa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-ceremonial-calidad-precio",
+    "mejores-marcas-te-matcha-japones-amazon",
+    "mejores-te-matcha-ecologicos-certificados-bio",
+    "ippodo-tea-sayaka-matcha-ceremonial",
+    "mejores-te-matcha-latte-culinario"
+  ]
+}

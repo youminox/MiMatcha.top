@@ -1,0 +1,197 @@
+{
+  "id": 277,
+  "slug": "rollito-suizo-matcha-swiss-roll",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Rollito Suizo de Matcha (Matcha Swiss Roll) con Nata",
+  "metaDescription": "Plancheta de bizcocho flexible que no se agrieta al enrollar, rellena de crema chantilly fresca y judía roja dulce opcional (anko).",
+  "primaryKeyword": "matcha swiss roll receta",
+  "secondaryKeywords": [
+    "matcha swiss roll receta guia",
+    "te matcha japones matcha swiss roll",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver matcha swiss roll receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Culinario Premium (Horneado vivo)",
+    "waterTemp": "175 °C horno (11–13 min)",
+    "gramsPerCup": "12 g en plancha de 30 x 35 cm",
+    "costPerCup": "~0,85 € por porción"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El secreto para que un rollito suizo de té matcha (Matcha Swiss Roll) quede esponjoso, verde brillante y no se agriete al enrollarlo está en tres ajustes técnicos: montar las claras en merengue suave por separado de las yemas, añadir 35 ml de aceite vegetal y leche tibia en la masa para mantener la elasticidad de la miga, y pre-enrollar el bizcocho en caliente sobre un paño limpio antes de rellenarlo con nata chantilly fría.",
+  "products": [
+    {
+      "name": "Jade Leaf Matcha Culinario Orgánico (100 g)",
+      "badge": "Color resistente al horno",
+      "bestFor": "Conservar un verde atractivo tras el horneado a 175 °C sin amargar el bizcocho",
+      "category": "Matcha Culinario Premium",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Culinario Orgánico",
+      "weightOrCapacity": "100 g",
+      "costPerCupEstimate": "~0,42 € / 2 g",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Color verde vibrante que resiste bien horneados cortos de 12 min",
+        "Molienda fina fácil de tamizar junto con la harina floja",
+        "Sabor vegetal limpio que contrasta con la nata dulce",
+        "Bolsa resellable de 100 g ideal para repostería frecuente"
+      ],
+      "pros": [
+        "No vira a marrón feo si respetas el tiempo corto de horno",
+        "Equilibra la grasa de la crema chantilly sin resultar empalagoso",
+        "Excelente precio por gramo para recetas de 12–15 g"
+      ],
+      "cons": [
+        "Requiere tamizado doble con la harina para evitar motas"
+      ],
+      "analysis": "En un bizcocho genovés enrollado, la dosis de 12 gramos de matcha se reparte en una plancha fina que pasa por el horno a 175 °C. Un matcha viejo se oxida y queda color caqui; Jade Leaf Culinary Grade mantiene un verde vivo y aporta ese punto fresco de té japonés que convierte un brazo de gitano clásico en una pieza de pastelería japonesa.",
+      "queryES": "Jade Leaf Matcha Culinary Grade 100g",
+      "queryUS": "Jade Leaf Matcha Culinary Grade 100g"
+    },
+    {
+      "name": "Bandeja de Horno Plana con Tapete de Silicona (30 x 35 cm)",
+      "badge": "Grosor uniforme sin grietas",
+      "bestFor": "Hornear la plancha de bizcocho con altura pareja y desmoldar sin roturas",
+      "category": "Utensilios de Repostería",
+      "originOrMaterial": "Acero al carbono / Silicona platino",
+      "gradeOrType": "Molde rectangular bajo para Swiss Roll",
+      "weightOrCapacity": "Aprox. 30 x 35 cm (o 28 x 38 cm)",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "14 € – 22 €",
+      "keySpecs": [
+        "Paredes rectas bajas que distribuyen el calor por igual",
+        "Superficie antiadherente o tapete flexible que despega limpio",
+        "Evita bordes quemados y centros crudos",
+        "Tamaño estándar para 4 huevos"
+      ],
+      "pros": [
+        "Garantiza un grosor homogéneo de 1 cm en toda la plancha",
+        "Desmoldado rápido en caliente sin romper la corteza"
+      ],
+      "cons": [
+        "Verifica las medidas interiores de tu horno antes de comprar"
+      ],
+      "analysis": "Si la bandeja es demasiado grande, la plancha queda tan fina que se seca y parte al doblarla; si es muy pequeña, queda gruesa y cuesta enrollarla. Una bandeja rectangular de ~30 x 35 cm forrada con papel vegetal da el grosor exacto de 1 cm para una espiral perfecta.",
+      "queryES": "bandeja horno rectangular 30x35 reposteria",
+      "queryUS": "jelly roll pan 10x15 inch baking sheet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-agrieta-swiss-roll",
+      "heading": "Por qué se agrietan los rollitos de matcha y cómo evitarlo siempre",
+      "paragraphs": [
+        "La mayoría de recetas europeas de brazo de gitano usan bizcocho genovés sin grasa (solo huevos, azúcar y harina). El problema es que el té matcha en polvo absorbe humedad como una esponja y tiende a resecar la miga, haciendo que la plancha se resquebraje justo al doblarla.",
+        "La pastelería japonesa (estilo chiffon roll) corrige esto añadiendo aceite vegetal neutro y leche tibia a las yemas, y montando las claras en un merengue firme pero elástico (picos medios, nunca seco). Esa humedad extra mantiene el bizcocho flexible incluso frío de nevera."
+      ]
+    },
+    {
+      "id": "ingredientes-plancha-y-relleno",
+      "heading": "Ingredientes exactos para plancha de 30 x 35 cm (8–10 raciones)",
+      "paragraphs": [
+        "Ten todos los ingredientes pesados y el molde forrado con papel de hornear antes de empezar a batir, ya que la masa aireada no debe esperar fuera del horno."
+      ],
+      "table": {
+        "caption": "Fórmula japonesa de bizcocho chiffon de matcha y chantilly",
+        "headers": [
+          "Componente",
+          "Ingredientes exactos",
+          "Nota técnica"
+        ],
+        "rows": [
+          [
+            "Base húmeda (yemas)",
+            "4 yemas M, 20 g azúcar, 40 ml aceite girasol, 55 ml leche tibia",
+            "Disolver 12 g de matcha en la leche tibia o tamizar con harina"
+          ],
+          [
+            "Secos tamizados",
+            "65 g harina de repostería (floja), 12 g matcha japonés",
+            "Tamizar dos veces juntos para cero grumos"
+          ],
+          [
+            "Merengue (claras)",
+            "4 claras M, 60 g azúcar, 4 gotas de zumo de limón",
+            "Batir a picos suaves curvados (no duros en exceso)"
+          ],
+          [
+            "Relleno chantilly",
+            "250 ml nata para montar (35 % MG) fría, 25 g azúcar glas, 120 g anko opcional",
+            "Montar muy firme para que sostenga el peso del rollo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-horneado-y-enrollado",
+      "heading": "Paso a paso: masa, horneado corto y enrollado sin roturas",
+      "paragraphs": [
+        "Precalienta el horno a 175 °C (calor arriba y abajo sin ventilador fuerte). En un bol, bate las 4 yemas con 20 g de azúcar, añade los 40 ml de aceite y los 55 ml de leche tibia. Tamiza encima los 65 g de harina floja mezclados con los 12 g de matcha y mezcla suavemente con varillas hasta lograr una crema verde lisa sin sobrebatir.",
+        "Aparte, monta las 4 claras con las gotas de limón añadiendo los 60 g de azúcar en tres tandas hasta obtener picos suaves brillantes. Incorpora el merengue a la mezcla verde en tres veces con movimientos envolventes de espátula. Extiende en la bandeja forrada, da dos golpecitos suaves para sacar burbujas y hornea exactamente 11–13 minutos (al tocar el centro debe rebotar elástico)."
+      ],
+      "callout": {
+        "label": "Maniobra clave al salir del horno",
+        "text": "Nada más sacarlo, desliza el bizcocho sobre otro papel vegetal limpio, retira con cuidado el papel de cocción de la base mientras está tibio y enróllalo suavemente junto con el papel limpio. Déjalo enfriar así 30 minutos para que memorice la curva."
+      }
+    },
+    {
+      "id": "relleno-chantilly-y-anko",
+      "heading": "Relleno de nata chantilly y toque tradicional de judía roja (anko)",
+      "paragraphs": [
+        "Cuando el bizcocho esté completamente frío, desenróllalo con suavidad. Monta los 250 ml de nata bien fría con los 25 g de azúcar glas hasta obtener una crema firme.",
+        "Extiende una capa uniforme de nata dejando 2 cm libres en el borde final (el que quedará por fuera al cerrar). Si quieres el contraste clásico japonés, distribuye una línea o pequeños puntos de pasta dulce de judía roja (anko) en el primer tercio donde empieza el giro. Vuelve a enrollar apretando con firmeza usando el papel como guía, envuélvelo bien apretado y refrigera al menos 2 horas antes de cortar los extremos y servir."
+      ],
+      "bullets": [
+        "Usa un cuchillo de sierra o hoja muy afilada limpia entre corte y corte para que la espiral quede impecable.",
+        "Puedes espolvorear una pizca mínima de matcha por encima justo antes de llevar a la mesa."
+      ]
+    },
+    {
+      "id": "conservacion-y-variantes",
+      "heading": "Conservación en nevera y trucos para mantener el color vivo",
+      "paragraphs": [
+        "Guardado en un recipiente hermético en el frigorífico, el Matcha Swiss Roll se conserva jugoso durante 3 días. Al llevar nata fresca montada, mantenlo siempre refrigerado hasta el momento de servir.",
+        "Evita hornear a más de 180 °C o dejarlo minutos extra: la superficie superior se tostaría en exceso, oscureciendo el verde esmeralda."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi bizcocho quedó marrón por fuera aunque usé buen matcha?",
+      "answer": "Por exceso de temperatura o minutos de horno. Hornea a 170–175 °C entre 11 y 13 minutos y coloca la bandeja en la rejilla media-baja para que no reciba calor directo del grill superior."
+    },
+    {
+      "question": "¿Puedo usar mantequilla derretida en lugar de aceite de girasol?",
+      "answer": "El aceite vegetal líquido mantiene el bizcocho mucho más blando y elástico cuando está frío en la nevera (la mantequilla solidifica a 4 °C y endurece la miga, facilitando grietas)."
+    },
+    {
+      "question": "¿Dónde encuentro pasta anko o con qué sustituirla?",
+      "answer": "Se vende en supermercados asiáticos y en Amazon en lata o bolsa. Si no tienes anko, funciona genial con fresas frescas troceadas o frambuesas sobre la nata."
+    },
+    {
+      "question": "¿Se puede congelar el rollito ya relleno?",
+      "answer": "Sí, bien envuelto en film aguanta hasta 3 semanas congelado; descongélalo lentamente dentro de la nevera durante 4–5 horas antes de cortar."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

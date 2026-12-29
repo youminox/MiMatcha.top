@@ -1,0 +1,247 @@
+{
+  "id": 263,
+  "slug": "nespresso-aeroccino-4-vs-severin-spuma-700",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "espumadores-electricos-matcha",
+  "title": "Nespresso Aeroccino 4 vs Severin Spuma 700 Plus para Matcha",
+  "metaDescription": "Comparativa de jarras automáticas de gama alta: tamaño compacto y facilidad de limpieza frente a inducción, control exacto de grados y mayor capacidad.",
+  "primaryKeyword": "aeroccino 4 vs severin spuma 700",
+  "secondaryKeywords": [
+    "aeroccino 4 vs severin spuma 700 amazon",
+    "nespresso aeroccino 4",
+    "espumadores electricos matcha"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar aeroccino 4 vs severin spuma 700 con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Nespresso Aeroccino 4",
+    "Severin Spuma 700 Plus"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Jarras Espumadoras Automáticas",
+    "grade": "Gama Alta (Inducción vs Compacto)",
+    "waterTemp": "45–65 °C programables (Severin) / ~65 °C (Aeroccino)",
+    "gramsPerCup": "Capacidad 120–350 ml espuma",
+    "costPerCup": "Inversión única (80 € – 125 €)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Severin Spuma 700 Plus es superior para preparar matcha latte en casa gracias a su calentamiento por inducción sin quemar la leche, su ajuste exacto de temperatura entre 45 °C y 65 °C y su capacidad de hasta 350 ml de espuma (o 700 ml de leche caliente). El Nespresso Aeroccino 4 gana si tienes una cocina muy pequeña, preparas una sola taza rápida y valoras su asa ergonómica apta para lavavajillas.",
+  "comparisonTable": {
+    "caption": "Nespresso Aeroccino 4 frente a Severin Spuma 700 Plus",
+    "headers": [
+      "Característica",
+      "Nespresso Aeroccino 4",
+      "Severin Spuma 700 Plus",
+      "Ventaja práctica para Matcha"
+    ],
+    "rows": [
+      [
+        "Sistema de calor",
+        "Resistencia clásica en base",
+        "Inducción electromagnética",
+        "Severin no quema ni pega la leche al fondo"
+      ],
+      [
+        "Control de temperatura",
+        "Fija automática (~65 °C)",
+        "Regulable 45 / 50 / 55 / 60 / 65 °C",
+        "Permite clavar 60 °C para máximo dulzor lácteo"
+      ],
+      [
+        "Capacidad espuma",
+        "Máx. 120 ml espuma / 240 ml caliente",
+        "Máx. 350 ml espuma / 700 ml caliente",
+        "Severin permite vasos grandes o 2 lattes a la vez"
+      ],
+      [
+        "Aptitud lavavajillas",
+        "Sí (jarra entera desmontable)",
+        "Sí (jarra de acero inoxidable)",
+        "Empate técnico en limpieza"
+      ],
+      [
+        "Precio orientativo",
+        "80 € – 95 €",
+        "95 € – 120 €",
+        "Diferencia de ~15–25 € a favor de Aeroccino"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Severin SM 3587 Spuma 700 Plus (Inducción)",
+      "badge": "Ganador técnico para Matcha Latte",
+      "bestFor": "Preparar matcha lattes grandes o dobles con control de grados y cero leche pegada",
+      "category": "Jarras Espumadoras por Inducción",
+      "originOrMaterial": "Jarra de acero inoxidable y base de inducción",
+      "gradeOrType": "13 programas + control de temperatura 45–65 °C",
+      "weightOrCapacity": "350 ml espuma / 700 ml leche caliente",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "95 € – 120 €",
+      "keySpecs": [
+        "Tecnología de inducción 360° que calienta de forma uniforme sin puntos calientes",
+        "Dial giratorio OLED con selección exacta de temperatura (45–65 °C)",
+        "Incluye programa específico para mezclar polvos solubles y cacao/matcha",
+        "Pico vertedor ancho pensado para servir con limpieza"
+      ],
+      "pros": [
+        "Capacidad real para vasos altos de 300 ml o dos tazas seguidas",
+        "La leche y las bebidas vegetales nunca se queman en el fondo",
+        "Permite fijar 60 °C para conservar el dulzor natural de la leche"
+      ],
+      "cons": [
+        "Ocupa más espacio en la encimera que el Aeroccino",
+        "Precio algo superior (~100–120 €)"
+      ],
+      "analysis": "El Severin Spuma 700 Plus es la jarra automática más completa de su categoría para aficionados al matcha latte. Su calentamiento por inducción marca una diferencia enorme frente a las jarras con resistencia tradicional: puedes echar directamente leche de avena barista y 2,5 g de matcha tamizado (o verter la pasta previa) sabiendo que no se formará una costra verde quemada en el fondo. Además, poder bajar la temperatura a 60 °C y contar con 350 ml de capacidad real para espumar te da libertad para vasos grandes o para preparar dos bebidas de golpe.",
+      "queryES": "Severin Spuma 700 Plus espumador induccion",
+      "queryUS": "Severin Spuma 700 Plus induction milk frother"
+    },
+    {
+      "name": "Nespresso Aeroccino 4",
+      "badge": "Ganador en formato compacto",
+      "bestFor": "Cocinas pequeñas y raciones individuales rápidas con limpieza en lavavajillas",
+      "category": "Jarras Espumadoras Compactas",
+      "originOrMaterial": "Acero inoxidable con interior antiadherente",
+      "gradeOrType": "4 botones automáticos",
+      "weightOrCapacity": "120 ml espuma / 240 ml caliente",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "80 € – 95 €",
+      "keySpecs": [
+        "4 modos en un toque: espuma fría, leche caliente, espuma ligera y espuma densa",
+        "Jarra compacta con asa y pico sutil apta para lavavajillas (máx. 70 °C)",
+        "Espiral única multifunción sin necesidad de cambiar accesorios",
+        "Acabado cromado elegante y muy silencioso"
+      ],
+      "pros": [
+        "Tamaño reducido que cabe junto a cualquier hervidor",
+        "Muy rápido (aprox. 70–80 segundos) y silencioso",
+        "Un solo batidor sirve para todos los programas"
+      ],
+      "cons": [
+        "Capacidad limitada de 120 ml al usar modo espuma (justa para vasos altos)",
+        "Sin regulación de temperatura ni modo específico para polvos"
+      ],
+      "analysis": "El Nespresso Aeroccino 4 es un clásico por su fiabilidad y sencillez de uso: pulsas un botón y en poco más de un minuto tienes espuma densa o ligera lista para verter sobre tu concentrado de matcha. Frente al Aeroccino 3 aporta asa, pico vertedor y la gran ventaja de poder meter la jarra entera al lavavajillas. Su único límite real para el mundo del matcha es su capacidad máxima de 120 ml en modo espuma: suficiente para una taza media de 200 ml, pero corta si eres de vasos grandes de 350 ml o preparas para dos personas.",
+      "queryES": "Nespresso Aeroccino 4 espumador leche",
+      "queryUS": "Nespresso Aeroccino 4 milk frother"
+    },
+    {
+      "name": "Miroco / Paris Rhône Espumador Eléctrico Compacto (Alternativa Económica)",
+      "badge": "Opción económica si buscas gastar menos",
+      "bestFor": "Probar una jarra automática automática 4-en-1 por menos de 45 €",
+      "category": "Jarras Espumadoras Económicas",
+      "originOrMaterial": "Acero inoxidable con revestimiento antiadherente",
+      "gradeOrType": "4 modos automáticos",
+      "weightOrCapacity": "115–150 ml espuma / 240–300 ml caliente",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "35 € – 48 €",
+      "keySpecs": [
+        "4 programas automáticos (espuma densa, ligera, frío y leche caliente)",
+        "Interior antiadherente fácil de enjuagar a mano",
+        "Apagado automático al alcanzar ~65 °C",
+        "Precio inferior a la mitad de Severin o Nespresso"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que las marcas premium",
+        "Calidad de espuma muy digna para matcha latte diario",
+        "Muy silencioso y ligero"
+      ],
+      "cons": [
+        "La jarra no suele ser apta para lavavajillas por la base eléctrica integrada",
+        "Menor vida útil del recubrimiento antiadherente tras años de uso"
+      ],
+      "analysis": "Si dudas de si usarás tanto una jarra automática como para invertir 90–120 €, modelos 4-en-1 económicos como Miroco o Paris Rhône replican el concepto compacto del Aeroccino por unos 40 €. No tienen la inducción de Severin ni van al lavavajillas como el Aeroccino 4, pero para espumar leche caliente o fría cada mañana cumplen con solvencia.",
+      "queryES": "Paris Rhone espumador leche automatico 4 en 1",
+      "queryUS": "Paris Rhone electric milk frother 4 in 1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "induccion-vs-resistencia-en-matcha-latte",
+      "heading": "Inducción frente a resistencia clásica: por qué importa con bebidas vegetales",
+      "paragraphs": [
+        "Las bebidas vegetales barista (avena, soja, almendra) contienen azúcares y estabilizantes que tienden a pegarse con facilidad en el fondo de las jarras con resistencia eléctrica directa, formando una capa oscura difícil de limpiar.",
+        "El Severin Spuma 700 Plus calienta toda la base de acero por inducción magnética sin puntos de calor extremo, distribuyendo la temperatura de manera homogénea. Esto no solo facilita la limpieza, sino que permite echar directamente el matcha (preferiblemente tras disolverlo en 15 ml de agua) dentro de la jarra si quieres un matcha latte todo-en-uno."
+      ]
+    },
+    {
+      "id": "capacidad-real-120ml-vs-350ml",
+      "heading": "Capacidad real en taza: el límite de los 120 ml del Aeroccino 4",
+      "paragraphs": [
+        "Este es el dato que más sorprende a quien compra el Aeroccino 4 sin leer la ficha: aunque la jarra admite 240 ml solo para calentar leche sin espuma, la línea máxima cuando quieres espumar es de apenas 120 ml.",
+        "Para un espresso macchiato o un cortado es perfecto, pero un matcha latte estándar suele llevar entre 180 y 220 ml de leche más 50 ml de té batido. Con el Severin Spuma 700 Plus puedes espumar hasta 350 ml de una sola vez: un vaso grande generoso o dos tazas completas sin repetir ciclo."
+      ],
+      "callout": {
+        "label": "Cómo sacar 200 ml en el Aeroccino 4",
+        "text": "Si ya tienes el Aeroccino 4, usa el programa de espuma ligera (que permite llenar un poco más sin desbordar) o combina 120 ml espumados con 60 ml de leche fría si preparas iced matcha."
+      }
+    },
+    {
+      "id": "control-de-temperatura-a-60-grados",
+      "heading": "Por qué poder elegir 60 °C en el Severin mejora el sabor del matcha",
+      "paragraphs": [
+        "La mayoría de jarras automáticas cortan a 65–68 °C. Está bien, pero con el dial del Severin puedes fijar exactamente 60 °C —el punto donde la leche conserva su dulzor máximo y resulta bebible al segundo sin quemarte el paladar— o incluso 50 °C si quieres un matcha latte templado.",
+        "Además, ambos modelos cuentan con función de espuma en frío (cold foam), ideal en verano para montar una nube cremosa sobre iced matcha latte."
+      ]
+    },
+    {
+      "id": "limpieza-y-mantenimiento-diario",
+      "heading": "Limpieza en lavavajillas y durabilidad de las piezas",
+      "paragraphs": [
+        "Tanto el Nespresso Aeroccino 4 como la jarra de acero del Severin Spuma 700 Plus se separan de la base eléctrica y pueden ir al lavavajillas. En la práctica, enjuagar la jarra de acero del Severin bajo el grifo durante diez segundos es aún más rápido y evita desgastar el antiadherente del Aeroccino con pastillas abrasivas.",
+        "En ambos casos, recuerda retirar el pequeño aro magnético espumador del fondo una vez a la semana para limpiar el eje donde apoya."
+      ],
+      "bullets": [
+        "Nunca metas las bases eléctricas en agua ni en el lavavajillas.",
+        "Si preparas el matcha dentro de la jarra Severin, usa primero la técnica de pasta previa para que no queden motas secas en los bordes."
+      ]
+    },
+    {
+      "id": "veredicto-aeroccino-4-vs-severin-700",
+      "heading": "¿Cuál comprar según tu cocina y tu consumo de matcha?",
+      "paragraphs": [
+        "Si buscas la mejor máquina automática para matcha latte de la comparativa, el Severin Spuma 700 Plus gana por goleada técnica: inducción sin leche pegada, 350 ml de capacidad de espuma, control de 45 a 65 °C y acero inoxidable duradero.",
+        "El Nespresso Aeroccino 4 solo tiene sentido frente al Severin si tienes una encimera minúscula, ya tienes cafetera Nespresso y preparas tazas individuales pequeñas de menos de 150 ml de leche."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra: Severin Spuma 700 Plus o Aeroccino 4",
+    "paragraphs": [
+      "Por apenas 15–25 € de diferencia, el Severin Spuma 700 Plus ofrece casi el triple de capacidad de espuma, calentamiento por inducción y control exacto de temperatura: es claramente la mejor inversión para amantes del matcha latte.",
+      "Elige el Aeroccino 4 únicamente si priorizas el tamaño ultracompacto para tazas individuales pequeñas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo echar el polvo de matcha directamente dentro del Severin Spuma 700 Plus?",
+      "answer": "Sí, tiene un programa específico para mezclar polvos en leche caliente (pensado para cacao o matcha). Aun así, tamizar el polvo antes evita cualquier grumo residual."
+    },
+    {
+      "question": "¿Cuál hace mejor espuma con leche de avena barista?",
+      "answer": "Ambos funcionan bien con versiones barista, pero el control de 60 °C y la inducción del Severin Spuma 700 Plus logran una textura más cremosa sin quemar la avena."
+    },
+    {
+      "question": "¿El Aeroccino 4 sirve para preparar espuma fría en verano?",
+      "answer": "Sí, su primer botón azul es específico para espumar leche fría sin calentarla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-espumadores-electricos-matcha",
+    "mejores-jarras-espumadoras-leche-matcha-latte",
+    "subminimal-nanofoamer-lithium-espumador-matcha",
+    "zulay-kitchen-milk-boss-espumador-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

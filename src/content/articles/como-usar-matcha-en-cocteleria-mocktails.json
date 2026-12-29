@@ -1,0 +1,202 @@
+{
+  "id": 240,
+  "slug": "como-usar-matcha-en-cocteleria-mocktails",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "matcha-latte-culinario",
+  "title": "Té Matcha en Coctelería y Mocktails: Técnicas de Bartender",
+  "metaDescription": "Cómo integrar el matcha en bebidas con hielo, cítricos, jengibre o menta sin que decante ni forme espuma jabonosa.",
+  "primaryKeyword": "matcha en cocteleria y mocktails",
+  "secondaryKeywords": [
+    "matcha en cocteleria y mocktails guia",
+    "te matcha japones matcha en cocteleria",
+    "matcha latte culinario"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver matcha en cocteleria y mocktails con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial Diario o Latte",
+    "waterTemp": "4–70 °C (sirope o base)",
+    "gramsPerCup": "1,5–2 g / cóctel",
+    "costPerCup": "~0,75 € en ingredientes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El secreto profesional para usar té matcha en coctelería y mocktails sin alcohol consiste en no verter el polvo seco dentro de la coctelera con hielo ni mezclarlo directamente con zumos ácidos muy fríos. Lo correcto es preparar primero un concentrado liso de matcha (o un sirope templado con azúcar) que se incorpora en el último paso, equilibrando la astringencia vegetal con cítricos como yuzu o lima, jengibre fresco y tónica o soda.",
+  "products": [
+    {
+      "name": "Naoki Matcha Superior Blend (40 g)",
+      "badge": "Color vibrante en cócteles",
+      "bestFor": "Lograr un verde esmeralda limpio que no amargue junto a lima, tónica o ginebra",
+      "category": "Matcha Ceremonial Versátil",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g",
+      "costPerCupEstimate": "~0,95 € / copa",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Color verde intenso que luce en copas altas transparentes",
+        "Bajo nivel de amargor al combinarse con ácidos cítricos",
+        "Molienda fina de rápida dispersión en bases frías",
+        "Notas suaves que armonizan con hierbabuena y pepino"
+      ],
+      "pros": [
+        "No deja regusto metálico ni terroso en mocktails sin azúcar",
+        "Aporta espuma cremosa al agitarse en cócteles tipo Sour",
+        "Stock constante en Amazon España y Estados Unidos"
+      ],
+      "cons": [
+        "El formato de 40 g se gasta rápido si preparas rondas para varios invitados",
+        "Conviene tamizarlo antes de preparar el concentrado"
+      ],
+      "analysis": "En coctelería de autor, el aspecto visual en copa representa la mitad del atractivo. Un matcha culinario mediocre suele virar hacia un verde oliva turbio en cuanto entra en contacto con el zumo de lima o el agua con gas, arruinando tanto el color como la limpieza en boca. Naoki Matcha Superior Blend conserva un verde brillante muy estable incluso en bebidas cítricas y aporta un fondo dulce y fresco que encaja con ginebra seca, tequila blanco, tónica o ginger beer.",
+      "queryES": "Naoki Matcha Superior Blend ceremonial",
+      "queryUS": "Naoki Matcha Superior Blend ceremonial"
+    },
+    {
+      "name": "Set de Coctelera Boston / Cobbler en Acero Inoxidable con Colador Hawthorne",
+      "badge": "Herramienta esencial de barra",
+      "bestFor": "Agitar cócteles con hielo y realizar doble colado sin restos de pulpa ni grumos",
+      "category": "Coctelería y Accesorios",
+      "originOrMaterial": "Acero inoxidable 304",
+      "gradeOrType": "Coctelera con colador de gusano y malla",
+      "weightOrCapacity": "700–750 ml",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Acero inoxidable que enfría la mezcla en segundos",
+        "Colador de gusano + tamiz fino para textura sedosa",
+        "Medidor jigger incluido en la mayoría de sets",
+        "Apto para lavavajillas"
+      ],
+      "pros": [
+        "Airea y enfría al instante los mocktails con clara o aquafaba",
+        "El doble colado retiene cualquier astilla de hielo y microgrumo",
+        "Durabilidad indefinida para uso doméstico o fiestas"
+      ],
+      "cons": [
+        "Las cocteleras de acero se enfrían mucho en la mano al agitar",
+        "Nunca deben cerrarse con bebidas con gas (tónica o soda) en su interior"
+      ],
+      "analysis": "Para pasar de un simple té helado con limón a un mocktail de barra real hace falta enfriado rápido, aireación controlada y doble colado. Una coctelera de acero inoxidable con colador Hawthorne y tamiz cónico permite agitar el concentrado de matcha junto con zumo de lima, sirope de jengibre y hielo durante doce segundos, reteniendo las esquirlas de hielo al servir en copa fría para obtener una textura sedosa.",
+      "queryES": "coctelera acero inoxidable set bartender",
+      "queryUS": "stainless steel cocktail shaker set strainer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reglas-basicas-integrar-matcha-en-bebidas-frias",
+      "heading": "Tres reglas de bartender para trabajar con matcha en barra",
+      "paragraphs": [
+        "El té matcha se comporta en coctelería de forma parecida a una especia fina insoluble: si lo echas directamente sobre hielo picado y ginebra, se pega a las paredes de la coctelera y forma grumos amargos.",
+        "La técnica profesional consiste en pre-hidratar el polvo. Puedes hacerlo preparando un «shot» concentrado (2 g de matcha en 30 ml de agua a 70 °C batidos hasta quedar lisos) o elaborando un sirope frío de matcha al 1:1 que facilita dosificar varias copas seguidas en fiestas."
+      ],
+      "bullets": [
+        "Nunca agites tónica, ginger beer ni soda dentro de la coctelera: incorpóralas siempre al final sobre la copa.",
+        "Pasa el cóctel por un colador fino al servir (doble colado) para eliminar microesquirlas de hielo que aceleran la decantación."
+      ]
+    },
+    {
+      "id": "maridajes-de-sabor-que-funcionan-con-matcha",
+      "heading": "Maridajes ganadores: cítricos, herbales y picantes suaves",
+      "paragraphs": [
+        "El amargor limpio y el umami del té verde japonés piden contrapuntos aromáticos frescos. Los cítricos amarillos y verdes (lima, yuzu, pomelo blanco) cortan la sensación terrosa, mientras que el jengibre, la albahaca o el pepino prolongan las notas herbáceas.",
+        "La tabla siguiente recoge cuatro combinaciones probadas para preparar en casa tanto en versión mocktail (0,0 %) como con destilados suaves."
+      ],
+      "table": {
+        "caption": "Cuatro fórmulas equilibradas de cócteles y mocktails con té matcha",
+        "headers": [
+          "Bebida",
+          "Base de matcha",
+          "Acompañantes clave",
+          "Perfil en boca"
+        ],
+        "rows": [
+          [
+            "Matcha Yuzu Tonic (Sin alcohol)",
+            "1,5 g en 30 ml agua",
+            "15 ml zumo yuzu/lima + 120 ml tónica seca",
+            "Refrescante, burbujeante, cero empalagoso"
+          ],
+          [
+            "Matcha Mule de Jengibre",
+            "2 g en 30 ml agua",
+            "15 ml lima + 10 ml sirope + 120 ml ginger beer",
+            "Picante suave, cítrico y vibrante"
+          ],
+          [
+            "Matcha Gin Sour",
+            "1,5 g en 25 ml agua",
+            "50 ml gin seco + 25 ml limón + 20 ml sirope + clara/aquafaba",
+            "Sedoso, corona blanca-verde estable"
+          ],
+          [
+            "Matcha Mojito de Pepino",
+            "1,5 g en 30 ml agua",
+            "Menta fresca + 2 rodajas pepino + lima + soda",
+            "Muy ligero, herbal y veraniego"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-hacer-un-sirope-estable-de-matcha",
+      "heading": "Cómo preparar un sirope de matcha para eventos sin que decante",
+      "paragraphs": [
+        "Si vas a recibir invitados y no quieres batir cada ración con chasen al momento, prepara un sirope concentrado antes de que lleguen. Mezcla 100 g de azúcar blanco fino con 100 ml de agua caliente a 75 °C hasta disolver.",
+        "Deja templar a 60 °C, tamiza 8 gramos de matcha encima y bate con espumador eléctrico o batidora de mano durante 20 segundos. Embotella y refrigera: el azúcar aumenta la densidad del líquido y mantiene el polvo en suspensión mucho más tiempo (basta agitar la botella antes de servir 25 ml por copa)."
+      ],
+      "callout": {
+        "label": "Evita la espuma «jabonosa» en tónica y soda",
+        "text": "Al verter tónica o agua con gas sobre una base de matcha muy batida, las burbujas reaccionan con las saponinas del té y pueden rebosar. Vierte primero el hielo y la tónica en el vaso, y añade la base de matcha despacio al final sobre un cubito."
+      }
+    },
+    {
+      "id": "errores-en-cocteles-tipo-sour-con-huevo",
+      "heading": "El truco del Dry Shake en cócteles Sour de matcha",
+      "paragraphs": [
+        "Si preparas un Matcha Gin Sour o un mocktail cremoso con aquafaba (agua de cocción de garbanzos) o clara de huevo pasteurizada, agita primero todos los ingredientes SIN hielo durante 10 segundos (dry shake).",
+        "A continuación añade cubitos grandes de hielo y agita otros 10 segundos con fuerza. De este modo logras una corona densa, brillante y verde pastel que no se rompe al servir en copa coupe fría."
+      ]
+    },
+    {
+      "id": "que-destilados-respetan-el-te-verde",
+      "heading": "Qué alcoholes combinan bien y cuáles tapan el matcha",
+      "paragraphs": [
+        "Los destilados transparentes y herbales son los mejores aliados: ginebra seca estilo London Dry o japonesa (Roku), vodka neutro, tequila blanco de agave limpio, ron blanco agrícola o sake espumoso.",
+        "Evita whiskies muy ahumados, rones oscuros especiados o licores de crema densos que anulan los matices delicados de la hoja japonesa y enturbian el color verde."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El alcohol o el limón estropean los antioxidantes del matcha?",
+      "answer": "Al contrario, el ácido ascórbico (vitamina C) de la lima o el limón ayuda a estabilizar las catequinas del té verde frente a la oxidación en frío."
+    },
+    {
+      "question": "¿Puedo usar matcha culinario barato en cócteles?",
+      "answer": "Para un Matcha Mule con mucho jengibre y azúcar sí funciona un culinario japonés digno, pero en un Matcha Tonic o Sour con pocos ingredientes se nota enseguida el amargor áspero de un polvo de baja calidad."
+    },
+    {
+      "question": "¿Cuántos días dura en la nevera el sirope casero de matcha?",
+      "answer": "En un biberón o botella de cristal limpia y refrigerada se conserva en buen estado entre 5 y 7 días, aunque el color verde más brillante se aprecia durante las primeras 72 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-latte-culinario",
+    "mejores-te-matcha-con-colageno-funcionales",
+    "jade-leaf-matcha-culinary-grade-100g",
+    "encha-matcha-organico-grado-latte",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "id": 327,
+  "slug": "lata-matcha-30g-vs-bolsa-100g-cual-compensa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "matcha-latte-culinario",
+  "title": "Lata de Matcha 30 g vs Bolsa de 100 g: ¿Cuál Compensa?",
+  "metaDescription": "Análisis numérico de precio por taza vs velocidad de oxidación tras abrir el envase, con tabla de duración según tazas diarias y recomendación de compra.",
+  "primaryKeyword": "lata matcha 30g vs bolsa 100g",
+  "secondaryKeywords": [
+    "lata matcha 30g vs bolsa 100g amazon",
+    "matcha & co 30g",
+    "matcha latte culinario"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar lata matcha 30g vs bolsa 100g con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Matcha & CO 30g",
+    "NaturaleBio 100g",
+    "Fellow Atmos Vacuum Canister"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Japón (Uji / Kagoshima)",
+    "grade": "Lata 30 g vs Bolsa 100 g",
+    "waterTemp": "75 °C",
+    "gramsPerCup": "2 g / taza",
+    "costPerCup": "0,36 € – 1,25 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1405,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La bolsa de 100 g compensa económicamente si tomas al menos una taza diaria de 2 gramos (se termina en 50 días, antes de que la oxidación apague el sabor) y la trasvasas a un bote opaco o al vacío. Si bebes matcha solo 2 o 3 veces por semana, la lata de 30 g es mejor compra: cuesta más por gramo, pero evita que tires o bebas té oxidado y marrón pasados tres meses.",
+  "comparisonTable": {
+    "caption": "Cálculo real: lata de 30 g frente a bolsa de 100 g según frecuencia de consumo",
+    "headers": [
+      "Formato / Producto",
+      "Raciones (2 g)",
+      "Duración (1 taza/día)",
+      "Duración (3 tazas/sem)",
+      "Coste / taza aprox.",
+      "Riesgo de oxidación"
+    ],
+    "rows": [
+      [
+        "Matcha & CO Lata 30 g",
+        "15 tazas",
+        "15 días",
+        "5 semanas",
+        "~1,25 €",
+        "Muy bajo"
+      ],
+      [
+        "Matcha & CO Bolsa 100 g",
+        "50 tazas",
+        "50 días",
+        "16,5 semanas (4 meses)",
+        "~0,85 €",
+        "Medio-alto si no trasvasas"
+      ],
+      [
+        "NaturaleBio Bolsa 100 g",
+        "50 tazas",
+        "50 días",
+        "16,5 semanas (4 meses)",
+        "~0,36 €",
+        "Medio-alto si no trasvasas"
+      ],
+      [
+        "Bolsa 100 g + Bote Vacío Fellow Atmos",
+        "50 tazas (+ bote)",
+        "50 días",
+        "16,5 semanas",
+        "~0,40 € – 0,90 €",
+        "Muy bajo (sellado al vacío)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Matcha & CO Té Matcha Ecológico (Lata 30 g)",
+      "badge": "Ideal consumo ocasional o 3 veces/semana",
+      "bestFor": "Quienes toman matcha 2–4 veces por semana o quieren máxima frescura sin complicaciones",
+      "category": "Matcha Ceremonial en Lata",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Ecológico",
+      "weightOrCapacity": "30 g (15 tazas)",
+      "costPerCupEstimate": "~1,25 € / taza",
+      "priceRange": "17 € – 20 €",
+      "keySpecs": [
+        "15 dosis exactas de 2 gramos",
+        "Lata metálica opaca rígida",
+        "Origen Uji certificado ecológico",
+        "Cero desperdicio por caducidad tras apertura"
+      ],
+      "pros": [
+        "Consumes la lata entera en 2–5 semanas en su pico máximo de frescura",
+        "No necesitas comprar botes herméticos adicionales",
+        "Perfecta para probar una marca nueva sin comprometerte con 100 g"
+      ],
+      "cons": [
+        "Coste por gramo alrededor de un 35–45 % más caro que el formato 100 g",
+        "Si tomas dos tazas al día se acaba en apenas una semana"
+      ],
+      "analysis": "La lata de 30 gramos de Matcha & CO es la compra más inteligente si tu consumo es moderado o si estás empezando. Muchos compradores caen en la trampa de comprar bolsas grandes por ahorrar unos céntimos por taza, pero si solo preparas matcha los fines de semana, al tercer mes la mitad de la bolsa habrá perdido su aroma fresco y su color vibrante. Con 30 gramos en lata metálica opaca disfrutas cada taza al 100 % de sus propiedades y luego te quedas con el envase para futuros recambios.",
+      "queryES": "Matcha and CO te matcha ecologico 30g",
+      "queryUS": "Matcha and CO organic matcha 30g"
+    },
+    {
+      "name": "NaturaleBio Té Matcha Ceremonial Bio (Bolsa 100 g)",
+      "badge": "Máximo ahorro para consumo diario",
+      "bestFor": "Consumidores diarios de matcha latte o batidos que terminan 100 g en menos de dos meses",
+      "category": "Matcha Ecológico Gran Formato",
+      "originOrMaterial": "Japón (cultivo orgánico)",
+      "gradeOrType": "Ceremonial Comercial / Latte",
+      "weightOrCapacity": "100 g (50 tazas)",
+      "costPerCupEstimate": "~0,36 € / taza",
+      "priceRange": "15 € – 19 €",
+      "keySpecs": [
+        "50 raciones de 2 gramos por bolsa",
+        "Bolsa con cierre zip opaco",
+        "Certificación bio ecológica",
+        "Precio por gramo imbatible en Amazon España"
+      ],
+      "pros": [
+        "Ahorro brutal frente a latas de 30 g para uso diario",
+        "Ideal para hogares donde dos personas toman matcha cada mañana",
+        "Muy práctico para combinar lattes y repostería ocasional"
+      ],
+      "cons": [
+        "El cierre zip acumula polvo con el uso y pierde estanqueidad",
+        "Si tardas más de 3 meses en acabarlo pierde frescura notablemente"
+      ],
+      "analysis": "Si en tu casa se prepara al menos un matcha latte diario (o dos tazas al día), una lata de 30 gramos se queda ridículamente corta. La bolsa de 100 gramos de NaturaleBio baja el coste por bebida a unos 36 céntimos manteniendo origen japonés ecológico real. El único requisito para que la inversión salga redonda es gestionar bien el envase: no abras la bolsa entera cada mañana; pasa 30 gramos a una lata pequeña opaca y sella la bolsa grande sacando el aire.",
+      "queryES": "NaturaleBio te matcha ceremonial bio 100g",
+      "queryUS": "NaturaleBio organic matcha 100g"
+    },
+    {
+      "name": "Fellow Atmos Vacuum Canister (Bote de Vacío 0,4 L)",
+      "badge": "El secreto para conservar bolsas de 100 g",
+      "bestFor": "Quienes compran bolsas de 100 g o 200 g y quieren frenar la oxidación durante meses",
+      "category": "Accesorios de Conservación",
+      "originOrMaterial": "Acero inoxidable opaco / Vidrio mate",
+      "gradeOrType": "Sellado al vacío integrado",
+      "weightOrCapacity": "0,4 L (caben 100–150 g de matcha)",
+      "costPerCupEstimate": "Reutilizable indefinidamente",
+      "priceRange": "32 € – 38 €",
+      "keySpecs": [
+        "Bomba de vacío integrada en la tapa (solo girar 3 veces)",
+        "Bloquea entrada de oxígeno y humedad ambiental",
+        "Versión en acero inoxidable 100 % opaco",
+        "Indicador visual verde que confirma el vacío real"
+      ],
+      "pros": [
+        "Duplica la vida útil aromática de las bolsas de 100 g",
+        "Evita que el matcha coja olores de la despensa o nevera",
+        "Sirve también para café de especialidad o té en hebra"
+      ],
+      "cons": [
+        "Inversión inicial de unos 35 €",
+        "Conviene limpiar el filtro inferior de la tapa de vez en cuando por el polvo fino"
+      ],
+      "analysis": "El verdadero punto débil de las bolsas de 100 gramos no es el té que contienen, sino su cierre zip flexible que deja entrar aire fresco cada mañana. Un bote de vacío como el Fellow Atmos de 0,4 litros en acero inoxidable opaco resuelve ese problema de raíz: giras la tapa tres veces y extraes el oxígeno del interior. Si consumes bolsas de 100 gramos de marcas como Jade Leaf, Ippodo Ikuyo o NaturaleBio, este accesorio se amortiza en pocos meses protegiendo color y sabor.",
+      "queryES": "Fellow Atmos Vacuum Canister 0.4L acero",
+      "queryUS": "Fellow Atmos Vacuum Canister 0.4L matte black"
+    }
+  ],
+  "sections": [
+    {
+      "id": "matematicas-precio-por-gramo",
+      "heading": "Las matemáticas reales: cuánto ahorras con 100 g frente a 30 g",
+      "paragraphs": [
+        "En prácticamente todas las marcas de té matcha japonés (Ippodo, Matcha & CO, Jade Leaf, Marukyu Koyamaen), pasar del envase de 30–40 gramos a la bolsa de 100 gramos reduce el precio por gramo entre un 30 % y un 45 %. Por ejemplo, si pagas 19 € por 30 g (0,63 €/g), la bolsa de 100 g de la misma gama suele rondar los 38–44 € (0,38–0,44 €/g).",
+        "A lo largo de un año tomando una taza diaria de 2 gramos (730 gramos anuales), esa diferencia supone ahorrar entre 140 € y 180 € al año sin cambiar ni la marca ni la calidad del té. Sin embargo, ese ahorro solo es real si aprovechas los 100 gramos antes de que se degraden."
+      ],
+      "bullets": [
+        "Consumo diario (1 taza/día): 100 g duran 50 días (ventana fresca ideal).",
+        "Consumo en pareja (2 tazas/día): 100 g duran 25 días (la bolsa es obligatoria).",
+        "Consumo ocasional (2 tazas/semana): 100 g duran 25 semanas (casi 6 meses, demasiado tiempo)."
+      ]
+    },
+    {
+      "id": "curva-de-oxidacion-despues-de-abrir",
+      "heading": "Qué le pasa al matcha a las 4, 8 y 12 semanas de abrirlo",
+      "paragraphs": [
+        "El matcha es té verde molido en partículas microscópicas de unas 5–10 micras. Esa enorme superficie expuesta al aire hace que reaccione muchísimo más rápido con el oxígeno, la humedad y la luz que las hojas enteras de sencha o té negro.",
+        "Durante las primeras 4 a 6 semanas tras abrir el envase, la clorofila y la L-teanina mantienen su frescura vibrante. Entre la semana 8 y la 12, si la bolsa se abre cada día, el aroma dulce disminuye y aparecen notas más planas o ligeramente amargas. Pasados 4 meses abierto a temperatura ambiente, gran parte de la magia aromática del té habrá desaparecido."
+      ],
+      "callout": {
+        "label": "La regla de los 60 días",
+        "text": "Compra siempre el formato máximo que puedas consumir en un plazo de 60 días desde su apertura. Si tardas más de dos meses en acabar 100 g, quédate con latas de 30 g."
+      }
+    },
+    {
+      "id": "el-error-de-la-cremallera-zip",
+      "heading": "El problema oculto de las bolsas de 100 g: el cierre zip sucio",
+      "paragraphs": [
+        "Quien haya usado una bolsa de matcha de 100 gramos conoce el problema: al meter la cuchara, siempre queda algo de polvo finísimo depositado en los raíles del cierre zip. A los diez días, la cremallera deja de encajar herméticamente y la bolsa queda semiabierta.",
+        "La solución es sencilla y gratuita: al abrir la bolsa de 100 gramos por primera vez, rellena una lata vacía de 30 gramos con el polvo para dos semanas, expulsa el aire de la bolsa grande, dóblala bien y sujétala con una pinza fuerte dentro de un armario oscuro."
+      ]
+    },
+    {
+      "id": "cuando-combinar-ambos-formatos",
+      "heading": "La estrategia híbrida: lata de 30 g para usucha y bolsa de 100 g para latte",
+      "paragraphs": [
+        "Muchos aficionados experimentados utilizan los dos formatos a la vez según la receta. Mantienen una lata hermética de 30–40 gramos de gama ceremonial superior (como Ippodo Sayaka o Naoki Uji) reservada para beber solo con agua los fines de semana, donde cada matiz cuenta.",
+        "Al mismo tiempo, tienen una bolsa económica de 100 gramos (como Jade Leaf, Ippodo Ikuyo o NaturaleBio) para preparar iced matcha lattes diarios con leche vegetal, donde la relación calidad-precio manda y el envase rota cada mes y medio."
+      ]
+    },
+    {
+      "id": "conclusion-rapida-segun-tu-consumo",
+      "heading": "Veredicto directo: lata de 30 g o bolsa de 100 g",
+      "paragraphs": [
+        "Elige lata de 30 g si tomas matcha menos de cuatro veces por semana, si es tu primera vez con una marca nueva o si bebes ceremonial puro solo con agua y priorizas la máxima frescura en cada taza.",
+        "Elige bolsa de 100 g si tomas matcha todos los días (especialmente en latte o batidos), si compartes en casa o si ya tienes una lata opaca vacía donde ir trasvasando pequeñas porciones cada dos semanas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de elegir tamaño en Amazon",
+    "paragraphs": [
+      "Haz una cuenta rápida: multiplica tus tazas semanales por 2 gramos y luego por 8 semanas. Si el resultado es inferior a 50 gramos, compra una lata de 30 g o 40 g. Si supera los 70–80 gramos en ocho semanas, la bolsa de 100 g te ahorrará bastante dinero sin sacrificar sabor.",
+      "Y si decides dar el salto al formato de 100 gramos, acompaña tu compra con una lata reutilizable o un bote de vacío para proteger la inversión desde el primer día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo congelar la mitad de una bolsa de 100 g de matcha?",
+      "answer": "Se puede guardar una bolsa cerrada sin abrir en el congelador o nevera, pero una vez abierta es mejor evitar meterla y sacarla del congelador a diario porque la condensación de humedad al contacto con el aire templado arruina el polvo."
+    },
+    {
+      "question": "¿Cuánto dura el matcha en lata cerrada antes de abrirse?",
+      "answer": "En lata sellada al vacío o bolsa aluminizada sin abrir, la mayoría de fabricantes japoneses marcan entre 6 y 12 meses de consumo preferente desde el envasado."
+    },
+    {
+      "question": "¿Por qué algunas bolsas de 100 g son más baratas que latas de 30 g de otra marca?",
+      "answer": "Influyen dos factores: el ahorro en envase metálico por gramo y el grado de la hoja. Muchas bolsas de 100 g usan grado latte o primera/segunda cosecha combinada, mientras que las latas de 30 g suelen reservarse para primera cosecha ceremonial."
+    },
+    {
+      "question": "¿Sirve cualquier táper opaco para guardar la bolsa de 100 g?",
+      "answer": "Sí, siempre que sea completamente opaco, tenga junta de silicona hermética y esté libre de olores de especias o café."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-latte-culinario",
+    "mejores-te-matcha-con-colageno-funcionales",
+    "jade-leaf-matcha-culinary-grade-100g",
+    "encha-matcha-organico-grado-latte",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

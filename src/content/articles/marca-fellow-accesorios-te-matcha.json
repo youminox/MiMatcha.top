@@ -1,0 +1,245 @@
+{
+  "id": 33,
+  "slug": "marca-fellow-accesorios-te-matcha",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "temperatura-conservacion-matcha",
+  "title": "Ecosistema Fellow para Matcha: Stagg EKG, Atmos y Carter",
+  "metaDescription": "Analizamos los tres productos clave de Fellow en Amazon para amantes del té: precisión térmica PID, conservación al vacío y termo cerámico.",
+  "primaryKeyword": "fellow stagg atmos carter para te matcha",
+  "secondaryKeywords": [
+    "fellow stagg atmos carter para te matcha amazon",
+    "fellow stagg ekg",
+    "temperatura conservacion matcha"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) para posicionar fellow stagg atmos carter para te matcha con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Fellow Stagg EKG",
+    "Fellow Atmos Vacuum Canister",
+    "Fellow Carter Move Mug"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Diseño San Francisco / Acero y Cerámica",
+    "grade": "Control PID 1 °C + Vacío + Termo Cerámico",
+    "waterTemp": "70–75 °C exactos con Stagg EKG",
+    "gramsPerCup": "2 g conservados al vacío en Atmos",
+    "costPerCup": "Protección de matcha premium (> 1,50 €/taza)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ecosistema de Fellow cubre las tres fases críticas del té matcha de especialidad: el hervidor Fellow Stagg EKG clava los 72–75 °C con precisión PID grado a grado para evitar amargor; el bote Fellow Atmos Vacuum Canister extrae el oxígeno para frenar la oxidación de latas abiertas; y el termo Fellow Carter Move Mug transporta la bebida con interior cerámico sin sabor metálico. Si solo eliges uno para empezar, el Stagg EKG aporta el mayor salto inmediato en taza.",
+  "comparisonTable": {
+    "caption": "Comparativa del ecosistema Fellow aplicado a la preparación de té matcha",
+    "headers": [
+      "Producto Fellow",
+      "Función en el ritual",
+      "Tecnología clave",
+      "Capacidades disponibles",
+      "Material principal",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Fellow Stagg EKG",
+        "Calentar y verter agua exacta",
+        "Controlador PID ±1 °C + Hold 60 min",
+        "900 ml (0,9 L)",
+        "Acero inoxidable 304",
+        "159 € – 189 €"
+      ],
+      [
+        "Fellow Atmos Canister",
+        "Conservar polvo de matcha fresco",
+        "Bomba de vacío manual en tapa",
+        "0,4 L / 0,7 L / 1,2 L",
+        "Acero opaco / Vidrio",
+        "32 € – 45 €"
+      ],
+      [
+        "Fellow Carter Move Mug",
+        "Transportar matcha sin regusto",
+        "Revestimiento cerámico True Taste",
+        "355 ml / 473 ml",
+        "Acero + interior cerámico",
+        "35 € – 42 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fellow Stagg EKG Hervidor Eléctrico PID",
+      "badge": "Estándar de oro en control térmico (70–75 °C)",
+      "bestFor": "Preparar matcha ceremonial y tés verdes japoneses sin quemar las hojas",
+      "category": "Hervidor Cuello de Cisne PID",
+      "originOrMaterial": "Acero inoxidable 304 con acabado mate",
+      "gradeOrType": "Regulación electrónica PID de 40 °C a 100 °C",
+      "weightOrCapacity": "900 ml (1200 W)",
+      "costPerCupEstimate": "Inversión de equipo (~10 años de vida útil)",
+      "priceRange": "159 € – 189 €",
+      "keySpecs": [
+        "Controlador PID que frena el calentamiento antes de pasarse de temperatura",
+        "Modo Hold para mantener los 74 °C estables durante 60 minutos",
+        "Boquilla cuello de cisne de flujo lento para medir 60–70 ml sin salpicar",
+        "Base minimalista con rueda giratoria y pantalla LCD integrada"
+      ],
+      "pros": [
+        "Precisión grado a grado real frente a hervidores baratos que oscilan ±5 °C",
+        "Vertido controlado ideal sobre el tamiz y el chawan pequeño",
+        "Estética atemporal que luce impecable en cualquier encimera"
+      ],
+      "cons": [
+        "Precio elevado frente a hervidores convencionales sin cuello de cisne",
+        "El flujo lento está pensado para precisión, no para llenar ollas de cocina"
+      ],
+      "analysis": "Quien prepara matcha ceremonial caro (como Ippodo o Marukyu Koyamaen) con agua hervida a ojo en microondas o cazo desperdicia la mitad del umami por exceso térmico. El Fellow Stagg EKG resuelve este problema con un algoritmo PID real: cuando fijas 72 °C o 75 °C, modula la resistencia de 1200 W para detenerse exactamente en el grado elegido sin inercia térmica. Su boquilla cuello de cisne permite verter los 70 ml justos en el chawan con control milimétrico, sin levantar nubes de polvo ni inundar el batidor. Sumado al modo Hold de una hora, puedes precalentar el tazón, secarlo y tener el agua lista exactamente a 74 °C cuando terminas de tamizar.",
+      "queryES": "Fellow Stagg EKG hervidor electrico",
+      "queryUS": "Fellow Stagg EKG electric kettle"
+    },
+    {
+      "name": "Fellow Atmos Vacuum Canister (Acero Opaco 0,4 L)",
+      "badge": "Máxima protección frente a oxígeno y luz",
+      "bestFor": "Guardar bolsas abiertas de 80–100 g o varias latas pequeñas dentro",
+      "category": "Bote Hermético al Vacío",
+      "originOrMaterial": "Acero inoxidable mate opaco y tapa con bomba integrada",
+      "gradeOrType": "Vacío mecánico por giro de tapa (sin bombas externas)",
+      "weightOrCapacity": "0,4 L (caben ~150–200 g o latas selladas)",
+      "costPerCupEstimate": "Preserva frescura de tés de > 0,80 €/taza",
+      "priceRange": "32 € – 45 €",
+      "keySpecs": [
+        "Bomba integrada en la tapa: gira adelante y atrás para extraer el aire",
+        "Indicador verde visual que confirma el sellado al vacío",
+        "Versión en acero inoxidable opaco que bloquea el 100 % de la luz UV",
+        "Botón superior de liberación rápida de presión"
+      ],
+      "pros": [
+        "Frena la oxidación de la clorofila y los aminoácidos mucho mejor que una bolsa zip",
+        "El formato de 0,4 L permite guardar dentro latas de 30–40 g sin trasvasar",
+        "No requiere pilas ni bombas de vacío separadas"
+      ],
+      "cons": [
+        "Si metes polvo suelto muy fino, limpia la junta periódicamente para que no pierda vacío",
+        "El vacío pierde presión tras 4–5 días si no se reaprieta un giro"
+      ],
+      "analysis": "La clorofila y las catequinas del matcha se oxidan en cuanto abres la bolsa de aluminio original, apagando ese verde eléctrico inicial hacia un tono oliva más plano. El Fellow Atmos Canister en su versión de acero inoxidable mate opaco (0,4 L) ataca los dos grandes enemigos del té: la luz y el oxígeno. Girando la tapa un par de veces extraes el aire del interior hasta que aparece el testigo verde de vacío. Un truco muy práctico entre aficionados al matcha es no verter el polvo suelto directamente en el Atmos, sino introducir dentro las propias bolsitas o latas pequeñas abiertas: así evitas que el polvo ultrafino manche la válvula de la tapa y mantienes hasta tres variedades distintas bajo vacío.",
+      "queryES": "Fellow Atmos bote vacio 0.4L acero",
+      "queryUS": "Fellow Atmos vacuum canister matte black 0.4L"
+    },
+    {
+      "name": "Fellow Carter Move Mug (355 ml / 473 ml)",
+      "badge": "Termo cerámico sin sabor metálico",
+      "bestFor": "Llevar matcha ceremonial o matcha latte al trabajo o en coche",
+      "category": "Termo con Interior Cerámico",
+      "originOrMaterial": "Acero doble pared con recubrimiento cerámico True Taste",
+      "gradeOrType": "Aislamiento al vacío con rejilla antisalpicaduras",
+      "weightOrCapacity": "355 ml / 473 ml",
+      "costPerCupEstimate": "~0,08 € / uso",
+      "priceRange": "35 € – 42 €",
+      "keySpecs": [
+        "Revestimiento interior cerámico liso que evita el regusto a metal",
+        "Tapa hermética roscada apta para llevar dentro de mochilas",
+        "Protector interno extraíble que evita salpicaduras al caminar",
+        "Mantiene 12 h caliente y 24 h frío"
+      ],
+      "pros": [
+        "Conserva el sabor floral y umami del matcha igual que una taza de cerámica",
+        "Fácil de limpiar sin retener olores de bebidas vegetales previas",
+        "Encaja en portavasos de coche y mochilas urbanas"
+      ],
+      "cons": [
+        "No apto para lavavajillas en modelos de color para preservar la pintura exterior",
+        "Conviene dejar enfriar el matcha a 65 °C antes de cerrarlo para no sobrecocerlo"
+      ],
+      "analysis": "Completando el trípode de Fellow, el Carter Move Mug resuelve el transporte del matcha ya preparado. Los termos de acero inoxidable sin recubrimiento alteran las notas delicadas de L-teanina en menos de una hora; gracias al interior cerámico True Taste del Carter, el té solo entra en contacto con una superficie vítrea neutra. Su boca ancha permite oler el aroma fresco al beber —algo imposible en tapas con boquilla estrecha de plástico— mientras la rejilla interna frena los hielos en versiones iced latte. En conjunto con el Stagg EKG y el Atmos, forma el equipo más coherente y estético disponible en Amazon.",
+      "queryES": "Fellow Carter Move Mug ceramico",
+      "queryUS": "Fellow Carter Move Mug ceramic"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-ecosistema-fellow-funciona-tan-bien-con-matcha",
+      "heading": "Por qué una marca diseñada para café de especialidad brilla en el matcha",
+      "paragraphs": [
+        "Fellow nació en San Francisco enfocada en el café de filtro (pour-over), una disciplina que comparte exactamente las mismas exigencias técnicas que el té matcha ceremonial: precisión de temperatura al grado, protección de compuestos aromáticos volátiles frente al oxígeno y recipientes que no contaminen el sabor.",
+        "Por eso sus tres productos estrella encajan de forma natural en la rutina del té verde japonés sin necesidad de adaptaciones forzadas."
+      ],
+      "bullets": [
+        "Preparación (Stagg EKG): agua estable entre 70 °C y 75 °C sin pasarse.",
+        "Conservación (Atmos 0,4 L): protección total frente a luz UV y oxígeno.",
+        "Transporte (Carter Move): cerámica interior que respeta el umami."
+      ],
+      "callout": {
+        "label": "Regla de prioridad si compras poco a poco",
+        "text": "Invierte primero en el Stagg EKG si tomas matcha ceremonial en casa (el control de temperatura cambia el sabor al instante); elige primero el Carter Move si bebes iced o hot latte de camino al trabajo."
+      }
+    },
+    {
+      "id": "precision-pid-stagg-ekg-vs-hervidores-baratos",
+      "heading": "Control PID del Stagg EKG frente a hervidores convencionales con botones",
+      "paragraphs": [
+        "Muchos hervidores económicos con preajustes de 70 °C o 80 °C funcionan mediante un termostato simple todo-o-nada: apagan la resistencia al llegar al objetivo, pero la inercia térmica de la base sigue subiendo el agua hasta 78 °C u 82 °C.",
+        "El controlador PID del Stagg EKG desacelera la potencia conforme se acerca a la consigna, clavando los 72 °C reales y manteniéndolos sin rehervir el agua."
+      ]
+    },
+    {
+      "id": "como-usar-fellow-atmos-con-matcha-sin-atascar-valvula",
+      "heading": "Cómo usar el bote Fellow Atmos con polvo de matcha sin obstruir la tapa",
+      "paragraphs": [
+        "El polvo de matcha mide entre 5 y 10 micras; si lo echas suelto dentro de un bote de vacío y sacudes el recipiente, el polvo en suspensión puede aspirarse hacia la válvula de la tapa al bombear.",
+        "La solución ideal es elegir el Atmos de acero opaco de 0,4 L y meter dentro la propia bolsa zip abierta o las latas de 30–40 g sin tapa exterior: disfrutas del vacío protector manteniendo la válvula completamente limpia."
+      ]
+    },
+    {
+      "id": "vidrio-vs-acero-opaco-en-fellow-atmos",
+      "heading": "Fellow Atmos: por qué elegir acero opaco y no la versión de vidrio",
+      "paragraphs": [
+        "Fellow vende el Atmos tanto en vidrio transparente como en acero mate opaco (negro o blanco). Aunque el vidrio permite ver el contenido, deja pasar la luz ambiental, que degrada la clorofila del matcha en cuestión de días.",
+        "Para té verde japonés, elige siempre el cuerpo de acero inoxidable opaco."
+      ]
+    },
+    {
+      "id": "mantenimiento-equipo-fellow-agua-cal",
+      "heading": "Mantenimiento antical del Stagg EKG y cuidado de juntas",
+      "paragraphs": [
+        "Utiliza agua mineral de mineralización débil en el Stagg EKG para mejorar el sabor del té y evitar incrustaciones de cal en la sonda térmica del fondo. Si aparece cal, hierve agua con una cucharadita de ácido cítrico y enjuaga dos veces.",
+        "En el Atmos y el Carter Move, lava las juntas de silicona a mano con jabón neutro y sécalas al aire antes de volver a cerrar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál de los tres productos Fellow comprar primero",
+    "paragraphs": [
+      "Si preparas matcha en casa cada mañana y quieres eliminar de raíz el amargor por exceso de calor, el Fellow Stagg EKG es la pieza central que transforma cualquier buen té japonés.",
+      "Si ya tienes hervidor regulable y quieres proteger latas caras de Uji que tardas más de un mes en terminar, el Fellow Atmos de acero opaco de 0,4 L es un seguro de frescura. Y para llevar tu bebida diaria sin regusto metálico, el Fellow Carter Move Mug de 355 ml o 473 ml es el compañero definitivo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Fellow Stagg EKG sirve también para preparar matcha latte con leche?",
+      "answer": "Sirve para calentar el agua exacta del concentrado de matcha (70–75 °C), pero nunca debes meter leche dentro del hervidor eléctrico."
+    },
+    {
+      "question": "¿Cuántas latas de matcha caben dentro del Fellow Atmos de 0,4 L?",
+      "answer": "En el formato de 0,4 L caben cómodamente dos latas estándar de 30–40 g o una bolsa abierta de 100 g doblada."
+    },
+    {
+      "question": "¿El Fellow Carter Move Mug cabe debajo de cafeteras o portavasos?",
+      "answer": "Sí, su diámetro está diseñado para encajar en portavasos estándar de coche, y la versión de 355 ml tiene una altura muy manejable para uso diario."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hervidores-control-temperatura-matcha",
+    "mejores-basculas-precision-latas-hermeticas-matcha",
+    "mejores-termos-vasos-llevar-matcha",
+    "fellow-stagg-ekg-hervidor-temperatura-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

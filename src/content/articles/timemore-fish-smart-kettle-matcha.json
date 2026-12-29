@@ -1,0 +1,256 @@
+{
+  "id": 91,
+  "slug": "timemore-fish-smart-kettle-matcha",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "temperatura-conservacion-matcha",
+  "title": "Timemore Fish Smart Electric Kettle: Análisis para Matcha",
+  "metaDescription": "Analizamos el hervidor cuello de cisne Timemore Fish Smart: calentamiento ultrarrápido de 1500 W, barra táctil de temperatura y flujo laminar preciso.",
+  "primaryKeyword": "timemore fish smart hervidor opiniones",
+  "secondaryKeywords": [
+    "timemore fish smart hervidor opiniones amazon",
+    "timemore fish smart kettle",
+    "temperatura conservacion matcha"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar timemore fish smart hervidor opiniones con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Timemore Fish Smart Kettle",
+    "Fellow Stagg EKG",
+    "Cosori Gooseneck"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Acero Inoxidable 304 + PTFE",
+    "grade": "Control PID grado a grado (1500 W)",
+    "waterTemp": "40–100 °C (ideal 70–80 °C)",
+    "gramsPerCup": "Capacidad 600 ml u 800 ml",
+    "costPerCup": "Mantiene temp. 60 min (Hold)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1465,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El hervidor Timemore Fish Smart es una de las mejores opciones de gama media-alta para preparar té matcha porque combina control de temperatura PID grado a grado (clave para clavar los 72–75 °C sin quemar el té), una resistencia potente de 1500 W que calienta 300 ml en menos de dos minutos y un cuello de cisne de vertido vertical limpio. Frente a Fellow Stagg EKG cuesta bastante menos ofreciendo prácticamente la misma precisión térmica.",
+  "comparisonTable": {
+    "caption": "Timemore Fish Smart frente a Fellow Stagg EKG y Cosori Gooseneck",
+    "headers": [
+      "Hervidor",
+      "Potencia",
+      "Capacidad",
+      "Control temperatura",
+      "Precio aprox.",
+      "Mejor para"
+    ],
+    "rows": [
+      [
+        "Timemore Fish Smart",
+        "1500 W (600/800 ml)",
+        "600 ml / 800 ml",
+        "Barra táctil PID (40–100 °C)",
+        "110 € – 145 €",
+        "Mejor relación precisión-velocidad-precio"
+      ],
+      [
+        "Fellow Stagg EKG",
+        "1200 W",
+        "900 ml",
+        "Dial giratorio PID (40–100 °C)",
+        "165 € – 195 €",
+        "Estética premium y flujo muy restringido"
+      ],
+      [
+        "Cosori Gooseneck Eléctrico",
+        "1200 W",
+        "800 ml",
+        "5 preajustes (77/85/90/95/100 °C)",
+        "65 € – 80 €",
+        "Presupuesto ajustado con presets útiles"
+      ],
+      [
+        "Hervidor estándar sin control",
+        "2000 W",
+        "1,5 L",
+        "Solo 100 °C (ebullición)",
+        "25 € – 35 €",
+        "Exige esperar o usar termómetro externo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Timemore Fish Smart Electric Kettle (600 ml / 800 ml)",
+      "badge": "Producto Analizado",
+      "bestFor": "Clavar 72–78 °C en segundos sin pagar el sobreprecio de Fellow Stagg",
+      "category": "Hervidores con Control de Temperatura",
+      "originOrMaterial": "Acero inoxidable 304 recubierto",
+      "gradeOrType": "Cuello de cisne con controlador PID",
+      "weightOrCapacity": "600 ml u 800 ml",
+      "costPerCupEstimate": "Electrodoméstico duradero",
+      "priceRange": "110 € – 145 €",
+      "keySpecs": [
+        "Resistencia rápida de 1500 W (1000 W en versiones 600 ml antiguas)",
+        "Controlador PID Strix que frena antes de pasarse de la temperatura objetivo",
+        "Modo Hold para mantener el agua a 75 °C hasta 1 hora",
+        "Pantalla doble con temperatura actual y temperatura objetivo"
+      ],
+      "pros": [
+        "Calienta el agua para matcha mucho más rápido que hervidores de 1000–1200 W",
+        "Vertido laminar a 90 grados muy cómodo para dosificar 60 ml exactos en el chawan",
+        "Diseño minimalista disponible en negro mate y blanco"
+      ],
+      "cons": [
+        "La barra táctil deslizante requiere un par de días de costumbre frente a un dial físico",
+        "El pico de flujo rápido exige algo más de pulso si también haces café pour-over lento"
+      ],
+      "analysis": "La temperatura del agua decide si un buen matcha sabe a crema dulce o a hierba amarga. Timemore Fish Smart resuelve este punto con un sensor PID preciso y una resistencia de 1500 W que evita el problema típico de los hervidores lentos: tener que esperar cuatro minutos para apenas 150 ml de agua. En las pruebas de calentamiento a 75 °C, la base desacelera la potencia un par de grados antes para no sobrepasar el objetivo y mantiene los 75 °C estables mientras tamizas el té. Su versión de 600 ml es ideal para encimeras pequeñas.",
+      "queryES": "Timemore Fish Smart kettle hervidor",
+      "queryUS": "Timemore Fish Smart electric gooseneck kettle"
+    },
+    {
+      "name": "Fellow Stagg EKG Hervidor Eléctrico Cuello de Cisne",
+      "badge": "Referencia de diseño",
+      "bestFor": "Quienes combinan matcha con café V60/Chemex y buscan dial físico",
+      "category": "Hervidores con Control de Temperatura",
+      "originOrMaterial": "Acero inoxidable 304",
+      "gradeOrType": "Cuello de cisne PID de alta precisión",
+      "weightOrCapacity": "900 ml",
+      "costPerCupEstimate": "Electrodoméstico duradero",
+      "priceRange": "165 € – 195 €",
+      "keySpecs": [
+        "Dial giratorio clásico con sensación mecánica muy precisa",
+        "Cronómetro de extracción integrado en la pantalla OLED",
+        "Mango contrapesado de gran ergonomía",
+        "Modo Hold durante 60 minutos"
+      ],
+      "pros": [
+        "Control de flujo más restringido y lento para café de filtro",
+        "Acabados de lujo y dial físico más intuitivo que una barra táctil"
+      ],
+      "cons": [
+        "Cuesta entre 40 y 60 € más que el Timemore Fish Smart",
+        "Potencia de 1200 W ligeramente más lenta con poca agua"
+      ],
+      "analysis": "Fellow Stagg EKG es el icono estético del mundo del café de especialidad y funciona de maravilla para matcha. Sin embargo, para preparar té verde japonés no necesitas un flujo ultra-restringido ni un cronómetro de goteo de tres minutos. Timemore Fish Smart entrega exactamente la misma precisión térmica grado a grado por bastante menos dinero y calienta más rápido gracias a sus 1500 W.",
+      "queryES": "Fellow Stagg EKG hervidor",
+      "queryUS": "Fellow Stagg EKG electric kettle"
+    },
+    {
+      "name": "Cosori Hervidor Eléctrico Cuello de Cisne con Control de Temperatura",
+      "badge": "Alternativa económica",
+      "bestFor": "Presupuestos por debajo de 80 € que no necesitan ajuste grado a grado",
+      "category": "Hervidores con Control de Temperatura",
+      "originOrMaterial": "Acero inoxidable 304 sin plásticos en contacto",
+      "gradeOrType": "Cuello de cisne con 5 preajustes",
+      "weightOrCapacity": "800 ml",
+      "costPerCupEstimate": "Electrodoméstico duradero",
+      "priceRange": "65 € – 80 €",
+      "keySpecs": [
+        "5 temperaturas fijas: 77 °C, 85 °C, 90 °C, 95 °C y 100 °C",
+        "Función de mantenimiento de temperatura de 60 minutos",
+        "Interior 100 % acero inoxidable de grado alimentario",
+        "Excelente disponibilidad en Amazon España y Estados Unidos"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que Timemore Fish Smart",
+        "Botones físicos grandes y muy fáciles de usar",
+        "El preajuste de 77 °C (170 °F) funciona bien para matcha diario"
+      ],
+      "cons": [
+        "No permite bajar a 70–72 °C exactos para matchas de koicha delicados",
+        "Pico de vertido menos afilado que Timemore"
+      ],
+      "analysis": "Si tu presupuesto está por debajo de los 80 €, Cosori Gooseneck es el rival más sensato. Aunque carece de selección grado a grado —su escalón mínimo es 77 °C—, al verter esos 60 ml en un bol chawan a temperatura ambiente el agua cae de forma natural a unos 73–74 °C, justo en la zona segura del matcha diario. Timemore sigue ganando en estética, rapidez y precisión para gamas altas.",
+      "queryES": "Cosori hervidor cuello de cisne temperatura",
+      "queryUS": "Cosori electric gooseneck kettle variable temperature"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-un-hervidor-pid-para-matcha",
+      "heading": "Por qué un hervidor PID cambia el sabor de tu té matcha",
+      "paragraphs": [
+        "Hervir el agua a 100 °C y echarla directamente sobre el matcha es la forma más rápida de arruinar una lata de 40 €. Por encima de 85 °C se extraen en exceso las catequinas amargas y se degradan los compuestos aromáticos dulces, dejando una bebida áspera incluso en tés de Uji.",
+        "Con un controlador PID como el de Timemore Fish Smart puedes fijar exactamente 72 °C para matchas ceremoniales delicados (tipo koicha o Sayaka) o 78 °C cuando preparas un shot para matcha latte. Al llegar al objetivo, la electrónica modula la energía en pulsos suaves para no pasarse por inercia térmica, algo imposible en hervidores baratos de termostato mecánico."
+      ]
+    },
+    {
+      "id": "barra-tactil-y-velocidad-de-calentamiento",
+      "heading": "Barra táctil deslizante y rendimiento real de los 1500 W",
+      "paragraphs": [
+        "El rasgo más distintivo de Timemore Fish Smart es su base sin botones giratorios: cuenta con una barra táctil capacitiva que recorres con el dedo para subir o bajar la temperatura, flanqueada por el botón de encendido y el de modo Hold.",
+        "Al principio requiere un par de días habituarse a deslizar el dedo (también puedes dar toques cortos en los extremos para ajustar de grado en grado), pero resulta muy fácil de limpiar porque no acumula polvo ni gotas alrededor de diales. En velocidad, la versión de 1500 W hierve o lleva a 75 °C unos 300 ml de agua en aproximadamente 70–85 segundos."
+      ],
+      "callout": {
+        "label": "Versión 600 ml vs 800 ml al comprar en Amazon",
+        "text": "Comprueba en la ficha técnica si compras el modelo de 600 ml o el de 800 ml y verifica la potencia (algunos lotes antiguos de 600 ml montaban resistencia de 1000 W en lugar de 1500 W). Para 1–2 personas tomando matcha, el tamaño de 600 ml es más ligero y cómodo."
+      }
+    },
+    {
+      "id": "flujo-del-cuello-de-cisne-y-ergonomia",
+      "heading": "Flujo del cuello de cisne y manejo con una mano",
+      "paragraphs": [
+        "El caño patentado de Timemore está diseñado para ofrecer un chorro vertical de 90 grados sin turbulencias ni goteos al cortar el vertido. A diferencia del Fellow Stagg —cuyo cuello estrecho restringe mucho el caudal para café de filtro—, el Fish Smart entrega un flujo ligeramente más generoso.",
+        "Para té matcha esto es una ventaja práctica: puedes verter con precisión los 60 ml de agua caliente sobre el bol chawan en cuatro segundos sin que el agua se enfríe demasiado en el aire ni salpique el polvo fuera del cuenco."
+      ],
+      "bullets": [
+        "Tapa ajustada con orificios de ventilación laterales alejados de la mano.",
+        "Interior libre de juntas plásticas en contacto continuo con el agua caliente.",
+        "Base compacta que ocupa muy poco fondo de encimera."
+      ]
+    },
+    {
+      "id": "mantenimiento-antical-para-conservar-sensor",
+      "heading": "Mantenimiento antical para no dañar el sensor de temperatura",
+      "paragraphs": [
+        "Si vives en una zona con agua dura, los depósitos de cal sobre la sonda metálica inferior del hervidor actúan como aislante y provocan lecturas imprecisas o cortes prematuros. Además, el agua con exceso de calcio aplana el umami del matcha.",
+        "Usa agua filtrada o mineral de baja mineralización y realiza una descalcificación mensual sencilla con ácido cítrico alimentario (una cucharadita en 400 ml de agua a 80 °C durante 15 minutos, seguido de dos aclarados)."
+      ]
+    },
+    {
+      "id": "timemore-fish-smart-vs-fellow-stagg-veredicto",
+      "heading": "Timemore Fish Smart frente a Fellow Stagg EKG: cuál elegir",
+      "paragraphs": [
+        "Si ya tienes un molino y una báscula para café de especialidad y buscas la estética exacta de Fellow con dial físico y cronómetro integrado, el Stagg EKG sigue siendo un capricho excelente.",
+        "Pero si tu foco principal es el té matcha, el té verde japonés o infusiones de precisión y quieres un hervidor PID rápido, bonito y fiable ahorrando entre 40 y 60 €, Timemore Fish Smart es la compra más inteligente del mercado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra: ¿merece la pena el Timemore Fish Smart?",
+    "paragraphs": [
+      "Timemore Fish Smart Electric Kettle acierta de lleno en lo que necesita un aficionado al té matcha: precisión térmica real grado a grado entre 70 y 80 °C, calentamiento muy rápido para raciones individuales y un cuello de cisne limpio que dosifica los mililitros exactos sin salpicar.",
+      "Es la recomendación equilibrada si buscas calidad profesional sin llegar al precio de Fellow Stagg. Si solo quieres gastar lo mínimo imprescindible y te basta con un preset fijo de 77 °C, el hervidor Cosori Gooseneck cumple por casi la mitad de dinero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la temperatura mínima que permite seleccionar el Timemore Fish Smart?",
+      "answer": "Permite ajustar la temperatura objetivo desde 40 °C hasta 100 °C en incrementos de 1 °C, cubriendo desde agua tibia para gyokuro (50–60 °C) hasta matcha ceremonial (70–75 °C) y té negro."
+    },
+    {
+      "question": "¿Hace ruido o pita la base al llegar a la temperatura?",
+      "answer": "Emite un pitido corto y discreto cuando alcanza los grados seleccionados y pasa automáticamente a mantener la temperatura si activaste el modo Hold."
+    },
+    {
+      "question": "¿Cuánto tarda en calentar agua para un bol de matcha?",
+      "answer": "Para 250–300 ml (la cantidad mínima recomendada para cubrir bien la base) desde temperatura ambiente hasta 75 °C tarda alrededor de 70 a 85 segundos en la versión de 1500 W."
+    },
+    {
+      "question": "¿El interior de la tapa o el cuerpo tiene plástico en contacto con el agua?",
+      "answer": "El depósito interior y el caño son de acero inoxidable 304. Solo la junta superior de la tapa queda por encima del nivel máximo de llenado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hervidores-control-temperatura-matcha",
+    "mejores-basculas-precision-latas-hermeticas-matcha",
+    "mejores-termos-vasos-llevar-matcha",
+    "fellow-stagg-ekg-hervidor-temperatura-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

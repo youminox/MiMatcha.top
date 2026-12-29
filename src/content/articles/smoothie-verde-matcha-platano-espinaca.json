@@ -1,0 +1,199 @@
+{
+  "id": 259,
+  "slug": "smoothie-verde-matcha-platano-espinaca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Smoothie Energético de Matcha, Plátano Congelado y Espinaca",
+  "metaDescription": "Batido cremoso de desayuno o post-entreno con grasas saludables de aguacate o crema de almendra que equilibran el sabor herbal.",
+  "primaryKeyword": "smoothie de matcha receta",
+  "secondaryKeywords": [
+    "smoothie de matcha receta guia",
+    "te matcha japones smoothie de matcha",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver smoothie de matcha receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Culinario Orgánico o Latte Grade",
+    "waterTemp": "Batido en frío (4–8 °C)",
+    "gramsPerCup": "2,5 g – 3 g por vaso 350 ml",
+    "costPerCup": "~0,95 € por batido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El smoothie energético de matcha combina 1 plátano maduro congelado, un puñado de espinaca fresca (30 g), 2,5 g de matcha japonés, 220 ml de bebida vegetal y medio aguacate o una cucharada de crema de almendra. El plátano congelado aporta cremosidad tipo helado sin añadir hielo aguado, mientras que la grasa saludable redondea el amargor herbal del té.",
+  "products": [
+    {
+      "name": "Jade Leaf Matcha Orgánico Grado Culinario (100 g)",
+      "badge": "Ideal para smoothies diarios",
+      "bestFor": "Aportar sabor nítido a té verde y color intenso en batidos con fruta y verdura",
+      "category": "Matcha Culinario Orgánico",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Culinario Orgánico JAS/USDA",
+      "weightOrCapacity": "100 g (35–40 batidos)",
+      "costPerCupEstimate": "~0,55 € / batido",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "100 % matcha japonés ecológico de gran intensidad",
+        "Color verde vibrante que resalta junto a la espinaca",
+        "Bolsa con cierre hermético de 100 g muy rentable",
+        "Sin azúcares ni aditivos"
+      ],
+      "pros": [
+        "No se pierde su sabor entre el plátano y la crema de almendra",
+        "Coste muy bajo por batido frente a grados ceremoniales caros",
+        "Certificación ecológica libre de pesticidas"
+      ],
+      "cons": [
+        "No está pensado para beber solo con agua caliente",
+        "Conviene guardar la bolsa en un lugar fresco y oscuro"
+      ],
+      "analysis": "En un smoothie de plátano, espinaca y frutos secos, un matcha ceremonial delicado quedaría totalmente camuflado. Jade Leaf Culinary Grade tiene justo la intensidad vegetal y el brillo clorofílico necesarios para que el batido sepa realmente a matcha japonés gastando apenas 55 céntimos por ración.",
+      "queryES": "Jade Leaf matcha organico culinario 100g",
+      "queryUS": "Jade Leaf organic culinary matcha 100g"
+    },
+    {
+      "name": "Nutribullet Pro 900W Batidora de Vaso Individual",
+      "badge": "Textura ultra cremosa en 25 s",
+      "bestFor": "Triturar plátano congelado y espinaca fibrosa sin dejar hebras verdes",
+      "category": "Batidoras de Vaso",
+      "originOrMaterial": "Acero inoxidable y Tritan sin BPA",
+      "gradeOrType": "900 W de potencia",
+      "weightOrCapacity": "Vaso de 700–900 ml",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "75 € – 99 €",
+      "keySpecs": [
+        "Motor de 900 W capaz de pulverizar fruta congelada sin atascos",
+        "Cuchillas extractoras que rompen las fibras de la espinaca",
+        "Vaso de preparación rápido de enjuagar en 15 segundos",
+        "Tamaño compacto para encimera"
+      ],
+      "pros": [
+        "Logra textura de batido helado sedoso sin trocitos de hoja",
+        "Dispersa el matcha por fuerza ciclónica sin necesidad de pre-batir",
+        "Mucho más rápida de limpiar que una batidora de jarra grande"
+      ],
+      "cons": [
+        "Nivel de ruido alto durante los 25 segundos de triturado",
+        "No tritura en caliente"
+      ],
+      "analysis": "La diferencia entre un smoothie verde apetecible y uno grumoso está en la potencia de las cuchillas frente a la espinaca cruda y el plátano congelado. Una batidora individual de 900 W como Nutribullet pulveriza todo en 25 segundos formando una emulsión homogénea.",
+      "queryES": "Nutribullet Pro 900W batidora vaso",
+      "queryUS": "Nutribullet Pro 900W blender"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-combinar-matcha-platano-y-grasa-saludable",
+      "heading": "El equilibrio nutricional: energía limpia sin bajón de glucosa",
+      "paragraphs": [
+        "Un batido hecho solo con fruta y agua dispara la glucosa en sangre y provoca hambre a la hora siguiente. Al añadir un puñado de espinaca fresca, 2,5 gramos de matcha y una fuente de grasa saludable (aguacate o crema de almendra), ralentizas la absorción de los azúcares del plátano.",
+        "El resultado es una bebida saciante que aporta potasio, fibra, hierro vegetal, clorofila y unos 70 mg de cafeína modulada por L-teanina: perfecta tanto para desayunos rápidos como para recuperar tras entrenar por la mañana."
+      ]
+    },
+    {
+      "id": "ingredientes-exactos-y-orden-de-carga",
+      "heading": "Ingredientes exactos y orden correcto en la batidora",
+      "paragraphs": [
+        "Para que la batidora no se atasque ni queden restos de polvo pegados a las paredes del vaso, respeta el orden de carga: líquidos primero, hojas verdes en medio, matcha y fruta congelada al final.",
+        "Bate primero 10 segundos si quieres deshacer bien la espinaca con la bebida vegetal y añade luego el plátano congelado otros 20 segundos hasta obtener crema espesa."
+      ],
+      "bullets": [
+        "220 ml de bebida de almendra, avena o leche fría.",
+        "30 g de espinaca baby fresca lavada (no altera el sabor dulce).",
+        "2,5 g (1 cucharadita colmada) de matcha culinario orgánico.",
+        "1 plátano maduro congelado en rodajas (aporta todo el dulzor).",
+        "1/4 de aguacate maduro o 1 cucharada de crema de almendra/anacardo.",
+        "Opcional: 15–20 g de proteína neutra o de vainilla para versión post-entreno."
+      ]
+    },
+    {
+      "id": "variaciones-segun-tu-objetivo",
+      "heading": "Tres variaciones según el momento del día",
+      "paragraphs": [
+        "Puedes adaptar la base fácilmente cambiando la grasa o añadiendo proteína sin perder el tono verde esmeralda."
+      ],
+      "table": {
+        "caption": "Variaciones del Smoothie Verde de Matcha (por vaso de 350 ml)",
+        "headers": [
+          "Versión",
+          "Ingrediente clave",
+          "Textura final",
+          "Calorías aprox."
+        ],
+        "rows": [
+          [
+            "Clásico cremoso",
+            "1/4 aguacate + bebida almendra",
+            "Muy sedoso, tipo mousse líquida",
+            "~260 kcal"
+          ],
+          [
+            "Post-entreno proteico",
+            "1 scoop proteína vainilla + crema almendra",
+            "Denso y saciante (25 g proteína)",
+            "~360 kcal"
+          ],
+          [
+            "Refrescante ligero",
+            "Sin aguacate + 50 g piña congelada + agua coco",
+            "Más fluido, toque ácido tropical",
+            "~195 kcal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-comunes-al-hacer-smoothie-de-matcha",
+      "heading": "Errores que estropean el color o el sabor del batido",
+      "paragraphs": [
+        "Evita añadir frutos rojos oscuros (como moras o arándanos) dentro de la batidora junto con la espinaca y el matcha: la mezcla de rojo/morado con verde produce un color marrón poco apetecible, aunque esté rico. Si quieres frutos rojos, úsalos como topping encima.",
+        "Tampoco uses plátanos verdes sin madurar: dejan sensación astringente que se suma a la del matcha culinario y obligan a añadir miel o dátiles."
+      ],
+      "callout": {
+        "label": "Truco para tener plátano siempre listo",
+        "text": "Cuando veas plátanos muy maduros con motas en la frutera, pélalos, córtalos en rodajas de 2 cm y congélalos en una bolsa hermética planos: tendrás base cremosa lista para toda la semana."
+      }
+    },
+    {
+      "id": "cuando-tomarlo-por-la-cafeina",
+      "heading": "Mejor hora para tomarlo y conservación",
+      "paragraphs": [
+        "Al llevar entre 65 y 80 mg de cafeína en los 2,5–3 g de matcha, el momento óptimo es por la mañana o hasta primera hora de la tarde (antes de las 16:00) si eres sensible al descanso nocturno.",
+        "Conviene beberlo recién triturado: si lo dejas horas en la nevera, el plátano se oxida ligeramente y la espuma de la batidora se separa del líquido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se nota el sabor de la espinaca en el smoothie de matcha?",
+      "answer": "Prácticamente nada. La espinaca baby cruda es muy neutra y queda totalmente cubierta por el dulzor del plátano maduro y el aroma vegetal del té verde."
+    },
+    {
+      "question": "¿Hace falta tamizar el matcha antes de echarlo a la batidora?",
+      "answer": "No es obligatorio si tienes una batidora potente de 600–900 W, ya que las cuchillas rompen cualquier grumo en segundos. Solo evita echarlo en el fondo seco antes del líquido."
+    },
+    {
+      "question": "¿Puedo usar espinaca congelada en lugar de fresca?",
+      "answer": "Sí, usa un cubo pequeño (unos 30 g), aunque la espinaca baby fresca da un sabor más limpio y un verde más brillante."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

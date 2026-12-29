@@ -1,0 +1,215 @@
+{
+  "id": 311,
+  "slug": "pan-brioche-shokupan-marmolado-matcha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Pan Japonés Shokupan Marmolado de Matcha (Método Tangzhong)",
+  "metaDescription": "Miga ultraligera tipo algodón con espiral verde natural gracias al prefermento cocido Tangzhong.",
+  "primaryKeyword": "pan shokupan marmolado matcha receta",
+  "secondaryKeywords": [
+    "pan shokupan marmolado matcha receta guia",
+    "te matcha japones pan shokupan marmolado",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver pan shokupan marmolado matcha receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Culinario Premium (color vivo)",
+    "waterTemp": "175 °C (horno con molde)",
+    "gramsPerCup": "12 g de matcha / 1 molde",
+    "costPerCup": "~0,40 € por rebanada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1065,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El pan japonés Shokupan marmolado de matcha logra esa miga elástica que se deshilacha en hebras suaves y se mantiene tierna durante cuatro días gracias al método Tangzhong: cocinar una pequeña fracción de harina y leche a 65 °C para gelatinizar el almidón antes del amasado. Para obtener una espiral verde definida sin resecar la masa coloreada, conviene disolver 12 gramos de matcha en 20 ml de leche tibia antes de integrarlo en la mitad de la masa.",
+  "products": [
+    {
+      "name": "Jade Leaf Matcha Culinary Grade (100 g)",
+      "badge": "Verde Intenso en Panadería",
+      "bestFor": "Masas fermentadas y brioches japoneses sin que el color se apague",
+      "category": "Matcha Culinario Premium",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Culinario Orgánico USDA",
+      "weightOrCapacity": "100 g",
+      "costPerCupEstimate": "~0,38 € / ración",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "100 % té verde japonés orgánico sin colorantes",
+        "Molienda fina fácil de hidratar en pasta previa",
+        "Sabor limpio que combina con mantequilla y leche",
+        "Formato de 100 g para múltiples horneados"
+      ],
+      "pros": [
+        "Mantiene un contraste verde nítido frente a la miga blanca",
+        "Aroma agradable que no amarga el pan",
+        "Muy estable en fermentaciones largas"
+      ],
+      "cons": [
+        "No debe añadirse en seco directamente sobre la masa ya amasada",
+        "Solo uso culinario o latte"
+      ],
+      "analysis": "En el Shokupan marmolado el atractivo visual depende del contraste limpio entre la masa blanca láctea y las vetas verde esmeralda. Si utilizas un matcha culinario oxidado, la espiral queda de un tono parduzco poco apetecible. Jade Leaf Culinary Grade conserva un verde intenso durante el horneado en molde Pullman y aporta un aroma dulce a té verde que encaja genial en tostadas con mantequilla o crema de queso.",
+      "queryES": "Jade Leaf Matcha Culinary Grade 100g",
+      "queryUS": "Jade Leaf Matcha Culinary Grade 100g"
+    },
+    {
+      "name": "Molde Pullman Rectangular con Tapa (450 g)",
+      "badge": "Forma Cuadrada Auténtica",
+      "bestFor": "Hornear Shokupan japonés con corteza fina y rebanadas cuadradas",
+      "category": "Utensilios de Panadería",
+      "originOrMaterial": "Acero aluminizado antiadherente",
+      "gradeOrType": "Capacidad 450 g (aprox. 21 × 12 × 11 cm)",
+      "weightOrCapacity": "1 molde con tapa deslizante",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "18 € – 28 €",
+      "keySpecs": [
+        "Tapa deslizante opcional para formato cuadrado o abierto tipo montaña",
+        "Orificios de ventilación en la base para horneado uniforme",
+        "Revestimiento antiadherente libre de PFOA",
+        "Transmisión térmica rápida para corteza suave"
+      ],
+      "pros": [
+        "Protege la superficie del pan del calor directo superior, preservando el verde",
+        "Miga más húmeda al retener parte del vapor dentro del molde cerrado",
+        "Rebanadas simétricas ideales para sándwiches dulces"
+      ],
+      "cons": [
+        "Requiere engrasado ligero en tapa y esquinas antes de hornear",
+        "Hay que vigilar la altura de la segunda fermentación antes de cerrar la tapa"
+      ],
+      "analysis": "El molde Pullman con tapa es el estándar en las panaderías japonesas de Shokupan. Al hornear con la tapa puesta o en molde alto de paredes rectas, la masa queda resguardada de la radiación directa de la resistencia superior, lo que evita que la corteza se tueste en exceso y ayuda a que la espiral verde interior conserve todo su brillo y humedad.",
+      "queryES": "molde pullman pan con tapa 450g",
+      "queryUS": "pullman loaf pan with lid 1 lb"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-del-metodo-tangzhong",
+      "heading": "Por qué el método Tangzhong cambia por completo la textura del pan",
+      "paragraphs": [
+        "El Tangzhong (o yudane en su variante japonesa con agua hirviendo) consiste en cocer una pequeña proporción de harina con líquido en ratio 1:5 hasta alcanzar los 65 °C. A esa temperatura, los gránulos de almidón se rompen y absorben hasta el doble de agua en forma de gel espeso.",
+        "Al incorporar esa papilla fría a la masa principal, el pan retiene mucha más hidratación sin volverse pegajoso durante el amasado. El resultado es un Shokupan esponjoso como algodón que no se desmigaja y aguanta tierno varios días sin conservantes."
+      ]
+    },
+    {
+      "id": "ingredientes-y-formula-shokupan-matcha",
+      "heading": "Ingredientes exactos para un molde de 450–500 g",
+      "paragraphs": [
+        "Usa harina de fuerza (mínimo 12 % de proteína) para desarrollar una red de gluten elástica que permita estirar y enrollar las dos masas sin que se rompan al fermentar."
+      ],
+      "table": {
+        "caption": "Fórmula dividida para Tangzhong, masa blanca y masa verde de matcha",
+        "headers": [
+          "Fase",
+          "Ingrediente",
+          "Cantidad"
+        ],
+        "rows": [
+          [
+            "Tangzhong (prefermento)",
+            "Harina de fuerza + leche entera",
+            "25 g harina + 125 ml leche"
+          ],
+          [
+            "Masa principal",
+            "Harina de fuerza",
+            "300 g"
+          ],
+          [
+            "Masa principal",
+            "Leche entera tibia + 1 huevo M",
+            "75 ml leche + 50 g huevo"
+          ],
+          [
+            "Masa principal",
+            "Azúcar blanco + sal",
+            "40 g azúcar + 5 g sal"
+          ],
+          [
+            "Masa principal",
+            "Levadura seca de panadero",
+            "5 g (o 15 g fresca)"
+          ],
+          [
+            "Masa principal",
+            "Mantequilla blanda en pomada",
+            "35 g"
+          ],
+          [
+            "Pasta de matcha (para mitad de masa)",
+            "Té matcha culinario + leche tibia",
+            "12 g matcha + 20 ml leche"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-amasado-y-division",
+      "heading": "Paso a paso: del Tangzhong al amasado en dos colores",
+      "paragraphs": [
+        "Cuece los 25 g de harina con los 125 ml de leche a fuego medio-bajo removiendo sin parar con varillas durante 2 minutos hasta que espese formando surcos suaves (65 °C). Pasa la pasta a un cuenco, tápala a piel con film y deja enfriar a temperatura ambiente.",
+        "Mezcla en el bol de la amasadora la harina de fuerza, el azúcar, la sal, la levadura, el huevo, los 75 ml de leche y todo el Tangzhong frío. Amasa 6 minutos hasta integrar, añade la mantequilla blanda en dados y continúa amasando otros 8–10 minutos hasta superar la prueba de la membrana (masa lisa y elástica). Divide la masa en dos mitades exactas: bolea una y déjala levar; a la segunda incorpórale la pasta previa de 12 g de matcha disuelto en 20 ml de leche tibia y amasa 2 minutos hasta lograr un verde uniforme."
+      ],
+      "callout": {
+        "label": "No añadas matcha en polvo en seco",
+        "text": "Si echas el polvo seco directamente sobre la masa, absorbe agua de golpe y deja manchas irregulares imposibles de homogeneizar. Disuélvelo siempre antes en 20 ml de leche tibia."
+      }
+    },
+    {
+      "id": "formado-marmolado-espiral",
+      "heading": "Cómo formar el marmolado para que salga espiral definida",
+      "paragraphs": [
+        "Deja fermentar ambas masas por separado en boles tapados durante 60–75 minutos hasta que doblen su volumen. Desgasifica suavemente y estira cada bola con rodillo formando dos rectángulos de igual tamaño (aprox. 20 × 28 cm).",
+        "Coloca la lámina verde exactamente encima de la blanca, presiona ligeramente con el rodillo para eliminar bolsas de aire entre capas y enrolla desde el lado estrecho como un brazo de gitano apretado. Puedes cortar el cilindro en 3 piezas o colocarlo entero en el molde engrasado para la segunda fermentación de 45–50 minutos."
+      ],
+      "bullets": [
+        "Si usas tapa Pullman, cierra el molde cuando la masa alcance 2 cm por debajo del borde.",
+        "Si horneas sin tapa, deja que asome 1 cm sobre el molde antes de entrar al horno."
+      ]
+    },
+    {
+      "id": "horneado-y-conservacion",
+      "heading": "Horneado a 175 °C y cómo conservarlo tierno cuatro días",
+      "paragraphs": [
+        "Hornea en el tercio inferior del horno precalentado a 175 °C durante 28–32 minutos. Si horneas sin tapa y ves que la parte superior dora rápido al minuto 18, cubre suavemente con papel de aluminio para proteger el tono verde interior.",
+        "Desmolda nada más salir del horno sobre una rejilla y espera a que enfríe por completo (al menos 1 hora) antes de rebanar con cuchillo de sierra. Guárdalo en bolsa hermética a temperatura ambiente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer Shokupan de matcha amasando a mano sin robot?",
+      "answer": "Sí, aunque la masa es algo hidratada al principio. Amasa en tandas de 3 minutos con reposos de 10 minutos tapada (autólisis francesa): el gluten se desarrolla casi solo con mucho menos esfuerzo."
+    },
+    {
+      "question": "¿Se puede usar harina de trigo normal en vez de harina de fuerza?",
+      "answer": "No es recomendable para Shokupan porque la harina floja no soporta bien la hidratación del Tangzhong ni el peso de la mantequilla, quedando un pan más bajo y menos fibroso."
+    },
+    {
+      "question": "¿Se puede congelar el pan Shokupan ya rebanado?",
+      "answer": "Sí. Congela las rebanadas separadas por papel de horno en bolsa hermética; al pasarlas directamente a la tostadora recuperan la textura esponjosa original."
+    },
+    {
+      "question": "¿El sabor del matcha es muy intenso en este pan?",
+      "answer": "Con 12 g para medio kilo de harina aporta un aroma elegante y equilibrado, ideal tanto para tomar con mantequilla y mermelada de fresa como solo."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

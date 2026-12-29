@@ -1,0 +1,211 @@
+{
+  "id": 294,
+  "slug": "bolitas-energeticas-matcha-datiles-sin-horno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Bolitas Energéticas de Matcha, Dátiles y Anacardos sin Horno",
+  "metaDescription": "Snack saludable listo en 10 minutos con procesador de alimentos, ideal para media tarde o antes de entrenar.",
+  "primaryKeyword": "energy balls bolitas de matcha receta",
+  "secondaryKeywords": [
+    "energy balls bolitas de matcha receta guia",
+    "te matcha japones energy balls bolitas",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver energy balls bolitas de matcha receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Culinario Premium / Latte",
+    "waterTemp": "Sin horno (en frío)",
+    "gramsPerCup": "8 g por 14 bolitas",
+    "costPerCup": "~0,30 € / unidad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las bolitas energéticas (energy balls) de té matcha, dátiles Medjool y anacardos se preparan en menos de 10 minutos sin horno triturando 150 g de anacardos crudos, 140 g de dátiles deshuesados, 40 g de coco rallado y 8 g de matcha culinario japonés en procesador de alimentos. Al no llevar cocción, conservan el 100 % de las catequinas antioxidantes y el color verde brillante del té.",
+  "products": [
+    {
+      "name": "Jade Leaf Matcha Culinario Orgánico (100 g)",
+      "badge": "Color vivo en crudo",
+      "bestFor": "Recetas sin horno donde el verde del matcha se ve y se saborea directamente",
+      "category": "Matcha Culinario Orgánico",
+      "originOrMaterial": "Kagoshima y Uji (Japón)",
+      "gradeOrType": "Culinario Orgánico Certificado",
+      "weightOrCapacity": "100 g",
+      "costPerCupEstimate": "~0,25 € por gramo",
+      "priceRange": "22 € – 28 €",
+      "keySpecs": [
+        "Color verde intenso sin oxidar",
+        "Sabor limpio que combina con frutos secos y dátil",
+        "Certificado orgánico JAS y USDA",
+        "Bolsa opaca resellable de 100 g"
+      ],
+      "pros": [
+        "Tiñe la pasta de anacardo con un verde vibrante muy apetecible",
+        "No deja regusto amargo áspero al comerse en crudo",
+        "Muy rentable para preparar snacks cada semana"
+      ],
+      "cons": [
+        "Conviene tamizarlo sobre la mezcla antes de triturar",
+        "No es un té pensado para usucha ceremonial solo con agua"
+      ],
+      "analysis": "En snacks sin horneado como las energy balls, el matcha no sufre degradación térmica pero sí queda muy expuesto en boca. Si usas un polvo barato amarillento, las bolitas sabrán a hierba seca. Jade Leaf Culinary aporta un equilibrio ideal: mantiene un tono verde esmeralda limpio y su nota vegetal fresca corta perfectamente el dulzor denso del dátil Medjool.",
+      "queryES": "Jade Leaf Matcha culinary grade 100g",
+      "queryUS": "Jade Leaf Matcha culinary grade 100g"
+    },
+    {
+      "name": "Procesador de Alimentos Compacto (500 W / 1,2 L)",
+      "badge": "Herramienta clave",
+      "bestFor": "Triturar dátiles pegajosos y frutos secos crudos en una masa moldeable sin quemar el motor",
+      "category": "Pequeño Electrodoméstico",
+      "originOrMaterial": "Cuchillas de acero inoxidable + bol libre de BPA",
+      "gradeOrType": "Picadora / Procesador compacto",
+      "weightOrCapacity": "1,2 litros",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "35 € – 55 €",
+      "keySpecs": [
+        "Motor de al menos 400–500 W para masas densas de dátil",
+        "Cuchilla doble en S a ras de base",
+        "Tamaño ideal para tandas de 300–400 g",
+        "Piezas desmontables aptas para lavavajillas"
+      ],
+      "pros": [
+        "Convierte anacardos y dátiles en pasta uniforme en 45 segundos",
+        "Evita forzar batidoras de mano que no pueden con masas secas",
+        "Útil también para mantequillas de frutos secos y pesto"
+      ],
+      "cons": [
+        "Más voluminoso que una picadora mini de ajos",
+        "Las picadoras muy débiles (<250 W) se atascan con el dátil"
+      ],
+      "analysis": "El único requisito técnico real de unas buenas energy balls es contar con un procesador de cuchilla en S con potencia suficiente. Una batidora de vaso vertical deja la pasta pegada debajo de las aspas, mientras un procesador ancho tritura primero el anacardo en harina y luego liga los dátiles formando una masa manejable en menos de un minuto.",
+      "queryES": "procesador alimentos compacto picadora 500w",
+      "queryUS": "compact food processor 500w"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-funcionan-tan-bien-como-snack",
+      "heading": "Energía sostenida sin picos: por qué el matcha encaja con el dátil",
+      "paragraphs": [
+        "A diferencia de un snack cargado de azúcar refinado que provoca un subidón rápido y una caída de energía a la hora, combinar carbohidratos naturales del dátil con grasas saludables del anacardo y la L-teanina del matcha libera energía de forma gradual.",
+        "Cada bolita aporta alrededor de 12–15 mg de cafeína natural suave (dependiendo de la dosis total), suficiente para despejar la tarde o acompañar un entrenamiento ligero sin alterar el sueño nocturno si la tomas antes de media tarde."
+      ]
+    },
+    {
+      "id": "ingredientes-exactos-14-bolitas",
+      "heading": "Ingredientes exactos para 14 bolitas energéticas",
+      "paragraphs": [
+        "El anacardo crudo sin sal es el fruto seco ganador aquí porque tiene sabor neutro cremoso y color claro, lo que permite que el verde del matcha destaque mucho más que con nueces o almendras con piel."
+      ],
+      "table": {
+        "caption": "Fórmula equilibrada para 14 energy balls de matcha (~26 g cada una)",
+        "headers": [
+          "Ingrediente",
+          "Cantidad",
+          "Función en la textura"
+        ],
+        "rows": [
+          [
+            "Anacardos crudos sin sal",
+            "150 g",
+            "Base cremosa neutra y grasas saludables"
+          ],
+          [
+            "Dátiles Medjool deshuesados",
+            "140 g (aprox. 7–8 uds.)",
+            "Dulzor natural y poder aglutinante"
+          ],
+          [
+            "Coco rallado fino (sin azúcar)",
+            "40 g (+ extra para rebozar)",
+            "Absorbe humedad y aporta textura"
+          ],
+          [
+            "Copos de avena finos",
+            "30 g",
+            "Cuerpo firme para que no queden pegajosas"
+          ],
+          [
+            "Té matcha culinario tamizado",
+            "8 g (1 cda. colmada)",
+            "Color verde, antioxidantes y sabor a té"
+          ],
+          [
+            "Sal marina y ralladura de lima",
+            "1 pizca + 1/2 lima",
+            "Realza el contraste dulce-vegetal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-en-10-minutos",
+      "heading": "Preparación paso a paso en menos de diez minutos",
+      "paragraphs": [
+        "Si tus dátiles están algo secos y duros (por ejemplo dátiles rama estándar en lugar de Medjool), déjalos en remojo en agua tibia 10 minutos y escúrrelos muy bien antes de empezar.",
+        "Coloca primero los anacardos, los copos de avena y el coco rallado en el procesador de alimentos. Tritura a pulsos cortos durante 15–20 segundos hasta obtener una harina gruesa homogénea. Añade entonces los dátiles deshuesados, la sal, la ralladura de lima y los 8 gramos de matcha tamizado."
+      ],
+      "bullets": [
+        "Procesa de forma continua durante 30–45 segundos hasta que la mezcla empiece a agruparse en una bola húmeda.",
+        "Si al apretar un pellizco entre los dedos no se compacta, añade 1 cucharadita de agua o aceite de coco derretido y pulsa 5 segundos más.",
+        "Forma 14 bolitas del tamaño de una nuez con las manos limpias y rebózalas ligeramente en coco rallado o un toque extra de matcha."
+      ],
+      "callout": {
+        "label": "Truco para rebozar sin gastar demasiado té",
+        "text": "Si quieres un acabado verde terciopelo por fuera, mezcla media cucharadita de matcha con una cucharada de coco rallado molido fino o almendra molida en un plato antes de pasar las bolitas."
+      }
+    },
+    {
+      "id": "variaciones-proteicas-y-sin-frutos-secos",
+      "heading": "Ajustes para hacerlas proteicas o sin frutos secos",
+      "paragraphs": [
+        "Para sumar proteína post-entreno, añade 20 g de proteína vegetal neutra o de vainilla y reduce la avena a 15 g, ajustando con una cucharada de agua si la masa queda seca.",
+        "Si necesitas una versión libre de frutos secos, sustituye los 150 g de anacardos por pipas de girasol crudas o semillas de calabaza peladas: el resultado mantiene un color verde espectacular y un perfil nutricional excelente."
+      ]
+    },
+    {
+      "id": "conservacion-nevera-y-congelador",
+      "heading": "Cómo conservarlas en la nevera o llevarlas en táper",
+      "paragraphs": [
+        "Guarda las bolitas en un recipiente hermético dentro de la nevera: se mantienen firmes y frescas durante 10 a 12 días. Al estar frías toman una textura más densa tipo trufa.",
+        "También puedes congelarlas hasta dos meses en una bolsa hermética; basta con sacarlas diez minutos antes de comerlas o meter un par en la mochila por la mañana para que estén en su punto a media tarde."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas bolitas energéticas de matcha es recomendable comer al día?",
+      "answer": "Entre 1 y 2 unidades al día es una ración equilibrada (~110–125 kcal por bolita y unos 15 mg de cafeína cada una)."
+    },
+    {
+      "question": "¿Puedo hacerlas sin procesador de alimentos?",
+      "answer": "Es más laborioso, pero puedes usar harina de anacardo o almendra ya molida y machacar a mano pasta de dátil blanda con tenedor hasta integrarlo todo."
+    },
+    {
+      "question": "¿Por qué me quedó la masa demasiado pegajosa?",
+      "answer": "Porque los dátiles tenían mucha humedad. Añade 15 gramos extra de copos de avena o coco rallado y refrigera la masa 15 minutos antes de darle forma."
+    },
+    {
+      "question": "¿Pierde propiedades el té matcha si no se disuelve en agua?",
+      "answer": "No. Al consumir la hoja entera molida junto con las grasas saludables del anacardo y el coco, tu cuerpo absorbe igualmente las catequinas, la clorofila y la L-teanina."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

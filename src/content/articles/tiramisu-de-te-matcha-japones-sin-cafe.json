@@ -1,0 +1,219 @@
+{
+  "id": 190,
+  "slug": "tiramisu-de-te-matcha-japones-sin-cafe",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Tiramisú de Té Matcha Japonés sin Café: Receta Auténtica",
+  "metaDescription": "Sustituye el café por un baño aromático de matcha usucha, crema suave de mascarpone y espolvoreado final de matcha tamizado al servir.",
+  "primaryKeyword": "tiramisu de matcha receta",
+  "secondaryKeywords": [
+    "tiramisu de matcha receta guia",
+    "te matcha japones tiramisu de matcha",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver tiramisu de matcha receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Grado Latte o Culinario Premium",
+    "waterTemp": "75–80 °C (baño de bizcochos)",
+    "gramsPerCup": "14 g / 6 raciones",
+    "costPerCup": "~1,40 € por porción"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tiramisú de té matcha sustituye el espresso tradicional por un baño concentrado de matcha japonés batido a 75–80 °C (en agua o leche tibia) para empapar bizcochos savoiardi sin deshacerlos, alternado con crema aireada de mascarpone y un espolvoreado abundante de matcha tamizado justo antes de servir. El secreto de pastelería está en no hervir el baño y reservar el polvo superior para el último minuto para evitar manchas oscuras por humedad.",
+  "products": [
+    {
+      "name": "Jade Leaf Matcha Culinary Grade (100 g)",
+      "badge": "Mejor para repostería y tiramisú",
+      "bestFor": "Conseguir color verde intenso y sabor marcado frente al mascarpone graso",
+      "category": "Matcha Culinario / Repostería",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Culinario Premium",
+      "weightOrCapacity": "100 g",
+      "costPerCupEstimate": "~0,45 € / ración de postre",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Sabor firme que no queda tapado por la grasa del queso mascarpone",
+        "Bolsa resellable de 100 g ideal para varias hornadas",
+        "Cultivado en Japón bajo certificación ecológica",
+        "Color verde vibrante que resiste el reposo en nevera"
+      ],
+      "pros": [
+        "No desperdicia el presupuesto de un ceremonial caro en un postre con queso y azúcar",
+        "Aroma vegetal nítido que contrasta con el dulzor de la crema",
+        "Formato económico para espolvorear generosamente"
+      ],
+      "cons": [
+        "Demasiado astringente para beber solo con agua",
+        "Conviene tamizarlo siempre antes de espolvorear la capa superior"
+      ],
+      "analysis": "En un tiramisú de matcha, el queso mascarpone, la nata y el azúcar envuelven el paladar con mucha grasa láctea. Si usas un matcha ceremonial ultra delicado, su sutileza desaparecerá por completo en el primer bocado. Jade Leaf Culinary Grade tiene la intensidad y el punto justo de taninos vegetales para cortar la untuosidad del mascarpone y teñir de verde limpio tanto el baño de los bizcochos como la capa final de presentación.",
+      "queryES": "Jade Leaf Matcha culinario 100g",
+      "queryUS": "Jade Leaf Matcha culinary grade 100g"
+    },
+    {
+      "name": "Colador Tamiz Fino de Acero Inoxidable (Furui / Repostería)",
+      "badge": "Acabado profesional sin grumos",
+      "bestFor": "Lograr una capa aterciopelada uniforme sobre la crema de mascarpone",
+      "category": "Accesorios de Repostería y Matcha",
+      "originOrMaterial": "Acero inoxidable de malla fina",
+      "gradeOrType": "Malla ultrafina 60–80 mesh",
+      "weightOrCapacity": "Diámetro 7–8 cm",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "8 € – 14 €",
+      "keySpecs": [
+        "Malla tupida que rompe la electricidad estática del matcha",
+        "Borde con apoyo para operar con una sola mano",
+        "Apto para lavavajillas y libre de óxido",
+        "Útil también para tamizar cacao o azúcar glas"
+      ],
+      "pros": [
+        "Evita que caigan bolitas amargas de polvo compacto sobre el postre",
+        "Garantiza una cobertura homogénea en toda la fuente",
+        "Muy barato y duradero"
+      ],
+      "cons": [
+        "Si la malla es muy gruesa (>40 mesh) dejará pasar pequeños grumos",
+        "Requiere secarlo bien tras lavarlo antes del siguiente uso"
+      ],
+      "analysis": "Espolvorear matcha con una cucharilla directamente sobre el tiramisú deja motas irregulares que resultan desagradables al masticar. Un colador de malla ultrafina de acero inoxidable permite repartir una lluvia microscópica sobre toda la superficie del mascarpone justo antes de llevar la fuente a la mesa, logrando el acabado limpio de las pastelerías japonesas.",
+      "queryES": "tamiz colador fino acero inoxidable matcha",
+      "queryUS": "fine mesh matcha sifter stainless steel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ingredientes-proporciones-molde-6-raciones",
+      "heading": "Ingredientes exactos para un molde de 20 × 20 cm (6 raciones)",
+      "paragraphs": [
+        "A diferencia de un bizcocho horneado, aquí el matcha no sufre temperaturas de 180 °C, por lo que conserva tanto su color jade como sus antioxidantes intactos. Necesitarás dos preparaciones paralelas: el baño líquido de matcha (que sustituye al café) y la crema de mascarpone estabilizada.",
+        "Si preparas el postre para niños o personas sensibles a la teína, recuerda que aunque no lleve café, el matcha sí aporta cafeína natural; puedes reducir la dosis del baño de 10 g a 6 g y usar un grado suave."
+      ],
+      "table": {
+        "caption": "Lista de ingredientes y función técnica en el tiramisú de matcha",
+        "headers": [
+          "Componente",
+          "Cantidad exacta",
+          "Función en la receta",
+          "Alternativa recomendada"
+        ],
+        "rows": [
+          [
+            "Matcha japonés (baño + topping)",
+            "10 g (baño) + 4 g (final)",
+            "Sabor principal y contraste amargo-dulce",
+            "Grado Latte o Culinario Premium"
+          ],
+          [
+            "Agua o leche a 75–80 °C",
+            "220 ml",
+            "Disolver el baño de los bizcochos",
+            "Bebida de avena o almendra tibia"
+          ],
+          [
+            "Queso mascarpone frío",
+            "500 g",
+            "Estructura densa y untuosa de la crema",
+            "Mitad mascarpone, mitad queso crema firme"
+          ],
+          [
+            "Yemas de huevo M + azúcar",
+            "4 yemas + 90 g azúcar",
+            "Base de crema sabayón aireada",
+            "Pasta de vainilla opcional (1 cdta)"
+          ],
+          [
+            "Nata para montar (35 % MG)",
+            "200 ml muy fría",
+            "Ligereza en lugar de claras crudas",
+            "Claras montadas a punto de nieve"
+          ],
+          [
+            "Bizcochos savoiardi (soletilla)",
+            "200–220 g (unos 22 uds)",
+            "Esponja estructural del postre",
+            "Bizcocho genovés cortado en tiras"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-bano-matcha-sin-grumos",
+      "heading": "Paso 1: El baño de matcha (por qué no usar agua hirviendo)",
+      "paragraphs": [
+        "Tamiza 10 gramos de matcha en un bol amplio y añade primero solo 50 ml de agua a 75–80 °C. Bate enérgicamente con chasen o espumador eléctrico hasta obtener una pasta verde brillante completamente lisa. Después incorpora los 170 ml restantes de agua templada y, si te gusta un toque aromático clásico, una cucharada de ron añejo o licor de naranja (opcional).",
+        "Deja enfriar el baño a temperatura ambiente antes de mojar los bizcochos. Sumergir los savoiardi en líquido caliente los reblandece en exceso y hace que el tiramisú suelte agua en el fondo de la fuente."
+      ]
+    },
+    {
+      "id": "crema-mascarpone-estable-y-segura",
+      "heading": "Paso 2: Crema de mascarpone firme (con opción pasteurizada)",
+      "paragraphs": [
+        "Bate las 4 yemas con los 90 gramos de azúcar durante 4–5 minutos hasta que blanqueen y doblen su volumen. Si quieres pasteurizar las yemas por seguridad alimentaria, hazlo al baño María suave removiendo sin parar hasta alcanzar 65–70 °C y deja templar.",
+        "Integra el mascarpone frío a cucharadas a velocidad mínima para no cortarlo. Por último, monta los 200 ml de nata bien fría a picos suaves e incorpórala con espátula mediante movimientos envolventes. Si deseas una crema ligeramente verde por dentro, añade 3 gramos de matcha tamizado a la nata antes de montarla."
+      ]
+    },
+    {
+      "id": "montaje-reposo-y-regla-del-espolvoreado",
+      "heading": "Paso 3: Montaje en capas y el secreto del espolvoreado final",
+      "paragraphs": [
+        "Sumerge cada savoiardo en el baño de matcha frío durante apenas 1,5 segundos por cara y colócalos en la base del molde formando una capa compacta. Cubre con la mitad de la crema de mascarpone, repite una segunda fila de bizcochos bañados y termina alisando la segunda mitad de crema.",
+        "Cubre con film transparente y refrigera un mínimo de 6 horas (ideal toda la noche). Este punto es vital: NO espolvorees el matcha superior antes de meterlo a la nevera."
+      ],
+      "callout": {
+        "label": "Evita el verde pantano en la superficie",
+        "text": "Si espolvoreas el matcha la noche anterior, la humedad de la crema y la condensación de la nevera oscurecerán el polvo dejándolo marrón verdoso y pastoso. Tamiza los últimos 4 gramos de matcha justo 5 minutos antes de servir."
+      }
+    },
+    {
+      "id": "errores-comunes-y-conservacion",
+      "heading": "Errores frecuentes y cuántos días aguanta en nevera",
+      "paragraphs": [
+        "El error más habitual es empapar demasiado los bizcochos porque el baño de matcha parece menos intenso visualmente que el café negro. Confía en el remojo rápido: tras 8 horas de reposo la humedad se reparte de forma uniforme.",
+        "Conservado bien tapado en nevera a 4 °C, el tiramisú de matcha se mantiene en perfecto estado durante 3 días (y hasta 4 si pasteurizaste las yemas)."
+      ],
+      "bullets": [
+        "No batas el mascarpone a velocidad alta o perderá su emulsión y quedará líquido.",
+        "No uses matcha de mala calidad amarillento: dará sabor plano y color apagado.",
+        "Sirve en porciones cuadradas limpiando el cuchillo con agua tibia entre corte y corte."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El tiramisú de matcha tiene cafeína aunque no lleve café?",
+      "answer": "Sí. Cada ración contiene alrededor de 2 a 2,5 gramos de matcha, lo que equivale aproximadamente a 50–70 mg de cafeína por porción (similar a un té verde cargado), suavizada por la L-teanina."
+    },
+    {
+      "question": "¿Puedo usar leche en lugar de agua para el baño de los bizcochos?",
+      "answer": "Sí, puedes batir el matcha en 60 ml de agua a 75 °C y completarlo con 160 ml de leche entera o bebida de avena fría. El resultado será algo más lácteo y suave, aunque con agua el sabor del matcha destaca con mayor claridad."
+    },
+    {
+      "question": "¿Qué grado de matcha conviene comprar para hacer tiramisú?",
+      "answer": "Un matcha grado latte o culinario premium japonés (como Jade Leaf Culinary o Matcha & CO Latte). Tiene un color verde vivo pero suficiente cuerpo vegetal para atravesar la crema de mascarpone sin gastar el presupuesto de un ceremonial de 40 €."
+    },
+    {
+      "question": "¿Se puede congelar el tiramisú de matcha?",
+      "answer": "Sí, antes de espolvorear la capa superior de matcha. Envuélvelo herméticamente y congélalo hasta un mes; descongela en nevera durante 8 horas y tamiza el matcha fresco justo antes de presentar."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "id": 82,
+  "slug": "que-tipo-de-agua-usar-para-te-matcha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "temperatura-conservacion-matcha",
+  "title": "Qué Tipo de Agua Usar para Té Matcha: Dureza, Cloro y pH",
+  "metaDescription": "Cómo la cal del grifo vuelve el matcha plano y parduzco y qué mineralización débil (<100 ppm TDS) dispara el sabor dulce en taza.",
+  "primaryKeyword": "que agua usar para te matcha",
+  "secondaryKeywords": [
+    "que agua usar para te matcha guia",
+    "te matcha japones que agua usar",
+    "temperatura conservacion matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver que agua usar para te matcha con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Agua Mineralización Muy Débil (< 100 ppm)",
+    "grade": "pH 6,5–7,2 / Sin Cloro",
+    "waterTemp": "72–78 °C",
+    "gramsPerCup": "2 g / 60–70 ml",
+    "costPerCup": "0,02 € – 0,05 € en agua"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El té matcha es en un 97 % agua, por lo que usar agua dura del grifo con cal y cloro apaga su color verde y vuelve el sabor plano y metálico. El agua ideal para preparar matcha debe tener mineralización muy débil (residuo seco inferior a 100 mg/l o ppm), bajo contenido en calcio y magnesio, cero cloro y un pH neutro cercano a 6,5–7,2.",
+  "products": [
+    {
+      "name": "Jarra Filtradora Brita Marella + Filtros Maxtra Pro",
+      "badge": "Solución diaria sin botellas",
+      "bestFor": "Eliminar cloro y reducir la cal del agua del grifo en casa",
+      "category": "Filtración de Agua",
+      "originOrMaterial": "Plástico libre de BPA con carbón activo y resinas de intercambio iónico",
+      "gradeOrType": "Filtro de carbón activo + descalcificador",
+      "weightOrCapacity": "2,4 litros (1,4 L agua filtrada)",
+      "costPerCupEstimate": "~0,02 € / litro filtrado",
+      "priceRange": "24 € – 34 €",
+      "keySpecs": [
+        "Carbón activo que elimina cloro y compuestos que alteran el olor del té",
+        "Resinas de intercambio iónico que reducen la dureza temporal (cal)",
+        "Protege además la resistencia de tu hervidor eléctrico contra incrustaciones",
+        "Filtros Maxtra Pro fáciles de encontrar en cualquier supermercado o Amazon"
+      ],
+      "pros": [
+        "Mejora drásticamente el aroma del matcha frente al grifo en ciudades con agua dura",
+        "Evita cargar garrafas de agua embotellada cada semana",
+        "Alarga la vida útil de hervidores cuello de cisne como Cosori o Fellow"
+      ],
+      "cons": [
+        "En zonas de dureza extrema (>350 ppm) no baja tanto los minerales como un agua embotellada muy blanda",
+        "Hay que cambiar el cartucho cada 4 semanas"
+      ],
+      "analysis": "Si vives en una zona mediterránea o con agua del grifo calcárea y preparas matcha a diario, una jarra filtradora con carbón activo y resina descalcificadora como Brita Marella es el cambio más barato con mayor impacto inmediato en tu taza. Elimina por completo el olor a cloro —que choca frontalmente con las notas marinas y dulces de la L-teanina— y reduce la cal que aplasta la espuma.",
+      "queryES": "Brita Marella jarra filtradora Maxtra Pro",
+      "queryUS": "Brita water filter pitcher"
+    },
+    {
+      "name": "Cosori Hervidor Cuello de Cisne Control Temperatura (0,8 L)",
+      "badge": "Para calentar sin sobrehervir",
+      "bestFor": "Calentar agua blanda exactamente a 77–80 °C sin perder oxígeno disuelto",
+      "category": "Hervidores de Precisión",
+      "originOrMaterial": "Acero inoxidable 304",
+      "gradeOrType": "Control de temperatura por botones",
+      "weightOrCapacity": "0,8 litros",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "65 € – 79 €",
+      "keySpecs": [
+        "Botón dedicado de 80 °C para té verde y matcha",
+        "Interior 100 % acero inoxidable sin plásticos en contacto con el agua",
+        "Cuello de cisne preciso para verter 60 ml exactos",
+        "Mantiene la temperatura sin rehervir en bucle"
+      ],
+      "pros": [
+        "Evita hervir el agua a 100 °C, lo que concentra minerales y quita viveza al té",
+        "El acero inoxidable 304 no transfiere sabores residuales",
+        "Excelente relación calidad-precio"
+      ],
+      "cons": [
+        "Capacidad de 800 ml pensada para 1–3 tazas",
+        "Requiere descalcificación periódica si usas agua algo dura"
+      ],
+      "analysis": "Tan importante como la composición del agua es cómo la calientas. Rehervir varias veces el mismo agua en un hervidor convencional expulsa los gases disueltos y concentra los minerales en el fondo, dejando un líquido «pesado» que apaga el matcha. Un hervidor con corte automático a 80 °C como el Cosori Gooseneck calienta el agua blanda una sola vez hasta el punto justo.",
+      "queryES": "Cosori hervidor cuello de cisne control temperatura",
+      "queryUS": "Cosori electric gooseneck kettle temperature control"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-agua-cambia-el-sabor-y-color-del-matcha",
+      "heading": "Cómo la cal y el cloro arruinan un matcha ceremonial caro",
+      "paragraphs": [
+        "Puedes comprar la mejor lata de Uji de 45 euros, tamizarla con mimo y batirla con un chasen de 100 puntas; si el agua que viertes encima viene cargada de bicarbonato cálcico y cloro residual, la taza sabrá plana, áspera y perderá buena parte de su dulzor natural.",
+        "En Japón existe una tradición centenaria en torno al agua blanda (nansui). Las aguas ricas en calcio y magnesio interactúan con los polifenoles y aminoácidos del té verde, amortiguando las notas frescas de L-teanina y generando una película opaca en la superficie que oscurece ligeramente el tono esmeralda."
+      ]
+    },
+    {
+      "id": "parametros-ideales-tds-dureza-y-ph",
+      "heading": "Parámetros técnicos ideales: residuo seco (TDS), dureza y pH",
+      "paragraphs": [
+        "Si miras la etiqueta de análisis químico de una botella de agua mineral, no hace falta ser químico para elegir la mejor: fíjate principalmente en el «residuo seco a 180 °C» (equivalente aproximado a los sólidos disueltos totales o TDS) y en los miligramos por litro de calcio y bicarbonatos."
+      ],
+      "table": {
+        "caption": "Guía de calidad del agua para preparar té matcha en casa",
+        "headers": [
+          "Tipo de agua",
+          "Residuo seco (TDS)",
+          "Cloro / Olores",
+          "Resultado en el matcha"
+        ],
+        "rows": [
+          [
+            "Mineralización muy débil (ideal)",
+            "20 – 80 mg/l (ppm)",
+            "0 mg/l",
+            "Máximo dulzor umami, espuma brillante y verde vivo"
+          ],
+          [
+            "Agua filtrada (jarra carbón + resina)",
+            "80 – 150 mg/l",
+            "Eliminado",
+            "Muy equilibrada, limpia y práctica para uso diario"
+          ],
+          [
+            "Agua del grifo blanda (ej. Madrid)",
+            "40 – 90 mg/l",
+            "Presente si no se filtra",
+            "Buena base mineral, pero conviene filtrar el cloro"
+          ],
+          [
+            "Agua dura o mineralización fuerte",
+            "> 250 mg/l",
+            "Variable",
+            "Sabor plano, tiza en el paladar y peor espuma"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "agua-del-grifo-filtrada-vs-embotellada",
+      "heading": "Agua del grifo filtrada frente a agua embotellada de mineralización débil",
+      "paragraphs": [
+        "En ciudades con agua blanda (como Madrid o gran parte del noroeste peninsular), el principal enemigo no es la cal sino el cloro utilizado para potabilizarla. En esos casos, una simple jarra de carbón activo deja el agua prácticamente perfecta para té verde japonés.",
+        "En cambio, si vives en zonas costeras o de suelo calizo con aguas muy duras (por encima de 300 ppm), una jarra filtradora estándar reduce parte de la dureza pero no siempre llega al rango óptimo por debajo de 80 ppm. Para catar un matcha ceremonial caro solo con agua, merece la pena tener una garrafa de agua embotellada de mineralización muy débil."
+      ],
+      "bullets": [
+        "Evita el agua destilada o de ósmosis inversa pura sin remineralizar: sin un mínimo de minerales (20–50 ppm), el té sabe vacío y metálico.",
+        "No uses aguas con gas ni aguas alcalinas artificiales (pH > 8,5): destruyen la frescura y amarillean el té.",
+        "Renueva siempre el agua del hervidor: no recalientes agua que lleva horas estancada en la jarra."
+      ],
+      "callout": {
+        "label": "Prueba ciega en dos minutos",
+        "text": "Prepara dos medias tazas del mismo matcha a 75 °C: una con agua del grifo sin filtrar y otra con agua mineral de residuo seco < 50 mg/l. La diferencia de dulzor, aroma y suavidad en el retrogusto se nota desde el primer sorbo."
+      }
+    },
+    {
+      "id": "importancia-del-ph-y-oxigeno-disuelto",
+      "heading": "Por qué el pH neutro y no hervir el agua en exceso marcan la diferencia",
+      "paragraphs": [
+        "El rango de pH óptimo para el té verde y el matcha se sitúa entre 6,5 y 7,2 (ligeramente ácido a neutro). En medios alcalinos (pH alto por exceso de bicarbonatos), las catequinas se oxidan más rápido y el té pierde brillo cromático.",
+        "Además, los maestros de té japoneses insisten en usar agua recién oxigenada: si llevas el agua a ebullición prolongada a 100 °C durante minutos y luego esperas a que enfríe, parte del oxígeno disuelto se escapa y la textura del usucha resulta menos viva."
+      ]
+    },
+    {
+      "id": "cuando-importa-menos-el-agua",
+      "heading": "¿Se nota tanto el agua en un matcha latte con leche vegetal?",
+      "paragraphs": [
+        "Cuando disuelves el matcha en apenas 40 ml de agua para verterlo sobre 180 ml de leche de avena o bebida de coco, la leche domina el volumen total y enmascara en parte la dureza del agua. Aun así, el cloro del grifo sin filtrar sigue estropeando las notas aromáticas de salida y la cal se acumula en tu hervidor: usar agua filtrada sigue siendo buena práctica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar agua destilada para preparar té matcha?",
+      "answer": "No es recomendable. Aunque no tiene cal, la ausencia total de minerales hace que la extracción sea desequilibrada y el sabor quede plano y metálico. Busca un agua blanda con un mínimo de entre 25 y 80 mg/l de residuo seco."
+    },
+    {
+      "question": "¿Qué residuo seco debo buscar en la etiqueta del agua embotellada?",
+      "answer": "Idealmente por debajo de 100 mg/l (mineralización débil o muy débil). Aguas entre 25 y 70 mg/l suelen ofrecer el mejor equilibrio entre dulzor umami y cuerpo."
+    },
+    {
+      "question": "¿Es malo recalentar el mismo agua en el hervidor?",
+      "answer": "No es peligroso para la salud si es agua potable reciente, pero empeora la calidad sensorial del té porque concentra ligeramente las sales minerales y elimina gases disueltos. Usa agua fresca para cada sesión."
+    },
+    {
+      "question": "¿El agua alcalina de pH 9 es mejor para el matcha?",
+      "answer": "Al contrario: un pH muy alcalino acelera la oxidación de los polifenoles, vuelve el color verde más parduzco y reduce la frescura característica del té verde japonés. El rango ideal es 6,5–7,2."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hervidores-control-temperatura-matcha",
+    "mejores-basculas-precision-latas-hermeticas-matcha",
+    "mejores-termos-vasos-llevar-matcha",
+    "fellow-stagg-ekg-hervidor-temperatura-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": 116,
+  "slug": "por-que-se-corta-leche-vegetal-en-matcha-latte",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "espumadores-electricos-matcha",
+  "title": "Por Qué Se Corta la Leche de Almendra o Soja en tu Matcha",
+  "metaDescription": "Efecto del choque térmico, acidez y falta de estabilizantes: cómo evitar grumos cuajados eligiendo bebidas versión Barista y templando antes.",
+  "primaryKeyword": "por que se corta la leche vegetal en matcha",
+  "secondaryKeywords": [
+    "por que se corta la leche vegetal en matcha guia",
+    "te matcha japones por que se",
+    "espumadores electricos matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver por que se corta la leche vegetal en matcha con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Química de bebidas vegetales",
+    "grade": "Matcha Latte con leche vegetal",
+    "waterTemp": "Leche a 58–65 °C máx.",
+    "gramsPerCup": "2,5 g + 50 ml agua + 180 ml leche",
+    "costPerCup": "Cero grumos con versión Barista"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La leche vegetal (especialmente almendra, soja o coco sin azúcar) se corta en el matcha latte por tres causas combinadas: el choque térmico al mezclar bebida fría con agua muy caliente, la reacción de sus proteínas con los polifenoles (catequinas) y el pH ligeramente ácido de algunos tés, y la ausencia de reguladores de acidez presentes en las versiones «Barista». Calentar la leche sin superar los 62 °C y usar gama Barista elimina el problema.",
+  "products": [
+    {
+      "name": "Severin Spuma 700 Plus SM 3587 (Inducción con Control de Temperatura)",
+      "badge": "Evita el sobrecalentamiento",
+      "bestFor": "Calentar leche de soja o almendra a 55–60 °C exactos sin que se corte",
+      "category": "Jarras Espumadoras Eléctricas",
+      "originOrMaterial": "Acero inoxidable por inducción",
+      "gradeOrType": "Control térmico 45–65 °C",
+      "weightOrCapacity": "700 ml",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "75 € – 95 €",
+      "keySpecs": [
+        "Selector de temperatura regulable entre 45 °C y 65 °C",
+        "Calentamiento suave por inducción sin puntos quemados en el fondo",
+        "Jarra de acero extraíble apta para lavavajillas",
+        "Programas específicos para espuma densa o suave"
+      ],
+      "pros": [
+        "Impide que la leche vegetal hierva o supere el umbral de coagulación",
+        "Emulsiona bebidas vegetales barista en crema sedosa sin grumos",
+        "Capacidad amplia para preparar dos lattes a la vez"
+      ],
+      "cons": [
+        "Precio superior al de un espumador de varilla",
+        "Ocupa un espacio fijo en la encimera"
+      ],
+      "analysis": "Cuando calientas leche de soja o almendra en el microondas o en un cazo al fuego, es facilísimo pasarse de 70 °C sin darte cuenta, momento en que las proteínas vegetales se desnaturalizan y flotan en copos blancos al tocar el matcha. Una jarra de inducción con termostato real como la Severin Spuma 700 Plus detiene el calentamiento exactamente a 55 °C o 60 °C, logrando una emulsión brillante y estable.",
+      "queryES": "Severin Spuma 700 Plus SM 3587",
+      "queryUS": "Severin SM 3587 induction milk frother"
+    },
+    {
+      "name": "Subminimal NanoFoamer Lithium (Espumador de Mano)",
+      "badge": "Microespuma sedosa manual",
+      "bestFor": "Integrar leche vegetal templada con textura de cafetería en segundos",
+      "category": "Espumadores Portátiles",
+      "originOrMaterial": "Motor USB-C + rejilla NanoScreen",
+      "gradeOrType": "Alta velocidad con pantalla fina",
+      "weightOrCapacity": "Portátil recargable",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "45 € – 58 €",
+      "keySpecs": [
+        "Rejilla NanoScreen que rompe las burbujas grandes en microespuma",
+        "Batería de litio recargable por USB-C con dos velocidades",
+        "Resistente al agua (IPX5) para limpieza rápida bajo el grifo",
+        "Funciona muy bien con avena y soja barista"
+      ],
+      "pros": [
+        "Produce la textura más cercana a una lanza de vapor profesional",
+        "Ayuda a re-emulsionar bebidas vegetales ligeramente separadas",
+        "No ocupa espacio y se limpia en 5 segundos"
+      ],
+      "cons": [
+        "No calienta la leche por sí solo",
+        "Requiere templar la bebida aparte antes de espumar"
+      ],
+      "analysis": "Si ya controlas la temperatura de tu leche vegetal en cazo o microondas con termómetro, el Subminimal NanoFoamer transforma una bebida de avena o almendra barista en una microespuma densa que se funde con el concentrado de matcha sin crear capas grumosas ni burbujas ásperas.",
+      "queryES": "Subminimal NanoFoamer Lithium espumador",
+      "queryUS": "Subminimal NanoFoamer Lithium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causas-quimicas-de-la-coagulacion",
+      "heading": "Por qué se forman esos grumos blancos parecidos al requesón",
+      "paragraphs": [
+        "Ver tu matcha latte con copos flotando da la impresión de que la leche está estropeada, pero casi siempre se trata de un fenómeno físico-químico llamado coagulación proteica. Aunque el matcha es mucho menos ácido que el café (pH de ~5,8–6,2 frente a ~4,8–5,0 del espresso), contiene una alta concentración de taninos y catequinas.",
+        "Cuando esas moléculas se encuentran con proteínas vegetales sensibles —como la glicinina de la soja o las proteínas de la almendra— a temperatura elevada o con un cambio brusco de calor, las proteínas pierden su estructura soluble, se agrupan entre sí y precipitan en forma de pequeños grumos."
+      ]
+    },
+    {
+      "id": "comportamiento-de-cada-leche-vegetal",
+      "heading": "Qué leche vegetal se corta más y cuál aguanta mejor",
+      "paragraphs": [
+        "No todas las bebidas vegetales reaccionan igual al calor ni a los polifenoles del té verde. El contenido proteico, el calcio añadido y la presencia de estabilizantes definen el resultado en taza."
+      ],
+      "table": {
+        "caption": "Estabilidad térmica y riesgo de corte según bebida vegetal en matcha latte",
+        "headers": [
+          "Bebida vegetal",
+          "Riesgo de cortarse",
+          "Temperatura límite segura",
+          "Recomendación práctica"
+        ],
+        "rows": [
+          [
+            "Almendra sin azúcar (normal)",
+            "Muy alto",
+            "55–58 °C",
+            "Templar suave o cambiar a versión Barista"
+          ],
+          [
+            "Soja normal sin azúcar",
+            "Alto",
+            "60 °C",
+            "No hervir; verter leche sobre matcha, no al revés"
+          ],
+          [
+            "Avena Barista",
+            "Muy bajo",
+            "65–68 °C",
+            "La más estable, dulce y cremosa para matcha"
+          ],
+          [
+            "Soja Barista",
+            "Bajo",
+            "62–65 °C",
+            "Excelente espuma y buena estabilidad"
+          ],
+          [
+            "Coco de brik (bebida ligera)",
+            "Medio-alto",
+            "55–60 °C",
+            "Tiende a separarse; usar mejor en frío"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-tienen-las-leches-barista",
+      "heading": "Por qué las versiones «Barista» no se cortan (y qué llevan)",
+      "paragraphs": [
+        "Las bebidas vegetales etiquetadas como «Barista» (de avena, soja o almendra) no son puro marketing: incorporan pequeñas cantidades de reguladores de acidez —habitualmente fosfato dipotásico o carbonato cálcico— que amortiguan los cambios de pH al entrar en contacto con el té o el café.",
+        "Además, suelen incluir un pequeño porcentaje de aceite vegetal emulsionado (girasol o colza) que aporta la untuosidad necesaria para retener microburbujas al espumar sin que la proteína se separe del agua."
+      ],
+      "callout": {
+        "label": "Truco del orden de vertido",
+        "text": "Para minimizar el choque térmico en bebidas calientes, prepara tu concentrado de matcha en el fondo de la taza a 72–75 °C, deja que temple 15 segundos y vierte la leche vegetal caliente encima poco a poco removiendo suavemente, en lugar de echar leche helada directamente sobre agua casi hirviendo."
+      }
+    },
+    {
+      "id": "cinco-pasos-para-evitar-que-se-corte",
+      "heading": "5 pasos infalibles para un matcha latte liso y sin grumos",
+      "paragraphs": [
+        "Si ya tienes un brik de leche de almendra o soja normal abierto en la nevera y no quieres tirarlo, aplica estos ajustes inmediatos:"
+      ],
+      "bullets": [
+        "Agita el brik con fuerza durante 10 segundos antes de servir para reintegrar el calcio y los espesantes del fondo.",
+        "No superes nunca los 60 °C al calentar la leche: si ves humo intenso o burbujas en el borde del cazo, ya te has pasado.",
+        "Evita agua a 90–100 °C al batir el matcha; a 72–75 °C se extraen menos taninos reactivos.",
+        "Si la leche viene fría de la nevera y quieres latte caliente, calienta la leche primero en lugar de confiar en que el agua del té la temple.",
+        "Añade una pizca diminuta de bicarbonato o cambia a avena Barista si tu agua del grifo es muy dura."
+      ]
+    },
+    {
+      "id": "en-iced-matcha-latte-tambien-pasa",
+      "heading": "¿Por qué también puede pasar en el Iced Matcha Latte?",
+      "paragraphs": [
+        "Aunque es menos frecuente en frío, si viertes un chorro de matcha batido con agua muy caliente (85 °C) directamente sobre leche de almendra a 4 °C sin hielo intermedio, el contraste térmico puntual en la zona de contacto puede formar pequeños flóculos.",
+        "La solución es sencilla: pon primero el hielo y la leche fría en el vaso, deja reposar el concentrado de matcha 20 segundos para que baje de 75 °C a unos 60 °C, y viértelo despacio sobre los cubitos superiores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es peligroso beber un matcha latte si se ha cortado la leche vegetal?",
+      "answer": "No, en absoluto (siempre que el brik no esté caducado ni huela agrio). Es únicamente una separación física de proteínas vegetales y taninos del té, aunque la textura granulosa resulta menos agradable."
+    },
+    {
+      "question": "¿La leche de avena se corta menos que la de almendra o soja?",
+      "answer": "Sí. La leche de avena contiene muy poca proteína reactiva y más almidones naturales, por lo que rara vez se corta al mezclarse con matcha, especialmente en su versión Barista."
+    },
+    {
+      "question": "¿Influye la marca del té matcha en que se corte la leche?",
+      "answer": "Indirectamente sí: los matchas culinarios muy económicos de cosechas tardías tienen más catequinas y taninos astringentes, lo que aumenta ligeramente la reactividad frente a bebidas vegetales delicadas."
+    },
+    {
+      "question": "¿Por qué la leche de vaca casi nunca se corta en el matcha latte?",
+      "answer": "Porque la caseína de la leche de vaca es mucho más estable frente al rango de pH suave del té matcha (~6,0) y soporta temperaturas de hasta 70 °C sin flocular."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-espumadores-electricos-matcha",
+    "mejores-jarras-espumadoras-leche-matcha-latte",
+    "subminimal-nanofoamer-lithium-espumador-matcha",
+    "zulay-kitchen-milk-boss-espumador-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

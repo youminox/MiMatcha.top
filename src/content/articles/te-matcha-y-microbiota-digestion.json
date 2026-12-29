@@ -1,0 +1,201 @@
+{
+  "id": 184,
+  "slug": "te-matcha-y-microbiota-digestion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "beneficios-salud-cafeina-matcha",
+  "title": "Té Matcha y Microbiota Intestinal: Polifenoles Prebióticos",
+  "metaDescription": "Cómo las catequinas no absorbidas en el intestino delgado interactúan positivamente con bacterias beneficiosas del colon.",
+  "primaryKeyword": "te matcha digestion microbiota intestinal",
+  "secondaryKeywords": [
+    "te matcha digestion microbiota intestinal guia",
+    "te matcha japones te matcha digestion",
+    "beneficios salud cafeina matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver te matcha digestion microbiota intestinal con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Japón (100 % hoja entera pulverizada)",
+    "grade": "Ceremonial Orgánico / Primera Cosecha",
+    "waterTemp": "72–76 °C",
+    "gramsPerCup": "2 g (~0,6 g fibra + catequinas)",
+    "costPerCup": "0,80 € – 1,20 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El té matcha actúa como un aliado prebiótico suave para la microbiota intestinal porque gran parte de sus polifenoles (catequinas como el EGCG) y la fibra insoluble de la hoja entera no se absorben en el intestino delgado y llegan intactos al colon. Allí son fermentados por bacterias beneficiosas como Bifidobacterium y Lactobacillus, favoreciendo la producción de ácidos grasos de cadena corta y ofreciendo una digestión mucho más amable que el café en ayunas.",
+  "products": [
+    {
+      "name": "Encha Matcha Orgánico Ceremonial (30 g / 60 g)",
+      "badge": "Puro y libre de pesticidas",
+      "bestFor": "Cuidar la microbiota diaria ingiriendo la hoja entera sin residuos sintéticos",
+      "category": "Matcha Ceremonial Ecológico",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Orgánico JAS/USDA",
+      "weightOrCapacity": "30 g / 60 g",
+      "costPerCupEstimate": "~1,15 € / taza",
+      "priceRange": "24 € – 36 €",
+      "keySpecs": [
+        "100 % hoja tencha orgánica de primera cosecha",
+        "Sin aditivos, edulcorantes ni gomas que irriten el intestino",
+        "Rico en polifenoles naturales y L-teanina",
+        "Baja astringencia para tomar suave tras el desayuno"
+      ],
+      "pros": [
+        "Etiqueta limpia ideal para digestiones sensibles",
+        "Cultivo ecológico certificado JAS sin pesticidas",
+        "Sabor agradable con agua tibia sin necesitar leche"
+      ],
+      "cons": [
+        "Precio medio-alto frente a marcas no ecológicas",
+        "Conviene no tomarlo en ayunas estrictas si tienes gastritis"
+      ],
+      "analysis": "Si buscas el té matcha por su efecto positivo sobre la flora intestinal, tiene todo el sentido evitar mezclas comerciales con edulcorantes artificiales (sucralosa, polialcoholes) o gomas espesantes que pueden provocar hinchazón. Encha Matcha Orgánico ofrece únicamente hoja pura de Uji cultivada sin pesticidas sintéticos, aportando catequinas limpias y fibra vegetal en su forma natural.",
+      "queryES": "Encha Matcha organico ceremonial",
+      "queryUS": "Encha Organic Matcha ceremonial"
+    },
+    {
+      "name": "Matcha & CO Té Matcha Ecológico Ceremonial (80 g)",
+      "badge": "Formato diario cómodo",
+      "bestFor": "Rutina digestiva diaria con bebida vegetal sin lactosa",
+      "category": "Matcha Ceremonial Ecológico",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Ecológico EU",
+      "weightOrCapacity": "80 g (40 tazas)",
+      "costPerCupEstimate": "~0,75 € / taza",
+      "priceRange": "26 € – 32 €",
+      "keySpecs": [
+        "Certificación ecológica europea",
+        "Lata opaca hermética de 80 g",
+        "Sin azúcares, lácteos ni gluten",
+        "Molienda fina de rápida dispersión"
+      ],
+      "pros": [
+        "Buen equilibrio calidad-precio para consumo diario",
+        "Fácil disponibilidad en Amazon España",
+        "Suave para preparar con bebida de avena o almendra"
+      ],
+      "cons": [
+        "Menor intensidad umami que casas japonesas premium",
+        "Cerrar bien la lata para conservar antioxidantes"
+      ],
+      "analysis": "Para mantener una rutina constante de polifenoles prebióticos, la comodidad y el coste por taza importan. El formato de 80 gramos de Matcha & CO ofrece 40 raciones de matcha ecológico puro en lata hermética, perfecto para sustituir el segundo café del día por una bebida más amable con el estómago.",
+      "queryES": "Matcha & CO te matcha ecologico 80g",
+      "queryUS": "Matcha & CO organic ceremonial matcha"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-llegan-los-polifenoles-al-colon",
+      "heading": "Por qué las catequinas del matcha actúan como prebióticos en el colon",
+      "paragraphs": [
+        "Cuando piensas en prebióticos, lo habitual es imaginar fibra fermentable como la inulina o el almidón resistente. Sin embargo, la investigación nutricional reciente demuestra que los polifenoles vegetales cumplen un papel paralelo clave.",
+        "Solo una pequeña fracción de las catequinas del té verde (como el EGCG) se absorbe directamente en el intestino delgado. Entre el 70 % y el 85 % restante viaja hasta el colon, donde las bacterias de nuestra microbiota utilizan esas moléculas complejas como sustrato, transformándolas en metabolitos fenólicos más pequeños con actividad antiinflamatoria local."
+      ]
+    },
+    {
+      "id": "fibra-hoja-entera-y-bacterias-beneficiosas",
+      "heading": "El extra del matcha frente a la infusión: la fibra de la hoja entera",
+      "paragraphs": [
+        "A diferencia de un té verde en bolsita o en hojas donde tiras el material vegetal tras infusionar, en el matcha consumes la hoja entera pulverizada. Cada ración de 2 gramos aporta aproximadamente 0,6–0,8 gramos de fibra dietética insoluble y soluble junto con clorofila.",
+        "Aunque no es una dosis enorme de fibra por sí sola, la combinación de esa matriz vegetal con la alta densidad de catequinas favorece el crecimiento relativo de especies beneficiosas (como Bifidobacterium y Akkermansia) mientras dificulta la proliferación de bacterias oportunistas."
+      ],
+      "table": {
+        "caption": "Matcha frente a café e infusión de té verde en impacto digestivo",
+        "headers": [
+          "Bebida (1 taza)",
+          "Acidez / pH aprox.",
+          "Fibra vegetal",
+          "Impacto habitual en digestión"
+        ],
+        "rows": [
+          [
+            "Matcha puro (2 g en agua a 75 °C)",
+            "pH ~5,5 – 6,2 (suave)",
+            "~0,7 g (hoja entera)",
+            "Muy bien tolerado tras comida; efecto prebiótico suave"
+          ],
+          [
+            "Café solo espresso / filtro",
+            "pH ~4,8 – 5,1 (ácido)",
+            "Mínima",
+            "Estimula más ácido gástrico y motilidad rápida"
+          ],
+          [
+            "Té verde en hoja infusionado",
+            "pH ~5,5 – 6,0",
+            "0 g (se desecha la hoja)",
+            "Suave, con menor aporte total de polifenoles"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "matcha-vs-cafe-en-estomagos-sensibles",
+      "heading": "Por qué suele sentar mejor al estómago que el café (y cuándo evitarlo en ayunas)",
+      "paragraphs": [
+        "Muchas personas cambian el café por té matcha porque el café les provoca acidez, reflujo o urgencia intestinal por la mañana. El matcha tiene un pH menos ácido y contiene L-teanina, lo que reduce la irritación gástrica en la mayoría de casos.",
+        "Aun así, hay una regla práctica importante: los taninos y catequinas del té verde pueden generar una ligera sensación de náusea o pesadez si tomas matcha concentrado con el estómago completamente vacío. Si tienes gastritis o estómago sensible, tómalo siempre después del desayuno o acompañado de leche vegetal."
+      ],
+      "callout": {
+        "label": "Evita los aditivos que hinchan",
+        "text": "Si tomas matcha latte en polvo comercial con maltodextrina, leche en polvo o gomas espesantes, es fácil confundir una intolerancia a esos aditivos con un problema del té. Usa siempre matcha 100 % puro."
+      }
+    },
+    {
+      "id": "temperatura-y-combinaciones-amigables",
+      "heading": "Cómo prepararlo para optimizar su tolerancia digestiva",
+      "paragraphs": [
+        "Preparar el matcha con agua a 72–75 °C no solo mejora el sabor, sino que evita extraer taninos excesivamente astringentes que resultan más pesados en el estómago.",
+        "Combinarlo con jengibre fresco rallado, una pizca de canela o bebidas vegetales fermentadas o ligeras (como avena o almendra sin gomas) potencia el perfil digestivo de la taza sin añadir azúcares que alimenten disbiosis."
+      ],
+      "bullets": [
+        "Tómalo entre 20 y 40 minutos después de comer si buscas apoyo digestivo suave.",
+        "No abuses de la dosis: 1 a 2 tazas diarias (2–4 g) es el rango óptimo.",
+        "Si tienes déficit de hierro o anemia ferropénica, separa el matcha 1–2 horas de las comidas principales ricas en hierro, ya que los polifenoles reducen la absorción de hierro no hemo."
+      ]
+    },
+    {
+      "id": "limites-realistas-y-cuando-consultar",
+      "heading": "Lo que el matcha puede hacer por tu digestión y lo que no",
+      "paragraphs": [
+        "Aunque los polifenoles del matcha apoyan un ecosistema intestinal sano dentro de una dieta rica en verduras, legumbres y alimentos fermentados, no es un medicamento para patologías digestivas.",
+        "En personas con síndrome del intestino irritable (SII) muy reactivo a la cafeína o con enfermedad inflamatoria intestinal activa, incluso 60 mg de cafeína pueden acelerar el tránsito más de lo deseado. En esos casos conviene empezar por 1 gramo bien tolerado tras comida y observar respuesta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El té matcha es bueno para la flora intestinal?",
+      "answer": "Sí. Sus catequinas (polifenoles) llegan en gran proporción al colon, donde actúan como sustrato prebiótico que favorece bacterias beneficiosas como Bifidobacterium y Lactobacillus."
+    },
+    {
+      "question": "¿El matcha produce acidez de estómago como el café?",
+      "answer": "Generalmente produce mucha menos acidez que el café porque es menos ácido y contiene L-teanina. No obstante, en personas con gastritis conviene tomarlo después de comer y no en ayunas estrictas."
+    },
+    {
+      "question": "¿El matcha estriñe o ayuda a ir al baño?",
+      "answer": "En dosis moderadas (1–2 tazas) suele regular o estimular suavemente el tránsito gracias a la combinación de agua tibia, cafeína moderada y polifenoles, sin el efecto laxante brusco del café."
+    },
+    {
+      "question": "¿Puedo tomar matcha justo después de comer?",
+      "answer": "Sí, sienta muy bien tras las comidas, salvo si padeces anemia o déficit de hierro: en ese caso sepáralo al menos 1–2 horas de comidas ricas en hierro."
+    }
+  ],
+  "relatedSlugs": [
+    "matcha-vs-cafe-cafeina-l-teanina-energia",
+    "cuanta-cafeina-tiene-una-taza-de-te-matcha",
+    "que-es-la-l-teanina-del-matcha-ondas-alfa",
+    "antioxidantes-egcg-matcha-vs-te-verde",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

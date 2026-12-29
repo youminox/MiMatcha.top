@@ -1,0 +1,201 @@
+{
+  "id": 195,
+  "slug": "como-calibrar-dosis-matcha-con-bascula-01g",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "temperatura-conservacion-matcha",
+  "title": "Por Qué Pesar el Matcha con Báscula de 0.1 g Mejora Cada Taza",
+  "metaDescription": "Variaciones de hasta el 60% al medir con cucharillas a ojo y cómo lograr consistencia exacta y control de presupuesto.",
+  "primaryKeyword": "por que pesar el te matcha con bascula",
+  "secondaryKeywords": [
+    "por que pesar el te matcha con bascula guia",
+    "te matcha japones por que pesar",
+    "temperatura conservacion matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver por que pesar el te matcha con bascula con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Precisión Barista 0.1 g",
+    "grade": "Control de Ratio (g / ml)",
+    "waterTemp": "70–80 °C",
+    "gramsPerCup": "2,0 g exactos / 65 ml",
+    "costPerCup": "Ahorro de hasta 30 % en lata"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Pesar el té matcha con una báscula digital de 0.1 g elimina las enormes variaciones de volumen que sufren las cucharas chashaku y cucharillas de cocina: un polvo recién tamizado es aireado y ligero, mientras que el matcha asentado en el fondo de una lata pesa hasta un 50–60 % más por cucharada. Medir exactamente 2.0 g de té y 65 ml de agua garantiza el mismo equilibrio de sabor cada mañana y evita malgastar matchas ceremoniales de más de 1 €/g.",
+  "products": [
+    {
+      "name": "Timemore Black Mirror Basic 2 (Báscula 0.1 g)",
+      "badge": "Referencia barista en Amazon",
+      "bestFor": "Pesar tanto los 2.0 g de matcha como los 65 ml de agua en un mismo equipo rápido",
+      "category": "Básculas Digitales de Precisión",
+      "originOrMaterial": "Acrílico mate y almohadilla de silicona térmica",
+      "gradeOrType": "Resolución 0.1 g hasta 2000 g + temporizador",
+      "weightOrCapacity": "Batería recargable USB-C",
+      "costPerCupEstimate": "Inversión única (~55 €)",
+      "priceRange": "49 € – 65 €",
+      "keySpecs": [
+        "Respuesta instantánea de lectura en 0.1 g sin retardo",
+        "Batería interna recargable por USB-C (sin pilas botón)",
+        "Almohadilla impermeable y resistente al calor para apoyar el chawan",
+        "Pantalla LED oculta muy fácil de limpiar"
+      ],
+      "pros": [
+        "No se apaga a mitad de preparación como las básculas de cocina baratas",
+        "Sirve igual para café filtrado, espresso y repostería de precisión",
+        "Estética minimalista limpia en encimera"
+      ],
+      "cons": [
+        "Más cara que una báscula de bolsillo básica",
+        "Ocupa un poco más de espacio junto al hervidor"
+      ],
+      "analysis": "La Timemore Black Mirror Basic 2 es el estándar actual entre aficionados al café de especialidad y té japonés por su velocidad de respuesta. En muchas básculas de cocina económicas, cuando dejas caer 2 gramos de polvo fino sobre un bol pesado de cerámica, la pantalla tarda en reaccionar o ni siquiera registra variaciones menores a 1 gramo. Timemore detecta al instante cada 0.1 g que cae del tamiz y te permite tarar para verter exactamente 65 gramos (ml) de agua a 75 °C.",
+      "queryES": "Timemore Black Mirror Basic 2 bascula",
+      "queryUS": "Timemore Black Mirror Basic 2 coffee scale"
+    },
+    {
+      "name": "Weightman Pocket Scale 0.1 g (Báscula de Bolsillo)",
+      "badge": "Opción ultracompacta económica",
+      "bestFor": "Pesar dosis exactas de polvo por menos de 15 € si ya mides el agua aparte",
+      "category": "Básculas de Precisión",
+      "originOrMaterial": "Plataforma de acero inoxidable",
+      "gradeOrType": "Resolución 0.1 g / 0.01 g hasta 500 g",
+      "weightOrCapacity": "Tamaño bolsillo",
+      "costPerCupEstimate": "Inversión única (~12 €)",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Lectura precisa desde 0.1 g (o 0.01 g según versión)",
+        "Tapa abatible protectora que sirve de bandeja de pesaje",
+        "Pantalla retroiluminada legible",
+        "Cabe dentro de cualquier cajón de té"
+      ],
+      "pros": [
+        "Cuesta una cuarta parte que una báscula barista",
+        "Muy precisa para pesos pequeños de 1.5 g a 3.0 g",
+        "Fácil de llevar de viaje junto a tu matcha"
+      ],
+      "cons": [
+        "Plataforma pequeña: no cabe un chawan ancho encima (pesar en papel o tapa)",
+        "Funciona con pilas AAA"
+      ],
+      "analysis": "Si no necesitas temporizador ni plataforma grande para apoyar tu cuenco de cerámica, una báscula de bolsillo como la Weightman de 0.1 g resuelve la dosificación exacta por poco más de diez euros. Puedes apoyar un platillo pequeño o la propia tapa plástica, tarar a cero, pesar 2.0 gramos exactos de matcha y volcarlos directamente sobre el tamiz.",
+      "queryES": "bascula digital precision 0.1g bolsillo",
+      "queryUS": "Weightman digital pocket scale 0.1g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fallan-las-cucharillas-y-chashaku",
+      "heading": "Por qué medir «a ojo» con cucharilla genera errores del 60 %",
+      "paragraphs": [
+        "Las recetas populares suelen decir «una cucharadita de té» o «dos cucharadas de chashaku». El problema es que el té matcha es un polvo microscópico (de 5 a 10 micras) altamente propenso a compactarse por electricidad estática y humedad ambiental.",
+        "Una cucharadita rasa de matcha recién tamizado y esponjoso puede pesar apenas 1,4 gramos, mientras que la misma cucharadita cogida del fondo de una lata apelmazada supera fácilmente los 2,6 gramos. Ese salto casi duplica el amargor potencial y altera por completo la proporción con el agua."
+      ],
+      "table": {
+        "caption": "Variación real de peso según el método de dosificación",
+        "headers": [
+          "Método de medida",
+          "Rango real de peso",
+          "Error habitual",
+          "Impacto en taza"
+        ],
+        "rows": [
+          [
+            "1 cucharadita de café estándar",
+            "1,4 g – 2,8 g",
+            "± 40–60 %",
+            "Un día aguado, otro día muy astringente"
+          ],
+          [
+            "2 cucharas de bambú chashaku",
+            "1,5 g – 2,4 g",
+            "± 25–35 %",
+            "Depende de la altura del copete"
+          ],
+          [
+            "Báscula digital de 0.1 g",
+            "2,0 g exactos",
+            "< 2 %",
+            "Sabor y espuma idénticos cada día"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "impacto-economico-en-latas-ceremoniales",
+      "heading": "El argumento del bolsillo: cuánto dinero ahorras pesando",
+      "paragraphs": [
+        "Una lata de 30 gramos de buen matcha ceremonial japonés cuesta entre 24 y 40 euros (de 0,80 € a 1,33 € por gramo). Si a ojo sirves 2,7 gramos en lugar de 2,0 gramos cada mañana, estás gastando un 35 % más de té sin mejorar la bebida.",
+        "En una lata de 30 g, pasar de dosis imprecisas de 2,7 g a dosis calibradas de 2,0 g te regala cuatro tazas extra de la misma lata. En apenas tres o cuatro latas al año, una báscula de precisión se amortiza sola."
+      ]
+    },
+    {
+      "id": "ratios-exactos-usucha-koicha-y-latte",
+      "heading": "Ratios calibrados en gramos para cada estilo de bebida",
+      "paragraphs": [
+        "Como en el café de especialidad, trabajar con báscula te permite pesar también el agua (1 ml de agua equivale prácticamente a 1 gramo). Así puedes ajustar tu receta personal una sola vez y repetirla con exactitud matemática."
+      ],
+      "bullets": [
+        "Usucha clásico (solo con agua): 2,0 g de matcha + 65 g de agua a 72–75 °C.",
+        "Usucha suave de tarde: 1,5 g de matcha + 60 g de agua a 72 °C.",
+        "Matcha latte caliente (220 ml): 2,5 g de matcha + 50 g de agua a 78 °C + 170 g de leche.",
+        "Iced matcha latte con hielo: 3,0 g de matcha + 50 g de agua + 150 g de leche fría (compensa la dilución del hielo).",
+        "Koicha ceremonial espeso: 4,0 g de matcha + 35–40 g de agua a 70 °C."
+      ]
+    },
+    {
+      "id": "como-pesar-sin-ensuciar-y-en-10-segundos",
+      "heading": "Flujo de trabajo rápido para pesar sin perder tiempo por la mañana",
+      "paragraphs": [
+        "Pesar no añade ni diez segundos a tu rutina si ordenas los pasos: coloca el chawan seco con el tamiz encima sobre la báscula, pulsa TARE (poner a cero), echa el matcha con el chashaku hasta leer 2.0 g, retira el tamiz presionando suavemente el polvo y pulsa TARE de nuevo antes de verter los 65 g de agua caliente.",
+        "De esta manera no ensucias ningún recipiente adicional y mides tanto el sólido como el líquido en un único movimiento continuo."
+      ],
+      "callout": {
+        "label": "Por qué no sirve la báscula de cocina de 1 g",
+        "text": "Una báscula convencional de repostería con saltos de 1 en 1 gramo tiene un margen de error de ±1 g: cuando marca «2 g», en realidad puedes tener 1,5 g o 2,4 g. Para dosis tan pequeñas necesitas obligatoriamente resolución de 0.1 g."
+      }
+    },
+    {
+      "id": "calibracion-y-cuidado-de-la-bascula",
+      "heading": "Consejos para mantener la precisión de tu báscula",
+      "paragraphs": [
+        "Apoya siempre la báscula sobre una superficie firme y nivelada, nunca sobre un paño blando que absorba presión y falsee las décimas de gramo. Si usas una báscula barista con almohadilla de silicona, colócala siempre para aislar la celda de carga del calor del agua a 75–80 °C."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una báscula de 1 gramo de cocina para pesar matcha?",
+      "answer": "No es precisa para dosis de 2 gramos. Al redondear al gramo entero, una lectura de «2 g» puede ser cualquier cifra entre 1,5 y 2,4 g (más de un 50 % de desviación). Necesitas una báscula con decimales (0.1 g)."
+    },
+    {
+      "question": "¿Cuánto pesa exactamente una cuchara chashaku de bambú?",
+      "answer": "Una cuchara chashaku colmada de forma estándar suele cargar alrededor de 0,8 a 1,0 gramos, por lo que dos chashaku equivalen aproximadamente a 1,6–2,0 gramos, aunque varía mucho según lo compactado que esté el polvo."
+    },
+    {
+      "question": "¿Es mejor pesar el matcha antes o después de tamizarlo?",
+      "answer": "Si pones el chawan y el tamiz juntos sobre la báscula, pones a cero y echas el matcha dentro del tamiz, pesas exactamente el polvo que vas a consumir sin dejar restos en otro plato."
+    },
+    {
+      "question": "¿Qué capacidad máxima necesito en la báscula si apoyo el chawan encima?",
+      "answer": "Un chawan de cerámica suele pesar entre 300 y 450 gramos. Si sumas el agua, te conviene una báscula de 0.1 g con capacidad máxima de al menos 1000 g o 2000 g (como Timemore o Hario)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hervidores-control-temperatura-matcha",
+    "mejores-basculas-precision-latas-hermeticas-matcha",
+    "mejores-termos-vasos-llevar-matcha",
+    "fellow-stagg-ekg-hervidor-temperatura-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

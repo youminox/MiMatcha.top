@@ -1,0 +1,257 @@
+{
+  "id": 246,
+  "slug": "ito-en-matcha-green-tea-powder-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "matcha-latte-culinario",
+  "title": "Ito En Matcha Green Tea (Polvo y Oi Ocha): Análisis",
+  "metaDescription": "Analizamos las opciones de Ito En Japón en Amazon (polvo culinario, versión dulce para iced latte y bolsitas Oi Ocha con matcha): pros, contras y uso.",
+  "primaryKeyword": "ito en matcha powder opiniones",
+  "secondaryKeywords": [
+    "ito en matcha powder opiniones amazon",
+    "ito en matcha green tea powder",
+    "matcha latte culinario"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar ito en matcha powder opiniones con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Ito En Matcha Green Tea Powder",
+    "Ito En Oi Ocha Matcha",
+    "Jade Leaf Culinary"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Japón (Ito En Co., Ltd.)",
+    "grade": "Culinario / Latte & Bolsitas Oi Ocha",
+    "waterTemp": "75–80 °C",
+    "gramsPerCup": "2 g – 3 g (polvo) / 1 bolsita",
+    "costPerCup": "0,35 € – 0,65 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Ito En es una de las mayores casas de té verde de Japón y sus productos con matcha en Amazon destacan por fiabilidad y precio por taza muy bajo, aunque conviene distinguir tres gamas muy distintas: el polvo puro sin azúcar para lattes y cocina, la mezcla dulce Matcha Love/Sweetened para bebidas frías rápidas y las bolsitas Oi Ocha que combinan hoja de sencha con un toque de matcha.",
+  "comparisonTable": {
+    "caption": "Gama Ito En Matcha frente a Jade Leaf Culinary en Amazon",
+    "headers": [
+      "Producto",
+      "Composición",
+      "Formato habitual",
+      "Coste / ración",
+      "Mejor uso",
+      "Nivel de dulzor"
+    ],
+    "rows": [
+      [
+        "Ito En Matcha Green Tea Powder",
+        "100 % té verde matcha japonés",
+        "Bolsa / lata 80–100 g",
+        "~0,50 €",
+        "Matcha latte diario y repostería",
+        "Sin azúcar añadido"
+      ],
+      [
+        "Ito En Matcha Sweetened",
+        "Azúcar de caña + té matcha",
+        "Bolsa 250–400 g",
+        "~0,45 €",
+        "Iced matcha latte instantáneo",
+        "Dulce (pre-endulzado)"
+      ],
+      [
+        "Ito En Oi Ocha Green Tea + Matcha",
+        "Hoja de sencha + polvo de matcha",
+        "20 bolsitas individuales",
+        "~0,35 €",
+        "Infusión diaria en oficina o viaje",
+        "Sin azúcar, sabor limpio"
+      ],
+      [
+        "Jade Leaf Culinary Grade",
+        "100 % matcha orgánico",
+        "Bolsa 100 g",
+        "~0,55 €",
+        "Lattes, smoothies y horneado",
+        "Sin azúcar añadido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ito En Matcha Green Tea Powder (100 % Puro)",
+      "badge": "Producto Analizado",
+      "bestFor": "Preparar matcha latte y recetas diarias con garantía de marca japonesa",
+      "category": "Matcha Culinario / Latte",
+      "originOrMaterial": "Japón (cultivares japoneses)",
+      "gradeOrType": "Culinario / Uso diario",
+      "weightOrCapacity": "80 g – 100 g según edición",
+      "costPerCupEstimate": "~0,50 € / taza",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Elaborado por Ito En, líder japonés en té verde",
+        "Sin azúcares, colorantes ni espesantes añadidos",
+        "Perfil intenso y ligeramente seco diseñado para mezclarse",
+        "Envase sellado con barrera opaca frente a la luz"
+      ],
+      "pros": [
+        "Trazabilidad japonesa real a precio muy competitivo",
+        "Conserva carácter de té verde al mezclarse con leche de avena o soja",
+        "Funciona muy bien en bizcochos, tortitas y cremas frías"
+      ],
+      "cons": [
+        "Demasiado astringente para tomarlo solo con agua caliente (usucha)",
+        "Color verde algo menos eléctrico que un ceremonial de primera cosecha"
+      ],
+      "analysis": "El polvo puro de Ito En resuelve una duda habitual en Amazon: ¿existe un matcha japonés fiable por debajo de 25 euros los 100 gramos sin caer en marcas genéricas de origen dudoso? La respuesta es sí, siempre que tengas claro su propósito. Ito En produce este polvo pensando en bebidas con leche, batidos y cocina: tiene más cuerpo astringente y notas tostadas suaves que un ceremonial de Uji, lo que le permite no desaparecer frente a la leche ni al hielo. No lo compres si buscas dulzor umami puro con agua, pero para lattes diarios y repostería ofrece una consistencia difícil de igualar.",
+      "queryES": "Ito En matcha green tea powder",
+      "queryUS": "Ito En matcha green tea powder"
+    },
+    {
+      "name": "Ito En Oi Ocha Té Verde con Matcha (Bolsitas)",
+      "badge": "Formato práctico sin batidor",
+      "bestFor": "Infusión rápida en taza de oficina con más cuerpo que un té verde normal",
+      "category": "Té Verde en Bolsitas con Matcha",
+      "originOrMaterial": "Japón",
+      "gradeOrType": "Sencha japonés recubierto con matcha",
+      "weightOrCapacity": "20 bolsitas (40 g total)",
+      "costPerCupEstimate": "~0,35 € / taza",
+      "priceRange": "6 € – 10 €",
+      "keySpecs": [
+        "Mezcla de hojas de té verde japonés y polvo de matcha",
+        "Bolsitas piramidales o de filtro fino de infusión rápida (30 s)",
+        "Apto para infusión en caliente o cold brew en botella",
+        "Bajo en calorías y sin aditivos"
+      ],
+      "pros": [
+        "No requiere batidor chasen, tamiz ni espumador",
+        "Color verde mucho más vivo que una bolsita de té verde estándar",
+        "Ideal para llevar en mochila o tener en el trabajo"
+      ],
+      "cons": [
+        "No es matcha puro; la mayor parte del peso es hoja de sencha",
+        "No sirve para preparar crema o espuma densa de matcha latte"
+      ],
+      "analysis": "Oi Ocha es la gama más vendida de Japón en bebida lista y en bolsitas, y es importante no confundirla con un bote de matcha en polvo. Aquí recibes bolsitas rellenas de té verde sencha espolvoreado con una pequeña proporción de matcha japonés. Al sumergir la bolsita 30 segundos en agua a 75–80 °C, el matcha se dispersa dando un licor verde brillante, con más dulzor y aroma que un té verde común de supermercado. Resulta fantástico para hidratarse durante la jornada laboral o hacer té frío en botella, pero no sustituye al polvo batido.",
+      "queryES": "Ito En Oi Ocha te verde matcha bolsitas",
+      "queryUS": "Ito En Oi Ocha green tea matcha bags"
+    },
+    {
+      "name": "Jade Leaf Matcha Orgánico Grado Culinario (100 g)",
+      "badge": "Principal rival en Amazon",
+      "bestFor": "Quienes priorizan certificación ecológica y color más vivo en lattes",
+      "category": "Matcha Culinario Orgánico",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Culinario Orgánico",
+      "weightOrCapacity": "100 g",
+      "costPerCupEstimate": "~0,55 € / taza",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Certificación orgánica JAS (Japón) y USDA",
+        "Cosecha seleccionada para mezcla con leches y cocina",
+        "Sabor ligeramente más redondo que el culinario estándar",
+        "Bolsa zip con gran disponibilidad en Amazon ES y US"
+      ],
+      "pros": [
+        "Sello ecológico oficial en cada lote",
+        "Tono verde algo más brillante en iced matcha latte",
+        "Precio casi idéntico al de Ito En"
+      ],
+      "cons": [
+        "También requiere leche o endulzante si eres sensible al amargor",
+        "La bolsa zip pierde hermeticidad si queda polvo en la cremallera"
+      ],
+      "analysis": "Frente a Ito En Matcha Powder, Jade Leaf Culinary juega la carta de la certificación orgánica y un perfil cromático ligeramente más fresco. En taza con leche de avena, ambos ofrecen un rendimiento muy cercano: Jade Leaf deja un verde algo más vivo en bebidas frías con hielo, mientras que Ito En aporta ese perfil japonés clásico de sabor tostado ligero y gran estabilidad industrial entre lotes. Si buscas cultivo ecológico certificado, Jade Leaf gana por ese detalle; si prefieres una firma histórica japonesa de consumo masivo en Japón, Ito En es una apuesta segura.",
+      "queryES": "Jade Leaf matcha organico culinario 100g",
+      "queryUS": "Jade Leaf organic culinary matcha 100g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-entre-formatos-ito-en",
+      "heading": "Cuidado al comprar en Amazon: las 3 líneas de Ito En con matcha",
+      "paragraphs": [
+        "Bajo la marca Ito En conviven en Amazon varios envases de color verde muy parecido que llevan a confusión si no lees la etiqueta de ingredientes. El primero es el Ito En Matcha Green Tea Powder 100 % puro, pensado para batir o cocinar sin azúcar añadido.",
+        "El segundo es la línea Matcha Love / Sweetened Matcha, que mezcla azúcar de caña en primer lugar de ingredientes con un porcentaje de matcha para disolver directo en leche fría como si fuera cacao soluble. El tercero son las cajas de 20 bolsitas Oi Ocha Green Tea with Matcha, que son infusiones de hoja de sencha enriquecidas con polvo. Revisar la lista de ingredientes antes de añadir al carrito evita sorpresas."
+      ],
+      "bullets": [
+        "100 % Matcha Powder: único ingrediente té verde molido; sin calorías ni azúcar.",
+        "Sweetened Matcha: cómodo para iced lattes dulces rápidos, pero con 10–14 g de azúcar por toma.",
+        "Oi Ocha en bolsitas: infusión ligera transparente, no bebida espesa batida."
+      ]
+    },
+    {
+      "id": "perfil-sensorial-ito-en-matcha",
+      "heading": "Color, molienda y sabor real en matcha latte",
+      "paragraphs": [
+        "El polvo puro de Ito En presenta un color verde bosque medio, menos fosforescente que los ceremoniales de primera cosecha de Uji, algo completamente normal en tés de cosechas posteriores destinadas a mezcla. Su aroma en seco recuerda a hierba seca, alga suave y fruto seco tostado.",
+        "Al batirlo con 50 ml de agua a 78 °C y verterlo sobre 180 ml de leche de avena o vaca, el resultado es equilibrado y con carácter: notas el sabor auténtico del té verde sin tener que echar 4 gramos de polvo. Si lo pruebas solo con agua, notarás una astringencia marcada en los laterales de la lengua."
+      ]
+    },
+    {
+      "id": "como-prepararlo-sin-grumos",
+      "heading": "Cómo preparar Ito En Matcha Powder para que quede sedoso",
+      "paragraphs": [
+        "Al ser un polvo culinario o de uso diario, las partículas suelen ser apenas menos finas que en un koicha ceremonial, por lo que agradecerás tamizarlo antes de mezclarlo. Usa 2,5 gramos (una cucharadita rasa) pasados por colador fino.",
+        "Disuélvelo en 40 ml de agua a 75–80 °C con un chasen o espumador eléctrico durante 20 segundos y viértelo sobre leche caliente espumada o sobre un vaso con hielo y bebida vegetal. Si usas la versión Sweetened, agita directamente en coctelera con agua o leche fría."
+      ],
+      "callout": {
+        "label": "Proporción recomendada para repostería",
+        "text": "En bizcochos, galletas o cremas pasteleras, utiliza entre 10 y 15 gramos de Ito En Matcha Powder por cada 250 gramos de harina para lograr color verde uniforme y sabor nítido tras el horneado."
+      }
+    },
+    {
+      "id": "ito-en-vs-marcas-blancas-amazon",
+      "heading": "Por qué Ito En supera a las marcas blancas baratas de Amazon",
+      "paragraphs": [
+        "En Amazon abundan bolsas de 200 o 250 gramos a precios muy bajos que anuncian matcha ceremonial sin especificar región japonesa ni productor. Muchas proceden de té verde pulverizado industrialmente fuera de Japón, con tonos amarillentos y sabor a pescado o paja húmeda.",
+        "Ito En controla sus plantaciones y procesos de vaporizado y molido en Japón desde hace décadas. Aunque su gama culinaria no compita en dulzor con un ceremonial de 35 euros los 30 gramos, sí garantiza frescura, ausencia de sabor rancio y seguridad alimentaria."
+      ]
+    },
+    {
+      "id": "para-quien-es-cada-formato",
+      "heading": "Cuál elegir según tu rutina diaria",
+      "paragraphs": [
+        "Elige Ito En Matcha Powder 100 % puro si preparas matcha latte casi todos los días, haces smoothies o cocinas postres y quieres gastar alrededor de 0,50 € por ración. Si te gusta viajar o beber té verde caliente en la oficina sin limpiar utensilios, las bolsitas Oi Ocha son imbatibles.",
+        "En cambio, si buscas tu primer matcha para beber únicamente con agua en usucha tradicional, da el salto a una lata ceremonial de primera cosecha como Ippodo Ikuyo o Naoki Superior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra: acertar con Ito En en Amazon",
+    "paragraphs": [
+      "Antes de confirmar el pedido, verifica dos datos en la ficha del vendedor: que el formato sea el polvo 100 % puro (sin azúcar en los ingredientes, salvo que busques específicamente la mezcla dulce) y que la fecha de consumo preferente tenga margen suficiente.",
+      "Para un consumo habitual de lattes y desayunos, tanto Ito En Matcha Green Tea Powder como Jade Leaf Culinary te darán un rendimiento excelente por unos 50 céntimos la taza. Si priorizas la sencillez absoluta en el trabajo, ten siempre una caja de Oi Ocha en el cajón."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El polvo de Ito En lleva azúcar añadido?",
+      "answer": "La versión estándar (Matcha Green Tea Powder) es 100 % té verde japonés sin azúcar. Sin embargo, Ito En vende otra versión llamada Matcha Love Sweetened que sí incluye azúcar de caña; revisa siempre la etiqueta."
+    },
+    {
+      "question": "¿Sirve Ito En Matcha Powder para beber solo con agua?",
+      "answer": "Se puede beber con agua, pero tiene un amargor y astringencia notables porque está pensado para combinarse con leche, hielo o ingredientes dulces."
+    },
+    {
+      "question": "¿Las bolsitas Oi Ocha contienen matcha puro?",
+      "answer": "Contienen una mezcla de hojas de té verde sencha japonés recubiertas con una pequeña proporción de matcha en polvo para intensificar el color y el cuerpo de la infusión."
+    },
+    {
+      "question": "¿Cuántas tazas salen de un envase de 100 g de Ito En?",
+      "answer": "Con una dosis estándar de 2,5 gramos para matcha latte, obtendrás 40 bebidas completas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-latte-culinario",
+    "mejores-te-matcha-con-colageno-funcionales",
+    "jade-leaf-matcha-culinary-grade-100g",
+    "encha-matcha-organico-grado-latte",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": 62,
+  "slug": "como-preparar-cold-brew-matcha-mizudashi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "temperatura-conservacion-matcha",
+  "title": "Cold Brew Matcha (Mizudashi): Extracción en Frío sin Amargor",
+  "metaDescription": "Por qué batir o infusionar matcha con agua fría y hielo extrae el máximo dulzor umami bloqueando casi por completo los taninos astringentes.",
+  "primaryKeyword": "cold brew matcha mizudashi receta",
+  "secondaryKeywords": [
+    "cold brew matcha mizudashi receta guia",
+    "te matcha japones cold brew matcha",
+    "temperatura conservacion matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver cold brew matcha mizudashi receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial o Premium diario",
+    "waterTemp": "4–12 °C (agua fría + hielo)",
+    "gramsPerCup": "2–2,5 g / 180 ml",
+    "costPerCup": "~1,10 € en casa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cold brew matcha o mizudashi consiste en preparar té matcha directamente con agua fría (4–12 °C) y cubitos de hielo sin pasar por agua caliente. Al no aplicar calor, las catequinas amargas y los taninos apenas se solubilizan, mientras que la L-teanina dulce se disuelve sin problemas, dando una bebida refrescante, sedosa y con cero astringencia en menos de 60 segundos usando coctelera o batidor.",
+  "products": [
+    {
+      "name": "HARIO Cold Brew Tea Bottle (Botella Filtro en Frío 750 ml)",
+      "badge": "Diseño japonés para Mizudashi",
+      "bestFor": "Preparar y servir té verde frío o matcha batido directamente en la mesa",
+      "category": "Accesorios Frío y Mizudashi",
+      "originOrMaterial": "Vidrio resistente al calor HARIO y silicona alimentaria",
+      "gradeOrType": "Botella tipo vino con filtro integrado",
+      "weightOrCapacity": "750 ml",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "24 € – 32 €",
+      "keySpecs": [
+        "Vidrio borosilicato japonés que no retiene olores",
+        "Tapón hermético de silicona apto para tumbar en la nevera",
+        "Fácil desmontaje y limpieza en lavavajillas",
+        "Ideal también para gyokuro y sencha en frío"
+      ],
+      "pros": [
+        "Permite agitar el matcha frío en cantidad para 2 o 3 vasos",
+        "Estética elegante de botella japonesa en la puerta del frigorífico",
+        "Material inerte que respeta el aroma delicado del tencha"
+      ],
+      "cons": [
+        "El filtro superior no sirve para retener matcha (debe quitarse o batirse antes)",
+        "Si dejas matcha reposando horas en la botella habrá que agitarlo antes de servir"
+      ],
+      "analysis": "HARIO es la marca de referencia en Japón para extracciones en frío (mizudashi). Su botella de vidrio con tapón de silicona permite preparar desde infusiones nocturnas de hojas de gyokuro hasta dosis generosas de matcha frío batido para compartir. A diferencia de los termos plásticos que terminan cogiendo olor a té viejo, el vidrio borosilicato se limpia al cien por cien tras cada uso. Basta con añadir agua mineral fría, unos cubitos y el matcha tamizado, agitar veinte segundos y servir.",
+      "queryES": "HARIO cold brew tea bottle 750ml",
+      "queryUS": "HARIO filter in bottle cold brew tea"
+    },
+    {
+      "name": "Coctelera / Shaker de Vidrio o Acero con Bola Mezcladora (400 ml)",
+      "badge": "Cero grumos en agua helada",
+      "bestFor": "Disolver matcha en agua fría en 15 segundos sin necesidad de chasen",
+      "category": "Utensilios Rápidos",
+      "originOrMaterial": "Acero inoxidable 304 o vidrio borosilicato",
+      "gradeOrType": "Shaker estanco con espiral mezcladora",
+      "weightOrCapacity": "350–400 ml",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "12 € – 19 €",
+      "keySpecs": [
+        "Cierre de rosca o silicona a prueba de fugas al agitar con hielo",
+        "Espiral metálica que rompe aglomerados de polvo en frío",
+        "Tamaño compacto para llevar al gimnasio o la oficina"
+      ],
+      "pros": [
+        "Solución más rápida y limpia cuando no tienes chasen a mano",
+        "El choque con los cubitos de hielo genera una espuma fría muy densa",
+        "Se lava en diez segundos con agua y jabón"
+      ],
+      "cons": [
+        "La versión metálica no deja ver si queda algún grumo pegado antes de abrir"
+      ],
+      "analysis": "El único reto real del matcha preparado directamente en frío es vencer la tensión superficial del agua helada: si metes un batidor de bambú sin haber tamizado el polvo, tardarás más en deshacer las bolitas que con agua a 75 °C. Una coctelera sencilla con rejilla o bola mezcladora y dos cubitos de hielo resuelve ese problema por pura energía mecánica. Agitar quince segundos produce un mizudashi espumoso, frío desde el primer segundo y libre de posos.",
+      "queryES": "coctelera shaker acero bola mezcladora matcha",
+      "queryUS": "matcha shaker bottle mixing ball"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-del-mizudashi-en-frio",
+      "heading": "Por qué el agua fría elimina el amargor del matcha (ciencia del mizudashi)",
+      "paragraphs": [
+        "En japonés, mizudashi significa literalmente «sacar con agua fría». Aunque la técnica nació para infusionar hojas enteras de gyokuro o sencha durante varias horas en la nevera, aplicada al matcha ofrece una ventaja química inmediata: la solubilidad selectiva de sus compuestos.",
+        "La L-teanina (el aminoácido dulce responsable del umami) es altamente soluble incluso a 4–10 °C. Por el contrario, las catequinas amargas (como el galato de epigalocatequina o EGCG) y los taninos astringentes necesitan temperaturas altas (por encima de 75–80 °C) para disolverse con rapidez en el líquido. Al preparar matcha en frío, obtienes una taza centrada en el dulzor vegetal y la cremosidad."
+      ],
+      "bullets": [
+        "Perfil de sabor: notablemente más dulce, suave y refrescante que el usucha caliente.",
+        "Cafeína: sigue presente en su totalidad porque ingieres la hoja molida, no un filtrado.",
+        "Antioxidantes: al beber la suspensión completa sigues absorbiendo las catequinas en el tracto digestivo, pero sin sufrir su astringencia en boca."
+      ]
+    },
+    {
+      "id": "receta-paso-a-paso-cold-brew-matcha",
+      "heading": "Receta exacta de Cold Brew Matcha en 60 segundos",
+      "paragraphs": [
+        "A diferencia del té en hojas, el matcha mizudashi no necesita reposar ocho horas en la nevera. Al ser un polvo ultrafino de 5 a 10 micras, basta con agitarlo o batirlo enérgicamente con agua fría para lograr la suspensión perfecta al instante.",
+        "Sigue estas proporciones para un vaso alto de unos 200 ml totales:"
+      ],
+      "bullets": [
+        "Tamiza 2 a 2,5 gramos de matcha ceremonial (o grado latte de buena calidad) dentro de una coctelera o vaso ancho.",
+        "Añade 150 ml de agua mineral fría (8–12 °C) y 2 o 3 cubitos de hielo.",
+        "Agita con fuerza durante 15–20 segundos (o bate con espumador eléctrico) hasta crear una corona de espuma verde clara.",
+        "Sirve en un vaso con hielo fresco y disfruta de inmediato antes de que el polvo decante."
+      ]
+    },
+    {
+      "id": "comparativa-extraccion-frio-vs-caliente",
+      "heading": "Cold Brew Matcha vs Matcha Caliente vs Iced Matcha tradicional",
+      "paragraphs": [
+        "Muchos aficionados confunden el cold brew matcha (mizudashi directo en frío) con el iced matcha clásico (batir primero con agua caliente a 75 °C y verter sobre hielo). Ambos se sirven fríos, pero ofrecen matices sensoriales distintos."
+      ],
+      "table": {
+        "caption": "Diferencias entre preparar matcha directamente en frío y el método caliente sobre hielo",
+        "headers": [
+          "Método",
+          "Temperatura de mezcla",
+          "Aroma y cuerpo",
+          "Nivel de amargor"
+        ],
+        "rows": [
+          [
+            "Mizudashi (directo en frío)",
+            "4–12 °C",
+            "Muy limpio, dulce, espuma ligera",
+            "Mínimo (casi nulo)"
+          ],
+          [
+            "Iced Matcha (base caliente)",
+            "75 °C + hielo",
+            "Más aromático y con más cuerpo",
+            "Bajo-medio (equilibrado)"
+          ],
+          [
+            "Usucha tradicional caliente",
+            "75 °C",
+            "Máxima crema y notas tostadas",
+            "Bajo (según calidad)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "variaciones-con-hielo-limon-y-agua-con-gas",
+      "heading": "Variaciones refrescantes: Matcha Tonic y Mizudashi con Yuzu",
+      "paragraphs": [
+        "La ausencia de amargor del método en frío convierte al mizudashi en una base excelente para bebidas de verano sin azúcar ni leche. Una de las combinaciones más populares en cafeterías japonesas de especialidad es el Matcha con zumo de yuzu o limón: añade unas gotas de cítrico y un chorrito de sirope ligero al vaso antes de verter el matcha frío.",
+        "Si prefieres un toque burbujeante estilo espresso tonic, prepara un concentrado en frío con 2 gramos de matcha y 60 ml de agua helada en coctelera, y viértelo suavemente sobre un vaso lleno de hielo con 140 ml de tónica neutra o agua con gas muy fría."
+      ],
+      "callout": {
+        "label": "Precaución al agitar con gas",
+        "text": "Nunca agites agua con gas ni tónica dentro de una coctelera cerrada con el matcha: la presión del CO2 hará saltar la tapa. Bate siempre el matcha solo con agua sin gas y añádelo después sobre el agua con gas en el vaso."
+      }
+    },
+    {
+      "id": "errores-frecuentes-al-batir-en-frio",
+      "heading": "Cómo evitar los grumos cuando trabajas con agua helada",
+      "paragraphs": [
+        "El agua muy fría tiene mayor viscosidad y menor energía cinética que el agua a 75 °C, lo que hace que el polvo sin tamizar forme pequeñas bolitas secas por dentro que flotan en la superficie. Tamizar con un colador de malla fina es el paso más importante si bates con chasen o cuchara.",
+        "Si no tienes tamiz ni coctelera, usa la técnica de la pasta: echa solo una cucharada de agua fría sobre el matcha, mezcla con la cuchara o batidor hasta obtener una crema verde lisa y sin grumos, y luego añade el resto del agua fría y los hielos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El cold brew matcha tiene menos cafeína que el matcha caliente?",
+      "answer": "No. A diferencia del té verde en hojas (donde el agua fría extrae menos cafeína que el agua hirviendo), con el matcha te bebes la hoja entera molida en suspensión, por lo que ingieres exactamente la misma cantidad de cafeína (~60–70 mg por 2 g)."
+    },
+    {
+      "question": "¿Puedo dejar el matcha preparado en la nevera de un día para otro?",
+      "answer": "No es recomendable dejarlo más de unas horas: el polvo se posa en el fondo y, aunque lo agites, el té verde en suspensión pierde aroma fresco y puede oxidarse ligeramente. Como se prepara en 30 segundos en frío, es mejor hacerlo al momento."
+    },
+    {
+      "question": "¿Qué grado de matcha funciona mejor para mizudashi en frío?",
+      "answer": "Cualquier matcha ceremonial de primera cosecha o un grado latte japonés de color verde vivo. Incluso los matchas que en caliente te parecen algo astringentes quedan sorprendentemente suaves en frío."
+    },
+    {
+      "question": "¿Se puede hacer mizudashi directamente con leche fría?",
+      "answer": "Sí, especialmente usando una coctelera con hielo o un espumador de mano. Sin embargo, si usas chasen de bambú es mejor disolverlo primero en 30 ml de agua fría para no impregnar de grasa láctea las varillas de bambú."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hervidores-control-temperatura-matcha",
+    "mejores-basculas-precision-latas-hermeticas-matcha",
+    "mejores-termos-vasos-llevar-matcha",
+    "fellow-stagg-ekg-hervidor-temperatura-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

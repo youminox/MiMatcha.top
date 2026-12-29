@@ -1,0 +1,205 @@
+{
+  "id": 174,
+  "slug": "galletas-matcha-chocolate-blanco-levain",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Galletas de Matcha y Chocolate Blanco Estilo Levain",
+  "metaDescription": "Receta de cookies gruesas, crujientes por fuera y tiernas por dentro con grado culinario y truco de temperatura de horno para mantener el color verde.",
+  "primaryKeyword": "galletas de matcha y chocolate blanco receta",
+  "secondaryKeywords": [
+    "galletas de matcha y chocolate blanco receta guia",
+    "te matcha japones galletas de matcha",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver galletas de matcha y chocolate blanco receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Japón (Grado Culinario / Repostería)",
+    "grade": "Culinario Premium o Barista",
+    "waterTemp": "Horno 190 °C (enfriado previo en nevera)",
+    "gramsPerCup": "15–18 g por tanda de 8 cookies",
+    "costPerCup": "~0,65 € por galleta gruesa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr unas galletas de matcha y chocolate blanco estilo Levain Bakery —gruesas, de bordes dorados y centro fundente verde vibrante— debes usar entre 15 y 18 gramos de matcha culinario japonés (nunca ceremonial caro), enfriar las bolas de masa 90 minutos en nevera y hornearlas 11–12 minutos a 190 °C con calor arriba y abajo sin aire forzado, evitando que el calor excesivo oxide la clorofila a tono marrón.",
+  "products": [
+    {
+      "name": "Jade Leaf Matcha Culinary Grade (100 g)",
+      "badge": "El mejor para repostería",
+      "bestFor": "Hornear cookies, bizcochos y tartas con color verde intenso y coste contenido",
+      "category": "Matcha Culinario",
+      "originOrMaterial": "Uji / Kagoshima (Japón)",
+      "gradeOrType": "Culinario Japonés Orgánico",
+      "weightOrCapacity": "100 g (para 5–6 tandas de galletas)",
+      "costPerCupEstimate": "~0,40 € / 2 g",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Sabor vegetal intenso que no desaparece entre mantequilla y azúcar",
+        "Bolsa con cierre hermético de 100 gramos",
+        "Certificación orgánica USDA / JAS",
+        "Buena retención de color verde tras horneado corto"
+      ],
+      "pros": [
+        "Precio excelente para usar 15–18 g por receta sin remordimientos",
+        "Aporta el contrapunto amargo justo frente al chocolate blanco",
+        "Muy fácil de tamizar junto con la harina"
+      ],
+      "cons": [
+        "Demasiado astringente para beber solo con agua",
+        "Conviene guardar la bolsa en nevera bien cerrada tras abrirla"
+      ],
+      "analysis": "En repostería de horno sería un error gastar un matcha ceremonial de 40 euros los 30 gramos: las altas temperaturas destruyen los aromas volátiles delicados y la mantequilla tapa cualquier matiz umami sutil. El grado culinario de Jade Leaf en formato de 100 gramos está diseñado justo para esto: tiene la intensidad vegetal necesaria para atravesar el dulzor del chocolate blanco y mantiene un coste muy razonable por tanda de galletas.",
+      "queryES": "Jade Leaf Matcha culinary grade 100g",
+      "queryUS": "Jade Leaf culinary grade matcha 100g"
+    },
+    {
+      "name": "Tamiz Colador Fino de Acero Inoxidable (Furui / Cocina)",
+      "badge": "Imprescindible en masa",
+      "bestFor": "Integrar el matcha con la harina y evitar vetas verdes sin mezclar",
+      "category": "Utensilios de Repostería y Matcha",
+      "originOrMaterial": "Acero inoxidable 304",
+      "gradeOrType": "Malla fina (30–40 mesh)",
+      "weightOrCapacity": "Diámetro 8–12 cm",
+      "costPerCupEstimate": "Utensilio permanente",
+      "priceRange": "9 € – 14 €",
+      "keySpecs": [
+        "Malla fina que rompe los grumos electrostáticos del matcha",
+        "Aro resistente para apoyar sobre el bol de amasado",
+        "Apto para lavavajillas",
+        "Útil también para azúcar glas y cacao"
+      ],
+      "pros": [
+        "Garantiza un color verde homogéneo en toda la galleta",
+        "Evita morder motas amargas de matcha concentrado",
+        "Económico y multiusos"
+      ],
+      "cons": [
+        "Exige un minuto extra de preparación antes de batir",
+        "Hay que secarlo bien si se usa después para té"
+      ],
+      "analysis": "Si añades el matcha directamente del paquete sobre la mantequilla batida, el polvo formará pequeñas bolitas húmedas imposibles de deshacer con la espátula, dejando manchas oscuras y amargas al morder la cookie. Pasar los 16 gramos de matcha junto con la harina y la maicena por un tamiz fino de acero asegura un reparto uniforme y un tono verde uniforme en cada bocado.",
+      "queryES": "tamiz colador malla fina acero inoxidable matcha",
+      "queryUS": "fine mesh stainless steel sifter matcha"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-estilo-levain-funciona-con-matcha",
+      "heading": "Por qué el formato Levain y el chocolate blanco son la pareja perfecta del matcha",
+      "paragraphs": [
+        "Las famosas cookies de estilo neoyorquino Levain se caracterizan por su gran tamaño (110–130 g por pieza), un exterior ligeramente crujiente y un interior grueso, húmedo y casi abizcochado. Esa textura gruesa es una bendición para el té matcha.",
+        "Al tener tanto volumen central, el corazón de la galleta apenas supera los 90–95 °C internos durante los 11 minutos de horno. Eso protege la clorofila del té para que el interior quede verde esmeralda intenso mientras la mantequilla y el chocolate blanco caramelizan ligeramente por fuera, creando un equilibrio dulce-amargo adictivo."
+      ]
+    },
+    {
+      "id": "ingredientes-exactos-para-8-galletas",
+      "heading": "Ingredientes exactos (8 cookies grandes de 115 g)",
+      "paragraphs": [
+        "La clave estructural de estas galletas está en combinar harina de trigo normal con una pequeña proporción de maicena (almidón de maíz) y usar mantequilla fría cortada en dados, no pomada blanda."
+      ],
+      "bullets": [
+        "170 g de mantequilla sin sal fría de nevera (en cubos).",
+        "110 g de azúcar moreno + 75 g de azúcar blanco.",
+        "2 huevos L fríos.",
+        "275 g de harina de trigo común + 15 g de maicena.",
+        "16 g de té matcha grado culinario japonés (tamizado).",
+        "1 cucharadita de levadura química (polvo de hornear) + 1/2 cucharadita de bicarbonato + 1 pizca de sal.",
+        "200 g de chocolate blanco en trozos gruesos (mejor tableta picada a cuchillo que gotas pequeñas) + 50 g de nueces de macadamia opcionales."
+      ]
+    },
+    {
+      "id": "elaboracion-paso-a-paso-sin-oxidar-color",
+      "heading": "Paso a paso y el truco térmico para que no salgan marrones",
+      "paragraphs": [
+        "Bate la mantequilla fría con los dos azúcares durante 2 minutos hasta que quede una crema granulada sin calentar demasiado la grasa. Añade los huevos de uno en uno e integra lo justo. Aparte, tamiza juntos la harina, la maicena, el matcha culinario, la levadura, el bicarbonato y la sal.",
+        "Incorpora los secos en dos veces con espátula sin sobrebatir; cuando queden pocos rastros de harina, añade los trozos de chocolate blanco. Forma 8 bolas altas y rústicas (sin aplastarlas, como pequeñas montañas) y llévalas a la nevera al menos 90 minutos —o 20 minutos al congelador— antes de hornear."
+      ],
+      "table": {
+        "caption": "Control de horneado para mantener el color verde del matcha",
+        "headers": [
+          "Parámetro",
+          "Ajuste recomendado",
+          "Qué ocurre si te pasas"
+        ],
+        "rows": [
+          [
+            "Temperatura del horno",
+            "190 °C (calor arriba y abajo, sin ventilador)",
+            "A > 205 °C los bordes se tuestan marrón oscuro y amargan"
+          ],
+          [
+            "Tiempo de horneado",
+            "11–12 minutos exactos",
+            "Más de 14 min seca el centro y apaga el verde"
+          ],
+          [
+            "Reposo en bandeja",
+            "15 minutos fuera del horno sin moverlas",
+            "Si las levantas calientes se rompen porque el centro sigue crudo"
+          ],
+          [
+            "Posición de bandeja",
+            "Altura media-baja",
+            "Muy arriba quema la superficie de chocolate blanco"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "chocolate-blanco-y-matcha-culinario",
+      "heading": "Qué chocolate blanco y qué matcha usar para mejor contraste",
+      "paragraphs": [
+        "Evita los sucedáneos de cobertura blanca hechos con grasas vegetales baratas: se queman rápido en el horno y saben solo a azúcar. Pica una buena tableta de chocolate blanco con al menos un 28–30 % de manteca de cacao en trozos irregulares; al fundirse dentro de la masa caliente formará vetas cremosas que suavizan el carácter herbal del matcha.",
+        "En cuanto al té, utiliza siempre un grado culinario japonés de buen color (verde vivo, nunca oliva parduzco). Si usas un matcha de baja calidad ya oxidado en el paquete, tus galletas saldrán de color caqui apagado desde el primer minuto."
+      ],
+      "callout": {
+        "label": "No te asustes al sacarlas del horno",
+        "text": "A los 11 minutos las cookies parecerán todavía demasiado blandas en el centro. Sácalas igualmente: terminarán de asentarse con el calor residual sobre la bandeja durante los 15 minutos de reposo."
+      }
+    },
+    {
+      "id": "conservacion-y-congelacion-de-bolas",
+      "heading": "Cómo conservarlas y truco para tener galletas recién hechas",
+      "paragraphs": [
+        "Una vez frías por completo, guárdalas en un táper hermético opaco a temperatura ambiente hasta cuatro días; la luz solar directa acelera la pérdida de color verde en la superficie.",
+        "Si no quieres comerte las ocho el mismo día, congela las bolas de masa crudas ya formadas en una bolsa hermética. Cuando te apetezca una cookie caliente, hornéala directamente desde el congelador añadiendo solo 2 minutos extra al tiempo habitual."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar matcha ceremonial para hacer galletas?",
+      "answer": "Puedes hacerlo, pero no compensa económicamente: el calor del horno destruye sus matices aromáticos delicados. Un buen matcha grado culinario japonés aporta más intensidad de sabor y mejor precio."
+    },
+    {
+      "question": "¿Por qué mis galletas de matcha salieron marrones por fuera?",
+      "answer": "O bien horneaste con ventilador a demasiada temperatura (> 200 °C) o dejaste las galletas más de 14 minutos. Reduce a 190 °C sin aire y sácalas cuando el centro aún parezca tierno."
+    },
+    {
+      "question": "¿Es obligatorio enfriar la masa antes de hornear?",
+      "answer": "Sí. Si horneas la masa templada, la mantequilla se derrite antes de que cuaje la harina y las galletas se aplastarán perdiendo la altura típica de las cookies Levain."
+    },
+    {
+      "question": "¿Se puede reducir la cantidad de azúcar?",
+      "answer": "Puedes bajar unos 25–30 gramos de azúcar blanco sin arruinar la textura, pero no elimines el azúcar moreno porque aporta la humedad interior característica."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

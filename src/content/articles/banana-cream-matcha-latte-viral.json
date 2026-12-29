@@ -1,0 +1,212 @@
+{
+  "id": 158,
+  "slug": "banana-cream-matcha-latte-viral",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Banana Cream Matcha Latte: Espuma de Plátano y Matcha",
+  "metaDescription": "Cómo preparar la espuma fría de plátano maduro tendencia en cafeterías de especialidad para coronar tu iced matcha latte.",
+  "primaryKeyword": "banana cream matcha latte receta",
+  "secondaryKeywords": [
+    "banana cream matcha latte receta guia",
+    "te matcha japones banana cream matcha",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver banana cream matcha latte receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial Diario o Latte Premium",
+    "waterTemp": "75 °C (base matcha)",
+    "gramsPerCup": "2,5 g / vaso 350 ml",
+    "costPerCup": "~1,20 € en casa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Banana Cream Matcha Latte corona un iced matcha latte clásico con una espuma fría densa (cold foam) elaborada con nata o crema vegetal montada, un chorrito de leche y plátano maduro triturado colado o crema de plátano natural. La clave para que la crema quede sedosa y sin fibras oscuras está en colar el puré de plátano antes de espumarlo y añadir dos gotas de zumo de limón para evitar que se oxide.",
+  "products": [
+    {
+      "name": "Ippodo Tea Ikuyo-no-Mukashi (30 g / 100 g)",
+      "badge": "Matcha ideal para capas dulces",
+      "bestFor": "Evitar que el dulzor del plátano tape por completo el sabor del té verde",
+      "category": "Matcha Ceremonial Diario",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial de intensidad media",
+      "weightOrCapacity": "30 g / 100 g",
+      "costPerCupEstimate": "0,90 € – 1,35 € / taza",
+      "priceRange": "20 € – 48 €",
+      "keySpecs": [
+        "Color verde vibrante que contrasta con el tono crema del plátano",
+        "Carácter vegetal firme con ligera astringencia equilibrada",
+        "Molienda fina de rápida disolución",
+        "Excelente rendimiento sobre hielo"
+      ],
+      "pros": [
+        "Mantiene la personalidad del matcha frente a espumas frutales dulces",
+        "Aspecto visual espectacular en vaso transparente",
+        "Muy rentable en formato bolsa de 100 g"
+      ],
+      "cons": [
+        "Stock fluctuante en Amazon",
+        "Conviene tamizarlo siempre antes de batir"
+      ],
+      "analysis": "En bebidas virales con espumas dulces como el Banana Cream Matcha Latte, elegir un té demasiado suave hace que todo sepa a batido de plátano sin rastro de té verde. Ippodo Ikuyo aporta el contrapunto vegetal perfecto: su frescura de Uji corta la densidad de la crema de plátano y deja un final limpio que invita al siguiente sorbo.",
+      "queryES": "Ippodo Tea Ikuyo matcha",
+      "queryUS": "Ippodo Tea Ikuyo matcha"
+    },
+    {
+      "name": "Zulay Kitchen Milk Boss Espumador Eléctrico",
+      "badge": "Monta el cold foam en 20 s",
+      "bestFor": "Airear la crema fría de plátano hasta dejarla densa y vertible",
+      "category": "Espumadores Eléctricos",
+      "originOrMaterial": "Acero inoxidable y motor portátil",
+      "gradeOrType": "Espumador de mano",
+      "weightOrCapacity": "Portátil",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "12 € – 17 €",
+      "keySpecs": [
+        "Potencia suficiente para montar crema fría espesa",
+        "Varilla de acero fácil de limpiar bajo el grifo",
+        "Ideal también para disolver el concentrado de matcha",
+        "Incluye soporte para encimera"
+      ],
+      "pros": [
+        "Logra textura de cold foam de cafetería en segundos",
+        "Evita sacar una batidora grande para 60 ml de crema",
+        "Muy económico"
+      ],
+      "cons": [
+        "Requiere un vaso estrecho para montar poca cantidad de crema",
+        "Funciona a pilas AA"
+      ],
+      "analysis": "La textura aérea del Banana Cream solo se consigue batiendo a alta velocidad la mezcla fría de crema y puré de plátano durante unos 20–25 segundos. Un espumador eléctrico de mano como el Zulay Milk Boss tiene la potencia justa para incorporar aire sin llegar a cortar la nata en mantequilla.",
+      "queryES": "Zulay Kitchen Milk Boss espumador",
+      "queryUS": "Zulay Kitchen Milk Boss milk frother"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-es-viral-banana-cream-matcha",
+      "heading": "Por qué funciona el contraste entre plátano maduro y té matcha",
+      "paragraphs": [
+        "Nacido en cafeterías de especialidad de Seúl, Nueva York y Los Ángeles, el Banana Cream Matcha Latte sustituye los siropes artificiales por el dulzor cremoso y afrutado del plátano maduro (o banana milk coreana) convertido en espuma fría.",
+        "Frente a otras combinaciones frutales más ácidas como la fresa, el plátano comparte notas cremosas y dulces que suavizan cualquier arista vegetal del matcha, creando una bebida que recuerda a un postre ligero con cafeína limpia."
+      ]
+    },
+    {
+      "id": "ingredientes-espuma-platano-sin-grumos",
+      "heading": "Ingredientes exactos para el iced matcha y la crema de plátano",
+      "paragraphs": [
+        "La clave técnica está en equilibrar la densidad: la leche inferior con hielo es fluida, la capa intermedia de matcha es concentrada y la corona superior de Banana Cream debe ser lo bastante espesa para flotar arriba y caer lentamente."
+      ],
+      "table": {
+        "caption": "Proporciones exactas para 1 Banana Cream Matcha Latte (vaso de 350 ml)",
+        "headers": [
+          "Capa de la bebida",
+          "Ingrediente",
+          "Cantidad exacta",
+          "Truco técnico"
+        ],
+        "rows": [
+          [
+            "Base fría",
+            "Leche entera o avena barista fría",
+            "150 ml",
+            "Verter sobre abundante hielo grande"
+          ],
+          [
+            "Capa verde",
+            "Matcha tamizado + agua a 75 °C",
+            "2,5 g + 45 ml agua",
+            "Batir bien y verter despacio sobre el hielo"
+          ],
+          [
+            "Banana Cream (parte grasa)",
+            "Nata para montar (35 % MG) o crema de coco",
+            "45 ml muy fría",
+            "No sustituir por leche ligera o no montará"
+          ],
+          [
+            "Banana Cream (sabor)",
+            "Plátano maduro triturado y colado",
+            "25 g (aprox. 1/4 plátano)",
+            "Pasar por colador fino para quitar fibras"
+          ],
+          [
+            "Toque extra (opcional)",
+            "Vainilla + pizca mínima de sal",
+            "2 gotas vainilla + 1 pizca sal",
+            "La sal potencia el dulzor del plátano"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-paso-a-paso-tres-capas",
+      "heading": "Cómo montar las tres capas paso a paso en menos de 5 minutos",
+      "paragraphs": [
+        "Empieza preparando la crema de plátano: tritura un trozo de plátano muy maduro con 15 ml de leche fría y dos gotas de zumo de limón (para que no pardeé) y pásalo por un colador de malla fina. Mezcla ese puré sedoso con 45 ml de nata líquida fría (o crema de coco fría para versión vegana), dos gotas de esencia de vainilla y una pizca minúscula de sal. Bate con el espumador eléctrico 20–25 segundos hasta lograr una crema espesa que aún fluya al inclinar el vaso.",
+        "En un vaso transparente alto, coloca hielo grande hasta casi el borde y vierte los 150 ml de leche fría. Por otro lado, bate los 2,5 g de matcha tamizado con 45 ml de agua a 75 °C y viértelo suavemente sobre los hielos superiores para crear la capa verde. Corona inmediatamente con la espuma fría de plátano usando una cuchara para que repose en la superficie."
+      ],
+      "callout": {
+        "label": "Evita que el plátano se oxide",
+        "text": "Prepara el puré de plátano justo antes de montar la bebida. Si quieres tenerlo listo del día anterior, añade unas gotas de limón y guárdalo en film a piel en la nevera."
+      }
+    },
+    {
+      "id": "version-rapida-con-banana-milk-y-vegana",
+      "heading": "Atajo con leche de plátano coreana y variante 100 % vegana",
+      "paragraphs": [
+        "Si encuentras en tiendas asiáticas la famosa leche de plátano coreana (Binggrae Banana Milk), puedes usarla directamente como base fría inferior en lugar de leche normal y montar encima una nube de nata neutra o crema de coco ligeramente endulzada.",
+        "Para una versión totalmente vegetal, combina leche de avena barista en la base y monta la espuma superior con crema de coco de lata refrigerada (parte sólida superior batida con el puré de plátano colado)."
+      ],
+      "bullets": [
+        "Usa plátano con motas marrones en la piel: aporta dulzor natural sin necesidad de añadir azúcar.",
+        "Sirve con vaso ancho para disfrutar de la espuma en cada sorbo sin usar pajita.",
+        "Espolvorea una pizca mínima de matcha en polvo o canela encima si buscas presentación de cafetería."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-banana-cream",
+      "heading": "Errores comunes que arruinan la textura de la espuma",
+      "paragraphs": [
+        "El fallo más habitual es triturar el plátano directamente con el espumador de mano dentro de la nata: no tiene cuchillas, así que dejará trozos flotantes que taponan la espiral. Tritura siempre con batidora o tenedor muy fino y cuela antes de espumar.",
+        "También conviene vigilar el tiempo de batido: si pasas de 35–40 segundos con nata al 35 % de grasa, se montará demasiado rígida y se quedará como un pegote en lugar de caer en cascada cremosa sobre el matcha."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer el Banana Cream Matcha Latte sin nata?",
+      "answer": "Sí, sustituyendo la nata por crema de coco de lata bien fría (con 20–24 % de grasa) o por leche evaporada fría batida en frío, aunque con crema de coco queda más densa y estable."
+    },
+    {
+      "question": "¿Necesita azúcar añadido esta receta?",
+      "answer": "Si el plátano está bien maduro, aporta suficiente dulzor natural para toda la bebida. Solo si usas leche vegetal sin azúcar y te gustan las bebidas muy dulces puedes añadir media cucharadita de sirope de arce."
+    },
+    {
+      "question": "¿Se puede tomar en versión caliente?",
+      "answer": "El contraste funciona mucho mejor en versión fría (iced) porque la espuma fría se mantiene arriba intacta. Si lo haces caliente, la crema de plátano se fundirá enseguida integrándose en la leche."
+    },
+    {
+      "question": "¿Qué matcha queda mejor con el sabor a plátano?",
+      "answer": "Un matcha ceremonial diario con buen cuerpo y color vivo (como Ippodo Ikuyo o Naoki Superior Blend) para que el verde destaque y el té no desaparezca bajo el plátano."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": 265,
+  "slug": "helado-casero-te-matcha-japones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Helado Casero de Té Matcha Japonés (Con y Sin Heladera)",
+  "metaDescription": "Dos métodos probados (base crema inglesa y versión rápida de 3 ingredientes) para conseguir un helado verde vibrante y nada cristalizado.",
+  "primaryKeyword": "helado de te matcha casero receta",
+  "secondaryKeywords": [
+    "helado de te matcha casero receta guia",
+    "te matcha japones helado de te",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver helado de te matcha casero receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Culinario Premium o Ceremonial Diario",
+    "waterTemp": "60–70 °C (para pasta base)",
+    "gramsPerCup": "12–15 g por 500 ml de base",
+    "costPerCup": "~1,10 € por bola doble"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1085,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr un helado casero de té matcha con color verde vibrante y textura cremosa sin cristales de hielo, tamiza 12–15 gramos de matcha japonés de grado culinario premium y disuélvelo primero en una pasta templada con un poco de leche antes de integrarlo en frío. Puedes prepararlo con heladera mediante crema inglesa tradicional o sin heladera batiendo nata para montar con leche condensada en solo tres ingredientes.",
+  "products": [
+    {
+      "name": "Jade Leaf Matcha Culinario Premium (100 g)",
+      "badge": "Mejor para repostería y helados",
+      "bestFor": "Aportar sabor intenso de té verde frente a la grasa de la nata y el azúcar",
+      "category": "Matcha Culinario Premium",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Grado Culinario Orgánico (Primera y segunda cosecha)",
+      "weightOrCapacity": "100 g",
+      "costPerCupEstimate": "~0,40 € / 2 g",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Certificación orgánica USDA y JAS",
+        "Color verde intenso que resiste el mezclado con lácteos",
+        "Bolsa resellable de 100 g de alto rendimiento",
+        "Perfil vegetal marcado para equilibrar postres dulces"
+      ],
+      "pros": [
+        "No desaparece su sabor al mezclarlo con nata y yemas",
+        "Precio muy competitivo para recetas que piden 15 g de golpe",
+        "Fácil de tamizar sin apelmazarse"
+      ],
+      "cons": [
+        "Demasiado astringente para beberlo solo con agua",
+        "Conviene guardar la bolsa en nevera bien cerrada tras abrirla"
+      ],
+      "analysis": "En heladería casera, usar un matcha ceremonial delicado de 40 € los 30 gramos es tirar el dinero: la grasa de la nata y el frío extremo anestesian los matices sutiles del umami. Lo que necesitas es un matcha culinario japonés de primera calidad como Jade Leaf Culinary Grade, con suficiente carácter vegetal y clorofila viva para teñir de verde natural toda la base láctea y cortar el dulzor de la leche condensada o el azúcar.",
+      "queryES": "Jade Leaf Matcha Culinary Grade 100g",
+      "queryUS": "Jade Leaf Matcha Culinary Grade 100g"
+    },
+    {
+      "name": "Colador Tamiz de Malla Fina de Acero Inoxidable",
+      "badge": "Imprescindible antigrumos",
+      "bestFor": "Tamizar el matcha directamente sobre la leche tibia o la nata montada",
+      "category": "Utensilios de Repostería",
+      "originOrMaterial": "Acero inoxidable 304",
+      "gradeOrType": "Malla fina doble",
+      "weightOrCapacity": "Diámetro 7–10 cm",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "7 € – 12 €",
+      "keySpecs": [
+        "Malla ultrafina que rompe microgrumos electrostáticos",
+        "Mango largo estable sobre cazos y boles",
+        "Apto para lavavajillas sin oxidarse",
+        "Útil también para azúcar glas y cacao"
+      ],
+      "pros": [
+        "Evita motas verdes oscuras sin disolver en el helado",
+        "Muy económico y duradero",
+        "Limpieza instantánea"
+      ],
+      "cons": [
+        "Requiere ayudar suavemente con una cucharita si el matcha está húmedo"
+      ],
+      "analysis": "El peor enemigo visual y táctil del helado de matcha casero son las motas de polvo seco atrapadas en la grasa fría de la nata. Tamizar los 12–15 gramos de té a través de un colador de malla fina justo antes de hidratarlo garantiza una crema lisa, homogénea y de color uniforme desde el primer hasta el último servicio.",
+      "queryES": "tamiz colador malla fina acero inoxidable matcha",
+      "queryUS": "fine mesh stainless steel strainer matcha"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-grado-en-helado",
+      "heading": "Qué matcha elegir y por qué la grasa cambia el sabor",
+      "paragraphs": [
+        "El frío reduce drásticamente nuestra percepción de los sabores dulces y aromáticos, mientras que la grasa láctea recubre las papilas gustativas. Por eso, si añades apenas una cucharadita de matcha a medio litro de nata, tu helado sabrá únicamente a crema dulce con un ligero tono verde pálido.",
+        "La proporción real de heladería japonesa oscila entre 12 y 15 gramos de matcha japonés por cada 500 ml de base líquida. Utiliza un grado culinario premium o un latte-grade de primera/segunda cosecha: tiene el amargor justo para equilibrar el azúcar y mantiene un verde brillante sin virar a marrón grisáceo."
+      ]
+    },
+    {
+      "id": "comparativa-metodos-con-y-sin-heladera",
+      "heading": "Comparativa: método tradicional con heladera vs método rápido sin máquina",
+      "paragraphs": [
+        "Ambos métodos ofrecen resultados excelentes, pero responden a prioridades distintas en cocina: textura de heladería artesanal frente a rapidez absoluta sin cacharros extra."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre las dos recetas de helado de matcha",
+        "headers": [
+          "Criterio",
+          "Método 1: Crema inglesa (Con heladera)",
+          "Método 2: 3 ingredientes (Sin heladera)"
+        ],
+        "rows": [
+          [
+            "Ingredientes base",
+            "Nata 35 %, leche entera, 4 yemas, azúcar, matcha",
+            "Nata para montar 35 %, leche condensada, matcha"
+          ],
+          [
+            "Tiempo activo",
+            "25 min + enfriado + mantecado",
+            "10 minutos"
+          ],
+          [
+            "Textura final",
+            "Densa, sedosa, menos dulce",
+            "Muy cremosa y aireada, más dulce"
+          ],
+          [
+            "Cristalización",
+            "Mínima gracias al mantecado continuo",
+            "Muy baja gracias al azúcar invertido de la leche condensada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "receta-tradicional-con-heladera",
+      "heading": "Método 1: Helado de crema inglesa japonesa (Con heladera)",
+      "paragraphs": [
+        "Para unos 650 ml de helado necesitas: 300 ml de nata líquida para montar (mínimo 35 % MG), 200 ml de leche entera, 4 yemas de huevo M, 95 g de azúcar blanco, 1 pizca de sal y 14 g de té matcha tamizado.",
+        "Mezcla el matcha tamizado con 50 ml de la leche tibia (a unos 60 °C) usando un batidor hasta formar una pasta lisa sin grumos. Aparte, calienta el resto de la leche con la nata hasta que humee sin hervir. Bate las yemas con el azúcar, vierte poco a poco el lácteo caliente removiendo y devuelve al fuego suave hasta alcanzar 82–84 °C (cuando nape la cuchara). Retira del fuego, integra la pasta de matcha con varillas y enfría en nevera al menos 6 horas antes de mantecar en tu heladera durante 25–30 minutos."
+      ],
+      "callout": {
+        "label": "Truco cromático de chef",
+        "text": "Nunca hiervas el matcha dentro de la crema inglesa. Añadir la pasta de té una vez retirada la crema del fuego protege la clorofila y conserva el verde brillante."
+      }
+    },
+    {
+      "id": "receta-rapida-sin-heladera",
+      "heading": "Método 2: Helado cremoso sin heladera en 10 minutos (3 ingredientes)",
+      "paragraphs": [
+        "Si no tienes heladera, esta fórmula evita los cristales de hielo sin necesidad de sacar el táper cada hora para removerlo. Necesitas: 400 ml de nata para montar muy fría (35 % MG), 200 g de leche condensada fría y 12–14 g de matcha tamizado.",
+        "Disuelve primero el matcha tamizado en 3 cucharadas de la propia leche condensada (o en 20 ml de leche tibia y deja enfriar) hasta lograr una crema verde uniforme. Monta la nata bien fría en un bol amplio hasta obtener picos suaves —sin pasarte para no cortarla en mantequilla— e incorpora el resto de la leche condensada y la mezcla de matcha con movimientos envolventes. Congela en un recipiente hermético al menos 6 horas cubierto con papel film a piel."
+      ],
+      "bullets": [
+        "Enfría el bol y las varillas 15 minutos en el congelador antes de montar la nata.",
+        "Añade una pizca mínima de sal fina para realzar el umami del té verde.",
+        "Saca el recipiente 8 minutos antes de servir para bolear con facilidad."
+      ]
+    },
+    {
+      "id": "conservacion-y-maridajes",
+      "heading": "Conservación sin escarcha y mejores acompañamientos",
+      "paragraphs": [
+        "El helado casero sin estabilizantes industriales tiende a endurecerse tras varios días a -18 °C. Guárdalo siempre en un recipiente plano con tapa hermética y presiona un trozo de papel vegetal o film sobre la superficie tras cada uso para bloquear el aire húmedo.",
+        "En Japón suele servirse acompañado de azuki (judía roja dulce), sésamo negro tostado, mochi suave o fruta fresca ácida como fresas y frambuesas que contrastan con la untuosidad de la crema."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi helado de matcha quedó de color verde apagado o amarronado?",
+      "answer": "Suele ocurrir por dos razones: usar matcha oxidado o de origen chino de baja calidad, o añadir el polvo mientras la crema inglesa está hirviendo por encima de 90 °C, lo que degrada la clorofila."
+    },
+    {
+      "question": "¿Puedo hacer versión vegana sin lácteos?",
+      "answer": "Sí, sustituyendo la nata por la parte sólida de dos latas de leche de coco refrigeradas toda la noche y endulzando con 120 g de sirope de agave o leche condensada de coco."
+    },
+    {
+      "question": "¿Cuánto tiempo aguanta el helado casero de matcha en el congelador?",
+      "answer": "Su punto óptimo de textura y frescura aromática dura entre 10 y 14 días bien tapado. A partir de la tercera semana pierde intensidad vegetal y absorbe olores del congelador."
+    },
+    {
+      "question": "¿Se puede usar matcha ceremonial en lugar de culinario?",
+      "answer": "Sí, el color será aún más brillante y el sabor más dulce y redondo, aunque el coste por ración subirá bastante frente a un buen grado culinario japonés."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

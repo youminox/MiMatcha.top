@@ -1,0 +1,200 @@
+{
+  "id": 197,
+  "slug": "mille-crepes-de-matcha-tarta-mil-hojas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Tarta Mille Crêpes de Matcha: 20 Capas Finas Paso a Paso",
+  "metaDescription": "Guía completa para hacer crepes ultrafinos de matcha sin rasgarse, montados con crema diplomática ligera estilo Lady M.",
+  "primaryKeyword": "tarta mille crepes de matcha receta",
+  "secondaryKeywords": [
+    "tarta mille crepes de matcha receta guia",
+    "te matcha japones tarta mille crepes",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver tarta mille crepes de matcha receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Culinario Premium o Grado Latte",
+    "waterTemp": "Leche tibia 45 °C (masa)",
+    "gramsPerCup": "18 g total / 8–10 porciones",
+    "costPerCup": "~1,60 € por porción"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tarta Mille Crêpes de matcha (famosa por pastelerías como Lady M) consiste en apilar de 18 a 22 crepes ultrafinos de té verde intercalados con capas delgadas de crema diplomática (crema pastelera ligera mezclada con nata montada). Para que los crepes queden flexibles sin rasgarse ni resecarse en los bordes, es imprescindible tamizar el matcha con la harina, reposar la masa en nevera al menos 1 hora y cocer cada crepe a fuego medio-bajo solo 45 segundos por la primera cara y 15 por la segunda.",
+  "products": [
+    {
+      "name": "Matcha & CO Té Matcha Culinario / Grado Latte (100 g)",
+      "badge": "Color vivo en crema y masa",
+      "bestFor": "Hornear o cocer crepes sin que el verde se torne marrón y mantener sabor intenso en la crema",
+      "category": "Matcha Culinario / Repostería",
+      "originOrMaterial": "Japón (cultivo seleccionado para repostería)",
+      "gradeOrType": "Culinario Premium",
+      "weightOrCapacity": "100 g",
+      "costPerCupEstimate": "~0,50 € / porción de tarta",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "100 gramos suficientes para varias tartas y bebidas",
+        "Buen nivel de clorofila que resiste el calor breve de la sartén",
+        "Sabor firme que equilibra el dulzor de la crema diplomática",
+        "Envase hermético opaco para guardar el sobrante"
+      ],
+      "pros": [
+        "Excelente color verde pastel tanto en la masa como en la crema",
+        "No desperdicia el coste de un ceremonial de primera cosecha",
+        "Se disuelve fácil si se tamiza junto a la harina y el azúcar"
+      ],
+      "cons": [
+        "No recomendado para tomar solo con agua en usucha",
+        "Requiere tamizado doble si lleva tiempo abierto"
+      ],
+      "analysis": "En una Mille Crêpes necesitas unos 18 gramos de matcha repartidos entre los crepes, la crema y el espolvoreado final. Usar un ceremonial de 40 € los 30 gramos dispararía el coste de la tarta sin mejorar el resultado, porque la mantequilla, el huevo y la nata suavizan los matices sutiles. Un buen culinario japonés como Matcha & CO o Jade Leaf ofrece el equilibrio ideal: color verde brillante en la masa y carácter vegetal limpio frente a la crema.",
+      "queryES": "Matcha & CO te matcha culinario 100g",
+      "queryUS": "Jade Leaf culinary matcha 100g"
+    },
+    {
+      "name": "Sartén Crepera Antiadherente de 20–22 cm",
+      "badge": "Clave para capas idénticas",
+      "bestFor": "Conseguir 20 crepes finos y circulares del mismo diámetro sin que se peguen",
+      "category": "Utensilios de Repostería",
+      "originOrMaterial": "Aluminio forjado con antiadherente libre de PFOA",
+      "gradeOrType": "Crepera baja de 20–22 cm",
+      "weightOrCapacity": "20–22 cm de diámetro",
+      "costPerCupEstimate": "Reutilizable (~18–25 €)",
+      "priceRange": "16 € – 28 €",
+      "keySpecs": [
+        "Bordes muy bajos que permiten voltear el crepe sin romperlo",
+        "Diámetro compacto (20–22 cm) para que la tarta gane altura",
+        "Distribución térmica uniforme sin puntos calientes que doren el matcha",
+        "Compatible con inducción y gas"
+      ],
+      "pros": [
+        "Evita bordes tostados marrones que afean el corte de 20 capas",
+        "Permite despegar crepes papel-fino con una espátula plana",
+        "Tamaño perfecto para 8–10 porciones elegantes"
+      ],
+      "cons": [
+        "Las creperas de 28 cm hacen tartas demasiado bajas y anchas con esta masa",
+        "No usar utensilios metálicos sobre el antiadherente"
+      ],
+      "analysis": "El éxito visual de una Mille Crêpes depende de que todas las capas tengan el mismo diámetro y un color verde limpio sin manchas oscuras de sartén quemada. Una crepera de 20 a 22 cm con buen antiadherente y bordes bajos permite repartir la masa en círculos perfectos, despegar cada disco de un tirón suave y apilar una tarta alta y estilizada.",
+      "queryES": "sarten crepera antiadherente 20cm induccion",
+      "queryUS": "8 inch nonstick crepe pan"
+    }
+  ],
+  "sections": [
+    {
+      "id": "proporciones-exactas-masa-y-crema",
+      "heading": "Ingredientes exactos para una tarta de 20 cm (20 capas)",
+      "paragraphs": [
+        "Para lograr una tarta de altura vistosa con 20 capas finas, necesitamos una masa fluida enriquecida con mantequilla noisette o derretida (aporta elasticidad) y una crema diplomática ligera que mantenga su estructura al cortar sin resultar pesada como una crema de mantequilla americana."
+      ],
+      "table": {
+        "caption": "Fórmula completa de masa de crepes y crema diplomática de matcha",
+        "headers": [
+          "Parte de la tarta",
+          "Ingredientes exactos",
+          "Detalle técnico"
+        ],
+        "rows": [
+          [
+            "Masa de crepes (20–22 uds)",
+            "4 huevos M, 45 g azúcar, 180 g harina floja, 12 g matcha, 520 ml leche entera, 40 g mantequilla derretida, pizca sal",
+            "Colar y reposar mínimo 1 h en nevera"
+          ],
+          [
+            "Crema pastelera base",
+            "300 ml leche, 3 yemas, 65 g azúcar, 25 g maicena, 1 cdta vainilla",
+            "Enfriar a piel hasta 20 °C antes de mezclar"
+          ],
+          [
+            "Nata para aligerar (Diplomática)",
+            "400 ml nata para montar (35 % MG) fría + 30 g azúcar glas + 4 g matcha (opcional)",
+            "Montar a picos firmes pero sedosos"
+          ],
+          [
+            "Acabado final",
+            "3 g matcha tamizado justo al servir",
+            "Espolvorear tras el reposo en frío"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-masa-y-coccion-sin-dorar",
+      "heading": "Paso 1: Masa sin grumos y cocción verde (sin manchas tostadas)",
+      "paragraphs": [
+        "Tamiza juntos la harina de repostería y los 12 gramos de matcha en un bol grande. Añade el azúcar y la sal. Bate aparte los huevos con la leche tibia y la mantequilla derretida templada, y viértelo poco a poco sobre los secos batiendo con varillas hasta lograr una crema fluida. Pasa toda la masa por un colador fino y déjala reposar en nevera entre 1 y 2 horas para que la harina se hidrate y desaparezcan las burbujas.",
+        "Calienta la crepera de 20 cm a fuego medio-bajo y engrasa mínimamente con un papel mojado en aceite neutro solo para el primer crepe. Vierte unos 35 ml de masa (un cazo pequeño) girando la muñeca para cubrir el fondo muy fino. Cuece 40–45 segundos hasta que pierda el brillo superficial, dale la vuelta con cuidado y cuece solo 10–15 segundos más. Apila los crepes sobre un plato con papel de horno entre medias si están calientes y déjalos enfriar por completo."
+      ],
+      "callout": {
+        "label": "Regla térmica del color",
+        "text": "Si la sartén está demasiado fuerte, el azúcar de la masa caramelizará y volverá marrones los crepes de matcha. Mantén el fuego medio-bajo para que conserven su tono verde jade limpio."
+      }
+    },
+    {
+      "id": "crema-diplomatica-estable",
+      "heading": "Paso 2: Crema diplomática ligera que no se aplasta al cortar",
+      "paragraphs": [
+        "Prepara la crema pastelera calentando los 300 ml de leche; aparte mezcla yemas, azúcar y maicena, vierte la leche caliente, devuelve al cazo y cuece a fuego medio removiendo sin parar hasta que espese y burbujee 30 segundos. Tapa con film tocando la superficie y enfría completamente en nevera.",
+        "Cuando la pastelera esté fría, bátela 10 segundos con varillas para devolverle cremosidad. Monta los 400 ml de nata bien fría con los 30 g de azúcar glas (y 4 g de matcha si quieres crema verde en lugar de contraste blanco-verde) e intégrala en tres tandas con espátula sobre la pastelera."
+      ]
+    },
+    {
+      "id": "montaje-de-20-capas-y-reposo",
+      "heading": "Paso 3: Montaje uniforme y reposo en frío para un corte perfecto",
+      "paragraphs": [
+        "Si algunos crepes quedaron irregulares en el borde, puedes recortar toda la pila fría usando un aro o plato de 18–20 cm para obtener un cilindro impecable. Coloca un punto de crema en la base del plato para fijar el primer crepe.",
+        "Extiende una capa muy fina y homogénea de crema (aproximadamente 2 cucharadas rasas, unos 25–30 g por capa) con espátula acodada, llegando hasta el borde sin excederte para que la torre no resbale. Repite hasta completar las 20 capas, dejando el crepe más liso para coronar arriba sin crema. Refrigera un mínimo de 4 horas (ideal 8 horas) antes de tamizar los últimos gramos de matcha por encima."
+      ],
+      "bullets": [
+        "Usa capas finas de crema: demasiada crema hace que los crepes patinen al cortar.",
+        "Limpia el cuchillo de sierra o chef en agua caliente y sécalo entre cada corte.",
+        "Espolvorea el matcha superior solo minutos antes de servir para evitar humedad."
+      ]
+    },
+    {
+      "id": "conservacion-y-variantes",
+      "heading": "Conservación en nevera y variante con fruta fresca",
+      "paragraphs": [
+        "Bien cubierta con campana o film sin tocar la superficie, la tarta Mille Crêpes aguanta 3 días en nevera manteniendo su textura tierna. Si quieres darle un giro fresco, puedes añadir láminas finísimas de fresa o pasta de judía roja dulce (anko) en dos capas intermedias."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se me rompen los crepes de matcha al darles la vuelta?",
+      "answer": "Suele ocurrir por tres razones: no dejaste reposar la masa 1 hora en nevera para que relaje el gluten, le faltó mantequilla derretida o intentaste voltear antes de que los bordes estuvieran cuajados."
+    },
+    {
+      "question": "¿Puedo hacer la tarta solo con nata montada en lugar de crema diplomática?",
+      "answer": "Sí, pero la crema diplomática (pastelera + nata) es mucho más estable, no suelta suero tras 12 horas en nevera y aporta ese sabor sedoso a vainilla típico de Lady M."
+    },
+    {
+      "question": "¿Se puede usar matcha ceremonial en lugar de culinario para esta tarta?",
+      "answer": "Se puede y queda deliciosa, pero el calor de la sartén y la grasa láctea atenúan sus matices más caros. Un culinario japonés de buena calidad verde vivo ofrece prácticamente el mismo resultado visual y aromático por la mitad de coste."
+    },
+    {
+      "question": "¿Cuántos crepes salen exactamente con esta masa?",
+      "answer": "En una crepera de 20 cm usando unos 35 ml de masa por unidad salen entre 20 y 22 crepes, lo que da margen por si el primero de prueba sale irregular."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

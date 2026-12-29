@@ -1,0 +1,285 @@
+{
+  "id": 233,
+  "slug": "botellas-shaker-cocteleras-matcha-frio",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "espumadores-electricos-matcha",
+  "title": "Botellas Shaker y Cocteleras para Matcha en Frío",
+  "metaDescription": "La solución de 15 segundos para preparar iced matcha en el gimnasio, coche u oficina sin electricidad ni batidor: modelos con rejilla anti-grumos en Amazon.",
+  "primaryKeyword": "botella shaker coctelera te matcha frio",
+  "secondaryKeywords": [
+    "botella shaker coctelera te matcha frio amazon",
+    "matcha & co shaker",
+    "espumadores electricos matcha"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar botella shaker coctelera te matcha frio con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Matcha & CO Shaker",
+    "BlenderBottle Strada Tritan",
+    "Jade Leaf Matcha Shaker"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Tritan / Acero Inoxidable",
+    "grade": "Preparación Matcha en Frío",
+    "waterTemp": "4–20 °C (agua o leche fría)",
+    "gramsPerCup": "2 g / 300–450 ml",
+    "costPerCup": "Botella reutilizable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las botellas shaker con rejilla o bola mezcladora son el método más rápido y limpio para preparar té matcha en frío fuera de casa sin electricidad ni batidor de bambú. En apenas quince segundos de agitado rompen los grumos electrostáticos del polvo japonés directamente en agua fría o leche vegetal. Modelos como el Matcha & CO Shaker compacto, BlenderBottle Strada Tritan y Jade Leaf Matcha Shaker destacan en Amazon por su estanqueidad y facilidad de limpieza.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores botellas shaker para preparar té matcha en frío",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Sistema anti-grumos",
+      "Material",
+      "Uso ideal",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Matcha & CO Shaker",
+        "400 ml",
+        "Rejilla cónica integrada",
+        "Plástico libre de BPA",
+        "Iced matcha diario en oficina y viaje",
+        "14 € – 18 €"
+      ],
+      [
+        "BlenderBottle Strada Tritan",
+        "700 ml",
+        "Bola BlenderBall acero 316",
+        "Tritan anti-olores",
+        "Gimnasio, hidratación larga y proteína",
+        "16 € – 24 €"
+      ],
+      [
+        "Jade Leaf Matcha Shaker",
+        "415 ml (14 oz)",
+        "Agitador interno de rejilla",
+        "Tritan transparente libre de BPA",
+        "Iced matcha latte y recetas con hielo",
+        "15 € – 20 €"
+      ],
+      [
+        "BlenderBottle Strada Insulated",
+        "710 ml",
+        "Bola BlenderBall acero 316",
+        "Acero inoxidable doble pared",
+        "Mantener el matcha helado 12+ horas",
+        "28 € – 35 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Matcha & CO Shaker (Botella Mezcladora 400 ml)",
+      "badge": "Más compacto y específico",
+      "bestFor": "Preparar raciones individuales de matcha frío en la oficina o el coche",
+      "category": "Cocteleras para Matcha",
+      "originOrMaterial": "Polipropileno alimentario libre de BPA",
+      "gradeOrType": "Shaker específico con rejilla fija",
+      "weightOrCapacity": "400 ml",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "14 € – 18 €",
+      "keySpecs": [
+        "Tamaño contenido de 400 ml perfecto para una toma de 2 g",
+        "Rejilla interna que rompe grumos sin hacer ruido metálico",
+        "Tapón de rosca ancho con cierre seguro para mochila",
+        "Escala medidora lateral para controlar ml exactos"
+      ],
+      "pros": [
+        "Mucho más discreto y manejable que un shaker gigante de gimnasio",
+        "No suena el tintineo de bola metálica al agitar en la oficina",
+        "Fácil de desmontar y lavar en segundos bajo el grifo"
+      ],
+      "cons": [
+        "No tiene aislamiento térmico de doble pared",
+        "Capacidad justa si quieres añadir mucha fruta o proteína"
+      ],
+      "analysis": "La mayoría de cocteleras deportivas están sobredimensionadas para un simple té frío de 300 ml. El shaker de Matcha & CO acierta de lleno en el formato: 400 ml de capacidad real, cuerpo estrecho que cabe en cualquier portavasos de coche y una rejilla interna de plástico que fragmenta el polvo fino en diez segundos sin el clásico ruido metálico de los agitadores con bola. Si buscas un recipiente ligero para llevar tu dosis de té verde japonés a la mesa de trabajo o de viaje sin complicarte con chasen ni pilas, es la compra más práctica y económica.",
+      "queryES": "Matcha & CO shaker botella mezcladora",
+      "queryUS": "Matcha & CO shaker bottle"
+    },
+    {
+      "name": "BlenderBottle Strada Tritan (700 ml)",
+      "badge": "Mejor cierre y resistencia",
+      "bestFor": "Deportistas que combinan matcha con electrolitos o batidos proteicos",
+      "category": "Shakers Deportivos de Alta Gama",
+      "originOrMaterial": "Tritan resistente a manchas y olores",
+      "gradeOrType": "Shaker con bola BlenderBall quirúrgica",
+      "weightOrCapacity": "700 ml (24 oz)",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "16 € – 24 €",
+      "keySpecs": [
+        "Bola espiral de acero inoxidable 316 de grado quirúrgico",
+        "Tapa con botón de bloqueo deslizante a prueba de aperturas accidentales",
+        "Cuerpo en Tritan cristalino que no absorbe olores",
+        "Base redondeada que impide que el polvo se quede en esquinas"
+      ],
+      "pros": [
+        "La bola metálica disuelve incluso matcha sin tamizar en leche fría densa",
+        "Cierre hermético superior con bloqueo físico en el asa",
+        "El Tritan no amarillea ni retiene el olor a leche vegetal"
+      ],
+      "cons": [
+        "Tamaño grande si solo quieres preparar un vaso corto de matcha",
+        "Hace ruido al agitar por la bola de acero en su interior"
+      ],
+      "analysis": "Cuando un shaker pasa horas dentro de una mochila de entrenamiento junto al ordenador o la ropa, la estanqueidad de la tapa es innegociable. La serie Strada de BlenderBottle incorpora un botón con seguro deslizante que evita cualquier fuga accidental y sustituye el plástico común por Tritan, un copoliéster que no retiene olores tras usar leche de avena o proteína. Su icónica bola de acero inoxidable aporta una fuerza de cizallamiento superior a las rejillas planas, deshaciendo los grumos más rebeldes del matcha frío en apenas doce sacudidas.",
+      "queryES": "BlenderBottle Strada Tritan 700ml",
+      "queryUS": "BlenderBottle Strada Tritan 24oz"
+    },
+    {
+      "name": "Jade Leaf Matcha Shaker (14 oz / 415 ml)",
+      "badge": "Diseño pensado para iced latte",
+      "bestFor": "Preparar iced matcha latte en casa o fuera con estética minimalista",
+      "category": "Cocteleras para Matcha",
+      "originOrMaterial": "Tritan transparente libre de BPA",
+      "gradeOrType": "Shaker con disco agitador interno",
+      "weightOrCapacity": "415 ml (14 oz)",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "15 € – 20 €",
+      "keySpecs": [
+        "Disco mezclador interno diseñado específicamente para polvo de matcha",
+        "Boca ancha para introducir cubitos de hielo grandes",
+        "Cuerpo transparente para ver la intensidad del color verde",
+        "Apto para lavavajillas en bandeja superior"
+      ],
+      "pros": [
+        "Mezcla homogénea sin astillar el hielo en exceso",
+        "Estética limpia y transparente muy cuidada",
+        "Volumen equilibrado para 2 g de matcha con leche fría y hielo"
+      ],
+      "cons": [
+        "Disponibilidad algo menor en Amazon España frente a Amazon US",
+        "Tampoco mantiene el frío tantas horas como un termo de acero"
+      ],
+      "analysis": "Jade Leaf ha diseñado un shaker intermedio entre la botella deportiva y el vaso de cafetería. Con 415 ml de capacidad y cuerpo transparente de Tritan, permite ver exactamente el punto de disolución del té verde antes de añadir la leche o el hielo. Su rejilla interna trabaja de forma silenciosa y eficaz, convirtiéndose en una alternativa muy atractiva para quienes preparan iced matcha latte a diario en casa pero prefieren la rapidez de agitar y servir frente a sacar el chasen.",
+      "queryES": "Jade Leaf Matcha Shaker botella",
+      "queryUS": "Jade Leaf Matcha Shaker bottle"
+    },
+    {
+      "name": "BlenderBottle Strada Insulated (Acero Inoxidable 710 ml)",
+      "badge": "Máxima conservación del frío",
+      "bestFor": "Llevar iced matcha helado todo el día en verano o viajes largos",
+      "category": "Shakers Térmicos de Acero",
+      "originOrMaterial": "Acero inoxidable doble pared al vacío",
+      "gradeOrType": "Shaker térmico aislado",
+      "weightOrCapacity": "710 ml (24 oz)",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "28 € – 35 €",
+      "keySpecs": [
+        "Aislamiento al vacío que conserva bebidas frías hasta 24 horas",
+        "Sin condensación exterior sobre la mesa o dentro del bolso",
+        "Bola BlenderBall de acero incluida",
+        "Tapa con seguro anti-derrames"
+      ],
+      "pros": [
+        "Mantiene el hielo intacto toda la jornada laboral",
+        "Bloquea la luz UV que oxida el matcha en botellas transparentes",
+        "Construcción muy duradera resistente a caídas"
+      ],
+      "cons": [
+        "No apto para líquidos calientes ni bebidas con gas al agitar",
+        "Pesa más en vacío que los modelos de Tritan"
+      ],
+      "analysis": "Si preparas tu matcha frío por la mañana para ir bebiéndolo a sorbos durante todo el día, una botella transparente deja pasar la luz solar y calienta la bebida en menos de una hora. La versión térmica de acero inoxidable del BlenderBottle Strada resuelve ambos problemas de golpe: su doble pared al vacío mantiene el agua y el hielo helados hasta la tarde, y la opacidad total del acero protege la clorofila y los antioxidantes del té frente a la degradación lumínica.",
+      "queryES": "BlenderBottle Strada acero inoxidable",
+      "queryUS": "BlenderBottle Strada stainless steel 24oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-funciona-el-shaker-para-matcha-frio",
+      "heading": "Por qué una coctelera disuelve el matcha frío mejor que una cuchara",
+      "paragraphs": [
+        "El té matcha no es soluble en agua como el café instantáneo: es un polvo fino en suspensión mecánica. Si intentas removerlo con una cuchara dentro de un vaso de agua fría, la tensión superficial forma grumos flotantes imposibles de deshacer.",
+        "Al agitarlo dentro de un shaker cerrado con rejilla o bola metálica, la turbulencia obliga a las partículas de 5–10 micras a separarse y rodearse de líquido de manera uniforme en menos de quince segundos."
+      ]
+    },
+    {
+      "id": "regla-de-oro-agua-caliente-nunca-en-shaker",
+      "heading": "Seguridad básica: nunca agites agua caliente en una botella cerrada",
+      "paragraphs": [
+        "Este punto es fundamental para evitar accidentes. Al agitar agua caliente (a 75–80 °C) dentro de un recipiente hermético, el vapor aumenta la presión interior al instante y puede hacer saltar la tapa proyectando líquido caliente.",
+        "Utiliza los shakers exclusivamente con agua fría, agua del tiempo o leche fría de nevera. Si quieres preparar primero una base concentrada tibia, bátela en un vaso abierto o deja templar el agua por debajo de 35 °C antes de cerrar la coctelera."
+      ],
+      "callout": {
+        "label": "Orden correcto para cero grumos en el shaker",
+        "text": "1) Echa primero 150 ml de líquido frío sin hielo. 2) Añade los 2 g de matcha. 3) Agita 10–15 segundos. 4) Abre, incorpora los cubitos de hielo y el resto de agua o leche. Así el hielo no bloquea la bola ni atrapa polvo seco."
+      }
+    },
+    {
+      "id": "rejilla-fija-vs-bola-metalica-cual-elegir",
+      "heading": "Rejilla plástica fija frente a bola BlenderBall de acero",
+      "paragraphs": [
+        "Las rejillas fijas (como la de Matcha & CO o Jade Leaf) tienen la ventaja de ser silenciosas y no suponer piezas sueltas que perder en el fregadero. Funcionan muy bien con agua fría y leches ligeras.",
+        "Las bolas de acero inoxidable (BlenderBall) aportan mayor impacto mecánico y atraviesan líquidos más viscosos, como leche entera fría, yogur líquido o mezclas con colágeno y proteína en polvo."
+      ],
+      "bullets": [
+        "Elige rejilla fija si preparas solo agua con matcha o iced latte ligero en la oficina.",
+        "Elige bola metálica si añades proteína, colágeno o leche vegetal espesa sin tamizar el té."
+      ]
+    },
+    {
+      "id": "materiales-tritan-vs-pp-vs-acero-inoxidable",
+      "heading": "Tritan, polipropileno o acero inoxidable: qué material dura más sin olores",
+      "paragraphs": [
+        "El polipropileno económico cumple bien con agua sola, pero si preparas matcha latte con leche cada día acaba absorbiendo un ligero olor rancio tras varios meses si no se lava al momento.",
+        "El Tritan ofrece transparencia cristalina con mucha mayor resistencia a olores y manchas verdes, mientras que el acero inoxidable de doble pared añade aislamiento térmico y protección total frente a la luz."
+      ]
+    },
+    {
+      "id": "limpieza-y-mantenimiento-para-que-no-decente",
+      "heading": "Cómo evitar que el matcha se asiente en el fondo y mantener el shaker impecable",
+      "paragraphs": [
+        "Incluso perfectamente agitado, el polvo de matcha tiende a depositarse en la base pasados cinco o diez minutos por pura gravedad. Con un shaker es tan simple como darle dos sacudidas suaves antes de cada trago largo.",
+        "Al terminar la bebida, aclara la botella y la junta de goma de la tapa con agua tibia cuanto antes; si dejas restos de leche vegetal o matcha secos durante horas en la mochila, costará mucho más eliminar el olor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué shaker para matcha elegir según tu rutina",
+    "paragraphs": [
+      "Si buscas algo ligero, silencioso y del tamaño justo para una taza de iced matcha en la oficina o en casa, el Matcha & CO Shaker de 400 ml (o el Jade Leaf de 415 ml) es la opción más cómoda y económica.",
+      "Si entrenas a diario, mezclas el té con suplementos o necesitas llevar la bebida fría muchas horas en la mochila sin riesgo de fugas, invierte en un BlenderBottle Strada en Tritan o en su versión térmica de acero inoxidable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se pierde calidad o espuma al usar un shaker en vez de un chasen de bambú?",
+      "answer": "Para bebidas frías con hielo, el shaker consigue una dispersión excelente e incluso genera una capa de espuma abundante al agitar. El chasen sigue siendo superior únicamente para el ritual caliente tradicional (usucha)."
+    },
+    {
+      "question": "¿Hace falta tamizar el matcha antes de echarlo al shaker?",
+      "answer": "No es obligatorio si agitas primero el polvo con poco líquido frío y sin hielo; la rejilla o bola rompe los grumos estáticos sin problema."
+    },
+    {
+      "question": "¿Puedo preparar matcha latte con leche vegetal directamente en el shaker?",
+      "answer": "Sí, funciona genial. Pon primero 100 ml de leche fría de avena o almendra, añade el matcha, agita 15 segundos y termina de llenar con hielo y el resto de leche."
+    },
+    {
+      "question": "¿Los shakers de plástico se tiñen de verde con el tiempo?",
+      "answer": "Los de polipropileno básico pueden coger un ligero tono verdoso tras meses de uso intenso; los de Tritan o acero inoxidable resisten mucho mejor las manchas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-espumadores-electricos-matcha",
+    "mejores-jarras-espumadoras-leche-matcha-latte",
+    "subminimal-nanofoamer-lithium-espumador-matcha",
+    "zulay-kitchen-milk-boss-espumador-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": 128,
+  "slug": "como-calcular-dosis-matcha-en-reposteria",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "matcha-latte-culinario",
+  "title": "Proporción de Té Matcha en Recetas de Repostería (Por Harina)",
+  "metaDescription": "Regla práctica del 2% al 5% sobre el peso de la harina para lograr bizcochos, galletas y cremas equilibradas sin amargor.",
+  "primaryKeyword": "proporcion matcha en recetas reposteria",
+  "secondaryKeywords": [
+    "proporcion matcha en recetas reposteria guia",
+    "te matcha japones proporcion matcha en",
+    "matcha latte culinario"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver proporcion matcha en recetas reposteria con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Nishio (Japón)",
+    "grade": "Culinario Premium / Repostería",
+    "waterTemp": "Horneado 160–175 °C",
+    "gramsPerCup": "2 % – 5 % peso harina",
+    "costPerCup": "~0,25 € – 0,45 € / ración"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "5 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La proporción estándar de té matcha en repostería se sitúa entre el 2 % y el 5 % respecto al peso total de la harina (por cada 100 g de harina, añade de 2 g a 5 g de matcha). Un 2–3 % aporta un tono verde delicado y sabor equilibrado en bizcochos o magdalenas, mientras que un 4–5 % ofrece intensidad marcada ideal para cookies con chocolate blanco o masas con mucha mantequilla. Superar el 6 % vuelve la mezcla astringente y reseca la miga.",
+  "products": [
+    {
+      "name": "Jade Leaf Matcha Culinary Grade 100 g",
+      "badge": "Estándar en repostería",
+      "bestFor": "Hornear bizcochos, galletas y bizcochuelos con sabor limpio y color estable",
+      "category": "Matcha Culinario",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Grado Culinario Japonés Certificado",
+      "weightOrCapacity": "100 g (rinde unas 10–15 recetas)",
+      "costPerCupEstimate": "~0,22 € por gramo",
+      "priceRange": "20 € – 26 €",
+      "keySpecs": [
+        "Formulado específicamente para resistir temperaturas de horneado",
+        "Perfil ligeramente robusto que atraviesa azúcar y lácteos",
+        "Bolsa con cierre zip opaca de 100 gramos",
+        "Certificación ecológica y origen japonés verificado"
+      ],
+      "pros": [
+        "No desaparece tras 30 minutos de horno a 170 °C",
+        "Precio mucho más racional para hornear que un ceremonial caro",
+        "Buena solubilidad al tamizarse junto con la harina"
+      ],
+      "cons": [
+        "No está pensado para beber solo con agua caliente",
+        "Conviene tamizarlo dos veces si hay humedad en la cocina"
+      ],
+      "analysis": "En repostería no tiene sentido gastar un matcha ceremonial delicado porque el calor del horno destruye sus notas más sutiles. Jade Leaf Culinary Grade está mezclado pensando precisamente en masas ricas en mantequilla, huevo y azúcar: mantiene una carga clorofílica suficiente para teñir la miga de verde natural y aporta ese toque vegetal amargo que equilibra postres dulces como el tiramisú o las galletas de mantequilla sin disparar el coste por hornada.",
+      "queryES": "Jade Leaf Matcha Culinary Grade 100g",
+      "queryUS": "Jade Leaf Matcha Culinary Grade 100g"
+    },
+    {
+      "name": "Tamiz Fino de Acero Inoxidable 30–40 Mesh",
+      "badge": "Clave para evitar vetas",
+      "bestFor": "Integrar el matcha en la harina o en nata montada sin motas oscuras",
+      "category": "Utensilios de Repostería",
+      "originOrMaterial": "Acero inoxidable 304",
+      "gradeOrType": "Malla fina doble",
+      "weightOrCapacity": "Diámetro 8–10 cm",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "8 € – 14 €",
+      "keySpecs": [
+        "Malla tupida que deshace grumos electrostáticos del té",
+        "Mango largo estable sobre boles de amasado",
+        "Apto para lavavajillas",
+        "Útil también para azúcar glas y cacao puro"
+      ],
+      "pros": [
+        "Evita puntos amargos concentrados dentro del bizcocho",
+        "Acelera el reparto homogéneo del color verde en la masa",
+        "Dura años sin deformarse"
+      ],
+      "cons": [
+        "Requiere secarlo por completo antes de tamizar el siguiente lote"
+      ],
+      "analysis": "El polvo de matcha genera carga electrostática con facilidad y forma pequeñas bolitas compactas que no se deshacen con una varilla manual dentro de una masa densa. Pasar el té junto con la harina y la levadura química a través de un tamiz de malla fina garantiza que cada gramo se distribuya de manera uniforme. Así evitas encontrar motas verde oscuro de sabor amargo al cortar una porción de tarta.",
+      "queryES": "colador tamiz malla fina acero inoxidable matcha",
+      "queryUS": "fine mesh stainless steel sifter matcha"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-del-porcentaje-panadero",
+      "heading": "La regla del porcentaje panadero aplicada al té matcha",
+      "paragraphs": [
+        "En pastelería profesional las recetas se formulan en porcentajes tomando el peso total de la harina como el 100 %. Aplicar esta misma lógica al matcha elimina las adivinanzas con cucharaditas colmadas o rasas, ya que el volumen del polvo varía muchísimo según esté compactado o recién tamizado.",
+        "Como referencia base, el rango funcional va del 2 % al 5 %. Por debajo del 2 % el aroma queda tapado por el huevo, la vainilla o la mantequilla y el color se vuelve pálido; por encima del 6 % el té absorbe demasiada humedad de la masa, endurece la miga y deja un retrogusto seco y astringente."
+      ],
+      "bullets": [
+        "2 % (2 g por cada 100 g de harina): sabor suave, ideal para bizcochos esponjosos y tortitas.",
+        "3–4 % (3–4 g por cada 100 g de harina): equilibrio estándar para cookies, muffins y madeleines.",
+        "5 % (5 g por cada 100 g de harina): intensidad alta para masas con chocolate blanco o queso crema."
+      ]
+    },
+    {
+      "id": "tabla-equivalencias-por-receta",
+      "heading": "Tabla de dosis exactas según el tipo de postre",
+      "paragraphs": [
+        "No todas las preparaciones llevan harina como ingrediente principal. En cremas, mousses o glaseados el cálculo se traslada al peso total de lácteos o crema base."
+      ],
+      "table": {
+        "caption": "Proporciones recomendadas de matcha en las recetas más habituales",
+        "headers": [
+          "Preparación",
+          "Base de referencia",
+          "Dosis recomendada",
+          "Gramos orientativos"
+        ],
+        "rows": [
+          [
+            "Bizcocho / Pound cake",
+            "200 g de harina",
+            "2,5 % – 3,5 %",
+            "5 g – 7 g (2–3 cdtas)"
+          ],
+          [
+            "Cookies de mantequilla",
+            "250 g de harina",
+            "3,5 % – 4,5 %",
+            "9 g – 11 g"
+          ],
+          [
+            "Crema pastelera / Natillas",
+            "500 ml de leche",
+            "1,5 % – 2 % líquido",
+            "8 g – 10 g"
+          ],
+          [
+            "Nata montada / Mascarpone",
+            "250 g de crema",
+            "2 % – 3 % peso crema",
+            "5 g – 7,5 g"
+          ],
+          [
+            "Ganache de chocolate blanco",
+            "200 g de cobertura",
+            "3 % – 4 % peso chocolate",
+            "6 g – 8 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-incorporar-el-matcha-sin-grumos",
+      "heading": "Cómo incorporar el polvo en masas secas y bases líquidas",
+      "paragraphs": [
+        "En masas horneadas con harina (bizcochos, magdalenas, galletas), tamiza siempre el matcha junto con la harina, la sal y el impulsor dos veces en un bol seco antes de unirlo a los ingredientes húmedos. El almidón de la harina actúa como separador mecánico entre las partículas finas del té.",
+        "En preparaciones frías o sin harina —como nata montada, crema de queso para cheesecake o ganache—, nunca eches el polvo directamente sobre la grasa fría. Disuelve primero los gramos de matcha en 20 o 30 ml de leche tibia o nata líquida con un mini batidor hasta obtener una pasta lisa y sin grumos; después integra esa emulsión en el resto de la crema."
+      ],
+      "callout": {
+        "label": "Control de temperatura en el horno",
+        "text": "La clorofila del matcha se oxida hacia tonos marrones por encima de 180 °C. Hornea tus bizcochos a 160–170 °C y cubre el molde con papel de aluminio los últimos 10 minutos para conservar una corteza y una miga verde intenso."
+      }
+    },
+    {
+      "id": "ajuste-de-liquidos-y-azucar",
+      "heading": "Ajustes de hidratación y dulzor al adaptar recetas de vainilla",
+      "paragraphs": [
+        "Si adaptas una receta clásica de bizcocho de vainilla añadiendo 10 gramos de matcha, recuerda que el té en polvo se comporta de forma similar al cacao puro: absorbe agua y tiende a secar ligeramente la mezcla.",
+        "Para compensarlo, reduce exactamente 10 gramos de harina de la receta original (sustitución 1:1 en peso) o añade una cucharada extra de leche o yogur. Además, combina muy bien con notas grasas como mantequilla avellanada, almendra molida o chocolate blanco, que redondean su perfil vegetal."
+      ]
+    },
+    {
+      "id": "eleccion-del-grado-para-hornear",
+      "heading": "Qué grado de matcha conviene comprar para repostería",
+      "paragraphs": [
+        "Para horneados no compres latas ceremoniales de 30 gramos a más de 1 € el gramo: el calor prolongado anula los aminoácidos dulces y solo percibirás el fondo vegetal. Busca un grado culinario japonés auténtico (o grado latte de segunda cosecha) de tono verde vivo y molienda fina.",
+        "Evita los polvos verde pardo muy baratos sin origen especificado, ya que suelen ser té verde molido de baja calidad que deja un sabor áspero a heno incluso mezclado con azúcar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos tiene una cucharadita de té matcha?",
+      "answer": "Una cucharadita de postre rasa equivale aproximadamente a 2–2,5 gramos de matcha tamizado. Sin embargo, en repostería conviene pesar siempre con báscula digital porque el polvo apelmazado puede pesar casi el doble."
+    },
+    {
+      "question": "¿Por qué mi bizcocho de matcha salió marrón por fuera y grisáceo por dentro?",
+      "answer": "Suele ocurrir por hornear a más de 180 °C, por usar un polvo culinario ya oxidado o por añadir bicarbonato sódico en exceso, que altera el pH y oscurece la clorofila."
+    },
+    {
+      "question": "¿Puedo usar matcha ceremonial en una tarta fría sin horno?",
+      "answer": "Sí. En postres sin cocción como tiramisú de matcha, panna cotta o cheesecake frío, el calor no destruye los aromas y un matcha ceremonial diario ofrece un color espectacular y cero amargor."
+    },
+    {
+      "question": "¿Qué ingredientes combinan mejor con el matcha en pastelería?",
+      "answer": "Chocolate blanco, frambuesa, fresa, yuzu o limón, sésamo negro, almendra, coco y quesos cremosos como el mascarpone suavizan y realzan su perfil vegetal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-latte-culinario",
+    "mejores-te-matcha-con-colageno-funcionales",
+    "jade-leaf-matcha-culinary-grade-100g",
+    "encha-matcha-organico-grado-latte",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

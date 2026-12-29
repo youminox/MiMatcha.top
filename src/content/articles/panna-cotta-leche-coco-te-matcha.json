@@ -1,0 +1,198 @@
+{
+  "id": 300,
+  "slug": "panna-cotta-leche-coco-te-matcha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Panna Cotta Sedosa de Matcha y Leche de Coco (Sin Lactosa)",
+  "metaDescription": "Postre ligero con agar-agar o gelatina tradicional en dos capas blancas y verdes perfecto para cenas especiales.",
+  "primaryKeyword": "panna cotta de matcha receta",
+  "secondaryKeywords": [
+    "panna cotta de matcha receta guia",
+    "te matcha japones panna cotta de",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver panna cotta de matcha receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial Diario / Culinario Premium",
+    "waterTemp": "65–70 °C (integración matcha)",
+    "gramsPerCup": "6 g por 4 vasitos",
+    "costPerCup": "~0,95 € / vasito"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar una panna cotta sedosa de té matcha y leche de coco en dos capas sin grumos, utiliza leche de coco entera en lata (17–20 % grasa), cuaja primero la capa blanca con 2 g de agar-agar hervido 2 minutos (o 3 hojas de gelatina) y deja que enfríe 30 minutos en nevera antes de verter la capa verde templada, integrando los 6 gramos de matcha disueltos en 30 ml de agua tibia cuando la mezcla baje de 70 °C.",
+  "products": [
+    {
+      "name": "Naoki Matcha Superior Blend (40 g)",
+      "badge": "Color vibrante en postres fríos",
+      "bestFor": "Postres lácteos o de coco sin cocción donde el sabor y el color del matcha son protagonistas",
+      "category": "Matcha Ceremonial Blend",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Primera Cosecha Ceremonial",
+      "weightOrCapacity": "40 g",
+      "costPerCupEstimate": "~0,95 € por postre",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Color verde jade muy limpio que resalta junto al blanco del coco",
+        "Bajo amargor incluso con poco endulzante",
+        "Molienda fina fácil de emulsionar sin grumos",
+        "Lata o bolsa opaca resellable"
+      ],
+      "pros": [
+        "Da un tono verde pastel elegante en lugar de verde oliva apagado",
+        "Equilibra la untuosidad de la leche de coco sin resultar áspero",
+        "Excelente relación calidad-precio"
+      ],
+      "cons": [
+        "No conviene hervirlo dentro del cazo para no oxidar su aroma",
+        "Envase pequeño si preparas postres todas las semanas"
+      ],
+      "analysis": "En una panna cotta no hay horneado que tape los defectos del té: el matcha se come prácticamente en crudo mezclado con crema de coco. Por eso merece la pena dar el salto a un ceremonial de entrada como Naoki Superior Blend en lugar de usar un culinario básico amargo. Su dulzor natural y su brillo clorofílico convierten unos vasitos caseros en un postre de restaurante japonés.",
+      "queryES": "Naoki Matcha Superior Blend ceremonial",
+      "queryUS": "Naoki Matcha Superior Blend ceremonial"
+    },
+    {
+      "name": "Agar-Agar en Polvo Puro (Gelificante Vegetal 100 %)",
+      "badge": "Cuajado vegano preciso",
+      "bestFor": "Lograr una panna cotta sin lactosa ni gelatina animal que cuaje en 30 minutos",
+      "category": "Ingredientes de Repostería",
+      "originOrMaterial": "Alga roja (Gelidium)",
+      "gradeOrType": "Gelificante vegetal puro sin sabor",
+      "weightOrCapacity": "100 g",
+      "costPerCupEstimate": "~0,10 € / tanda",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Fuerza de gelificación alta: solo 2–2,5 g por 500 ml de líquido",
+        "Cuaja a temperatura ambiente sin esperar 6 horas",
+        "100 % vegano y sin olor ni sabor residual",
+        "Se disuelve hirviendo 2 minutos"
+      ],
+      "pros": [
+        "Permite hacer las dos capas de colores en menos de una hora total",
+        "Apto para dietas veganas y sin gluten",
+        "Un bote de 100 g rinde más de 40 postres"
+      ],
+      "cons": [
+        "Si te pasas de dosis queda quebradizo como gelatina dura en lugar de cremoso",
+        "Exige llegar a ebullición 2 minutos para activarse"
+      ],
+      "analysis": "El agar-agar es el aliado perfecto para esta panna cotta en dos capas porque gelifica rápido en cuanto baja de 38 °C, permitiéndote verter la segunda capa en media hora sin tener que esperar toda la noche como ocurre con la gelatina animal. La clave para que conserve textura temblorosa y sedosa es pesar exactamente 2 gramos para 500 ml de líquido y no pasarse.",
+      "queryES": "agar agar en polvo puro reposteria",
+      "queryUS": "pure agar agar powder vegan gelatin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "agar-agar-vs-gelatina-para-textura-sedosa",
+      "heading": "Agar-agar frente a gelatina tradicional: cómo evitar que quede dura",
+      "paragraphs": [
+        "Muchos rechazan el agar-agar en la panna cotta porque han probado versiones gomosas o quebradizas. Ese fallo ocurre casi siempre por usar cucharadas a ojo en lugar de báscula: el agar-agar tiene hasta ocho veces más fuerza gelificante que la cola de pescado.",
+        "Para obtener un temblor sedoso con cuchara, usa exactamente 2 gramos de agar-agar en polvo para 500 ml de líquido total (o 3 hojas de gelatina neutra hidratadas si prefieres la textura elástica clásica)."
+      ],
+      "table": {
+        "caption": "Comparativa de gelificantes para 500 ml de panna cotta de coco",
+        "headers": [
+          "Gelificante",
+          "Dosis para 500 ml",
+          "Activación",
+          "Tiempo entre capas",
+          "Textura final"
+        ],
+        "rows": [
+          [
+            "Agar-agar en polvo",
+            "2,0 g (raso)",
+            "Hervir 2 min",
+            "25 – 30 min en nevera",
+            "Firme pero sedosa (100 % vegana)"
+          ],
+          [
+            "Hojas de gelatina neutra",
+            "3 hojas (6 g)",
+            "Disolver a 60 °C (sin hervir)",
+            "90 – 120 min en nevera",
+            "Muy elástica y fundente en boca"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ingredientes-exactos-4-vasitos",
+      "heading": "Ingredientes para 4 vasitos de doble capa",
+      "paragraphs": [
+        "Asegúrate de usar leche de coco entera de lata (con un 17–20 % de grasa, agitada antes de abrir para unir crema y agua), nunca bebida de coco ligera de brik que resulta demasiado acuosa."
+      ],
+      "bullets": [
+        "400 ml de leche de coco entera de lata + 100 ml de bebida de almendra o avena (para aligerar).",
+        "45 g de azúcar blanco, sirope de arce claro o eritritol al gusto.",
+        "6 g de té matcha tamizado disueltos aparte en 30 ml de agua tibia a 70 °C.",
+        "2,0 g de agar-agar en polvo (o 3 hojas de gelatina) y unas gotas de extracto de vainilla."
+      ]
+    },
+    {
+      "id": "preparacion-dos-capas-sin-que-se-mezclen",
+      "heading": "Preparación paso a paso en dos capas limpias",
+      "paragraphs": [
+        "En un cazo, mezcla los 400 ml de leche de coco, los 100 ml de bebida vegetal, el endulzante, la vainilla y el agar-agar en polvo. Lleva a ebullición suave removiendo con varillas durante 2 minutos exactos para activar el gelificante.",
+        "Reparte exactamente la mitad de la mezcla blanca (250 ml) en cuatro vasitos de cristal (puedes inclinarlos ligeramente en una huevera para lograr un corte diagonal vistoso) y llévalos a la nevera 25–30 minutos hasta que cuajen al tacto."
+      ],
+      "callout": {
+        "label": "Cuándo añadir el matcha sin quemarlo",
+        "text": "Nunca hiervas el matcha dentro del cazo junto al agar-agar. Reserva la otra mitad de mezcla blanca en el cazo, deja que temple a unos 65 °C y entonces bate dentro la pasta de 6 g de matcha disuelta en 30 ml de agua tibia. Así el verde queda brillante y aromático."
+      }
+    },
+    {
+      "id": "vertido-de-la-capa-verde-y-cuajado-final",
+      "heading": "Cómo verter la capa verde sin perforar la base blanca",
+      "paragraphs": [
+        "Si la mitad reservada de mezcla con agar-agar empezó a espesar mientras esperabas los 30 minutos, caliéntala 20 segundos a fuego mínimo hasta que vuelva a estar fluida (sin pasar de 65 °C) antes de mezclar el matcha.",
+        "Vierte la crema verde despacio apoyando el chorro sobre el dorso de una cuchara encima de la capa blanca ya cuajada. Refrigera al menos 2 horas antes de servir."
+      ]
+    },
+    {
+      "id": "decoracion-y-conservacion",
+      "heading": "Acabado de restaurante y conservación en nevera",
+      "paragraphs": [
+        "Justo antes de llevar los vasitos a la mesa, espolvorea una pizca mínima de matcha tamizado por encima o coloca unas láminas de coco tostado y una frambuesa fresca, cuya acidez corta de maravilla la untuosidad del coco.",
+        "Tapados con film transparente en nevera se conservan perfectos hasta 3 días sin soltar agua ni perder su color."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer toda la panna cotta de un solo color verde en lugar de dos capas?",
+      "answer": "Sí, ahorras tiempo y queda igual de deliciosa: integra los 6 g de matcha disueltos en toda la mezcla cuando temple a 65 °C y reparte directamente en los cuatro vasitos."
+    },
+    {
+      "question": "¿Por qué me quedaron puntitos verdes oscuros en la capa de matcha?",
+      "answer": "Porque añadiste el polvo directo a la leche caliente sin tamizar ni pre-disolverlo en 30 ml de agua tibia. Disolverlo primero en pasta lisa elimina los grumos por completo."
+    },
+    {
+      "question": "¿Se puede desmoldar en plato o es mejor servirla en vasito?",
+      "answer": "Al usar agar-agar en dosis justa para que quede muy sedosa, es mucho más seguro y elegante servirla en vasito o copa transparente, donde además lucen las dos capas."
+    },
+    {
+      "question": "¿Con qué puedo sustituir el azúcar refinado?",
+      "answer": "Sirope de arce, miel suave o pasta de dátil triturada funcionan genial; ten en cuenta que el sirope de arce oscurece ligeramente el blanco puro de la capa de coco."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

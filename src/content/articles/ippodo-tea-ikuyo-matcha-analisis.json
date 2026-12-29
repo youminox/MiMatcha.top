@@ -1,0 +1,257 @@
+{
+  "id": 69,
+  "slug": "ippodo-tea-ikuyo-matcha-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "matcha-ceremonial-origenes",
+  "title": "Ippodo Tea Ikuyo-no-Mukashi: Análisis y Precio por Taza",
+  "metaDescription": "Analizamos Ippodo Ikuyo (30 g y bolsa 100 g): el equilibrio japonés para uso diario y matcha latte premium, con notas de cata y alternativas en Amazon.",
+  "primaryKeyword": "ippodo ikuyo matcha analisis",
+  "secondaryKeywords": [
+    "ippodo ikuyo matcha analisis amazon",
+    "ippodo tea ikuyo 30g/100g",
+    "matcha ceremonial origenes"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar ippodo ikuyo matcha analisis con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Ippodo Tea Ikuyo 30g/100g",
+    "Ippodo Tea Sayaka",
+    "Naoki Superior Blend"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Uji, Kioto (Japón)",
+    "grade": "Ceremonial Diario / Usucha & Latte",
+    "waterTemp": "75–80 °C",
+    "gramsPerCup": "2 g / 60–70 ml",
+    "costPerCup": "0,90 € – 1,35 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1703,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Ippodo Tea Ikuyo-no-Mukashi es el punto de equilibrio más inteligente dentro del catálogo de la histórica casa de Kioto: ofrece un perfil fresco, ligeramente astringente y con suficiente carácter para atravesar la leche sin perder el verde esmeralda de Uji. Su bolsa de 100 g reduce el coste por taza por debajo de 1,00 €, superando en consistencia a casi cualquier matcha comercial de Amazon.",
+  "comparisonTable": {
+    "caption": "Ippodo Tea Ikuyo (30 g vs 100 g) frente a sus principales rivales en Amazon",
+    "headers": [
+      "Producto",
+      "Formato",
+      "Origen",
+      "Coste / taza (2 g)",
+      "Uso ideal",
+      "Intensidad umami"
+    ],
+    "rows": [
+      [
+        "Ippodo Tea Ikuyo-no-Mukashi",
+        "Lata 30 g",
+        "Uji, Kioto",
+        "~1,35 €",
+        "Usucha diario y prueba inicial",
+        "Media-alta, toque vivaz"
+      ],
+      [
+        "Ippodo Tea Ikuyo-no-Mukashi",
+        "Bolsa 100 g",
+        "Uji, Kioto",
+        "~0,90 €",
+        "Matcha latte premium y consumo diario",
+        "Media-alta, toque vivaz"
+      ],
+      [
+        "Ippodo Tea Sayaka-no-Mukashi",
+        "Lata 40 g",
+        "Uji, Kioto",
+        "~1,85 €",
+        "Usucha puro y ocasiones especiales",
+        "Alta, muy cremosa"
+      ],
+      [
+        "Naoki Matcha Superior Blend",
+        "Lata / Bolsa 40 g",
+        "Uji y Kagoshima",
+        "~0,95 €",
+        "Alternativa versátil en Amazon",
+        "Media, notas suaves de nuez"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ippodo Tea Ikuyo-no-Mukashi (30 g / 100 g)",
+      "badge": "Producto Analizado",
+      "bestFor": "Quienes buscan autenticidad de Kioto para tomar a diario en usucha o latte",
+      "category": "Matcha Ceremonial Diario",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial clásico de intensidad media",
+      "weightOrCapacity": "30 g (lata) / 100 g (bolsa)",
+      "costPerCupEstimate": "0,90 € – 1,35 € / taza",
+      "priceRange": "20 € – 48 €",
+      "keySpecs": [
+        "Elaborado por Ippodo Tea Co. en Kioto desde 1717",
+        "Disponible en lata metálica de 30 g y recambio de 100 g",
+        "Sabor diseñado con ligero nervio para cortar la leche",
+        "Molienda fina tradicional en piedra de granito"
+      ],
+      "pros": [
+        "La bolsa de 100 g ofrece una de las mejores relaciones calidad-precio de Japón",
+        "Mantiene el aroma y el color incluso en matcha latte frío",
+        "Textura limpia y espuma rápida con chasen o espumador"
+      ],
+      "cons": [
+        "Presenta una astringencia sutil si se bebe solo con agua muy caliente",
+        "La bolsa de 100 g requiere trasvasarse a una lata hermética opaca"
+      ],
+      "analysis": "Ikuyo-no-Mukashi ocupa un lugar estratégico en Ippodo: por encima de los grados básicos y por debajo de Sayaka o Ummon. Precisamente ahí reside su atractivo. Mientras los matchas ultra-premium desaparecen al mezclarlos con 180 ml de leche de avena, Ikuyo conserva un punto firme y ligeramente astringente que estructura la bebida y deja un retrogusto limpio a té verde japonés. Solo con agua a 75 °C ofrece aroma fresco y espuma verde vivo. Para consumo diario, la bolsa de 100 g rebaja la taza por debajo del euro.",
+      "queryES": "Ippodo Tea Ikuyo matcha 30g 100g",
+      "queryUS": "Ippodo Tea Ikuyo matcha 30g 100g"
+    },
+    {
+      "name": "Ippodo Tea Sayaka-no-Mukashi",
+      "badge": "Hermano mayor más dulce",
+      "bestFor": "Beber solo con agua (usucha) sin nada de amargor",
+      "category": "Matcha Ceremonial Superior",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha Premium",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~1,85 € / taza",
+      "priceRange": "34 € – 42 €",
+      "keySpecs": [
+        "Mayor concentración de L-teanina y umami que Ikuyo",
+        "Lata de 40 g con cierre interior hermético",
+        "Apto para usucha sedoso y koicha suave",
+        "Mínima astringencia en boca"
+      ],
+      "pros": [
+        "Sensación mucho más cremosa y dulce al tomarlo solo",
+        "Final largo sin sequedad en el paladar",
+        "Aroma complejo que recuerda a crema fresca"
+      ],
+      "cons": [
+        "Cuesta casi el doble por gramo que Ikuyo 100 g",
+        "Se desperdician sus matices si lo usas en recetas con leche"
+      ],
+      "analysis": "La comparación entre Ikuyo y Sayaka define dos hábitos distintos. Sayaka-no-Mukashi es más redondo, dulce y untuoso batido únicamente con agua a 75 °C, con prácticamente cero amargor. Sin embargo, esa diferencia de precio solo compensa si eres purista del usucha sin añadidos. Si tu rutina incluye matcha latte caliente, iced matcha con leche de coco o batidos de mañana, Ikuyo es más económico y da mejor resultado en taza gracias a su mayor presencia vegetal.",
+      "queryES": "Ippodo Tea Sayaka matcha 40g",
+      "queryUS": "Ippodo Tea Sayaka matcha 40g"
+    },
+    {
+      "name": "Naoki Matcha Superior Blend",
+      "badge": "Alternativa directa en Amazon",
+      "bestFor": "Quienes buscan envío Prime estable y sabor suave sin notas amargas",
+      "category": "Matcha Ceremonial Blend",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~0,95 € / taza",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Mezcla de cultivares de Uji y Kagoshima",
+        "Disponibilidad continua en Amazon ES y US",
+        "Perfil bajo en astringencia",
+        "Testado en laboratorio frente a metales pesados"
+      ],
+      "pros": [
+        "Más fácil de conseguir con entrega al día siguiente que Ippodo",
+        "Sabor muy amable para quienes empiezan con el matcha sin azúcar",
+        "Precio contenido incluso en formato pequeño de 40 g"
+      ],
+      "cons": [
+        "Menor profundidad aromática que Ikuyo",
+        "Personalidad menos marcada en lattes con leches intensas"
+      ],
+      "analysis": "Cuando Ippodo Ikuyo se agota o sube por importadores, Naoki Superior Blend es el sustituto más lógico en la misma franja de precio. Su mezcla de Uji y Kagoshima ofrece un perfil algo más dulce y suave que Ikuyo, con menos nervio vegetal pero gran facilidad para gustar. En latte funciona bien, aunque con hielo abundante pierde algo más rápido la presencia de té. Gana por disponibilidad continua y envío rápido.",
+      "queryES": "Naoki Matcha Superior Blend ceremonial",
+      "queryUS": "Naoki Matcha Superior Blend ceremonial"
+    }
+  ],
+  "sections": [
+    {
+      "id": "perfil-organoleptico-ippodo-ikuyo",
+      "heading": "Notas de cata: a qué sabe realmente Ippodo Ikuyo",
+      "paragraphs": [
+        "En la clasificación oficial de Ippodo Tea, Ikuyo-no-Mukashi se define como un matcha de cuerpo medio, frescura marcada y un equilibrio deliberado entre dulzor umami y una astringencia ligera. No pretende ser un té de meditación ultra-dulce, sino un té cotidiano lleno de energía y carácter.",
+        "Al tamizarlo se observa un polvo fino de color verde esmeralda profundo, sin tonos amarillentos. En nariz destacan notas de hierba fresca, cacao verde y un sutil matiz marino. Al batirlo con 60 ml de agua a 75 °C forma una capa de microespuma uniforme y brillante; en boca entra limpio, deja una sensación vivaz en la lengua y limpia el paladar con un final seco muy agradable."
+      ],
+      "bullets": [
+        "Aroma en seco: vegetal fresco, crema ligera y hoja joven.",
+        "Textura en usucha: fluida, sedosa en el centro y algo más viva en el retrogusto.",
+        "Comportamiento en latte: conserva el color verde intenso y no queda sepultado por la leche."
+      ]
+    },
+    {
+      "id": "lata-30g-vs-bolsa-100g",
+      "heading": "Lata de 30 g frente a bolsa de 100 g: cuál te conviene comprar",
+      "paragraphs": [
+        "Ippodo comercializa Ikuyo en dos formatos principales que conviene diferenciar antes de hacer clic en Amazon. La lata metálica de 30 gramos rinde unas 15 tazas de 2 gramos y viene pensada para probar el té por primera vez o para quienes toman matcha dos o tres veces por semana. Su ventaja es el envase hermético rígido que protege el polvo desde el primer día.",
+        "La bolsa de 100 gramos (50 tazas) reduce drásticamente el precio por gramo, situando cada ración por debajo del euro si se compra a precio oficial. Sin embargo, solo tiene sentido si consumes matcha prácticamente a diario o lo compartes en casa, y siempre que dispongas de una lata opaca vacía donde trasvasar pequeñas porciones para no abrir toda la bolsa cada mañana."
+      ],
+      "callout": {
+        "label": "Consejo de conservación para el formato 100 g",
+        "text": "Divide la bolsa de 100 g al abrirla: pasa 30 g a tu lata de uso diario y sella el resto sacando el aire antes de guardarlo en un lugar oscuro y fresco (o en la nevera dentro de una bolsa hermética sin olores)."
+      }
+    },
+    {
+      "id": "como-preparar-ikuyo-usucha-y-latte",
+      "heading": "Cómo sacarle el máximo partido en usucha y en matcha latte",
+      "paragraphs": [
+        "La temperatura del agua cambia radicalmente la cara de Ikuyo. Si lo preparas solo con agua (usucha), mantén el agua entre 72 °C y 75 °C con 2 gramos de polvo tamizado y 65 ml de agua. A esa temperatura suavizas su punto astringente y potencias el dulzor natural de la hoja.",
+        "En cambio, si vas a preparar un matcha latte caliente o frío, puedes subir la dosis a 2,5 o 3 gramos con 50 ml de agua a 78 °C. Ese pequeño extra de temperatura extrae algo más de cuerpo y taninos que armonizan de maravilla con la grasa y el dulzor natural de la leche entera o la bebida de avena barista."
+      ]
+    },
+    {
+      "id": "donde-comprar-ippodo-ikuyo-sin-sobrecoste",
+      "heading": "Dónde comprarlo y cómo evitar precios inflados en Amazon",
+      "paragraphs": [
+        "Al ser una marca muy buscada por baristas y aficionados al té japonés, Ippodo sufre fluctuaciones frecuentes de stock en Amazon España y Estados Unidos. En ocasiones aparecen vendedores externos que duplican el precio oficial de la lata de 30 gramos aprovechando la falta de inventario.",
+        "Como referencia orientativa, no pagues más de 25–28 € por la lata de 30 g ni más de 48–55 € por la bolsa de 100 g. Comprueba siempre la fecha de consumo preferente: Ippodo suele marcar alrededor de seis meses desde el envasado en Kioto, por lo que recibir una lata con al menos 3–4 meses de margen garantiza que el té conserva toda su frescura."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Veredicto técnico: para quién es Ikuyo y quién debería evitarlo",
+      "paragraphs": [
+        "Ippodo Ikuyo-no-Mukashi es una compra sobresaliente si preparas matcha latte de nivel cafetería en casa y estás cansado de polvos culinarios apagados que saben a espinaca cocida. También encaja genial como matcha ceremonial diario si prefieres un perfil vivo y refrescante frente a tés excesivamente cremosos.",
+        "Por el contrario, si buscas tu primer contacto con el matcha solo con agua y eres muy sensible al más mínimo amargor, te resultará más placentero dar el salto directo a Ippodo Sayaka-no-Mukashi o a un blend suave como Naoki Superior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra: qué formato elegir hoy",
+    "paragraphs": [
+      "Elegir Ippodo Ikuyo-no-Mukashi es apostar sobre seguro dentro del catálogo japonés auténtico. La decisión real no está en si el té es bueno —lo es con holgura frente a la media del mercado—, sino en escoger el formato adecuado según tu ritmo de consumo y comprobar que el precio en Amazon no esté inflado por revendedores.",
+      "Si es tu primera lata de Ippodo o alternas con otros tés, empieza por el envase metálico de 30 gramos: te dará para unas dos o tres semanas y además te servirá después como lata reutilizable. Si ya sabes que te tomas un matcha latte cada mañana y valoras bajar de 1,00 € por taza con calidad de Kioto, la bolsa de 100 gramos es una de las compras más rentables de todo el mundo del té verde japonés."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Ippodo Ikuyo es grado ceremonial o culinario?",
+      "answer": "Ippodo no utiliza la etiqueta occidental «ceremonial vs culinario» de forma estricta en Japón, sino que clasifica sus tés por intensidad y ocasión. Ikuyo es un matcha de calidad ceremonial pensado tanto para usucha diario como para lattes de alta gama, muy por encima de cualquier grado culinario estándar."
+    },
+    {
+      "question": "¿Cuántas tazas salen de la bolsa de 100 g de Ippodo Ikuyo?",
+      "answer": "Utilizando una dosis estándar de 2 gramos por bebida, obtendrás exactamente 50 tazas. Si preparas matcha lattes cargados con 2,5 gramos, la bolsa rinde 40 bebidas."
+    },
+    {
+      "question": "¿Tiene mucha cafeína Ippodo Ikuyo?",
+      "answer": "Una ración de 2 gramos aporta aproximadamente entre 55 y 70 mg de cafeína, algo menos que un espresso sencillo, pero acompañada de L-teanina que modula su absorción y evita picos bruscos de nerviosismo."
+    },
+    {
+      "question": "¿Es mejor Ikuyo o Sayaka para matcha latte?",
+      "answer": "Ikuyo es claramente mejor opción para matcha latte. Tiene un carácter vegetal más firme que no se diluye en la leche y cuesta bastante menos por gramo que Sayaka, cuyo perfil delicado se disfruta mucho mejor solo con agua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-ceremonial-calidad-precio",
+    "mejores-marcas-te-matcha-japones-amazon",
+    "mejores-te-matcha-ecologicos-certificados-bio",
+    "ippodo-tea-sayaka-matcha-ceremonial",
+    "mejores-te-matcha-latte-culinario"
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": 42,
+  "slug": "dirty-matcha-latte-proporciones-espresso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Dirty Matcha Latte: Proporciones Exactas con Espresso",
+  "metaDescription": "Cómo equilibrar un shot de café espresso con té matcha japonés en capas sin que el sabor quede terroso ni excesivamente ácido.",
+  "primaryKeyword": "dirty matcha latte receta",
+  "secondaryKeywords": [
+    "dirty matcha latte receta guia",
+    "te matcha japones dirty matcha latte",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver dirty matcha latte receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial o Latte Premium",
+    "waterTemp": "75 °C (matcha) / 92 °C (espresso)",
+    "gramsPerCup": "2,5 g matcha + 1 shot espresso (30 ml)",
+    "costPerCup": "~1,45 € en casa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1065,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar un dirty matcha latte equilibrado y sin notas terrosas, bate 2,5 g de matcha ceremonial en 45 ml de agua a 75 °C, viértelo en el fondo del vaso con 160 ml de leche fría (o vaporizada) y hielo, y corona con un shot simple de espresso (30 ml) de tueste medio-dulce; evita cafés muy ácidos que chocan con la clorofila del té.",
+  "products": [
+    {
+      "name": "Matcha & CO Té Matcha Ceremonial Ecológico (30 g / 80 g)",
+      "badge": "Equilibrio frente al café",
+      "bestFor": "Conseguir un dirty matcha sin amargor doble al unirse al espresso",
+      "category": "Matcha Ceremonial Bio",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha Bio",
+      "weightOrCapacity": "30 g / 80 g",
+      "costPerCupEstimate": "~1,15 € / ración",
+      "priceRange": "19 € – 44 €",
+      "keySpecs": [
+        "Dulzor vegetal limpio que suaviza el tueste del espresso",
+        "Color verde intenso que contrasta con la crema del café",
+        "Certificación ecológica europea",
+        "Molienda fina fácil de emulsionar"
+      ],
+      "pros": [
+        "No suma astringencia seca cuando se mezcla con cafeína tostada",
+        "Mantiene notas verdes definidas sin quedar oculto tras el café",
+        "Formato de 80 g muy rentable para consumo diario"
+      ],
+      "cons": [
+        "Si usas un espresso doble muy oscuro puede tapar sus matices finos",
+        "Requiere tamizado previo"
+      ],
+      "analysis": "Mezclar café espresso y té matcha es un reto sensorial: si el matcha es amargo o terroso y el café es muy ácido, la bebida resulta áspera. Matcha & CO Ceremonial aporta una base vegetal dulce y redonda que actúa como puente entre la cremosidad de la leche y las notas de cacao o avellana de un buen espresso de tueste medio.",
+      "queryES": "Matcha and CO te matcha ceremonial ecologico",
+      "queryUS": "Matcha and CO ceremonial matcha organic"
+    },
+    {
+      "name": "Báscula Digital de Precisión 0,1 g con Temporizador",
+      "badge": "Exactitud barista en casa",
+      "bestFor": "Pesar 2,5 g de matcha y controlar los 30 ml exactos de espresso",
+      "category": "Accesorios Barista",
+      "originOrMaterial": "Plataforma de acero inoxidable / ABS",
+      "gradeOrType": "Precisión 0,1 g (hasta 2 kg)",
+      "weightOrCapacity": "Compacta USB",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "15 € – 24 €",
+      "keySpecs": [
+        "Lectura instantánea a la décima de gramo",
+        "Temporizador integrado para extracciones de espresso y matcha",
+        "Almohadilla de silicona térmica lavable",
+        "Pantalla LED retroiluminada"
+      ],
+      "pros": [
+        "Evita pasarse de dosis de café y tapar el matcha",
+        "Sirve tanto para pesar el polvo de té como el shot de espresso",
+        "Repite exactamente la misma receta cada mañana"
+      ],
+      "cons": [
+        "Necesita superficie plana para medir 0,1 g con fiabilidad",
+        "No es sumergible bajo el grifo"
+      ],
+      "analysis": "En el dirty matcha latte las proporciones lo son todo: 10 ml de más en el café o un gramo de menos en el matcha cambian por completo el equilibrio de la taza. Una báscula de 0,1 g permite clavar los 2,5 g de matcha, los 45 ml de agua y los 30 g de espresso líquido para lograr siempre la misma armonía.",
+      "queryES": "bascula cafe 0.1g temporizador",
+      "queryUS": "digital coffee scale 0.1g timer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-dirty-matcha-y-perfil-de-sabor",
+      "heading": "Qué es el dirty matcha latte y por qué el tipo de café lo cambia todo",
+      "paragraphs": [
+        "Un dirty matcha latte une un matcha latte tradicional con un shot de café espresso, igual que el dirty chai combina té especiado y café. Cuando se prepara bien, ofrece una bebida compleja donde primero aparece el cuerpo tostado del espresso y después un final herbal, dulce y refrescante del té japonés.",
+        "El secreto para que no sepa «sucio» ni terroso está en el perfil de tueste del café. Los cafés de tueste muy claro y acidez cítrica marcada chocan con la clorofila del matcha, generando un sabor metálico o a hierba agria. Por el contrario, los espressos de tueste medio con notas de chocolate, caramelo o nuez (como muchos orígenes de Brasil o Colombia) armonizan de maravilla."
+      ],
+      "bullets": [
+        "Usa espresso simple (30 ml), no doble (60 ml), para que el café no anule al té.",
+        "Elige cafés con notas achocolatadas y baja acidez frutal.",
+        "Añade un toque mínimo de vainilla o sirope (5 ml) si buscas redondear el amargor."
+      ]
+    },
+    {
+      "id": "tabla-proporciones-dirty-matcha",
+      "heading": "Proporciones exactas: versión fría en capas vs versión caliente",
+      "paragraphs": [
+        "Puedes preparar el dirty matcha tanto helado (el formato más popular por su degradado tricolor verde-blanco-café) como caliente en taza."
+      ],
+      "table": {
+        "caption": "Proporciones exactas para Dirty Matcha Latte (frío y caliente)",
+        "headers": [
+          "Ingrediente",
+          "Versión Fría (350 ml)",
+          "Versión Caliente (260 ml)",
+          "Función en la mezcla"
+        ],
+        "rows": [
+          [
+            "Matcha ceremonial",
+            "2,5 g + 45 ml agua (75 °C)",
+            "2,5 g + 45 ml agua (75 °C)",
+            "Base vegetal umami"
+          ],
+          [
+            "Leche (Avena Barista o entera)",
+            "160 ml fría (4 °C)",
+            "170 ml vaporizada (62 °C)",
+            "Puente cremoso entre té y café"
+          ],
+          [
+            "Espresso (1 shot)",
+            "30 ml recién extraído",
+            "30 ml recién extraído",
+            "Cuerpo tostado y empuje de cafeína"
+          ],
+          [
+            "Hielo / Endulzante",
+            "6–8 cubos + 5 ml sirope opcional",
+            "5 ml miel o sirope opcional",
+            "Suaviza el contraste tostado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "orden-de-capas-dirty-matcha-frio",
+      "heading": "Orden correcto de montaje para lograr 3 capas en el dirty matcha frío",
+      "paragraphs": [
+        "A diferencia del iced matcha clásico donde el té verde va arriba, en el dirty matcha frío el matcha suele colocarse abajo para que el espresso recién extraído cree un efecto cascada marrón en la parte superior.",
+        "Bate los 2,5 g de matcha con 45 ml de agua a 75 °C y una cucharadita opcional de sirope de vainilla o arce, y viértelo en el fondo del vaso. Añade cubos de hielo hasta llenar tres cuartos del vaso, vierte los 160 ml de leche fría y termina vertiendo lentamente el shot de espresso (30 ml) sobre un hielo superior."
+      ],
+      "callout": {
+        "label": "Si no tienes cafetera espresso",
+        "text": "Puedes sustituir el shot de espresso por 35 ml de café muy concentrado hecho en cafetera italiana (Moka) o AeroPress. Evita café de filtro muy largo porque aguará la leche."
+      }
+    },
+    {
+      "id": "cafeina-total-y-efecto-en-energia",
+      "heading": "Cuánta cafeína tiene un dirty matcha latte y cómo sienta",
+      "paragraphs": [
+        "Al sumar dos fuentes de cafeína, conviene tener claras las cifras: 2,5 gramos de matcha ceremonial aportan alrededor de 75–85 mg de cafeína, mientras que un shot simple de espresso (7–9 g de café) suma unos 60–75 mg adicionales. En total, un vaso ronda los 140–160 mg de cafeína.",
+        "Lo interesante es que la L-teanina natural del té matcha modula el pico de alerta del espresso, ofreciendo una energía sostenida y enfocada sin el nerviosismo brusco de un café doble en ayunas."
+      ]
+    },
+    {
+      "id": "errores-que-estropean-dirty-matcha",
+      "heading": "Tres fallos habituales al mezclar café y matcha",
+      "paragraphs": [
+        "El primer error es extraer un espresso doble de 60 ml: esa cantidad domina por completo la taza y convierte el matcha en un simple tinte verde sin sabor. Quédate siempre en un shot simple o ristretto (25–30 ml).",
+        "El segundo fallo es usar matcha culinario de baja calidad, cuyo amargor seco se multiplica al unirse al tueste del café. Por último, si lo haces caliente, nunca viertas leche por encima de 65 °C o perderás el dulzor natural necesario para equilibrar ambos mundos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El dirty matcha latte lleva más cafeína que un café con leche normal?",
+      "answer": "Sí. Combina unos 80 mg de cafeína del matcha con unos 65 mg de un shot de espresso, sumando alrededor de 145 mg en total, similar a un café doble."
+    },
+    {
+      "question": "¿Qué leche queda mejor para mezclar espresso y matcha?",
+      "answer": "La bebida de avena barista y la leche entera fresca son las mejores opciones, ya que su dulzor natural y cuerpo graso integran perfectamente el tueste del café con las notas herbales del matcha."
+    },
+    {
+      "question": "¿Se puede hacer dirty matcha sin máquina de espresso?",
+      "answer": "Sí. Puedes usar 35 ml de café bien concentrado preparado en cafetera italiana Moka o en AeroPress con molienda fina."
+    },
+    {
+      "question": "¿Es mejor tomarlo frío o caliente?",
+      "answer": "Frío con hielo suele gustar más porque la temperatura baja atenúa la astringencia y permite disfrutar del contraste visual de las tres capas antes de remover."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

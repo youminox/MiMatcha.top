@@ -1,0 +1,206 @@
+{
+  "id": 293,
+  "slug": "por-que-el-agua-del-grifo-arruina-la-espuma",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "temperatura-conservacion-matcha",
+  "title": "Agua Dura vs Agua Blanda: Cómo Afecta a la Espuma del Matcha",
+  "metaDescription": "Efecto del calcio y magnesio elevados en la formación de película superficial y la dulzura natural de la L-teanina.",
+  "primaryKeyword": "agua dura espuma te matcha",
+  "secondaryKeywords": [
+    "agua dura espuma te matcha guia",
+    "te matcha japones agua dura espuma",
+    "temperatura conservacion matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver agua dura espuma te matcha con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Agua Mineralización Débil (<80 mg/L TDS)",
+    "grade": "Química del Agua y Espuma",
+    "waterTemp": "75 °C",
+    "gramsPerCup": "2 g / 70 ml",
+    "costPerCup": "+0,04 € en agua adecuada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El agua dura del grifo (rica en calcio, magnesio, bicarbonatos y cloro) arruina el té matcha porque los cationes minerales se unen a las catequinas y aminoácidos del té, amortiguando la dulzura de la L-teanina, oscureciendo el verde esmeralda hacia tonos apagados y rompiendo la tensión superficial necesaria para sostener una microespuma densa. Usar agua blanda filtrada o mineralización débil (<80 mg/L de residuo seco) devuelve la crema al instante.",
+  "products": [
+    {
+      "name": "Jarra Filtradora BRITA Marella + Cartuchos MAXTRA PRO",
+      "badge": "Solución diaria económica",
+      "bestFor": "Reducir cal, cloro y metales pesados en zonas de agua dura sin comprar botellas",
+      "category": "Tratamiento de Agua para Té",
+      "originOrMaterial": "Resina de intercambio iónico + carbón activo",
+      "gradeOrType": "Jarra de 2,4 L con filtro multicapa",
+      "weightOrCapacity": "2,4 litros",
+      "costPerCupEstimate": "~0,02 € / taza",
+      "priceRange": "24 € – 34 €",
+      "keySpecs": [
+        "Elimina el sabor y olor a cloro residual del grifo",
+        "Reduce drásticamente la dureza carbonatada (cal)",
+        "Evita incrustaciones blancas en el hervidor eléctrico",
+        "Filtros fáciles de reemplazar cada 4 semanas"
+      ],
+      "pros": [
+        "Mejora inmediata del aroma, dulzor y espuma del matcha",
+        "Alarga la vida útil de hervidores con control de temperatura",
+        "Mucho más sostenible y cómodo que cargar garrafas de agua"
+      ],
+      "cons": [
+        "En zonas de agua extremadamente dura el filtro dura algo menos",
+        "No reduce el residuo seco tanto como la ósmosis inversa"
+      ],
+      "analysis": "Si vives en una ciudad costera o con agua caliza (como Madrid sur, Valencia, Barcelona o gran parte del arco mediterráneo), preparar un matcha ceremonial de 35 € con agua directa del grifo desperdicia la mitad de su perfil aromático. Una jarra con carbón activo y resina intercambiadora de iones retira el cloro oxidante y rebaja la dureza lo suficiente para que la L-teanina brille y el chawan no acumule cercos de cal.",
+      "queryES": "Brita Marella jarra filtradora Maxtra Pro",
+      "queryUS": "Brita water filter pitcher"
+    },
+    {
+      "name": "Medidor Digital TDS de Calidad del Agua (Conductividad ppm)",
+      "badge": "Diagnóstico exacto",
+      "bestFor": "Comprobar en tres segundos si tu agua del grifo, filtrada o embotellada es apta para té",
+      "category": "Instrumentos de Precisión",
+      "originOrMaterial": "Sonda de titanio + carcasa ABS",
+      "gradeOrType": "Lectura 0–9990 ppm",
+      "weightOrCapacity": "Portátil de bolsillo",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Mide sólidos disueltos totales (TDS) en partes por millón",
+        "Incluye lectura de temperatura en grados Celsius",
+        "Calibrado de fábrica listo para usar",
+        "Apagado automático tras 5 minutos"
+      ],
+      "pros": [
+        "Te confirma objetivamente cuándo toca cambiar el filtro de la jarra",
+        "Muy barato y útil también para café de especialidad",
+        "Lectura instantánea en pantalla"
+      ],
+      "cons": [
+        "Mide minerales totales, no distingue calcio de sodio",
+        "Requiere pila de botón"
+      ],
+      "analysis": "A menudo culpamos al té o a nuestra técnica con el chasen cuando el problema está en el agua. Un medidor TDS económico te dice en dos segundos si tu agua supera los 200 ppm (demasiado dura para usucha delicado) o si se mantiene en el rango ideal de 30 a 80 ppm donde el té japonés despliega todo su umami.",
+      "queryES": "medidor TDS calidad agua digital",
+      "queryUS": "digital TDS water quality tester"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-agua-es-el-97-por-ciento-de-tu-taza",
+      "heading": "El 97 % de tu usucha es agua: su química manda sobre el sabor",
+      "paragraphs": [
+        "En una taza tradicional de matcha usucha mezclamos 2 gramos de polvo con 70 ml de agua. Esto significa que más del 97 % del líquido que entra en tu boca es agua. En Japón, las aguas naturales procedentes de manantiales graníticos de Kioto o Uji son muy blandas (bajas en calcio y magnesio), y precisamente para esa agua se seleccionan y muelen los cultivares de tencha.",
+        "Cuando trasladamos ese mismo té a un agua dura europea o estadounidense cargada de minerales alcalinos, el choque químico altera tanto la extracción de compuestos solubles como la estabilidad física de la espuma."
+      ]
+    },
+    {
+      "id": "como-actuan-calcio-magnesio-y-cloro",
+      "heading": "Qué hacen exactamente la cal y el cloro dentro del chawan",
+      "paragraphs": [
+        "Cada componente del agua del grifo afecta a un aspecto concreto de la taza:"
+      ],
+      "bullets": [
+        "Bicarbonatos elevados (alcalinidad): neutralizan la acidez sutil del té, vuelven el sabor plano y favorecen la formación de una película aceitosa opaca en la superficie.",
+        "Exceso de calcio: reacciona con los polifenoles y apaga el brillo verde esmeralda, dejando un tono más apagado.",
+        "Cloro residual: oxida los compuestos aromáticos volátiles y añade un retrogusto químico que mata las notas dulces de crema vegetal.",
+        "Agua excesivamente blanda (destilada 0 ppm): extrae de forma agresiva y da una taza metálica o vacía; hace falta un mínimo ligero de minerales (30–70 ppm)."
+      ]
+    },
+    {
+      "id": "tabla-tipos-de-agua-para-matcha",
+      "heading": "Comparativa de tipos de agua para preparar té matcha",
+      "paragraphs": [
+        "Compara cómo responde la espuma y el dulzor según el agua que utilices en casa."
+      ],
+      "table": {
+        "caption": "Impacto de la mineralización del agua en el té matcha usucha",
+        "headers": [
+          "Tipo de agua",
+          "Residuo seco aprox. (TDS)",
+          "Calidad de la espuma",
+          "Sabor en taza"
+        ],
+        "rows": [
+          [
+            "Mineralización muy débil (embotellada)",
+            "25 – 60 mg/L",
+            "Excelente, microespuma sedosa",
+            "Máximo dulzor umami y limpieza"
+          ],
+          [
+            "Agua del grifo filtrada (jarra carbón/resina)",
+            "50 – 110 mg/L",
+            "Muy buena, estable",
+            "Limpio, sin cloro ni pesadez"
+          ],
+          [
+            "Agua blanda de grifo (ej. Madrid centro)",
+            "40 – 70 mg/L (con cloro)",
+            "Buena si se filtra el cloro",
+            "Correcto tras reposar o filtrar"
+          ],
+          [
+            "Agua dura de grifo (costa / caliza)",
+            ">250 mg/L",
+            "Pobre, burbujas grandes que rompen",
+            "Plano, terroso y con película superficial"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prueba-casera-para-comprobar-tu-agua",
+      "heading": "Prueba rápida en casa: el experimento de las dos tazas",
+      "paragraphs": [
+        "Si sospechas que el agua de tu zona está estropeando tu matcha, haz una prueba sencilla mañana mismo. Prepara 2 gramos de tu matcha habitual con agua directa del grifo a 75 °C y, justo al lado, otros 2 gramos con agua mineral embotellada de mineralización muy débil (como Bezoya, Lanjarón o similar por debajo de 60 mg/L de residuo seco).",
+        "Observarás la diferencia a simple vista antes incluso de beber: la taza con agua blanda mostrará un verde más brillante, una espuma más cerrada y en boca será notablemente más dulce y cremosa."
+      ],
+      "callout": {
+        "label": "Dato importante sobre la espuma",
+        "text": "La espuma del matcha no depende solo de la muñeca: el calcio excesivo reduce la estabilidad de las burbujas formadas por las saponinas y proteínas del té, haciendo que la crema se desinfle en menos de un minuto."
+      }
+    },
+    {
+      "id": "mejores-soluciones-practicas-en-cocina",
+      "heading": "Cómo solucionarlo de forma práctica cada mañana",
+      "paragraphs": [
+        "No necesitas complicarte con recetas de agua remineralizada de laboratorio. Si vives en una zona de agua blanda con algo de cloro (como Madrid), basta con usar una jarra filtradora de carbón activo.",
+        "Si vives en una zona de agua muy dura con cal abundante, combina una jarra filtradora con cartuchos antical de cambio puntual o reserva una garrafa de agua mineral de mineralización débil exclusivamente para tus tés e infusiones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el agua destilada para hacer té matcha?",
+      "answer": "No es recomendable. El agua con 0 minerales da una bebida vacía y ligeramente metálica. El té necesita una pequeña presencia de minerales (entre 30 y 80 mg/L) para equilibrar la extracción."
+    },
+    {
+      "question": "¿Hervir el agua del grifo durante mucho rato elimina la cal?",
+      "answer": "Hervir elimina parte del cloro y precipita algo de bicarbonato cálcico temporal, pero concentra otros minerales al evaporarse el agua y reduce el oxígeno disuelto, dejando el té más apagado. Es mucho mejor filtrar en frío."
+    },
+    {
+      "question": "¿El agua dura también afecta al matcha latte con leche?",
+      "answer": "Sí, aunque la leche enmascara parte del defecto en boca. Aun así, un shot batido con agua filtrada blanda se disuelve mejor y conserva un verde más limpio."
+    },
+    {
+      "question": "¿Qué residuo seco debo buscar en la etiqueta del agua embotellada?",
+      "answer": "Busca en la etiqueta trasera el parámetro «Residuo seco a 180 °C» y elige aguas por debajo de 80 mg/L (idealmente entre 25 y 60 mg/L) con pH cercano a neutro (6,5–7,5)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hervidores-control-temperatura-matcha",
+    "mejores-basculas-precision-latas-hermeticas-matcha",
+    "mejores-termos-vasos-llevar-matcha",
+    "fellow-stagg-ekg-hervidor-temperatura-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

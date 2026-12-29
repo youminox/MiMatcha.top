@@ -1,0 +1,206 @@
+{
+  "id": 77,
+  "slug": "matcha-tonic-con-limon-yuzu",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Matcha Tonic Refrescante con Limón y Yuzu: Receta",
+  "metaDescription": "Alternativa sin alcohol al espresso tonic: cómo verter el matcha concentrado suavemente sobre agua tónica con hielo sin perder la burbuja.",
+  "primaryKeyword": "matcha tonic receta",
+  "secondaryKeywords": [
+    "matcha tonic receta guia",
+    "te matcha japones matcha tonic receta",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver matcha tonic receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial Fresco (notas herbales)",
+    "waterTemp": "70–75 °C (en 35 ml)",
+    "gramsPerCup": "2 g / vaso 300 ml",
+    "costPerCup": "~1,30 € en casa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Matcha Tonic es la alternativa sin alcohol al espresso tonic: combina 150 ml de agua tónica muy fría con zumo de yuzu o limón y un concentrado de 2 gramos de matcha batido en apenas 35 ml de agua a 72 °C. El secreto para mantener las dos capas visuales y evitar que la tónica pierda el gas al instante es verter el matcha despacio sobre el hielo superior y nunca batir el té directamente dentro de la tónica.",
+  "products": [
+    {
+      "name": "Ippodo Tea Ikuyo-no-Mukashi (30 g / 100 g)",
+      "badge": "Mejor matcha para Matcha Tonic",
+      "bestFor": "Lograr contraste herbal vivo frente a la quinina y el cítrico",
+      "category": "Matcha Ceremonial Diario",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial clásico de perfil fresco",
+      "weightOrCapacity": "30 g / 100 g",
+      "costPerCupEstimate": "0,90 € – 1,35 € / vaso",
+      "priceRange": "20 € – 48 €",
+      "keySpecs": [
+        "Color verde esmeralda vibrante que destaca sobre la tónica transparente",
+        "Toque fresco y ligeramente seco que armoniza con la quinina",
+        "Molienda fina de rápida disolución en poco volumen de agua",
+        "Aroma limpio sin notas terrosas pesadas"
+      ],
+      "pros": [
+        "No queda sepultado por el amargor cítrico de la tónica",
+        "Crea una capa superior verde brillante espectacular",
+        "Funciona igual de bien en iced latte y usucha"
+      ],
+      "cons": [
+        "Stock intermitente en Amazon según temporada",
+        "Precio superior al de un matcha culinario básico"
+      ],
+      "analysis": "En un Matcha Tonic no hay leche ni crema que suavicen el perfil del té: todo queda expuesto frente al gas carbónico, la acidez del yuzu y el amargor de la quinina. Un matcha culinario apagado sabe a hierba cocida en este formato, mientras que un matcha demasiado dulce y mantecoso choca con la acidez. Ippodo Ikuyo-no-Mukashi aporta justo ese carácter vegetal limpio y ligeramente vivaz que encaja como un guante con los cítricos japoneses.",
+      "queryES": "Ippodo Tea Ikuyo matcha",
+      "queryUS": "Ippodo Tea Ikuyo matcha"
+    },
+    {
+      "name": "Zumo de Yuzu Japonés 100 % Natural en Botella",
+      "badge": "El toque aromático clave",
+      "bestFor": "Sustituir o complementar el limón con el aroma floral único del yuzu",
+      "category": "Ingredientes Japoneses",
+      "originOrMaterial": "Prefectura de Kochi / Tokushima (Japón)",
+      "gradeOrType": "Zumo puro prensado sin azúcares",
+      "weightOrCapacity": "150 ml – 300 ml (rinde 25–50 cócteles)",
+      "costPerCupEstimate": "~0,25 € / bebida",
+      "priceRange": "9 € – 15 €",
+      "keySpecs": [
+        "100 % zumo puro de yuzu japonés sin diluir",
+        "Aroma complejo entre mandarina, pomelo y lima",
+        "Muy concentrado: basta media cucharadita (3–5 ml) por vaso",
+        "Conservación en nevera tras abrir durante varios meses"
+      ],
+      "pros": [
+        "Transforma un matcha tonic casero en una bebida de coctelería de autor",
+        "Rinde muchísimo porque se dosifica por gotas o cucharaditas",
+        "Útil también para salsas, ponzu y postres"
+      ],
+      "cons": [
+        "Botellas pequeñas con coste por litro elevado",
+        "Si te pasas de cantidad tapa el aroma del matcha"
+      ],
+      "analysis": "Aunque puedes preparar la receta con limón amarillo o lima fresca, el zumo de yuzu japonés lleva esta bebida a otro nivel. Su fragancia floral —a medio camino entre mandarina verde y pomelo— dialoga directamente con las notas vegetales del matcha de Uji. Con solo 4 o 5 ml en el fondo del vaso antes del hielo, eleva por completo la complejidad aromática de la tónica.",
+      "queryES": "zumo de yuzu japones botella",
+      "queryUS": "pure japanese yuzu juice bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-combinan-matcha-tonica-y-yuzu",
+      "heading": "Por qué funciona la mezcla de té matcha, quinina y cítricos",
+      "paragraphs": [
+        "Al igual que ocurre con el espresso tonic en las cafeterías de especialidad, el Matcha Tonic juega con el contraste entre el amargor limpio de la quinina, la efervescencia del gas carbónico y la profundidad vegetal del té verde japonés.",
+        "Al añadir un cítrico aromático como el yuzu o el limón, los aceites esenciales de la piel y la acidez natural cortan el dulzor residual de la tónica comercial, dejando en boca una bebida seca, muy refrescante y con una energía limpia sin recurrir al alcohol."
+      ]
+    },
+    {
+      "id": "ingredientes-proporciones-y-eleccion-de-tonica",
+      "heading": "Proporciones exactas y qué agua tónica elegir",
+      "paragraphs": [
+        "El fallo más común en esta receta es usar tónicas excesivamente azucaradas o con aromas artificiales intensos que tapan el té. Busca una tónica seca (dry tonic) o clásica equilibrada en botella de cristal bien fría, evitando las versiones con edulcorantes de regusto metálico."
+      ],
+      "table": {
+        "caption": "Guía de proporciones para un vaso de Matcha Tonic de 300 ml",
+        "headers": [
+          "Ingrediente",
+          "Cantidad exacta",
+          "Temperatura",
+          "Función en el vaso"
+        ],
+        "rows": [
+          [
+            "Matcha ceremonial tamizado",
+            "2 g",
+            "Ambiente",
+            "Aroma umami, color verde y cafeína suave"
+          ],
+          [
+            "Agua para batir el matcha",
+            "35 ml",
+            "70–75 °C",
+            "Disolver sin grumos con mínimo volumen"
+          ],
+          [
+            "Zumo de yuzu (o limón)",
+            "5 ml (1 cdta)",
+            "Frío",
+            "Acidez floral que equilibra el azúcar de la tónica"
+          ],
+          [
+            "Agua tónica seca",
+            "150 ml",
+            "4 °C (de nevera)",
+            "Burbuja crujiente y toque amargo de quinina"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-vertido-sin-perder-burbuja",
+      "heading": "Preparación paso a paso sin perder el gas ni manchar las capas",
+      "paragraphs": [
+        "Primero prepara el vaso: exprime 5 ml de zumo de yuzu o limón en el fondo de un vaso alto (highball) y añade un par de hojas de hierbabuena o un twist de piel de limón si buscas extra de aroma. Llena el vaso hasta arriba con cubitos de hielo grandes y compactos —el hielo pequeño picado aguará la tónica demasiado rápido.",
+        "Vierte despacio los 150 ml de tónica bien fría inclinando ligeramente el vaso para conservar el máximo carbónico. Aparte, tamiza 2 gramos de matcha y bátelos en apenas 35 ml de agua a 72 °C con chasen o espumador hasta obtener una crema espesa. Deja templar 15 segundos y viértela muy despacio sobre el cubito de hielo superior: el choque térmico mínimo y la diferencia de densidad mantendrán el verde flotando arriba."
+      ],
+      "bullets": [
+        "Nunca metas el batidor eléctrico dentro del vaso con tónica: provocarás una erupción de espuma y perderás todo el gas.",
+        "Usa poca agua para el concentrado de matcha (30–35 ml) para que no diluya la tónica.",
+        "Remueve suavemente con una cucharilla larga justo antes de beber el primer sorbo."
+      ],
+      "callout": {
+        "label": "Por qué el yuzu o el limón cambian el color si los mezclas mal",
+        "text": "Un pH muy ácido puede apagar ligeramente el tono esmeralda de la clorofila si el matcha pasa mucho tiempo reposando en el fondo. Mantener el cítrico abajo y el matcha en la capa superior conserva el verde vivo hasta el momento de beber."
+      }
+    },
+    {
+      "id": "variaciones-con-miel-o-albahaca",
+      "heading": "Variaciones aromáticas: albahaca, pepino o toque dulce",
+      "paragraphs": [
+        "Si la tónica seca te resulta demasiado amarga, disuelve 5 ml de sirope simple o miel líquida en el zumo de limón del fondo antes de añadir el hielo. También funciona de maravilla machacar suavemente dos rodajas finas de pepino o una hoja de albahaca fresca en el fondo del vaso.",
+        "Para quienes prefieren cero azúcares añadidos, puedes sustituir la tónica por agua con gas natural (soda) y añadir 10 ml de zumo de yuzu y una gota de sirope de agave, logrando un Matcha Fizz ultraligero de menos de 25 calorías."
+      ]
+    },
+    {
+      "id": "cuando-tomarlo-y-errores-a-evitar",
+      "heading": "Mejor momento del día y errores frecuentes al prepararlo",
+      "paragraphs": [
+        "El Matcha Tonic es una bebida pensada para media mañana o sobremesa de tarde en meses cálidos, cuando apetece algo chispeante que despierte la mente sin la pesadez de un latte con leche. Al combinar cafeína moderada y L-teanina, despeja sin provocar el bajón nocturno de un cóctel con alcohol.",
+        "Evita a toda costa usar matcha culinario de baja calidad en esta receta: sin lácteos ni azúcar que lo tapen, cualquier nota amarga o de oxidación se multiplica al mezclarse con la quinina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede disolver el matcha directamente en agua con gas o tónica fría?",
+      "answer": "No es buena idea. El matcha no se disuelve bien en líquidos fríos carbonatados, forma grumos flotantes al instante y al intentar batirlo liberarás todo el gas de la tónica. Siempre disuélvelo primero en 30–35 ml de agua tibia."
+    },
+    {
+      "question": "¿Qué hago si no encuentro zumo de yuzu?",
+      "answer": "Puedes sustituirlo por una mezcla a partes iguales de zumo de limón amarillo y zumo de mandarina o pomelo fresco (unos 5 ml en total), más un twist de piel de limón exprimido sobre el borde del vaso."
+    },
+    {
+      "question": "¿Qué tipo de hielo funciona mejor?",
+      "answer": "Cubitos grandes, densos y transparentes. El hielo pequeño o hueco de gasolinera se derrite rápido por la temperatura del concentrado de matcha y agua la bebida en dos minutos."
+    },
+    {
+      "question": "¿Cuánta cafeína tiene un Matcha Tonic?",
+      "answer": "Preparado con 2 gramos de matcha ceremonial aporta entre 55 y 70 mg de cafeína (similar a un espresso corto), mientras que la tónica comercial es libre de cafeína."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

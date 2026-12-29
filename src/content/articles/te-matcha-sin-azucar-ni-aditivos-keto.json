@@ -1,0 +1,287 @@
+{
+  "id": 304,
+  "slug": "te-matcha-sin-azucar-ni-aditivos-keto",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "matcha-latte-culinario",
+  "title": "Té Matcha 100% Puro Sin Azúcar ni Leche en Polvo (Keto)",
+  "metaDescription": "Cómo evitar las mezclas comerciales cargadas de azúcar en Amazon y los mejores polvos 100% Camellia sinensis aptos para dieta keto y ayuno.",
+  "primaryKeyword": "te matcha sin azucar keto puro",
+  "secondaryKeywords": [
+    "te matcha sin azucar keto puro amazon",
+    "encha organic",
+    "matcha latte culinario"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar te matcha sin azucar keto puro con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Encha Organic",
+    "Naoki Superior Blend",
+    "Matcha & CO Ecológico",
+    "NaturaleBio Bio"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "100 % Camellia sinensis puro",
+    "waterTemp": "75–80 °C",
+    "gramsPerCup": "2 g / 0 g azúcar añadido",
+    "costPerCup": "0,32 € – 1,15 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un té matcha verdaderamente apto para dieta cetogénica (keto) y ayuno intermitente debe contener un único ingrediente en su etiqueta: 100 % té verde japonés en polvo (Camellia sinensis), sin maltodextrina, leche desnatada en polvo ni azúcar de caña ocultos bajo el nombre de «Matcha Latte Mix». En Amazon, las mejores opciones puras y sin aditivos son Encha Organic, Naoki Superior Blend, Matcha & CO Ecológico y NaturaleBio Bio para formatos ahorro.",
+  "comparisonTable": {
+    "caption": "Matchas 100 % puros sin azúcar ni aditivos para dieta keto en Amazon",
+    "headers": [
+      "Producto",
+      "Ingredientes",
+      "Carbohidratos netos / taza (2 g)",
+      "Formato",
+      "Coste / taza",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "Encha Organic Matcha",
+        "100 % té verde orgánico Uji",
+        "< 0,5 g (fibra vegetal)",
+        "30 g / 60 g",
+        "~1,15 €",
+        "Ayuno estricto y keto limpio"
+      ],
+      [
+        "Naoki Superior Blend",
+        "100 % té verde Japón",
+        "< 0,5 g (fibra vegetal)",
+        "40 g / 100 g",
+        "~0,95 €",
+        "Beber solo sin edulcorantes"
+      ],
+      [
+        "Matcha & CO Ecológico",
+        "100 % té verde bio Uji",
+        "< 0,5 g (fibra vegetal)",
+        "30 g / 80 g",
+        "~0,90 €",
+        "Keto matcha latte con bebida de almendra"
+      ],
+      [
+        "NaturaleBio Matcha Bio",
+        "100 % té verde ecológico",
+        "< 0,5 g (fibra vegetal)",
+        "100 g",
+        "~0,32 €",
+        "Bulletproof matcha con MCT y uso diario"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Encha Organic Matcha (Ceremonial / Latte)",
+      "badge": "Pureza Orgánica Certificada",
+      "bestFor": "Quienes siguen keto limpio o ayuno intermitente y priorizan cero pesticidas",
+      "category": "Matcha Orgánico Puro",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "100 % Orgánico JAS / USDA",
+      "weightOrCapacity": "30 g / 60 g",
+      "costPerCupEstimate": "~1,15 € / taza",
+      "priceRange": "22 € – 39 €",
+      "keySpecs": [
+        "Ingrediente único: 100 % tencha orgánico molido de Uji",
+        "Certificación USDA Organic y JAS sin aditivos ni antiaglomerantes",
+        "Cero azúcares, cero calorías efectivas en agua",
+        "Disponible en grado ceremonial y grado latte puro"
+      ],
+      "pros": [
+        "Trazabilidad agrícola muy limpia para protocolos de salud y ayuno",
+        "Sabor fresco con dulzor natural de la hoja sin necesidad de eritritol",
+        "Excelente disolución en agua caliente o fría"
+      ],
+      "cons": [
+        "Precio por gramo superior a bolsas de gran formato",
+        "Stock ocasionalmente limitado en Amazon España"
+      ],
+      "analysis": "En una dieta cetogénica bien planteada importa tanto lo que evitas como la calidad de los micronutrientes que ingieres. Encha Organic ofrece polvo puro de granja única en Uji con doble certificación ecológica, lo que garantiza ausencia de residuos sintéticos y cero excipientes industriales. Al tomarlo solo con agua durante la ventana de ayuno intermitente aporta apenas 5–6 kcal procedentes de fibra y aminoácidos, sin provocar respuesta insulínica. Su perfil limpio y ligeramente dulce facilita abandonar los endulzantes artificiales de forma progresiva, algo clave si buscas reeducar el paladar en keto.",
+      "queryES": "Encha Organic Matcha puro",
+      "queryUS": "Encha Organic Matcha pure"
+    },
+    {
+      "name": "Naoki Matcha Superior Blend",
+      "badge": "Mejor Sabor Sin Endulzantes",
+      "bestFor": "Tomar solo con agua o con leche de almendra sin azúcar sin notar amargor",
+      "category": "Matcha Ceremonial Puro",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Primera Cosecha 100 % puro",
+      "weightOrCapacity": "40 g / 100 g",
+      "costPerCupEstimate": "~0,95 € / taza",
+      "priceRange": "18 € – 38 €",
+      "keySpecs": [
+        "100 % té verde japonés de primera cosecha sin rellenos",
+        "Testado frente a metales pesados en laboratorio independiente",
+        "Bajo contenido natural en catequinas amargas",
+        "Sin aromas añadidos ni edulcorantes"
+      ],
+      "pros": [
+        "Muy agradable sin estevia, eritritol ni monk fruit",
+        "Textura cremosa que satisface en ayunas",
+        "Disponible en formatos de 40 g y 100 g en Amazon"
+      ],
+      "cons": [
+        "La versión estándar no cuenta con sello ecológico certificado",
+        "Conviene tamizarlo antes de mezclarlo con aceite MCT"
+      ],
+      "analysis": "El mayor obstáculo al dejar el azúcar en el té verde es toparse con matchas amargos que piden a gritos un chorrito de sirope. Naoki Superior Blend resuelve ese problema de raíz: su mezcla de primera cosecha de Uji y Kagoshima entrega un trago redondo, suave y con notas sutiles de fruto seco que resulta placentero sin añadir absolutamente nada. Si preparas un «Bulletproof Matcha» con aceite MCT o crema de coco en dieta keto, su cuerpo sedoso emulsiona de maravilla y mantiene el color verde brillante sin dejar poso arenoso.",
+      "queryES": "Naoki Matcha Superior Blend",
+      "queryUS": "Naoki Matcha Superior Blend"
+    },
+    {
+      "name": "Matcha & CO Té Matcha Ecológico",
+      "badge": "Equilibrio Diario en España",
+      "bestFor": "Keto matcha latte diario con bebida de almendra o coco sin azúcar",
+      "category": "Matcha Ecológico Puro",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Ecológico 100 % puro",
+      "weightOrCapacity": "30 g / 80 g",
+      "costPerCupEstimate": "~0,90 € / taza",
+      "priceRange": "18 € – 38 €",
+      "keySpecs": [
+        "100 % té verde matcha ecológico de Uji sin azúcares",
+        "Certificación europea ecológica y control en España",
+        "Envase metálico hermético reutilizable",
+        "Apto para dieta vegana, keto y ayuno"
+      ],
+      "pros": [
+        "Entrega rápida en Amazon ES con lotes muy recientes",
+        "Buen cuerpo para combinarse con grasas saludables o leche de almendra",
+        "Etiquetado claro en español sin letra pequeña engañosa"
+      ],
+      "cons": [
+        "Algo más intenso en notas herbáceas que Naoki si se bebe solo",
+        "El formato de 30 g se agota rápido si tomas dos tazas al día"
+      ],
+      "analysis": "Matcha & CO es una opción muy práctica en España porque evita cualquier ambigüedad en la etiqueta: solo contiene té matcha ecológico de Uji, sin gomas, sin maltodextrina y sin leche en polvo. Su intensidad media funciona especialmente bien cuando preparas un matcha latte cetogénico con bebida de almendra sin azúcar, un poco de nata líquida o aceite de coco, ya que el carácter vegetal del té atraviesa la grasa láctea o vegetal sin diluirse. Es una compra cómoda y fiable para mantener el hábito keto durante todo el año.",
+      "queryES": "Matcha and CO te matcha ecologico 80g",
+      "queryUS": "Matcha and CO organic matcha"
+    },
+    {
+      "name": "NaturaleBio Té Matcha Japonés Bio (100 g)",
+      "badge": "Mejor Coste por Ración",
+      "bestFor": "Batidos keto, bulletproof matcha y repostería baja en carbohidratos",
+      "category": "Matcha Ecológico Formato Ahorro",
+      "originOrMaterial": "Japón",
+      "gradeOrType": "Ecológico Culinario-Latte 100 % puro",
+      "weightOrCapacity": "100 g (50 raciones)",
+      "costPerCupEstimate": "~0,32 € / taza",
+      "priceRange": "14 € – 18 €",
+      "keySpecs": [
+        "100 % té verde japonés ecológico certificado",
+        "Bolsa con cierre zip opaca de 100 gramos",
+        "Sin azúcares, colorantes ni conservantes",
+        "Apto para recetas keto horneadas y lattes diarios"
+      ],
+      "pros": [
+        "Precio imbatible por taza para consumo intensivo",
+        "Ideal para mezclar con colágeno hidrolizado, MCT o harina de almendra",
+        "Muy popular y con alta rotación de stock en Amazon España"
+      ],
+      "cons": [
+        "Tiene un punto más astringente si se toma solo con agua",
+        "Color menos esmeralda que un ceremonial de primera cosecha"
+      ],
+      "analysis": "Si utilizas el matcha como ingrediente funcional dentro de batidos cetogénicos con colágeno, mantequilla clarificada (ghee) o postres keto con eritritol y harina de almendra, gastar 1,20 € por ración en un ceremonial de Kioto carece de sentido técnico. NaturaleBio 100 g ofrece té verde japonés ecológico 100 % puro a poco más de treinta céntimos por taza. Aunque resulta más intenso y ligeramente amargo bebido solo con agua caliente, en combinación con grasas saludables o leche de coco entera ofrece un sabor robusto y un aporte antioxidante excelente sin un solo gramo de azúcar añadido.",
+      "queryES": "NaturaleBio te matcha japones bio 100g",
+      "queryUS": "organic japanese matcha powder 100g sugar free"
+    }
+  ],
+  "sections": [
+    {
+      "id": "trampa-etiquetas-matcha-latte-mix",
+      "heading": "La trampa de los «Matcha Latte Mix»: por qué muchos rompen la cetosis",
+      "paragraphs": [
+        "Al buscar té matcha en Amazon aparecen decenas de botes atractivos con palabras como «Instant Matcha Latte», «Creamy Matcha» o «Matcha Chai» que en realidad apenas contienen entre un 10 % y un 25 % de té verde. El resto de la fórmula suele estar compuesto por azúcar de caña, jarabe de glucosa deshidratado, maltodextrina, leche desnatada en polvo o aceite de palma hidrogenado.",
+        "Una sola cucharada de esos preparados instantáneos puede aportar entre 12 y 18 gramos de carbohidratos simples, suficientes para disparar la glucemia, interrumpir el ayuno intermitente y sacarte de cetosis al instante. Un matcha auténtico no necesita agentes espumantes ni azúcar añadido: se disuelve en suspensión mecánica mediante batido."
+      ],
+      "bullets": [
+        "Lista de ingredientes válida: únicamente «Té verde matcha en polvo (100 %)» o «Camellia sinensis».",
+        "Ingredientes prohibidos en keto: azúcar, dextrosa, maltodextrina, sirope de arroz, suero lácteo y almidón modificado.",
+        "Ojo a los sabores: incluso algunos blends «sin azúcar» añaden aromas con base de maltodextrina no declarada en el frontal."
+      ]
+    },
+    {
+      "id": "carbohidratos-y-ayuno-intermitente",
+      "heading": "Cuántos carbohidratos tiene el matcha puro y si rompe el ayuno",
+      "paragraphs": [
+        "Dado que al beber matcha ingieres la hoja entera pulverizada y no una simple infusión filtrada, 2 gramos de té puro aportan aproximadamente 0,6–0,8 gramos de carbohidratos totales, de los cuales casi la totalidad corresponde a fibra dietética insoluble y soluble. Los carbohidratos netos reales por taza se sitúan por debajo de 0,2–0,4 gramos.",
+        "Desde el punto de vista metabólico, una taza de matcha puro preparado únicamente con agua caliente (75 °C) aporta en torno a 5–6 kilocalorías, no eleva la insulina y preserva el estado de ayuno y autofagia. De hecho, las catequinas (especialmente el EGCG) junto con la cafeína natural favorecen ligeramente la oxidación de ácidos grasos durante el ayuno matinal."
+      ],
+      "callout": {
+        "label": "Ayuno limpio vs Keto Latte",
+        "text": "Solo con agua no rompe el ayuno. Si añades aceite MCT, nata, mantequilla o bebida vegetal, sigue siendo 100 % apto para dieta keto, pero pasa a ser un alimento calórico que sí interrumpe el ayuno estricto."
+      }
+    },
+    {
+      "id": "como-hacer-bulletproof-matcha-keto",
+      "heading": "Cómo preparar un Bulletproof Matcha Keto sin grumos ni amargor",
+      "paragraphs": [
+        "Para lograr una bebida cetogénica saciante por la mañana, tamiza 2 gramos de matcha puro en una jarra o vaso alto resistente al calor y disuélvelo primero con 50 ml de agua a 75 °C usando un espumador eléctrico o chasen.",
+        "Añade después 150 ml de bebida de almendra o coco sin azúcar bien caliente, una cucharadita de aceite MCT (5 ml) o ghee y, si lo deseas, unas gotas de estevia pura o eritritol al gusto. Bate con batidor de mano o espumador durante 15 segundos para emulsionar la grasa con el té y conseguir una crema superficial estable."
+      ]
+    },
+    {
+      "id": "endulzantes-compatibles-con-matcha-keto",
+      "heading": "Mejores endulzantes sin índice glucémico para acompañar el matcha",
+      "paragraphs": [
+        "Si vienes acostumbrado a bebidas dulces y aún necesitas suavizar el perfil vegetal, el eritritol granulado tarda más en disolverse en frío y deja un ligero frescor mentolado que choca con el umami del té. Funciona mucho mejor el eritritol en polvo (glas) o la alulosa líquida en dosis pequeñas.",
+        "Otra alternativa excelente es añadir media cucharadita de extracto puro de vainilla sin alcohol ni azúcar o una pizca de canela de Ceilán: aportan percepción dulce aromática con cero carbohidratos."
+      ]
+    },
+    {
+      "id": "criterios-compra-amazon",
+      "heading": "Checklist rápido antes de comprar matcha keto en Amazon",
+      "paragraphs": [
+        "Comprueba siempre la fotografía trasera del envase con la tabla nutricional y los ingredientes reales, ya que algunos vendedores muestran en portada solo la palabra «Matcha» aunque vendan un preparado instantáneo.",
+        "Verifica también el origen japonés y el envase opaco con cierre hermético. Comprar un matcha puro de primera cosecha como Naoki o Encha te permite disfrutarlo solo con agua sin tener que enmascarar amargores con edulcorantes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué matcha puro elegir según tu objetivo keto",
+    "paragraphs": [
+      "Si practicas ayuno intermitente estricto y vas a tomar el matcha únicamente con agua caliente antes de tu primera comida, prioriza un polvo de primera cosecha sin amargor ni pesticidas: Encha Organic o Naoki Superior Blend te darán una taza limpia y naturalmente dulce con cero aditivos.",
+      "Si en cambio preparas cada día un keto matcha latte con leche de almendra sin azúcar, aceite MCT o colágeno, Matcha & CO Ecológico (para equilibrio diario) o NaturaleBio 100 g (para máximo ahorro por ración) cumplen exactamente la misma pureza nutricional a menor coste."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El té matcha puro tiene carbohidratos que saquen de cetosis?",
+      "answer": "No. Una ración de 2 gramos de matcha 100 % puro contiene menos de 0,5 gramos de carbohidratos netos, una cantidad insignificante que no altera la cetosis nutricional."
+    },
+    {
+      "question": "¿Puedo tomar matcha con leche de avena en dieta keto?",
+      "answer": "No es recomendable en cetosis estricta: la bebida de avena aporta entre 6 y 9 gramos de carbohidratos por cada 100 ml debido a la maltosa generada al procesar el cereal. Sustitúyela por bebida de almendra sin azúcar, de coco sin azúcar o nata líquida rebajada con agua."
+    },
+    {
+      "question": "¿Qué diferencia hay entre matcha puro y extracto de té verde en cápsulas?",
+      "answer": "El matcha puro es la hoja entera sombreada y molida en piedra, lo que aporta L-teanina, clorofila y fibra natural además de catequinas, con un efecto estimulante mucho más suave y agradable que los extractos concentrados en cápsula."
+    },
+    {
+      "question": "¿Por qué algunos matchas puros saben muy amargos sin azúcar?",
+      "answer": "Suele ocurrir por dos razones: o se trata de grado culinario de cosecha tardía con más taninos, o se ha preparado con agua hirviendo por encima de 85 °C. Usar primera cosecha a 75 °C elimina casi todo el amargor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-latte-culinario",
+    "mejores-te-matcha-con-colageno-funcionales",
+    "jade-leaf-matcha-culinary-grade-100g",
+    "encha-matcha-organico-grado-latte",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

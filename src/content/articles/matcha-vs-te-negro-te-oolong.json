@@ -1,0 +1,218 @@
+{
+  "id": 200,
+  "slug": "matcha-vs-te-negro-te-oolong",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "beneficios-salud-cafeina-matcha",
+  "title": "Té Matcha vs Té Negro y Oolong: Oxidación y Beneficios",
+  "metaDescription": "Cómo el procesamiento de la misma planta Camellia sinensis transforma el perfil de cafeína, polifenoles y notas aromáticas.",
+  "primaryKeyword": "matcha vs te negro te oolong",
+  "secondaryKeywords": [
+    "matcha vs te negro te oolong guia",
+    "te matcha japones matcha vs te",
+    "beneficios salud cafeina matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver matcha vs te negro te oolong con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Camellia sinensis (0 % a 100 % oxidación)",
+    "grade": "Matcha (0 %) vs Oolong vs Negro (100 %)",
+    "waterTemp": "72 °C / 85–90 °C / 95 °C",
+    "gramsPerCup": "2 g polvo vs 3 g hebra",
+    "costPerCup": "0,95 € vs 0,25–0,60 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El té matcha, el té oolong y el té negro provienen exactamente de la misma planta (Camellia sinensis), pero el grado de oxidación enzimática tras la cosecha cambia radicalmente su química y sabor: el matcha (0 % oxidado y consumido en hoja entera) concentra máximos niveles de catequinas EGCG y L-teanina; el oolong (15–80 % oxidación parcial) ofrece aromas florales o tostados muy complejos con digestión ligera; y el té negro (100 % oxidado) transforma las catequinas en teaflavinas y tearubiginas de sabor robusto y malteado.",
+  "products": [
+    {
+      "name": "Ippodo Tea Ikuyo-no-Mukashi (30 g / 100 g)",
+      "badge": "Matcha de referencia (0 % oxidación)",
+      "bestFor": "Experimentar el perfil fresco, umami y rico en clorofila de un té sin oxidar",
+      "category": "Matcha Ceremonial Diario",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial clásico",
+      "weightOrCapacity": "30 g / 100 g",
+      "costPerCupEstimate": "0,90 € – 1,35 € / taza",
+      "priceRange": "20 € – 48 €",
+      "keySpecs": [
+        "Fijación inmediata al vapor en Kioto para frenar el 100 % de la oxidación",
+        "Hoja sombreada rica en L-teanina y catequinas EGCG intactas",
+        "Molienda en piedra que permite ingerir toda la fibra y antioxidantes",
+        "Equilibrio perfecto para beber solo o con leche"
+      ],
+      "pros": [
+        "Densidad antioxidante muy superior a cualquier té infundido en hebras",
+        "Energía sostenida gracias a la L-teanina sin bajón brusco",
+        "Color verde esmeralda vibrante"
+      ],
+      "cons": [
+        "Más sensible a la temperatura del agua y a la caducidad que el té negro o oolong",
+        "Requiere batidor o espumador para prepararlo"
+      ],
+      "analysis": "Al comparar tés de distinta oxidación, Ippodo Ikuyo representa con claridad lo que logra la fijación japonesa al vapor: preserva la hoja en su estado más vivo, manteniendo intactos los aminoácidos dulces y las catequinas verdes. Frente al cuerpo tostado del té negro, ofrece frescura vegetal, espuma cremosa y una claridad mental notablemente más serena.",
+      "queryES": "Ippodo Tea Ikuyo matcha 30g",
+      "queryUS": "Ippodo Tea Ikuyo matcha 30g"
+    },
+    {
+      "name": "Naoki Matcha Superior Blend (40 g)",
+      "badge": "Opción suave para fans del Oolong",
+      "bestFor": "Quienes vienen del té oolong floral o cremoso y buscan un matcha sin amargor",
+      "category": "Matcha Ceremonial Blend",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~0,95 € / taza",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Perfil dulce y cremoso muy bajo en astringencia",
+        "Sabor limpio que recuerda en suavidad a un oolong de montaña",
+        "Lata hermética protectora de 40 g",
+        "Excelente disponibilidad en Amazon"
+      ],
+      "pros": [
+        "Transición muy amable desde tés oolong claros (Tieguanyin o Alishan)",
+        "Cero sequedad en boca si se respeta el agua a 75 °C",
+        "Coste contenido por taza"
+      ],
+      "cons": [
+        "Debe consumirse en 4–6 semanas tras abrir, a diferencia de un oolong que dura un año",
+        "No admite reinfusiones sucesivas como el té en hoja"
+      ],
+      "analysis": "Los amantes del oolong taiwanés de alta montaña aprecian especialmente la textura cremosa en boca y el retrogusto dulce sin amargor. Naoki Superior Blend traslada esa sensación aterciopelada al formato matcha, siendo una opción excelente para alternar tardes de oolong gongfu con mañanas de matcha.",
+      "queryES": "Naoki Matcha Superior Blend ceremonial",
+      "queryUS": "Naoki Matcha Superior Blend ceremonial"
+    }
+  ],
+  "sections": [
+    {
+      "id": "misma-planta-camellia-sinensis-distinto-proceso",
+      "heading": "La misma planta, tres mundos: el papel de la oxidación enzimática",
+      "paragraphs": [
+        "Mucha gente cree que el té verde, el oolong y el té negro proceden de arbustos diferentes. En realidad, todos nacen de las hojas de Camellia sinensis. Lo que define cada categoría es qué hace el maestro de té en las primeras horas tras recoger la hoja.",
+        "Cuando la hoja se machaca o enrolla, sus enzimas (polifenol oxidasa) entran en contacto con el oxígeno y comienzan a oscurecer los polifenoles —exactamente igual que una manzana cortada se vuelve marrón—. En Japón, para hacer tencha (base del matcha), las hojas se someten a un golpe de vapor de 15–20 segundos nada más cosecharse, destruyendo la enzima y congelando la oxidación en el 0 %. En el oolong se deja oxidar parcialmente antes de tostarla en wok; en el té negro se permite una oxidación completa del 100 %."
+      ],
+      "table": {
+        "caption": "Comparativa química y sensorial: Matcha vs Oolong vs Té Negro",
+        "headers": [
+          "Parámetro",
+          "Té Matcha (Verde)",
+          "Té Oolong (Azul)",
+          "Té Negro"
+        ],
+        "rows": [
+          [
+            "Nivel de oxidación",
+            "0 % (fijado al vapor)",
+            "15 % – 80 % (parcial)",
+            "100 % (completa)"
+          ],
+          [
+            "Consumo de la hoja",
+            "100 % ingerida en polvo",
+            "Solo infusión líquida",
+            "Solo infusión líquida"
+          ],
+          [
+            "Polifenoles dominantes",
+            "Catequinas (EGCG)",
+            "Catequinas + teaflavinas",
+            "Teaflavinas y tearubiginas"
+          ],
+          [
+            "L-teanina en taza",
+            "Muy alta (sombreado)",
+            "Media-baja",
+            "Baja"
+          ],
+          [
+            "Cafeína por taza (240 ml)",
+            "55–70 mg (2 g)",
+            "35–55 mg",
+            "45–75 mg"
+          ],
+          [
+            "Temperatura del agua",
+            "70–75 °C",
+            "85–92 °C",
+            "92–98 °C"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-en-antioxidantes-y-cafeina",
+      "heading": "Antioxidantes y cafeína: por qué el efecto energético cambia tanto",
+      "paragraphs": [
+        "Aunque una taza de té negro cargado puede igualar en miligramos de cafeína a una taza de matcha (alrededor de 60 mg), el comportamiento en el organismo es distinto. Al haber sido sombreado y no oxidado, el matcha conserva niveles muy altos de L-teanina, que modula la absorción de la cafeína y evita el nerviosismo.",
+        "En cuanto a antioxidantes, el matcha gana por volumen ingerido: al beberte literalmente la hoja molida, absorbes catequinas EGCG que en una infusión de té negro se han transformado en moléculas más grandes (tearubiginas) y parte de ellas quedan atrapadas en las hojas que tiras a la basura."
+      ]
+    },
+    {
+      "id": "perfil-aromatico-y-maridaje",
+      "heading": "Notas de sabor: de la hierba marina al tostado y la malta",
+      "paragraphs": [
+        "Cada familia ocupa un momento gastronómico distinto. El matcha destaca por sus notas frescas de clorofila, crema dulce, umami marino y frutos secos tiernos.",
+        "El té oolong es el camaleón aromático: los poco oxidados saben a orquídea, melocotón blanco y leche, mientras que los muy oxidados ofrecen notas de miel tostada, madera y fruta madura. El té negro aporta cuerpo intenso, malta, cacao amargo y especias, ideal para desayunos contundentes o mezclas tipo Chai y Earl Grey."
+      ],
+      "bullets": [
+        "Matcha: perfecto para la mañana, foco mental y recetas lácteas frías o calientes.",
+        "Oolong: ideal después de comer por su digestión ligera y múltiples reinfusiones.",
+        "Té negro: imbatible con el desayuno clásico o para despertar rápido con agua muy caliente."
+      ]
+    },
+    {
+      "id": "conservacion-y-vida-util",
+      "heading": "Vida útil: el punto débil del matcha frente al oolong y el té negro",
+      "paragraphs": [
+        "La oxidación también determina cuánto dura el té en tu despensa. Un té negro bien guardado conserva su sabor durante 18–24 meses, y ciertos oolong tostados incluso mejoran con los años.",
+        "El matcha, al no estar oxidado y tener la hoja pulverizada con enorme superficie de contacto al aire, empieza a perder aroma vivo a las 6–8 semanas de abrir la lata. Por eso conviene comprar latas pequeñas de 30–40 g o bolsas de 100 g solo si lo tomas a diario."
+      ],
+      "callout": {
+        "label": "No uses la misma agua para los tres",
+        "text": "Si preparas té negro a 95 °C y con ese mismo hervidor bates el matcha, quemarás el té verde. Ajusta el selector a 75 °C para el matcha, 88 °C para el oolong y 95 °C para el té negro."
+      }
+    },
+    {
+      "id": "cual-elegir-segun-tu-objetivo",
+      "heading": "Cuál conviene según tu rutina diaria",
+      "paragraphs": [
+        "No tienes por qué elegir solo uno: muchos aficionados al té toman matcha por la mañana para aprovechar su impulso de L-teanina y EGCG, y reservan un oolong o té negro para la sobremesa o la tarde, disfrutando así de todo el espectro de Camellia sinensis."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tiene más cafeína el té matcha que el té negro?",
+      "answer": "En una taza estándar, están muy parejos: 2 gramos de matcha aportan 55–70 mg de cafeína y una taza de té negro fuerte entre 45 y 75 mg. La diferencia está en que la L-teanina del matcha hace que la energía se sienta más estable."
+    },
+    {
+      "question": "¿Por qué el té negro no tiene el color verde del matcha?",
+      "answer": "Porque durante la oxidación completa del té negro la clorofila verde se degrada en feofitinas oscuras y las catequinas se transforman en pigmentos rojizos y cobrizos (teaflavinas y tearubiginas)."
+    },
+    {
+      "question": "¿Cuál es más suave para el estómago?",
+      "answer": "Los tés oolong de oxidación media y el matcha latte suelen ser muy amables. El té negro muy infusionado o el matcha fuerte en ayunas pueden resultar algo más astringentes en estómagos sensibles."
+    },
+    {
+      "question": "¿Se puede reinfusionar el matcha como el té oolong?",
+      "answer": "No, porque en el matcha no hay hojas enteras que dejar en el filtro: bates y consumes el 100 % del polvo en la primera toma."
+    }
+  ],
+  "relatedSlugs": [
+    "matcha-vs-cafe-cafeina-l-teanina-energia",
+    "cuanta-cafeina-tiene-una-taza-de-te-matcha",
+    "que-es-la-l-teanina-del-matcha-ondas-alfa",
+    "antioxidantes-egcg-matcha-vs-te-verde",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

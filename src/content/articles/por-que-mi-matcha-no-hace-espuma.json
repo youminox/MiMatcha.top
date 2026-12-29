@@ -1,0 +1,204 @@
+{
+  "id": 131,
+  "slug": "por-que-mi-matcha-no-hace-espuma",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "batidores-chasen-bambu",
+  "title": "Por Qué Mi Té Matcha No Hace Espuma: 7 Causas y Soluciones",
+  "metaDescription": "Diagnóstico completo paso a paso: exceso de agua, falta de tamizado, polvo oxidado, cuenco estrecho o movimiento circular en lugar de zigzag.",
+  "primaryKeyword": "por que mi te matcha no hace espuma",
+  "secondaryKeywords": [
+    "por que mi te matcha no hace espuma guia",
+    "te matcha japones por que mi",
+    "batidores chasen bambu"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver por que mi te matcha no hace espuma con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial Primera Cosecha",
+    "waterTemp": "75 °C exactos",
+    "gramsPerCup": "2 g / 60 ml agua",
+    "costPerCup": "~0,95 € – 1,35 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "5 min de lectura",
+  "wordCount": 1045,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando el té matcha no hace espuma, el problema casi nunca está en la fuerza de tu brazo sino en tres variables físicas: exceso de agua (más de 70 ml diluyen la suspensión), un batido circular en lugar de un movimiento rápido en zigzag (W o M) o un chasen con pocas púas sin hidratar. Si usas 2 g de polvo fresco tamizado, solo 60 ml de agua a 75 °C, un bol ancho y un chasen de 80 o 100 puntas remojado previamente, la crema aparece en 20 segundos.",
+  "products": [
+    {
+      "name": "Matcha & CO Batidor de Bambú Chasen 100 Puntas",
+      "badge": "Máxima espuma fácil",
+      "bestFor": "Conseguir microespuma densa de estilo cafetería en menos de 25 segundos",
+      "category": "Batidores Chasen",
+      "originOrMaterial": "Bambú natural tallado a mano",
+      "gradeOrType": "100 puntas (Hyakubon-date)",
+      "weightOrCapacity": "Altura estándar ~10,5 cm",
+      "costPerCupEstimate": "Reutilizable (6–12 meses)",
+      "priceRange": "15 € – 20 €",
+      "keySpecs": [
+        "100 púas finas y flexibles que inyectan aire con rapidez",
+        "Ideal para usucha espumoso de uso diario",
+        "Compatible con cualquier chawan de más de 11 cm",
+        "Incluye tubo protector transparente para guardar"
+      ],
+      "pros": [
+        "Multiplica la microespuma frente a batidores baratos de 40 o 64 puntas",
+        "Deshace grumos con muy poco esfuerzo de muñeca",
+        "Buen acabado sin astillas en la base"
+      ],
+      "cons": [
+        "Requiere soporte kusenaoshi para que las puntas no se cierren al secar",
+        "Prohibido meterlo en el lavavajillas"
+      ],
+      "analysis": "La densidad de la espuma del matcha depende directamente de cuántas puntas cortan el líquido por segundo. Muchos principiantes compran batidores genéricos de 48 o 64 púas gruesas que apenas airean el agua. Un chasen de 100 puntas finas como el de Matcha & CO divide las burbujas grandes en una capa cremosa uniforme y brillante en apenas veinte segundos de zigzag con la muñeca.",
+      "queryES": "Matcha and CO batidor bambu chasen",
+      "queryUS": "bamboo matcha whisk 100 prong chasen"
+    },
+    {
+      "name": "Tamiz Colador Furui de Acero Inoxidable",
+      "badge": "Elimina el 90 % de los grumos",
+      "bestFor": "Airear el matcha antes de mojarlo para que suspenda mejor",
+      "category": "Tamices Furui",
+      "originOrMaterial": "Acero inoxidable de malla fina",
+      "gradeOrType": "Malla fina para polvo de té",
+      "weightOrCapacity": "Diámetro 7–8 cm",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Rompe la electricidad estática del polvo recién salido de la lata",
+        "Se apoya directamente sobre el borde del chawan",
+        "Acero inoxidable neutro sin olores metálicos",
+        "Fácil limpieza en seco con un golpecito"
+      ],
+      "pros": [
+        "Evita bolitas verdes flotando que impiden espumar",
+        "Reduce a la mitad el tiempo necesario de batido",
+        "Ahorra té al aprovechar mejor cada gramo"
+      ],
+      "cons": [
+        "Añade 10 segundos extra a la rutina de preparación"
+      ],
+      "analysis": "El matcha molido a la piedra tiene un tamaño de partícula de apenas 5 a 10 micras y se apelmaza con la mínima humedad ambiental. Si echas el polvo directamente con cuchara, esas microbolitas repelen el agua y consumen tu energía intentando romperlas mientras bates. Pasarlo por un tamiz furui de malla fina deja una nube suelta que se hidrata al instante y permite que el chasen se dedique exclusivamente a crear espuma.",
+      "queryES": "tamiz colador acero inoxidable matcha",
+      "queryUS": "matcha sifter stainless steel fine mesh"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostico-rapido-7-causas",
+      "heading": "Las 7 causas reales por las que tu matcha queda plano y sin crema",
+      "paragraphs": [
+        "La espuma del té matcha no se produce por reacción química como la leche vaporizada, sino por suspensión mecánica: atrapar microburbujas de aire entre partículas finas de hoja y agua tibia. Si falla una sola de las condiciones de fricción o densidad, las burbujas explotan en cinco segundos.",
+        "Repasa estos siete factores en orden antes de culpar a la marca de té que compraste:"
+      ],
+      "bullets": [
+        "Demasiada agua: llenar el bol con 120–150 ml diluye las partículas y hace imposible sostener la espuma.",
+        "Movimiento circular: dar vueltas en redondo como removiendo azúcar solo centrifuga el líquido sin inyectar aire.",
+        "Falta de tamizado: los grumos absorben agua en su superficie pero quedan secos por dentro y rompen la textura.",
+        "Agua demasiado fría o hirviendo: por debajo de 65 °C cuesta dispersar; a 100 °C amarga y destruye la crema.",
+        "Chasen seco y rígido: si no remojas las púas antes, giran torpes y se abren mal.",
+        "Polvo viejo u oxidado: un matcha de mala calidad o de molienda gruesa (té verde molido barato) se hunde como arena.",
+        "Recipiente estrecho: una taza normal frena la amplitud del batido de muñeca."
+      ]
+    },
+    {
+      "id": "tabla-sintoma-solucion",
+      "heading": "Tabla de diagnóstico según el aspecto de tu taza",
+      "paragraphs": [
+        "Observar qué pasa exactamente en la superficie del bol te indica qué corregir en tu siguiente preparación."
+      ],
+      "table": {
+        "caption": "Guía visual para detectar el fallo al batir matcha",
+        "headers": [
+          "Lo que ves en el bol",
+          "Causa más probable",
+          "Solución inmediata"
+        ],
+        "rows": [
+          [
+            "Burbujas grandes que desaparecen en 5 s",
+            "Exceso de agua o movimiento circular lento",
+            "Baja a 60 ml de agua y bate rápido en W sin tocar el fondo"
+          ],
+          [
+            "Líquido plano con posos en el fondo",
+            "Molienda gruesa (culinario barato) o falta de tamizado",
+            "Tamiza siempre antes y usa agua a 75 °C"
+          ],
+          [
+            "Motas verdes flotando sin disolverse",
+            "Polvo apelmazado por humedad",
+            "Tamiza en seco y forma una pasta previa con 15 ml de agua"
+          ],
+          [
+            "Espuma solo en el centro pero aguada en bordes",
+            "Chasen de pocas puntas o muñeca rígida",
+            "Usa chasen de 80–100 puntas y relaja el antebrazo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-correcta-en-w-y-pulido",
+      "heading": "La técnica exacta: movimiento en W desde la muñeca y pulido final",
+      "paragraphs": [
+        "Sujeta el chasen con suavidad entre el pulgar y el índice, sin apretar el mango con toda la palma. El movimiento nace exclusivamente de la muñeca, nunca del hombro ni del codo, trazando líneas rápidas hacia delante y hacia atrás en forma de W o M de lado a lado del bol.",
+        "Mantén el batidor suspendido un par de milímetros por encima de la cerámica para que las púas vibren con libertad. Bate con máxima cadencia durante 15 a 20 segundos hasta que suba una espuma verde jade. Justo antes de terminar, reduce la velocidad y dibuja suavemente una espiral lenta por la superficie durante 3 segundos para romper las burbujas grandes y dejar un acabado espejo."
+      ],
+      "callout": {
+        "label": "Regla de los 60 ml",
+        "text": "Para 2 gramos de matcha (dos cucharadas chashaku colmadas), no pases de 60 ml de agua. Si quieres más volumen de bebida, añade el resto del agua o de la leche después de haber formado la crema."
+      }
+    },
+    {
+      "id": "influencia-del-agua-y-calidad-del-te",
+      "heading": "El papel de la dureza del agua y la finura de la molienda",
+      "paragraphs": [
+        "No todos los polvos verdes etiquetados como matcha espuman igual. Un auténtico tencha japonés molido en molino de granito alcanza partículas de 5 a 10 micras que permanecen en suspensión coloidal con facilidad. Los polvos culinarios económicos molidos con cuchillas industriales tienen partículas más pesadas que precipitan rápido.",
+        "También influye el agua: un agua muy calcárea altera el pH y dificulta una microespuma estable, mientras que el agua mineral de mineralización débil a 75 °C produce una crema más fina y dulce."
+      ]
+    },
+    {
+      "id": "cuidado-del-chasen-para-mantener-espuma",
+      "heading": "Cómo mantener tu chasen en forma para que siga espumando",
+      "paragraphs": [
+        "Antes de cada uso, sumerge las puntas del chasen en el bol con agua caliente durante cinco segundos. Eso vuelve el bambú elástico y evita que se partan las púas finas al acelerar.",
+        "Al terminar, enjuágalo solo con agua tibia bajo el grifo (jamás con jabón ni estropajo), sacude el exceso de agua y colócalo boca abajo sobre un soporte cerámico (kusenaoshi) para que conserve su forma acampanada abierta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El matcha culinario hace menos espuma que el ceremonial?",
+      "answer": "Sí, por lo general tiene una molienda algo más gruesa y menos aminoácidos, por lo que su espuma es más ligera y se disipa antes que la de un ceremonial de primera cosecha."
+    },
+    {
+      "question": "¿Se puede hacer espuma con un espumador eléctrico de leche?",
+      "answer": "Sí, un espumador eléctrico de mano logra deshacer grumos y crear espuma en 15–20 segundos, aunque las burbujas suelen ser algo más gruesas y aireadas que la crema sedosa de un chasen de 100 puntas."
+    },
+    {
+      "question": "¿Por qué me salen burbujas gigantes en lugar de microespuma?",
+      "answer": "Ocurre cuando bates demasiado tiempo cerca de la superficie o cuando olvidas el paso final de pulido lento en espiral que alisa la capa superior."
+    },
+    {
+      "question": "¿Cuántos segundos hay que batir el matcha?",
+      "answer": "Entre 15 y 25 segundos de movimiento rápido en W son suficientes con 60 ml de agua a 75 °C. Batir más de un minuto no mejora la espuma y solo enfría la taza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-batidores-bambu-chasen-matcha",
+    "mejores-cucharas-medidoras-chashaku-matcha",
+    "matcha-and-co-batidor-bambu-chasen-100-puntas",
+    "jade-leaf-traditional-bamboo-chasen-80-puntas",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "id": 202,
+  "slug": "basculas-digitales-01g-para-pesar-matcha",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "temperatura-conservacion-matcha",
+  "title": "Básculas Digitales de 0.1 g para Dosificar Té Matcha",
+  "metaDescription": "Mide 1.5 g, 2.0 g o 3.0 g exactos y controla tu costo real por taza: comparativa de básculas de bolsillo y barista (Timemore, Hario V60, Weightman).",
+  "primaryKeyword": "bascula digital 0.1g pesar te matcha",
+  "secondaryKeywords": [
+    "bascula digital 0.1g pesar te matcha amazon",
+    "timemore black mirror basic 2",
+    "temperatura conservacion matcha"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar bascula digital 0.1g pesar te matcha con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Timemore Black Mirror Basic 2",
+    "Hario V60 Drip Scale",
+    "Weightman Pocket Scale 0.1g"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Sensores de Galga Extensométrica",
+    "grade": "Resolución Real 0.1 g",
+    "waterTemp": "Almohadilla térmica incluida",
+    "gramsPerCup": "1.5 g – 3.0 g exactos",
+    "costPerCup": "Ahorra ~25 % en latas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una báscula digital con resolución de 0.1 g es el accesorio que más consistencia aporta a tu té matcha y el que antes se amortiza: evita variaciones de hasta un 60 % al medir con cucharillas a ojo y te permite pesar tanto los 2.0 g de polvo como los 65 ml de agua en el mismo cuenco. Timemore Black Mirror Basic 2 lidera por velocidad y batería USB-C, Hario V60 Drip Scale es el clásico japonés fiable y Weightman Pocket Scale resuelve la dosis por menos de 15 €.",
+  "comparisonTable": {
+    "caption": "Comparativa de básculas digitales de 0.1 g para té matcha en Amazon",
+    "headers": [
+      "Modelo",
+      "Precisión",
+      "Capacidad máx.",
+      "Alimentación",
+      "Cabe un chawan",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Timemore Black Mirror Basic 2",
+        "0.1 g (desde 0.5 g)",
+        "2000 g",
+        "Batería USB-C (1600 mAh)",
+        "Sí (plataforma amplia)",
+        "49 € – 65 €"
+      ],
+      [
+        "Hario V60 Drip Scale",
+        "0.1 g (2–200 g) / 0.5 g / 1 g",
+        "2000 g",
+        "2 pilas AAA",
+        "Sí (plataforma amplia)",
+        "42 € – 55 €"
+      ],
+      [
+        "Weightman Pocket Scale",
+        "0.1 g / 0.01 g",
+        "500 g",
+        "2 pilas AAA",
+        "No (solo polvo en tapa)",
+        "10 € – 15 €"
+      ],
+      [
+        "Bagail Basics / Etekcity 0.1 g",
+        "0.1 g",
+        "500 g – 3000 g",
+        "Pilas AAA / USB",
+        "Según modelo",
+        "15 € – 24 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Timemore Black Mirror Basic 2",
+      "badge": "Mejor báscula barista en Amazon",
+      "bestFor": "Pesar polvo y agua directamente dentro del chawan con respuesta instantánea y carga USB-C",
+      "category": "Básculas Digitales de Precisión",
+      "originOrMaterial": "Policarbonato mate + almohadilla de silicona impermeable",
+      "gradeOrType": "Resolución 0.1 g hasta 2000 g",
+      "weightOrCapacity": "15,2 × 13 × 2,6 cm (máx. 2 kg)",
+      "costPerCupEstimate": "Inversión única (~55 €)",
+      "priceRange": "49 € – 65 €",
+      "keySpecs": [
+        "Lectura en décimas de gramo con respuesta casi sin latencia",
+        "Batería de litio recargable por USB-C con meses de autonomía",
+        "Almohadilla de silicona extraíble que aísla la báscula del agua a 80 °C",
+        "Indicador de caudal (flow rate) y temporizador integrado"
+      ],
+      "pros": [
+        "Detecta al instante cada 0.1 g que cae del tamiz sobre un bol pesado",
+        "Se acabó comprar pilas AAA gracias a la carga USB-C",
+        "Diseño minimalista negro mate con pantalla LED oculta limpia"
+      ],
+      "cons": [
+        "Precio más alto que una báscula de bolsillo",
+        "Botones táctiles sensibles si cae agua fuera de la plataforma"
+      ],
+      "analysis": "La Timemore Black Mirror Basic 2 es la báscula más equilibrada para quienes preparan matcha y café de especialidad a diario. Su gran ventaja frente a las básculas baratas de cocina está en la velocidad del sensor: cuando tamizas matcha sobre un chawan de 400 gramos, una báscula lenta tarda dos segundos en actualizar y te hace pasarte a 2.6 gramos. Timemore reacciona en décimas de segundo, incorpora una alfombrilla de silicona lavable para apoyar el cuenco caliente y su batería USB-C aguanta semanas sin recargar.",
+      "queryES": "Timemore Black Mirror Basic 2 bascula",
+      "queryUS": "Timemore Black Mirror Basic 2 coffee scale"
+    },
+    {
+      "name": "Hario V60 Drip Scale (VST-2000B)",
+      "badge": "Clásico japonés indestructible",
+      "bestFor": "Quienes prefieren marca japonesa contrastada con botones físicos claros",
+      "category": "Básculas Digitales de Precisión",
+      "originOrMaterial": "Plástico ABS técnico",
+      "gradeOrType": "0.1 g (2–200 g) / 0.5 g (200–500 g) / 1 g (500–2000 g)",
+      "weightOrCapacity": "19 × 12 × 2,9 cm (máx. 2 kg)",
+      "costPerCupEstimate": "Inversión única (~48 €)",
+      "priceRange": "42 € – 55 €",
+      "keySpecs": [
+        "Precisión de 0.1 g en el tramo clave de 2 a 200 g",
+        "Pantalla LCD de alto contraste legible incluso con mucha luz solar",
+        "Funciona con 2 pilas AAA incluidas (sin degradación de batería fija)",
+        "Temporizador lateral integrado"
+      ],
+      "pros": [
+        "Fiabilidad probada durante años en cafeterías de todo el mundo",
+        "Pantalla siempre visible sin reflejos en cocinas muy iluminadas",
+        "Superficie suficientemente amplia para cualquier chawan"
+      ],
+      "cons": [
+        "A partir de 200 g pasa a saltos de 0.5 g y desde 500 g a 1 g (si tu bol pesa 400 g y taras, mide bien el polvo, pero ojo)",
+        "Tiempo de respuesta ligeramente más lento que Timemore"
+      ],
+      "analysis": "La Hario V60 Drip Scale es un icono japonés presente en miles de barras de té y café. Su funcionamiento es sumamente sencillo: encender, apoyar el chawan, tarar y pesar. Conviene conocer un detalle técnico importante: Hario mide en saltos de 0.1 g cuando la carga total está entre 2 y 200 g, pero si apoyas un chawan de cerámica de 450 g y pulsas TARE, la celda interna está soportando 450 g y puede saltar a resolución de 0.5 g. La solución es muy fácil: pesa los 2.0 g de matcha en un platillo ligero o tapa y luego vierte el agua.",
+      "queryES": "Hario V60 Drip Scale bascula",
+      "queryUS": "Hario V60 Drip Scale"
+    },
+    {
+      "name": "Weightman Pocket Scale 0.1 g (Báscula de Bolsillo)",
+      "badge": "Compra maestra económica",
+      "bestFor": "Pesar dosis de matcha de 1.5 a 3.0 g con máxima exactitud por menos de 15 €",
+      "category": "Básculas de Bolsillo",
+      "originOrMaterial": "Plataforma de acero inoxidable y carcasa ABS",
+      "gradeOrType": "Resolución 0.1 g (o 0.01 g) hasta 500 g",
+      "weightOrCapacity": "Tamaño bolsillo (máx. 500 g)",
+      "costPerCupEstimate": "Inversión única (~12 €)",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Resolución constante de 0.1 g (o 0.01 g según modelo) en todo su rango",
+        "Tapa protectora abatible que funciona como bandeja de pesaje",
+        "Pantalla LCD retroiluminada azul de lectura nítida",
+        "Cabe en un cajón pequeño o neceser de viaje"
+      ],
+      "pros": [
+        "Precio imbatible alrededor de 12 €",
+        "Exactitud excelente en pesos muy pequeños (1.5 g – 3.0 g)",
+        "Fácil de limpiar y guardar junto a las latas de té"
+      ],
+      "cons": [
+        "No caben encima un chawan ancho ni puedes medir los 65 ml de agua dentro del bol",
+        "No es resistente a salpicaduras de agua caliente"
+      ],
+      "analysis": "Si ya tienes un vaso medidor o jarra graduada para los 65 ml de agua y solo necesitas controlar los gramos de té matcha con rigor, no hace falta gastar 55 € en una báscula barista. La Weightman Pocket Scale pesa con total precisión en el tramo de 0.5 a 5 gramos usando su propia tapa como cucharón de tara: pones la tapa encima, pulsas TARE, añades 2.0 gramos exactos con tu chashaku y lo vuelcas en el tamiz. Rápida, barata y sorprendentemente precisa.",
+      "queryES": "Weightman bascula digital 0.1g bolsillo",
+      "queryUS": "Weightman digital pocket scale 0.1g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-0-1g-y-no-bascula-cocina-1g",
+      "heading": "Por qué una báscula de cocina de 1 g no sirve para té matcha",
+      "paragraphs": [
+        "Las básculas de cocina domésticas están calibradas para pesar 100 g de harina o 250 g de arroz con saltos de 1 en 1 gramo. En esas cifras un error de medio gramo no importa, pero cuando dosificas 2 gramos de té matcha, un margen de ±0.5 g supone cambiar la intensidad de la taza en un 50 %.",
+        "Además, la mayoría de básculas de 1 g tienen un umbral mínimo de activación (deadband) de 3 a 5 gramos: si echas poco a poco polvo sobre el bol, la pantalla se queda clavada en 0.0 hasta que de golpe salta a 3 g. Una báscula de 0.1 g registra desde 0.2–0.5 g con fluidez."
+      ]
+    },
+    {
+      "id": "bascula-barista-vs-bascula-bolsillo",
+      "heading": "Báscula barista de plataforma ancha vs báscula de bolsillo",
+      "paragraphs": [
+        "Tu elección depende de si quieres pesar solo el polvo de matcha o también el agua y la leche. Una báscula de bolsillo (500 g máximo, plataforma de 6 × 6 cm) es baratísima y muy exacta para los 2 gramos de té, pero no soporta un chawan pesado ni permite verter líquido cómodamente.",
+        "Una báscula barista (2000 g máximo, plataforma de 13 × 13 cm con goma térmica) te deja apoyar el cuenco de cerámica, tarar, tamizar 2.0 g, volver a tarar y verter exactamente 65.0 g de agua a 75 °C sin usar vasos medidores extra."
+      ],
+      "bullets": [
+        "Elige bolsillo (~12 €): si ya mides el agua a ojo o en taza graduada y solo quieres controlar el matcha.",
+        "Elige barista (~50 €): si quieres flujo rápido en un solo paso y también preparas café de especialidad."
+      ]
+    },
+    {
+      "id": "latencia-de-lectura-y-truco-de-la-tara",
+      "heading": "El detalle técnico que casi nadie mira: la latencia de respuesta",
+      "paragraphs": [
+        "Cuando echas polvo fino con una cuchara chashaku o a través de un tamiz, estás añadiendo 0.2 gramos por segundo. Si la electrónica de la báscula tiene retardo, verás «1.6 g», seguirás echando y dos segundos después la pantalla saltará de golpe a «2.4 g».",
+        "Modelos modernos como Timemore Black Mirror Basic 2 actualizan la lectura en tiempo real sin apenas retardo, lo que hace muchísimo más cómodo clavar los 2.0 gramos exactos a la primera."
+      ],
+      "callout": {
+        "label": "Truco si tu báscula no registra desde 0.1 g",
+        "text": "Algunas básculas económicas ignoran pesos por debajo de 0.5 g tras pulsar TARE. Si apoyas un objeto ligero (como la propia cuchara chashaku o un platillo), echas el matcha y luego taras o restas, superas el umbral mínimo de arranque de la celda de carga."
+      }
+    },
+    {
+      "id": "dosis-recomendadas-para-controlar-gasto",
+      "heading": "Tabla de referencia rápida para clavar tus recetas en gramos",
+      "paragraphs": [
+        "Con una báscula de 0.1 g en la encimera, ajusta tu consumo según el estilo de bebida y el grado del té que estés usando: 1.5 g para un usucha ligero de tarde, 2.0 g para el usucha ceremonial estándar en 65 ml, 2.5 g para matcha latte caliente en 220 ml y 3.0 g para iced matcha latte con hielo abundante."
+      ]
+    },
+    {
+      "id": "proteccion-contra-calor-y-agua",
+      "heading": "Cómo proteger la celda de carga del calor y la humedad",
+      "paragraphs": [
+        "Nunca dejes un bol recién calentado a 90 °C directamente sobre el plástico o metal desnudo de la báscula durante minutos, porque la dilatación térmica desvía la lectura unos décimos de gramo. Usa siempre la almohadilla de silicona incluida o un posavasos fino y limpia cualquier gota de agua antes de guardarla."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué báscula de 0.1 g comprar según tu presupuesto",
+    "paragraphs": [
+      "Si quieres la mejor experiencia integral para pesar matcha, agua, leche y café en una sola plataforma con carga USB-C y lectura instantánea, la Timemore Black Mirror Basic 2 es la inversión más redonda.",
+      "Si prefieres una marca japonesa clásica con pantalla LCD muy luminosa, la Hario V60 Drip Scale es un seguro de vida. Y si buscas gastar lo mínimo posible solo para dosificar los gramos exactos de polvo, la Weightman Pocket Scale de 0.1 g por unos 12 € cumple perfectamente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor una báscula de 0.1 g o de 0.01 g para pesar matcha?",
+      "answer": "Para matcha, 0.1 g es más que suficiente (un margen de ±0.1 g sobre 2.0 g es imperceptible en taza). Las de 0.01 g suelen ser de bolsillo con poca capacidad máxima y muy sensibles a corrientes de aire."
+    },
+    {
+      "question": "¿Cuánto tarda en amortizarse una báscula de 0.1 g?",
+      "answer": "Si te evita dosificar 2.5–2.8 g por error en lugar de 2.0 g en latas ceremoniales de 30–40 €, puedes ahorrar entre 6 y 10 € por lata, amortizando una báscula de bolsillo en dos latas y una Timemore en pocos meses."
+    },
+    {
+      "question": "¿Puedo pesar los mililitros de agua directamente en la báscula?",
+      "answer": "Sí. A temperatura ambiente o templada, 1 gramo de agua equivale prácticamente a 1 mililitro, por lo que pesar 65 g de agua es mucho más exacto que mirar rayas en una jarra."
+    },
+    {
+      "question": "¿Las básculas de bolsillo soportan el peso de un chawan de cerámica?",
+      "answer": "No suelen soportarlo: la mayoría tiene un límite máximo de 500 g y un chawan con agua pesa entre 380 y 550 g, además de tener una plataforma diminuta. Usa la báscula de bolsillo solo para el polvo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hervidores-control-temperatura-matcha",
+    "mejores-basculas-precision-latas-hermeticas-matcha",
+    "mejores-termos-vasos-llevar-matcha",
+    "fellow-stagg-ekg-hervidor-temperatura-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "id": 330,
+  "slug": "marca-naoki-matcha-comparativa-cosechas",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "matcha-ceremonial-origenes",
+  "title": "Naoki Matcha: Guía de Blends y Cosechas de Uji y Kagoshima",
+  "metaDescription": "Comparamos Superior Blend, Chiran Harvest, Yame Fragrant y Uji First Spring de Naoki Matcha para elegir según tu paladar y presupuesto.",
+  "primaryKeyword": "naoki matcha opiniones cosechas cual elegir",
+  "secondaryKeywords": [
+    "naoki matcha opiniones cosechas cual elegir amazon",
+    "naoki superior blend",
+    "matcha ceremonial origenes"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) para posicionar naoki matcha opiniones cosechas cual elegir con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Naoki Superior Blend",
+    "Naoki Chiran Harvest",
+    "Naoki Yame Blend",
+    "Naoki Uji First Spring"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Uji, Chiran (Kagoshima) y Yame (Japón)",
+    "grade": "Ceremonial por Terroir",
+    "waterTemp": "75 °C",
+    "gramsPerCup": "2 g / 65 ml",
+    "costPerCup": "0,90 € – 1,75 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1415,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Naoki Matcha destaca en Amazon por ofrecer distintos terroirs japoneses en formatos accesibles de 40 g y 100 g. Superior Blend es la opción más equilibrada y económica para uso diario y latte; Chiran Harvest (Kagoshima) ofrece notas suaves y dulces ideales para principiantes; Yame Fragrant (Fukuoka) destaca por su aroma tostado a nuez; y Uji First Spring es su referencia más intensa y umami para usucha.",
+  "comparisonTable": {
+    "caption": "Comparativa de cosechas y blends de Naoki Matcha en Amazon",
+    "headers": [
+      "Modelo Naoki",
+      "Región de origen",
+      "Perfil sensorial",
+      "Formato habitual",
+      "Coste / taza (2 g)",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Superior Ceremonial Blend",
+        "Uji y Kagoshima",
+        "Suave, nuez dulce, equilibrado",
+        "40 g / 100 g",
+        "~0,90 € – 1,05 €",
+        "Uso diario en usucha y latte"
+      ],
+      [
+        "Chiran Harvest",
+        "Chiran, Kagoshima",
+        "Fresco, ligero, cero amargor",
+        "40 g",
+        "~1,25 €",
+        "Principiantes sensibles al amargor"
+      ],
+      [
+        "Fragrant Yame Blend",
+        "Yame, Fukuoka",
+        "Aroma tostado, almendra, cremoso",
+        "40 g",
+        "~1,40 €",
+        "Amantes del perfil dulce y redondo"
+      ],
+      [
+        "First Spring Uji Blend",
+        "Uji, Kioto",
+        "Umami profundo, clásico, largo",
+        "40 g",
+        "~1,65 € – 1,75 €",
+        "Usucha puro y paladares expertos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Naoki Matcha Superior Ceremonial Blend (40 g / 100 g)",
+      "badge": "El más vendido y versátil",
+      "bestFor": "Quienes buscan un ceremonial japonés fiable para tomar todos los días solo o con leche",
+      "category": "Matcha Ceremonial Blend",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g / 100 g",
+      "costPerCupEstimate": "~0,90 € – 1,05 € / taza",
+      "priceRange": "18 € – 44 €",
+      "keySpecs": [
+        "Mezcla equilibrada de hojas de Uji y Kagoshima",
+        "Bolsa/lata opaca de 40 g (20 tazas) y formato 100 g",
+        "Testado contra metales pesados y radiación",
+        "Perfil de baja astringencia"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio por debajo de 1 € la taza",
+        "Sabor muy amable incluso para quien empieza sin azúcar",
+        "Envío rápido y stock constante en Amazon"
+      ],
+      "cons": [
+        "Si compras el formato en bolsa conviene pasarlo a una lata",
+        "Menor complejidad aromática que Uji First Spring"
+      ],
+      "analysis": "Superior Blend es el modelo con el que Naoki Matcha se ganó su reputación en Amazon. Combina la profundidad clásica de Uji con la suavidad limpia de Kagoshima, dando como resultado un matcha de primera cosecha sumamente fácil de beber. A 75 °C produce una espuma rápida de color verde vivo y un paso por boca sedoso sin notas secas. Es lo bastante asequible para preparar iced matcha latte a diario y lo bastante fino para disfrutarlo solo con agua.",
+      "queryES": "Naoki Matcha Superior Blend 40g",
+      "queryUS": "Naoki Matcha Superior Ceremonial Blend"
+    },
+    {
+      "name": "Naoki Matcha Chiran Harvest (40 g)",
+      "badge": "Más suave para principiantes",
+      "bestFor": "Paladares sensibles que quieren cero astringencia y notas frescas del sur de Japón",
+      "category": "Matcha Regional Single Origin",
+      "originOrMaterial": "Chiran, Kagoshima (Japón)",
+      "gradeOrType": "Ceremonial Cosecha de Primavera",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~1,25 € / taza",
+      "priceRange": "23 € – 27 €",
+      "keySpecs": [
+        "Origen único en Chiran (prefectura de Kagoshima)",
+        "Suelos volcánicos ricos en minerales",
+        "Notas frescas de hierba dulce y crema ligera",
+        "Baja astringencia natural"
+      ],
+      "pros": [
+        "Muy fácil de beber solo con agua sin nada de dulce",
+        "Color verde brillante muy limpio",
+        "Excelente introducción a los orígenes regionales japoneses"
+      ],
+      "cons": [
+        "Puede quedar algo suave si lo mezclas con mucha leche de avena",
+        "Cuesta algo más que Superior Blend"
+      ],
+      "analysis": "Chiran, en el extremo sur de Kyushu, disfruta de más horas de sol y suelos volcánicos que producen tés verdes muy suaves y aromáticos. Naoki Chiran Harvest captura ese perfil: es un matcha ligero, refrescante y con un nivel mínimo de amargor incluso si el agua sube un par de grados. Resulta ideal para quienes vienen del té verde en hebra y quieren dar el salto al usucha diario sin sabores densos.",
+      "queryES": "Naoki Matcha Chiran Harvest 40g",
+      "queryUS": "Naoki Matcha Chiran Harvest 40g"
+    },
+    {
+      "name": "Naoki Matcha Fragrant Yame Blend (40 g)",
+      "badge": "Mejor perfil dulce y tostado",
+      "bestFor": "Quienes disfrutan de aromas a nuez, almendra y crema en usucha o latte sin azúcar",
+      "category": "Matcha Regional Ceremonial",
+      "originOrMaterial": "Yame, Fukuoka (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha Yame",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~1,40 € / taza",
+      "priceRange": "26 € – 30 €",
+      "keySpecs": [
+        "Procedente de Yame (Fukuoka), famosa por sus tés sombreados",
+        "Aroma característico a fruto seco y cacao verde",
+        "Textura cremosa y cuerpo medio-alto",
+        "Molienda fina de primavera"
+      ],
+      "pros": [
+        "Sabor naturalmente dulce con notas muy agradables a nuez",
+        "Funciona de maravilla tanto en usucha como en latte corto",
+        "Diferenciación aromática clara frente a blends estándar"
+      ],
+      "cons": [
+        "Menos herbal/marino si prefieres el perfil clásico de Kioto",
+        "Stock ocasionalmente más limitado que Superior Blend"
+      ],
+      "analysis": "La región de Yame, en Fukuoka, es legendaria en Japón por sus gyokuro y matchas de dulzor profundo. El Fragrant Yame Blend de Naoki destaca por un aroma cálido que recuerda a almendra tostada y crema dulce, con una densidad en boca superior a Chiran. Si buscas un matcha ceremonial diferente, menos «verde hierba» y más reconfortante para tomar a media tarde, es una joya dentro del catálogo de la marca.",
+      "queryES": "Naoki Matcha Fragrant Yame 40g",
+      "queryUS": "Naoki Matcha Fragrant Yame Blend 40g"
+    },
+    {
+      "name": "Naoki Matcha Uji First Spring Blend (40 g)",
+      "badge": "Tope de gama para puristas",
+      "bestFor": "Amantes del usucha tradicional con umami profundo de Kioto y final persistente",
+      "category": "Matcha Ceremonial Premium",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha Uji",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~1,65 € – 1,75 € / taza",
+      "priceRange": "32 € – 36 €",
+      "keySpecs": [
+        "100 % hojas de primera cosecha de Uji (Kioto)",
+        "Alto contenido en L-teanina y umami clásico",
+        "Color verde esmeralda profundo",
+        "Ideal para usucha tradicional y koicha suave"
+      ],
+      "pros": [
+        "Complejidad y profundidad muy cercanas a casas centenarias de Kioto",
+        "Retrogusto largo, dulce y limpio",
+        "Cero amargor preparado a 72–75 °C"
+      ],
+      "cons": [
+        "Precio elevado para gastar en lattes con leche",
+        "Exige controlar bien la temperatura del agua para brillar"
+      ],
+      "analysis": "First Spring Uji Blend es la respuesta de Naoki para quienes ya conocen Superior Blend y quieren subir a la liga de Kioto. Frente a sus hermanos del sur, aquí aparece el umami clásico de Uji: más cuerpo, mayor intensidad aromática y un final largo en boca que recuerda a crema fresca y hoja sombreada. Es un té pensado para beber solo con agua en cuenco chawan.",
+      "queryES": "Naoki Matcha Uji First Spring 40g",
+      "queryUS": "Naoki Matcha First Spring Uji Blend 40g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "filosofia-terroir-de-naoki",
+      "heading": "Por qué Naoki divide su catálogo por regiones de Japón",
+      "paragraphs": [
+        "Mientras la mayoría de marcas de Amazon venden un único «matcha ceremonial» genérico sin explicar de dónde viene, Naoki Matcha estructura su línea como si fuera café de especialidad: por origen geográfico. Cada región japonesa aporta clima, horas de sol y tipo de suelo distintos.",
+        "Uji (Kioto) entrega tradición, profundidad umami y complejidad clásica; Yame (Fukuoka) aporta dulzor cremoso y notas de fruto seco; Chiran (Kagoshima) destaca por su frescura ligera y baja astringencia. Probar distintos envases de Naoki permite entrenar el paladar sin salir de Amazon."
+      ],
+      "bullets": [
+        "Uji (Kioto): máximo umami y perfil ceremonial clásico.",
+        "Yame (Fukuoka): cuerpo sedoso, notas de almendra y dulzor cálido.",
+        "Chiran (Kagoshima): entrada suave, limpia y muy fácil de beber."
+      ]
+    },
+    {
+      "id": "superior-blend-vs-uji-first-spring",
+      "heading": "Superior Blend vs Uji First Spring: cuándo compensa pagar la diferencia",
+      "paragraphs": [
+        "La duda más habitual entre los compradores de Naoki está entre su superventas Superior Blend (unos 20 € los 40 g) y el Uji First Spring (unos 34 € los 40 g). Si tomas matcha latte con leche vegetal o alternas entre usucha y bebidas frías, Superior Blend te dará el 85 % de la experiencia por casi la mitad de dinero.",
+        "El salto a Uji First Spring solo se amortiza si preparas usucha puro con chasen, respetas el agua a 72–75 °C y disfrutas apreciando el grosor del licor y el retrogusto prolongado."
+      ],
+      "callout": {
+        "label": "Nota sobre el formato de envase en Naoki",
+        "text": "Muchos formatos de 40 g de Naoki vienen en bolsa aluminizada zip o lata según lote y mercado. Si recibes bolsa zip, trasvasa el polvo a una lata opaca hermética para protegerlo."
+      }
+    },
+    {
+      "id": "es-organico-naoki-matcha",
+      "heading": "Por qué Naoki no lleva sello orgánico en todas sus cosechas",
+      "paragraphs": [
+        "Es un detalle técnico importante: los blends ceremoniales principales de Naoki (como Superior Blend, Yame o Uji First Spring) son cultivos convencionales japoneses testados en laboratorio frente a pesticidas, metales pesados y radiación, pero no llevan sello USDA Organic.",
+        "En Japón, muchas fincas históricas de Uji y Yame logran niveles más altos de L-teanina y dulzor mediante fertilización tradicional controlada que no siempre cumple los requisitos administrativos del certificado orgánico occidental. Si buscas estrictamente sello bio, Naoki ofrece su línea Organic específica aparte, o puedes mirar marcas como Encha o Clearspring."
+      ]
+    },
+    {
+      "id": "como-preparar-cada-cosecha-naoki",
+      "heading": "Temperatura y dosis recomendadas para cada blend de Naoki",
+      "paragraphs": [
+        "Para Superior Blend y Chiran Harvest, 2 gramos en 65 ml de agua a 75 °C ofrecen una microespuma estable y un trago limpio. En matcha latte con Superior Blend puedes subir a 2,5 gramos para reforzar el color verde frente a la leche.",
+        "Para Fragrant Yame y Uji First Spring conviene bajar ligeramente el agua a 70–73 °C. Ese pequeño ajuste evita que las catequinas tapen el dulzor de fruto seco de Yame o el umami sedoso de Uji."
+      ]
+    },
+    {
+      "id": "cual-elegir-hoy-en-amazon",
+      "heading": "Resumen rápido: qué Naoki comprar según tu gusto",
+      "paragraphs": [
+        "Para empezar o para uso diario versátil (usucha + latte): Naoki Superior Blend (40 g o 100 g). Si eres muy sensible al amargor y lo bebes solo con agua: Chiran Harvest.",
+        "Si buscas un perfil dulce a nuez tostada: Fragrant Yame Blend. Y si quieres un ceremonial puro de Kioto sin complicaciones de importación: Uji First Spring."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra rápida dentro del catálogo Naoki Matcha",
+    "paragraphs": [
+      "Naoki Matcha es una de las marcas más honestas de Amazon porque explica qué compras en cada bolsa. Si es tu primer pedido, empieza por Superior Ceremonial Blend de 40 gramos: es el punto de referencia perfecto para saber si te gusta su estilo antes de probar cosechas regionales concretas.",
+      "Si ya eres bebedor habitual de usucha sin azúcar y buscas dar un paso más en complejidad aromática, alterna entre Fragrant Yame y Uji First Spring."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor Naoki Matcha para matcha latte?",
+      "answer": "Superior Ceremonial Blend (especialmente en formato de 100 g) es el más equilibrado y rentable para matcha latte diario, ya que conserva buen color verde y no amarga."
+    },
+    {
+      "question": "¿Naoki Matcha es orgánico?",
+      "answer": "Sus blends regionales clásicos no tienen certificación orgánica, aunque están testados en laboratorio frente a contaminantes y metales pesados. Naoki comercializa una versión Organic específica aparte."
+    },
+    {
+      "question": "¿Cuántas tazas rinde el envase de 40 g de Naoki?",
+      "answer": "Con la dosis habitual de 2 gramos por bebida obtendrás exactamente 20 tazas por envase."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Chiran Harvest y Uji First Spring?",
+      "answer": "Chiran (Kagoshima) es más ligero, fresco y suave, ideal para principiantes; Uji First Spring (Kioto) tiene más cuerpo, mayor densidad umami y un sabor tradicional más profundo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-ceremonial-calidad-precio",
+    "mejores-marcas-te-matcha-japones-amazon",
+    "mejores-te-matcha-ecologicos-certificados-bio",
+    "ippodo-tea-sayaka-matcha-ceremonial",
+    "mejores-te-matcha-latte-culinario"
+  ]
+}

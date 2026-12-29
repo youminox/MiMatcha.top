@@ -1,0 +1,257 @@
+{
+  "id": 234,
+  "slug": "filtros-jarras-agua-blanda-para-matcha",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "temperatura-conservacion-matcha",
+  "title": "Jarras Filtradoras de Agua para Mejorar el Sabor del Matcha",
+  "metaDescription": "La cal y el cloro arruinan el umami y apagan el color verde del matcha: analizamos filtros Brita Marella, Peak Water y ZeroWater para lograr agua ideal.",
+  "primaryKeyword": "jarra filtro agua blanda para te matcha",
+  "secondaryKeywords": [
+    "jarra filtro agua blanda para te matcha amazon",
+    "brita marella maxtra pro",
+    "temperatura conservacion matcha"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar jarra filtro agua blanda para te matcha con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Brita Marella Maxtra Pro",
+    "ZeroWater Jarra Filtradora",
+    "BWT Magnesium Mineralizer"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Agua Blanda (30–80 ppm TDS)",
+    "grade": "Tratamiento de Agua para Té",
+    "waterTemp": "75–80 °C",
+    "gramsPerCup": "65 ml agua filtrada",
+    "costPerCup": "0,03 € – 0,08 € en filtro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1430,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El agua del grifo con exceso de cal (bicarbonatos) y cloro neutraliza el dulzor umami del té matcha, apaga su color verde esmeralda y genera una película turbia en la superficie. Usar una jarra filtradora doméstica reduce la dureza y elimina sabores químicos en segundos: Brita Marella Maxtra Pro es la opción más equilibrada y económica para el día a día, BWT Magnesium Mineralizer destaca en zonas de agua dura y ZeroWater permite obtener agua ultrapura para controlar la mineralización.",
+  "comparisonTable": {
+    "caption": "Comparativa de jarras filtradoras para preparar té matcha en casa",
+    "headers": [
+      "Jarra filtradora",
+      "Capacidad total / filtrada",
+      "Tecnología de filtrado",
+      "Efecto en el matcha",
+      "Coste recambios",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Brita Marella + Maxtra Pro",
+        "2,4 L / 1,4 L",
+        "Carbón activo + intercambio iónico",
+        "Limpia cloro y reduce cal moderada",
+        "Bajo (~5–6 € / mes)",
+        "24 € – 32 €"
+      ],
+      [
+        "BWT Vida / Magnesium Mineralizer",
+        "2,6 L / 1,4 L",
+        "Intercambio Mg²⁺ + carbón activo",
+        "Suaviza cal y aporta magnesio dulce",
+        "Medio (~6–7 € / mes)",
+        "26 € – 35 €"
+      ],
+      [
+        "ZeroWater Jarra 7 Tazas",
+        "1,7 L (incluye medidor TDS)",
+        "Filtrado de 5 etapas hasta 0 ppm",
+        "Elimina el 99 % de minerales y cloro",
+        "Alto (~12–16 € / filtro)",
+        "35 € – 45 €"
+      ],
+      [
+        "Brita Style Eco XL",
+        "3,6 L / 2,3 L",
+        "Maxtra Pro Limescale Expert",
+        "Ideal para familias y hervidor diario",
+        "Bajo-medio",
+        "34 € – 42 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Brita Marella Jarra Filtradora con Filtros Maxtra Pro",
+      "badge": "Más equilibrada para uso diario",
+      "bestFor": "Eliminar olor a cloro y reducir la cal doméstica a bajo coste",
+      "category": "Jarras Filtradoras de Agua",
+      "originOrMaterial": "Plástico libre de BPA (fabricación europea)",
+      "gradeOrType": "Cartucho Maxtra Pro Pure Performance / Limescale",
+      "weightOrCapacity": "2,4 L (1,4 L agua filtrada)",
+      "costPerCupEstimate": "~0,04 € / taza",
+      "priceRange": "24 € – 32 €",
+      "keySpecs": [
+        "Tapa abatible cómoda para rellenar con una mano",
+        "Indicador electrónico Memo que avisa cada 4 semanas",
+        "Apta para la puerta de la mayoría de frigoríficos",
+        "Compatible con filtros Maxtra Pro Limescale para aguas muy duras"
+      ],
+      "pros": [
+        "Recambios disponibles en cualquier supermercado y en packs ahorro en Amazon",
+        "Elimina al instante el sabor a cloro del grifo",
+        "Protege tu hervidor eléctrico de incrustaciones blancas de cal"
+      ],
+      "cons": [
+        "En aguas extremadamente duras (>300 ppm) conviene el cartucho Limescale Expert",
+        "No reduce los sólidos disueltos a cero absoluto"
+      ],
+      "analysis": "El 98 % de un bol de usucha es agua; si sabe a cloro o tiene demasiada cal, ni el mejor matcha de Uji brillará en taza. Brita Marella con los filtros renovados Maxtra Pro es la solución doméstica más sensata por coste y disponibilidad. Su combinación de carbón activo de cáscara de coco y perlas de intercambio iónico retira el cloro, los metales traza y buena parte de los carbonatos cálcicos, dejando un agua limpia que permite que el hervidor trabaje sin sarro y que el matcha mantenga su verde luminoso y aroma fresco.",
+      "queryES": "Brita Marella Maxtra Pro jarra filtradora",
+      "queryUS": "Brita Marella water filter pitcher"
+    },
+    {
+      "name": "BWT Magnesium Mineralizer Jarra Filtradora (2,6 L)",
+      "badge": "Mejor sabor y dulzor en taza",
+      "bestFor": "Realzar el umami del matcha ceremonial en ciudades con agua dura",
+      "category": "Jarras Filtradoras Barista",
+      "originOrMaterial": "Plástico SAN libre de BPA",
+      "gradeOrType": "Tecnología patentada de intercambio con Magnesio",
+      "weightOrCapacity": "2,6 L (1,4 L agua filtrada)",
+      "costPerCupEstimate": "~0,05 € / taza",
+      "priceRange": "26 € – 35 €",
+      "keySpecs": [
+        "Sustituye iones de calcio (cal) por iones de magnesio",
+        "Mantiene un pH equilibrado que no aplana el sabor del té",
+        "Reduce cloro, plomo, cobre y sustancias orgánicas",
+        "Diseño limpio apto para lavavajillas (excepto la tapa electrónica)"
+      ],
+      "pros": [
+        "El magnesio actúa como portador aromático potenciando el dulzor natural",
+        "Excelente rendimiento en zonas mediterráneas con agua calcárea",
+        "Fácil recambio con cartuchos compatibles estándar"
+      ],
+      "cons": [
+        "Cartuchos algo menos ubicuos en tiendas físicas que Brita",
+        "La tapa con contador requiere lavado manual"
+      ],
+      "analysis": "En el mundo del café de especialidad y el té fino, BWT goza de enorme prestigio por una razón química concreta: en lugar de desmineralizar por completo el agua o limitarse a retener cal, su filtro intercambia los iones de calcio por magnesio. El magnesio se enlaza muy bien con los compuestos aromáticos de la hoja sombreada de té verde, logrando un usucha más redondo, dulce y vibrante que el agua filtrada estándar. Si vives en una zona de agua dura y tomas matcha ceremonial con frecuencia, el salto sensorial respecto al grifo es inmediato.",
+      "queryES": "BWT Magnesium Mineralizer jarra filtradora",
+      "queryUS": "BWT Magnesium Mineralizer water pitcher"
+    },
+    {
+      "name": "ZeroWater Jarra Filtradora 5 Etapas (con Medidor TDS)",
+      "badge": "Control total de pureza (0 ppm)",
+      "bestFor": "Aguas muy problemáticas o usuarios que desean medir los ppm exactos",
+      "category": "Jarras Filtradoras Avanzadas",
+      "originOrMaterial": "Plástico libre de BPA",
+      "gradeOrType": "Intercambio iónico dual de 5 etapas",
+      "weightOrCapacity": "1,7 L (7 tazas)",
+      "costPerCupEstimate": "~0,10 € / taza",
+      "priceRange": "35 € – 45 €",
+      "keySpecs": [
+        "Incluye medidor digital TDS integrado en la caja",
+        "Reduce prácticamente todos los sólidos disueltos a 000 ppm",
+        "Grifo dispensador inferior práctico para llenar tazas o hervidores",
+        "Certificada para reducir plomo, cromo y PFAS"
+      ],
+      "pros": [
+        "Limpieza extrema incluso en aguas rurales o muy mineralizadas",
+        "Permite comprobar objetivamente cuándo toca cambiar el filtro",
+        "Sin sabor residual de ningún tipo"
+      ],
+      "cons": [
+        "Los filtros se saturan rápido y son caros si tu agua de grifo supera 300 ppm",
+        "Un agua a 0 ppm puros puede saber ligeramente «plana» si no se mezcla"
+      ],
+      "analysis": "ZeroWater juega en otra liga técnica frente a las jarras de carbón convencionales: su cartucho de cinco etapas elimina casi el 100 % de los sólidos disueltos totales (TDS), dejando el agua a 0 ppm e incluyendo un medidor digital para comprobarlo. Para té matcha, un agua completamente pura es genial para evitar astringencia por cal, aunque muchos catadores prefieren mezclar tres partes de agua ZeroWater con una parte de agua mineral suave para recuperar un punto mínimo de cuerpo (30–50 ppm). Resulta imbatible si el agua de tu grifo tiene altísima mineralización.",
+      "queryES": "ZeroWater jarra filtradora medidor TDS",
+      "queryUS": "ZeroWater 7 cup pitcher TDS meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-afecta-la-cal-y-el-cloro-al-matcha",
+      "heading": "Por qué el agua del grifo arruina hasta el mejor matcha de Uji",
+      "paragraphs": [
+        "El agua tradicional de Kioto (como los famosos manantiales de Fushimi) es naturalmente muy blanda, con una concentración mínima de calcio y magnesio. Por eso los tés japoneses desarrollaron un perfil basado en aminoácidos dulces y delicados.",
+        "Cuando bates ese mismo polvo con agua dura rica en bicarbonatos cálcicos, el calcio reacciona con los polifenoles y el pH alcalino amortigua la percepción del umami. El resultado es un bol apagado, con sabor plano o metálico y una espuma menos brillante."
+      ]
+    },
+    {
+      "id": "parametros-ideales-de-agua-para-te-verde",
+      "heading": "Parámetros del agua ideal: TDS, pH y dureza",
+      "paragraphs": [
+        "No hace falta convertirse en químico para mejorar la taza: basta situar los sólidos disueltos totales (TDS) entre 30 y 80 ppm y eliminar el cloro libre por completo.",
+        "Si tu ciudad tiene agua muy blanda por naturaleza (como Madrid o el norte de España), un filtro de carbón activo sencillo para quitar el cloro es suficiente. Si vives en la costa mediterránea o zonas calcáreas (>250 ppm), necesitas intercambio iónico o agua mineral embotellada muy débil."
+      ],
+      "bullets": [
+        "TDS recomendado: 30–80 mg/l (ppm).",
+        "pH óptimo: neutro o ligeramente ácido (6,5–7,2).",
+        "Cloro libre: 0 mg/l (destruye los aromas florales y herbáceos al instante)."
+      ]
+    },
+    {
+      "id": "brita-vs-bwt-vs-agua-embotellada",
+      "heading": "Jarra filtradora frente a agua mineral embotellada",
+      "paragraphs": [
+        "Comprar garrafas de agua mineral de mineralización muy débil (como Bezoya o similares) funciona de maravilla para el matcha, pero genera mucho plástico y peso semanal si también usas ese agua para hervidor, café y cocina.",
+        "Una jarra filtradora amortiza su coste en el primer mes, ocupa poco espacio en la nevera y te da agua constante a demanda para calentar exactamente los 65 ml que necesita cada bol."
+      ],
+      "callout": {
+        "label": "Cuidado con las aguas destiladas o 0 ppm sin mezcla",
+        "text": "Si usas ZeroWater o agua de ósmosis inversa a 0 ppm, el té queda ultra limpio pero a veces algo falto de redondez. Un chorrito mínimo (10 %) de agua mineral blanda o un filtro BWT con magnesio devuelve el equilibrio perfecto."
+      }
+    },
+    {
+      "id": "mantenimiento-higiene-de-la-jarra-filtradora",
+      "heading": "Mantenimiento básico para evitar bacterias y malos olores",
+      "paragraphs": [
+        "El carbón activo retiene el cloro que desinfecta el agua del grifo, lo que significa que el agua filtrada pierde su conservante natural. Por eso es importante guardar la jarra en el frigorífico o renovar el agua cada 24–48 horas.",
+        "Respeta el cambio mensual del cartucho (cada 4 semanas o 100–150 litros) y lava el depósito con agua tibia y jabón neutro en cada cambio de filtro."
+      ]
+    },
+    {
+      "id": "proteccion-del-hervidor-de-temperatura",
+      "heading": "Beneficio secundario: alarga la vida de tu hervidor eléctrico",
+      "paragraphs": [
+        "Si utilizas un hervidor de cuello de cisne con control de temperatura (como Fellow Stagg EKG o Cosori), la cal acumulada sobre el sensor térmico interno falsea la lectura de grados y provoca cortes prematuros.",
+        "Usar agua filtrada mantiene la resistencia de acero brillante y la precisión de los 75 °C intacta año tras año sin tener que descalcificar con vinagre cada dos semanas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué jarra elegir según el agua de tu ciudad",
+    "paragraphs": [
+      "Si vives en una zona de agua blanda o media y buscas comodidad y recambios baratos en cualquier tienda, la Brita Marella con filtros Maxtra Pro es la compra más práctica.",
+      "Si sufres agua muy dura con cal abundante y quieres sacar el máximo dulzor a tés ceremoniales japoneses, elige la BWT Magnesium Mineralizer. Y si deseas agua completamente libre de minerales para controlar la receta al milímetro, opta por ZeroWater."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Mejora realmente el sabor del matcha al filtrar el agua del grifo?",
+      "answer": "Sí, de forma muy notable. Al eliminar el cloro y reducir el exceso de cal, desaparece el regusto áspero y emergen las notas dulces, vegetales y cremosas propias de la hoja sombreada."
+    },
+    {
+      "question": "¿Puedo usar el agua de un descalcificador doméstico de sal para hacer matcha?",
+      "answer": "No es lo ideal: los descalcificadores de sal intercambian calcio por sodio, dejando un agua ligeramente salada que estropea el sabor del té verde. En ese caso es mejor usar agua mineral blanda o una jarra tipo ZeroWater."
+    },
+    {
+      "question": "¿Con qué frecuencia hay que cambiar el filtro de la jarra?",
+      "answer": "Cada 4 semanas en jarras Brita y BWT, o cuando el medidor TDS de ZeroWater marque por encima de 006 ppm."
+    },
+    {
+      "question": "¿Cuánto cuesta filtrar agua para una taza de matcha?",
+      "answer": "Entre 3 y 8 céntimos de euro por litro según el sistema, mucho más barato y sostenible que comprar botellas de agua mineral cada semana."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hervidores-control-temperatura-matcha",
+    "mejores-basculas-precision-latas-hermeticas-matcha",
+    "mejores-termos-vasos-llevar-matcha",
+    "fellow-stagg-ekg-hervidor-temperatura-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

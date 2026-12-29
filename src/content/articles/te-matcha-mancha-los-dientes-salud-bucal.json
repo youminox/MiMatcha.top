@@ -1,0 +1,212 @@
+{
+  "id": 121,
+  "slug": "te-matcha-mancha-los-dientes-salud-bucal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "beneficios-salud-cafeina-matcha",
+  "title": "¿El Té Matcha Mancha los Dientes? Comparativa con el Café",
+  "metaDescription": "Acción antibacteriana de las catequinas sobre el esmalte y hábitos simples (enjuague con agua o pajita en iced matcha) para evitar pigmentación.",
+  "primaryKeyword": "te matcha mancha los dientes salud bucal",
+  "secondaryKeywords": [
+    "te matcha mancha los dientes salud bucal guia",
+    "te matcha japones te matcha mancha",
+    "beneficios salud cafeina matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver te matcha mancha los dientes salud bucal con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Salud bucal / Esmalte dental",
+    "grade": "Matcha puro vs Café y Té Negro",
+    "waterTemp": "75 °C (pH ~6,0 poco ácido)",
+    "gramsPerCup": "2 g / taza",
+    "costPerCup": "Menos tinción que café o té negro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, el té matcha puede provocar una pigmentación superficial leve a largo plazo debido a sus taninos (catequinas) y a la clorofila, pero mancha bastante menos que el café espresso o el té negro oxidado. Además, el matcha es menos ácido que el café (pH cercano a 6,0 frente a ~4,8), protege el esmalte frente a bacterias de la caries y la halitosis gracias a sus polifenoles, y sus manchas se previenen fácilmente enjuagándose con agua tras beberlo.",
+  "products": [
+    {
+      "name": "Pajitas Reutilizables de Vidrio Borosilicato (con Cepillo)",
+      "badge": "Escudo fácil para Iced Matcha",
+      "bestFor": "Beber iced matcha latte o coconut cloud sin contacto directo con los incisivos frontales",
+      "category": "Accesorios para Bebidas Frías",
+      "originOrMaterial": "Vidrio borosilicato resistente",
+      "gradeOrType": "Reutilizables sin sabor metálico",
+      "weightOrCapacity": "Pack de 4–6 unidades (20 cm)",
+      "costPerCupEstimate": "Reutilizables",
+      "priceRange": "8 € – 13 €",
+      "keySpecs": [
+        "Vidrio borosilicato transparente fácil de verificar por dentro al limpiar",
+        "No altera el sabor delicado del matcha ni deja gusto metálico",
+        "Incluye cepillo limpiador largo y soporta lavavajillas",
+        "Diámetro ideal para iced matcha latte y smoothies"
+      ],
+      "pros": [
+        "Reduce al mínimo el contacto del té frío con la cara visible de los dientes",
+        "Transparentes e higiénicas frente a pajitas opacas difíciles de revisar",
+        "Muy económicas y duraderas"
+      ],
+      "cons": [
+        "Pueden romperse si caen al suelo de baldosa",
+        "No recomendadas para bebidas calientes a >65 °C"
+      ],
+      "analysis": "Si tomas iced matcha latte a diario y te preocupa mantener el esmalte lo más blanco posible (o acabas de hacerte un blanqueamiento dental), beber con pajita de vidrio borosilicato dirige el líquido directamente hacia la parte posterior de la boca evitando bañar los dientes frontales. Frente a las pajitas de acero inoxidable, el vidrio no aporta ningún regusto metálico al té verde japonés.",
+      "queryES": "pajitas vidrio borosilicato reutilizables",
+      "queryUS": "borosilicate glass reusable straws"
+    },
+    {
+      "name": "Vaso Térmico Doble Pared para Llevar (Ceramic-Lined / Acero)",
+      "badge": "Para tu rutina diaria",
+      "bestFor": "Alternar sorbos de matcha con agua durante la mañana sin prisas",
+      "category": "Termos y Vasos de Viaje",
+      "originOrMaterial": "Acero inoxidable con interior cerámico",
+      "gradeOrType": "Tapa con boquilla estrecha",
+      "weightOrCapacity": "350–400 ml",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "20 € – 32 €",
+      "keySpecs": [
+        "Revestimiento interior cerámico que conserva intacto el sabor del matcha",
+        "Tapa hermética con abertura cómoda",
+        "Mantiene la temperatura fría o caliente durante horas",
+        "Fácil limpieza sin retener olores"
+      ],
+      "pros": [
+        "Permite llevar tu matcha hecho en casa y beberlo en 15–20 minutos",
+        "El interior cerámico evita la oxidación acelerada del té en metal",
+        "Boquilla práctica para beber limpio"
+      ],
+      "cons": [
+        "Conviene enjuagarlo poco después de vaciarlo si lleva leche",
+        "Algo más pesado que un vaso de plástico"
+      ],
+      "analysis": "Uno de los factores que más tiñen los dientes no es tomar una taza de matcha, sino ir dando micro-sorbos durante tres horas seguidas sin beber agua entre medias. Usar un vaso térmico con revestimiento cerámico te permite mantener tu matcha en su punto y acompañarlo de una botella de agua para aclarar la boca al terminar.",
+      "queryES": "vaso termico interior ceramico matcha",
+      "queryUS": "ceramic lined travel mug coffee matcha"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-matcha-mancha-menos-que-el-cafe",
+      "heading": "Por qué el matcha tiñe menos que el café y el té negro",
+      "paragraphs": [
+        "La tinción dental depende de dos mecanismos: la presencia de compuestos cromógenos (pigmentos que se adhieren a la película adquirida del esmalte) y la acidez de la bebida (pH), que abre microscópicamente la porosidad superficial del esmalte facilitando que el pigmento penetre.",
+        "El café espresso y el té negro fermentado combinan cromógenos oscuros muy intensos (como las teaflavinas y tearubiginas del té negro) con un pH más ácido en el caso del café (~4,8–5,1). El té matcha japonés, al no estar fermentado ni tostado, conserva su pH mucho más neutro (alrededor de 5,8–6,2) y carece de los pigmentos marrones oxidados del té negro."
+      ],
+      "table": {
+        "caption": "Comparativa de potencial de tinción y acidez entre bebidas diarias",
+        "headers": [
+          "Bebida",
+          "pH aproximado",
+          "Potencial de mancha",
+          "Compuestos responsables"
+        ],
+        "rows": [
+          [
+            "Café espresso / americano",
+            "4,8 – 5,1 (ácido)",
+            "Alto",
+            "Tostado oscuro + acidez + taninos"
+          ],
+          [
+            "Té negro (English Breakfast)",
+            "4,9 – 5,5",
+            "Muy alto",
+            "Tearubiginas y taninos oxidados"
+          ],
+          [
+            "Té matcha puro (usucha)",
+            "5,8 – 6,2 (suave)",
+            "Bajo – Moderado",
+            "Catequinas y clorofila superficial"
+          ],
+          [
+            "Matcha latte (con leche)",
+            "6,3 – 6,6",
+            "Muy bajo",
+            "La proteína láctea reduce fijación al esmalte"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "beneficios-reales-del-matcha-en-salud-bucal",
+      "heading": "La cara positiva: por qué los dentistas valoran las catequinas del matcha",
+      "paragraphs": [
+        "Más allá de la estética del color, la investigación odontológica destaca desde hace años el efecto protector del té verde japonés sobre dientes y encías. Las catequinas (en especial el EGCG) inhiben el crecimiento de Streptococcus mutans, la bacteria principal implicada en la formación de placa y caries dental.",
+        "Asimismo, los polifenoles del matcha reducen la producción de compuestos sulfurados volátiles en la lengua y encías, ayudando a combatir el mal aliento (halitosis) de forma natural —algo muy distinto al café, que reseca la boca y suele empeorar el aliento."
+      ],
+      "bullets": [
+        "Actividad antimicrobiana natural frente a bacterias de la placa y gingivitis.",
+        "Aporte natural de flúor en trazas presente en la hoja de Camellia sinensis.",
+        "Sin azúcar añadido en su forma pura, no alimenta las bacterias cariogénicas."
+      ]
+    },
+    {
+      "id": "matcha-con-leche-vs-solo-con-agua",
+      "heading": "Diferencia entre beber matcha solo con agua y en matcha latte",
+      "paragraphs": [
+        "Si tomas matcha latte (especialmente con leche de vaca o bebidas vegetales enriquecidas), el riesgo de manchar los dientes baja todavía más. Las proteínas y grasas de la leche se unen parcialmente a los taninos del té dentro del propio vaso antes de que entren en contacto con el esmalte dental.",
+        "Por el contrario, el usucha puro o el matcha con hielo y agua tienen mayor capacidad de dejar un ligero velo verdoso en la lengua o en el sarro poroso si no te hidratas con agua después."
+      ],
+      "callout": {
+        "label": "No te cepilles los dientes justo después de beber",
+        "text": "Si has tomado matcha (o café o té con limón), espera unos 20–30 minutos antes de cepillarte. En su lugar, haz un buche rápido con agua del grifo justo al terminar la taza: arrastrará el 90 % de los restos de clorofila y taninos sin desgastar el esmalte."
+      }
+    },
+    {
+      "id": "cinco-habitos-para-evitar-manchas",
+      "heading": "5 hábitos sencillos para mantener los dientes blancos tomando matcha",
+      "paragraphs": [
+        "No hace falta renunciar a tu taza diaria ni obsesionarse. Con estas cinco pautas mínimas evitarás prácticamente cualquier pigmentación acumulativa:"
+      ],
+      "bullets": [
+        "Bebe un par de sorbos de agua sola al terminar tu matcha (o alterna agua mientras lo tomas).",
+        "Usa pajita reutilizable de vidrio en tus iced matcha lattes para esquivar los incisivos.",
+        "Bébelo en un bloque de 10–15 minutos en lugar de estar mojando los dientes durante horas.",
+        "Mantén una higiene interdental diaria: los pigmentos del té se fijan sobre todo en la placa blanda y el sarro, no en el esmalte limpio.",
+        "Si acabas de hacerte un blanqueamiento dental clínico, evita bebidas pigmentadas (incluido el matcha) durante las primeras 48 horas."
+      ]
+    },
+    {
+      "id": "que-pasa-con-la-lengua-verde",
+      "heading": "Por qué se tiñe la lengua de verde y cómo quitarlo al instante",
+      "paragraphs": [
+        "Es muy común notar un tono verde pasajero en la lengua tras beber usucha bien cargado. Esto no es una mancha dental, sino partículas microscópicas de hoja molida atrapadas entre las papilas linguales. Desaparece por completo con un buche de agua o pasando suavemente un limpiador lingual tras la comida."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El té matcha mancha más o menos que el café?",
+      "answer": "Mancha claramente menos que el café y mucho menos que el té negro. El matcha es menos ácido y no contiene pigmentos tostados oscuros, aunque sus catequinas pueden teñir ligeramente si hay placa acumulada."
+    },
+    {
+      "question": "¿Puedo tomar matcha si llevo alineadores transparentes (Invisalign) o ortodoncia?",
+      "answer": "Con alineadores puestos nunca debes beber matcha caliente ni frío porque el té se filtra bajo las férulas y las tiñe de verde-amarillo al instante. Quítate los alineadores, bebe tu matcha, enjuágate bien con agua y vuelve a colocarlos."
+    },
+    {
+      "question": "¿El matcha ayuda realmente contra el mal aliento?",
+      "answer": "Sí. Diversos estudios muestran que las catequinas del té verde reducen las bacterias productoras de compuestos sulfurados en la cavidad bucal, mejorando el aliento cuando se toma sin azúcar ni leche."
+    },
+    {
+      "question": "¿Cómo se quitan las manchas superficiales de té en los dientes?",
+      "answer": "Al ser tinciones extrínsecas superficiales sobre la película dental, una limpieza profesional anual en el dentista las elimina por completo sin dañar el esmalte."
+    }
+  ],
+  "relatedSlugs": [
+    "matcha-vs-cafe-cafeina-l-teanina-energia",
+    "cuanta-cafeina-tiene-una-taza-de-te-matcha",
+    "que-es-la-l-teanina-del-matcha-ondas-alfa",
+    "antioxidantes-egcg-matcha-vs-te-verde",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

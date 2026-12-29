@@ -1,0 +1,219 @@
+{
+  "id": 213,
+  "slug": "blondies-matcha-chocolate-blanco-receta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Blondies de Matcha y Chocolate Blanco: Textura Fudgy",
+  "metaDescription": "La versión verde del brownie clásico con mantequilla tostada (beurre noisette) que multiplica las notas de avellana del matcha culinario.",
+  "primaryKeyword": "blondies de matcha receta",
+  "secondaryKeywords": [
+    "blondies de matcha receta guia",
+    "te matcha japones blondies de matcha",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver blondies de matcha receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Japón (grado culinario intenso)",
+    "grade": "Culinario / Repostería",
+    "waterTemp": "Horno 175 °C (22–25 min)",
+    "gramsPerCup": "15 g por bandeja 20x20 cm",
+    "costPerCup": "~0,45 € por cuadrado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los blondies de matcha y chocolate blanco logran esa textura densa, húmeda y fundente («fudgy») sustituyendo el cacao del brownie por mantequilla tostada (beurre noisette), chocolate blanco fundido en la masa y té matcha culinario tamizado. El secreto para que no queden secos como un bizcocho está en hornearlos solo 22–25 minutos a 175 °C y retirarlos cuando el centro aún parezca ligeramente tierno.",
+  "products": [
+    {
+      "name": "Jade Leaf Matcha Culinary Grade (100 g)",
+      "badge": "Color vibrante en horneado",
+      "bestFor": "Conservar verde jade intenso y sabor firme junto al chocolate blanco",
+      "category": "Matcha Culinario Repostería",
+      "originOrMaterial": "Japón (Uji / Kagoshima)",
+      "gradeOrType": "Culinario Primera/Segunda Cosecha",
+      "weightOrCapacity": "100 g",
+      "costPerCupEstimate": "~0,35 € / porción de blondie",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "100 % té verde japonés ecológico",
+        "Perfil vegetal robusto que equilibra el dulzor del chocolate blanco",
+        "Bolsa resellable de 100 g para múltiples recetas",
+        "Molienda fina fácil de tamizar con la harina"
+      ],
+      "pros": [
+        "No desaparece frente a la mantequilla tostada y el azúcar",
+        "Excelente relación cantidad-precio para repostería frecuente",
+        "Color verde mucho más limpio que marcas genéricas"
+      ],
+      "cons": [
+        "Demasiado astringente si intentas beberlo solo como usucha",
+        "Conviene guardar la bolsa bien cerrada lejos de la luz"
+      ],
+      "analysis": "En unos blondies de chocolate blanco, la grasa láctea, la mantequilla tostada y el azúcar forman una base muy dulce y aromática que aplastaría por completo a un matcha ceremonial sutil. Jade Leaf Culinary Grade está formulado exactamente para este escenario: posee mayor carga de catequinas y clorofila para atravesar la mantequilla sin volverse grisáceo en el horno, y su ligero amargor natural actúa como contrapunto perfecto frente a los tropezones de chocolate blanco caramelizado. Con 15 gramos por bandeja, la bolsa de 100 gramos da para seis hornadas completas.",
+      "queryES": "Jade Leaf Matcha Culinary Grade 100g",
+      "queryUS": "Jade Leaf Matcha Culinary Grade 100g"
+    },
+    {
+      "name": "Molde Cuadrado Antiadherente 20x20 cm con Papel Precortado",
+      "badge": "Corte perfecto en 16 piezas",
+      "bestFor": "Controlar el grosor exacto de 2,5 cm y evitar bordes resecos",
+      "category": "Utensilios de Horno",
+      "originOrMaterial": "Acero al carbono / Aluminio 20x20 cm",
+      "gradeOrType": "Molde cuadrado estándar brownie",
+      "weightOrCapacity": "20 x 20 x 5 cm",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "12 € – 20 €",
+      "keySpecs": [
+        "Medida exacta 20x20 cm para que el centro quede fudgy",
+        "Transmisión térmica uniforme sin puntos calientes",
+        "Paredes rectas para cuadrados limpios de pastelería",
+        "Fácil de forrar en cruz con papel de hornear"
+      ],
+      "pros": [
+        "Evita que la masa quede demasiado fina y se convierta en galleta",
+        "Desmoldado en bloque entero tirando del papel",
+        "Muy fácil de limpiar"
+      ],
+      "cons": [
+        "Un molde más grande (24 cm) resecará el blondie en el mismo tiempo",
+        "Evita utensilios metálicos afilados directamente sobre el recubrimiento"
+      ],
+      "analysis": "La textura de un blondie depende tanto del tamaño del molde como de la receta. Si horneas esta masa en un molde rectangular grande de 28 cm, la capa quedará muy fina y se cocinará de más antes de coger color, perdiendo ese interior húmedo y denso que define a un buen blondie. Un molde cuadrado de 20x20 cm mantiene unos 2,5–3 cm de altura de masa, permitiendo que los bordes se caramelicen con un punto crujiente mientras el corazón permanece tierno y fundente tras enfriarse.",
+      "queryES": "molde cuadrado brownie 20x20 cm",
+      "queryUS": "8x8 square brownie baking pan"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-usar-mantequilla-tostada-beurre-noisette",
+      "heading": "El secreto del sabor: mantequilla tostada (beurre noisette)",
+      "paragraphs": [
+        "Un blondie normal hecho solo con mantequilla derretida puede resultar plano o empalagoso cuando se combina con chocolate blanco. Tostar la mantequilla a fuego medio-bajo durante 4–5 minutos hasta que los sólidos lácteos se doren y huelan a avellana tostada (beurre noisette) transforma por completo el perfil aromático del dulce.",
+        "Esas notas tostadas y de caramelo salado abrazan el carácter vegetal del té matcha japonés y reducen la sensación empalagosa del azúcar, logrando un equilibrio digno de pastelería francesa-japonesa."
+      ]
+    },
+    {
+      "id": "ingredientes-y-proporciones-bandeja-20x20",
+      "heading": "Ingredientes exactos y equivalencias para molde de 20x20 cm",
+      "paragraphs": [
+        "Para lograr una costra superior fina y brillante (el clásico efecto crackle top) y un interior húmedo sin levadura, respeta el peso en gramos de la harina y el chocolate blanco."
+      ],
+      "table": {
+        "caption": "Fórmula de Blondies Fudgy de Matcha (16 cuadrados)",
+        "headers": [
+          "Ingrediente",
+          "Cantidad exacta",
+          "Papel en la textura",
+          "Consejo técnico"
+        ],
+        "rows": [
+          [
+            "Mantequilla sin sal",
+            "150 g (rinde ~125 g tostada)",
+            "Sabor a avellana y jugosidad",
+            "Tostar hasta tono ámbar y templar"
+          ],
+          [
+            "Chocolate blanco (30–35 % manteca cacao)",
+            "120 g fundido + 80 g en trozos",
+            "Densidad fudgy y contraste cremoso",
+            "Usar tableta real, no sucedáneo"
+          ],
+          [
+            "Huevos L + 1 yema extra",
+            "2 huevos + 1 yema",
+            "Emulsión rica y centro tierno",
+            "Batir bien con el azúcar 3 min"
+          ],
+          [
+            "Azúcar blanco + azúcar moreno claro",
+            "100 g + 80 g",
+            "Costra brillante + humedad interior",
+            "No sustituir todo por azúcar moreno oscuro"
+          ],
+          [
+            "Harina de trigo común",
+            "135 g",
+            "Estructura justa sin apelmazar",
+            "Integrar solo hasta desaparecer"
+          ],
+          [
+            "Té matcha culinario + sal fina",
+            "15 g + 3 g sal",
+            "Color verde, umami y contraste",
+            "Tamizar junto con la harina"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-paso-a-paso-sin-secar-el-centro",
+      "heading": "Paso a paso: cómo lograr centro húmedo y costra brillante",
+      "paragraphs": [
+        "Precalienta el horno a 175 °C con calor arriba y abajo y forra un molde cuadrado de 20x20 cm dejando sobresalir dos solapas de papel vegetal. Derrite la mantequilla en un cazo claro a fuego medio removiendo con espátula: cuando deje de chisporrotear y aparezcan motitas doradas en el fondo con olor a frutos secos, retira del fuego de inmediato y vierte sobre los 120 g de chocolate blanco picado. Remueve hasta que se funda por completo y deja templar 5 minutos.",
+        "Mientras tanto, bate los dos huevos, la yema extra, los dos azúcares y la pizca de vainilla durante 3 minutos a velocidad media-alta hasta que la mezcla blanquee y espese ligeramente: este paso disuelve el azúcar y crea la fina capa crujiente superior. Añade la mezcla templada de mantequilla y chocolate blanco con movimientos suaves.",
+        "Tamiza encima la harina, los 15 gramos de matcha y los 3 gramos de sal. Integra con espátula de silicona sin sobrebatir y añade los 80 g de chocolate blanco en trozos gruesos (reservando un puñado para decorar arriba). Hornea 22–25 minutos."
+      ],
+      "bullets": [
+        "No uses levadura química ni bicarbonato: queremos densidad cremosa, no bizcocho aireado.",
+        "El blondie está listo cuando los bordes están firmes y el palillo sale del centro con migas húmedas adheridas, nunca líquido ni totalmente limpio.",
+        "Deja enfriar por completo dentro del molde (mínimo 2 horas) antes de cortar para que asiente la manteca de cacao."
+      ],
+      "callout": {
+        "label": "Evita que el matcha quede marrón por arriba",
+        "text": "Si ves que a los 15 minutos de horneado la superficie empieza a dorarse demasiado, apoya suavemente una hoja de papel de aluminio encima durante los últimos 8 minutos para conservar el verde vivo."
+      }
+    },
+    {
+      "id": "variaciones-con-frutos-secos-y-frambuesa",
+      "heading": "Combinaciones que funcionan mejor que el chocolate blanco solo",
+      "paragraphs": [
+        "Si quieres llevar la receta un paso más allá, sustituye la mitad de los trozos de chocolate blanco por 40 gramos de pistachos crudos troceados o nueces de macadamia tostadas: ambos refuerzan el registro vegetal del matcha.",
+        "Otra combinación ganadora es repartir 50 gramos de frambuesas frescas o liofilizadas sobre la masa justo antes de hornear; su acidez limpia la grasa de la mantequilla tostada y crea un contraste cromático espectacular al cortar los cuadrados."
+      ]
+    },
+    {
+      "id": "conservacion-y-servicio",
+      "heading": "Cómo conservar los blondies y servirlos en su mejor punto",
+      "paragraphs": [
+        "Guarda los cuadrados ya fríos en un recipiente hermético a temperatura ambiente hasta 4 días o en nevera hasta una semana. Si los refrigeras, la manteca de cacao endurece y adquieren una textura aún más densa tipo trufa; sácalos 15 minutos antes de servir si los prefieres más tiernos.",
+        "También congelan de maravilla envueltos individualmente en papel vegetal durante un mes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mis blondies de matcha quedaron amarronados por dentro?",
+      "answer": "Puede deberse a tres motivos: usar demasiado azúcar moreno oscuro (que tiñe la masa), utilizar un matcha culinario oxidado de color apagado o exceder los 180 °C / 30 minutos de horneado."
+    },
+    {
+      "question": "¿Puedo usar pepitas de chocolate blanco en lugar de tableta picada?",
+      "answer": "Para mezclar dentro de la masa sí sirven, pero para fundir con la mantequilla caliente es mucho mejor usar chocolate blanco de repostería en tableta con al menos un 30 % de manteca de cacao, ya que las gotas llevan estabilizantes que funden peor."
+    },
+    {
+      "question": "¿Se puede reducir el azúcar de la receta?",
+      "answer": "Puedes bajar de 180 g totales a unos 145 g sin estropear la textura, pero reducirlo más hará que desaparezca la costra brillante superior y el blondie quede más seco."
+    },
+    {
+      "question": "¿Cuánto matcha es el punto justo para que sepa a té sin amargar?",
+      "answer": "Con un molde de 20x20 cm, 15 gramos (unas dos cucharadas soperas rasas) ofrecen un sabor protagonista muy equilibrado. Si usas un matcha muy suave puedes subir a 18 gramos."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

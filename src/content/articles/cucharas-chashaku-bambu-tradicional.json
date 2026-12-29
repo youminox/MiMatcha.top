@@ -1,0 +1,245 @@
+{
+  "id": 262,
+  "slug": "cucharas-chashaku-bambu-tradicional",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "batidores-chasen-bambu",
+  "title": "Cucharas Chashaku de Bambú: Cuánto Miden y Cuál Comprar",
+  "metaDescription": "Guía de compra de cucharas curvas tradicionales chashaku (1 g raso por toma) en bambú dorado y oscuro, solas o con reposa-cucharas de cerámica.",
+  "primaryKeyword": "cuchara chashaku bambu te matcha",
+  "secondaryKeywords": [
+    "cuchara chashaku bambu te matcha amazon",
+    "bamboomn chashaku",
+    "batidores chasen bambu"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar cuchara chashaku bambu te matcha con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "BambooMN Chashaku",
+    "Jade Leaf Chashaku",
+    "Artcome Chashaku"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Bambú Tallado al Vapor",
+    "grade": "Medidor tradicional (~1 g por cucharada)",
+    "waterTemp": "Uso en seco (nunca sumergir)",
+    "gramsPerCup": "2 chashaku = 2 g estándar",
+    "costPerCup": "Inversión única (6 € – 14 €)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1330,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una cuchara chashaku de bambú mide entre 17 y 18,5 cm de largo y dosifica exactamente alrededor de 1 gramo de matcha en cada cucharada colmada tradicional (2 chashaku = 2 g por taza de usucha). En Amazon destacan BambooMN por su pack económico, Jade Leaf por su acabado curvo pulido y Artcome por sus sets con reposa-cucharas o en bambú oscuro tostado.",
+  "comparisonTable": {
+    "caption": "Mejores cucharas chashaku de bambú en Amazon",
+    "headers": [
+      "Modelo",
+      "Material / Acabado",
+      "Longitud aprox.",
+      "Extras",
+      "Precio aprox.",
+      "Destaca por"
+    ],
+    "rows": [
+      [
+        "BambooMN Chashaku",
+        "Bambú dorado o marrón oscuro",
+        "18 cm",
+        "Packs de 1 o 2 unidades",
+        "6 € – 10 €",
+        "Muy económica y ligera para uso diario"
+      ],
+      [
+        "Jade Leaf Chashaku",
+        "Bambú natural seleccionado",
+        "18 cm",
+        "Acabado muy pulido sin astillas",
+        "8 € – 12 €",
+        "Pala curva bien proporcionada para medir 1 g"
+      ],
+      [
+        "Artcome Chashaku",
+        "Bambú natural o tostado",
+        "18 cm",
+        "Opción con cuchara extra o kit",
+        "8 € – 14 €",
+        "Buena rigidez y estética tradicional"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BambooMN Chashaku Cuchara de Bambú Tradicional",
+      "badge": "Más económica en Amazon",
+      "bestFor": "Tener una o dos cucharas fiables gastando menos de 10 €",
+      "category": "Cucharas Chashaku",
+      "originOrMaterial": "Bambú natural curvo al vapor",
+      "gradeOrType": "Clásica de 18 cm",
+      "weightOrCapacity": "Dosificación ~1 g por toma",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "6 € – 10 €",
+      "keySpecs": [
+        "Longitud estándar japonesa de ~18 cm para llegar al fondo de latas altas",
+        "Disponible en bambú dorado claro o bambú oscuro carbonizado",
+        "Nudo central (fushi) tallado siguiendo la tradición",
+        "Muy ligera y cómoda para usar sobre tamiz furui"
+      ],
+      "pros": [
+        "Precio imbatible, a menudo vendida en packs de 2 unidades",
+        "Longitud perfecta para no mancharte los dedos al coger té de latas de 40 g",
+        "Pala fina que entra sin problema en botes estrechos"
+      ],
+      "cons": [
+        "En algunos lotes económicos conviene pasar un paño seco por el borde antes del primer uso",
+        "No incluye reposa-cucharas cerámico"
+      ],
+      "analysis": "BambooMN ofrece el chashaku más accesible y práctico de Amazon. Con sus 18 centímetros de longitud y su curvatura suave al vapor, permite recoger dos tomas limpias de matcha desde el fondo de cualquier lata o bolsa sin mancharte los nudillos. Su acabado en bambú oscuro tostado resulta especialmente bonito si ya tienes un chawan negro o de cerámica rústica, y por el precio de dos cafés tienes cuchara para años.",
+      "queryES": "BambooMN chashaku cuchara bambu matcha",
+      "queryUS": "BambooMN bamboo matcha scoop chashaku"
+    },
+    {
+      "name": "Jade Leaf Cuchara Chashaku de Bambú Natural",
+      "badge": "Mejor acabado y suavidad",
+      "bestFor": "Quienes buscan una pala muy lisa que no retenga polvo ni tenga rebabas",
+      "category": "Cucharas Chashaku",
+      "originOrMaterial": "Bambú orgánico seleccionado",
+      "gradeOrType": "Chashaku artesanal pulido",
+      "weightOrCapacity": "Dosificación ~1 g por toma",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Pulido fino sin fibras sueltas donde se pegue el matcha",
+        "Curvatura equilibrada calibrada para ~1 gramo por cucharada",
+        "Compatible con latas estándar de 30 g y 40 g",
+        "Empaque individual cuidado"
+      ],
+      "pros": [
+        "El polvo resbala limpio de la pala al dar un toque suave en el tamiz",
+        "Muy buena consistencia de fabricación entre unidades",
+        "Tacto agradable y ligero"
+      ],
+      "cons": [
+        "Precio ligeramente superior por unidad frente a packs genéricos",
+        "Solo disponible habitualmente en tono bambú natural claro"
+      ],
+      "analysis": "La diferencia entre un chashaku barato sin pulir y el de Jade Leaf está en cómo se comporta el polvo en la punta de la pala. Cuando la madera está bien lijada y sellada al natural, el matcha cae casi entero al inclinarla sobre el colador sin quedarse pegado por electricidad estática. Es un detalle pequeño que se agradece cada mañana cuando buscas dosificar 2 gramos exactos sin desperdiciar té ceremonial.",
+      "queryES": "Jade Leaf chashaku cuchara bambu matcha",
+      "queryUS": "Jade Leaf bamboo matcha scoop chashaku"
+    },
+    {
+      "name": "Artcome Chashaku Tradicional (Individual o en Set)",
+      "badge": "Mejor opción en set con accesorios",
+      "bestFor": "Completar tu bandeja de ceremonia con bambú resistente y buena estética",
+      "category": "Cucharas Chashaku",
+      "originOrMaterial": "Bambú natural / carbonizado",
+      "gradeOrType": "Chashaku tradicional 18 cm",
+      "weightOrCapacity": "Dosificación ~1 g por toma",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "8 € – 14 €",
+      "keySpecs": [
+        "Pala ancha bien curvada para retener 1 g sin que resbale de camino al bol",
+        "Nudo decorativo clásico en el centro del mango",
+        "Disponible suelto o junto a cuchara plana de servicio y tamiz",
+        "Bambú de grosor firme que no flexa en exceso"
+      ],
+      "pros": [
+        "Muy resistente para empujar suavemente el polvo sobre el tamiz",
+        "Estética fiel a la escuela tradicional japonesa",
+        "Excelente disponibilidad en Amazon"
+      ],
+      "cons": [
+        "A veces sale más a cuenta en kit Artcome que comprada suelta",
+        "No debe lavarse bajo el grifo"
+      ],
+      "analysis": "Artcome fabrica un chashaku algo más rígido y robusto que los modelos ultraligeros, lo cual resulta muy cómodo si además de dosificar lo utilizas para pasar suavemente el matcha a través de un colador de malla fina. Su curvatura retiene bien la pequeña montaña de 1 gramo desde la lata hasta el bol sin que se caiga por los lados.",
+      "queryES": "Artcome chashaku cuchara bambu matcha",
+      "queryUS": "Artcome bamboo chashaku matcha scoop"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuanto-mide-y-cuanto-pesa-un-chashaku",
+      "heading": "Cuánto mide un chashaku y cuántos gramos caben exactamente",
+      "paragraphs": [
+        "Un chashaku estándar mide entre 17,5 y 18,5 centímetros de longitud y termina en una pala estrecha doblada al vapor. Esa forma alargada tiene un propósito práctico: entrar hasta el fondo de las latas estrechas de té sin rozar las paredes con los dedos.",
+        "En cuanto a la capacidad, una cucharada «colmada» natural de chashaku (sin apelmazar contra la lata) equivale a aproximadamente 1 gramo de matcha tamizado. Por eso la receta clásica de usucha pide «dos chashaku» (2 gramos) en 60–70 ml de agua, y la de koicha pide «cuatro chashaku» (4 gramos)."
+      ],
+      "bullets": [
+        "1 chashaku raso/ligero: ~0,7–0,8 g.",
+        "1 chashaku colmado estándar: ~1,0 g.",
+        "1 cucharadita de café europea estándar: ~2,0–2,5 g (ojo si mides a ojo)."
+      ]
+    },
+    {
+      "id": "por-que-no-usar-cuchara-metalica",
+      "heading": "Por qué el bambú es mejor que una cuchara de metal para tu lata",
+      "paragraphs": [
+        "Más allá de la estética japonesa, el chashaku de bambú aporta dos ventajas reales sobre una cucharilla de acero inoxidable. Primero, su punta estrecha y plana dosifica pequeñas porciones con mucha mayor precisión visual que una cuchara honda de café.",
+        "Segundo, el bambú natural es más suave al rozar los tamices finos de acero y no transmite frío ni condensación al interior de la lata de matcha, además de ser totalmente neutro frente a los aromas del té."
+      ],
+      "callout": {
+        "label": "Regla de oro de mantenimiento",
+        "text": "Un chashaku nunca se lava con agua ni jabón: la humedad endereza la curvatura doblada al vapor y abre las fibras del bambú. Basta con limpiarlo en seco con un paño limpio o papel suave tras cada uso."
+      }
+    },
+    {
+      "id": "bambu-dorado-vs-bambu-oscuro",
+      "heading": "Bambú dorado natural frente a bambú oscuro (carbonizado)",
+      "paragraphs": [
+        "Verás dos colores principales en Amazon: el bambú natural claro (dorado pálido) y el bambú marrón oscuro o tostado (kurotake o bambú carbonizado). En funcionalidad y peso son idénticos.",
+        "El bambú claro permite ver mejor si queda polvo adherido para limpiarlo en seco, mientras que el bambú oscuro disimula ligeramente el paso del tiempo y combina muy bien con tazones de cerámica negra o azul cobalto."
+      ]
+    },
+    {
+      "id": "chashaku-vs-bascula-de-precision",
+      "heading": "¿Chashaku tradicional o báscula digital de 0,1 g?",
+      "paragraphs": [
+        "Si estás empezando o te gusta el ritual fluido sin pantallas en la mesa, dos cucharadas de chashaku te darán siempre entre 1,8 y 2,2 gramos, un margen más que suficiente para un usucha o un latte delicioso.",
+        "Solo si quieres clavar recetas de koicha o comparar dos matchas de 45 € al milímetro te compensará pesar la dosis en una báscula de precisión de 0,1 g los primeros días para calibrar visualmente cómo carga tu chashaku."
+      ]
+    },
+    {
+      "id": "cuando-reemplazar-tu-chashaku",
+      "heading": "Cuánto dura una cuchara chashaku de bambú",
+      "paragraphs": [
+        "A diferencia del batidor chasen —cuyas finas puntas se desgastan con el agua caliente—, el chashaku solo toca polvo seco. Si nunca lo mojas y lo guardas lejos de fuentes de vapor directo, puede durarte perfectamente cinco o diez años intacto.",
+        "Con el tiempo la punta adquirirá una pátina verde suave muy característica; solo cámbialo si se astilla la pala o pierde la curvatura por haberse mojado accidentalmente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué chashaku comprar hoy en Amazon",
+    "paragraphs": [
+      "No hace falta gastar mucho en un chashaku: el BambooMN por menos de 10 € cumple a la perfección en longitud y dosificación diaria. Si valoras una superficie especialmente pulida donde no se pegue el polvo, elige Jade Leaf.",
+      "Y si todavía no tienes batidor ni soporte, comprueba antes si te sale más rentable un kit completo de Artcome que ya incluye chashaku, chasen de 100 puntas y kusenaoshi."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos son dos cucharadas de chashaku?",
+      "answer": "Dos cucharadas colmadas tradicionales equivalen a unos 2 gramos de matcha, la medida estándar para preparar una taza de usucha o un matcha latte."
+    },
+    {
+      "question": "¿Cómo se limpia el chashaku después de usarlo?",
+      "answer": "Siempre en seco: pasa un paño limpio o papel absorbente seco por la pala. Evita lavarlo bajo el grifo para no deformar la curva del bambú."
+    },
+    {
+      "question": "¿Para qué sirve el nudo en mitad del mango?",
+      "answer": "Es el nudo natural de la caña de bambú (fushi), que aporta un punto de agarre ergonómico y marca el equilibrio visual de la cuchara."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-batidores-bambu-chasen-matcha",
+    "mejores-cucharas-medidoras-chashaku-matcha",
+    "matcha-and-co-batidor-bambu-chasen-100-puntas",
+    "jade-leaf-traditional-bamboo-chasen-80-puntas",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

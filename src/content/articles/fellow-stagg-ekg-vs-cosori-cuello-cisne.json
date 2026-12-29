@@ -1,0 +1,243 @@
+{
+  "id": 261,
+  "slug": "fellow-stagg-ekg-vs-cosori-cuello-cisne",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "temperatura-conservacion-matcha",
+  "title": "Fellow Stagg EKG vs Cosori Cuello de Cisne (80 °C)",
+  "metaDescription": "Comparativa entre el hervidor barista de diseño con PID grado a grado y el superventas económico de Cosori con botón de 80 °C para té verde y matcha.",
+  "primaryKeyword": "fellow stagg ekg vs cosori cuello de cisne",
+  "secondaryKeywords": [
+    "fellow stagg ekg vs cosori cuello de cisne amazon",
+    "fellow stagg ekg",
+    "temperatura conservacion matcha"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar fellow stagg ekg vs cosori cuello de cisne con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Fellow Stagg EKG",
+    "Cosori Gooseneck Control Temperatura"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Hervidores Eléctricos de Precisión",
+    "grade": "Control PID vs Preajustes 80 °C",
+    "waterTemp": "70–80 °C para Matcha / 55 °C Gyokuro",
+    "gramsPerCup": "Capacidad 0,8–0,9 L",
+    "costPerCup": "Inversión única (70 € – 175 €)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Fellow Stagg EKG (150 €–185 €) ofrece control de temperatura PID grado a grado entre 40 °C y 100 °C, flujo de vertido ultra preciso y un diseño icónico en la encimera; el Cosori Cuello de Cisne (70 €–85 €) cuesta menos de la mitad, calienta igual de rápido y tiene un botón directo de 80 °C que tras verter en un chawan frío deja el agua justo a los 74–76 °C ideales para matcha.",
+  "comparisonTable": {
+    "caption": "Fellow Stagg EKG frente a Cosori Cuello de Cisne y alternativa Brewista",
+    "headers": [
+      "Modelo",
+      "Control de temperatura",
+      "Capacidad",
+      "Keep Warm",
+      "Precio aprox.",
+      "Para quién es"
+    ],
+    "rows": [
+      [
+        "Fellow Stagg EKG",
+        "PID grado a grado (40–100 °C)",
+        "0,9 litros",
+        "60 minutos",
+        "155 € – 185 €",
+        "Puristas de diseño, gyokuro (55 °C) y pour-over"
+      ],
+      [
+        "Cosori Gooseneck Control",
+        "5 preajustes (71/80/85/90/100 °C)",
+        "0,8 litros",
+        "60 minutos",
+        "70 € – 85 €",
+        "Mejor relación calidad-precio para matcha diario"
+      ],
+      [
+        "Brewista Artisan 1.0 L",
+        "PID grado a grado",
+        "1,0 litro",
+        "60 minutos",
+        "130 € – 160 €",
+        "Quienes buscan PID más rápido y mayor caudal"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fellow Stagg EKG Hervidor Eléctrico con PID",
+      "badge": "Referencia en diseño y precisión",
+      "bestFor": "Alternar matcha (75 °C), gyokuro (55 °C) y café V60 con estética minimalista",
+      "category": "Hervidores Barista PID",
+      "originOrMaterial": "Acero inoxidable 304 y base mate con dial",
+      "gradeOrType": "Controlador PID grado a grado",
+      "weightOrCapacity": "0,9 litros (1200 W)",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "155 € – 185 €",
+      "keySpecs": [
+        "Rueda giratoria para elegir cualquier grado exacto de 40 °C a 100 °C",
+        "Pantalla OLED integrada en la base minimalista",
+        "Modo Hold durante 60 minutos y cronómetro de extracción integrado",
+        "Boquilla de precisión con contrapeso en el mango"
+      ],
+      "pros": [
+        "Precisión térmica absoluta incluso para tés delicados a 55 °C o 72 °C",
+        "Acabado mate espectacular que decora cualquier cocina",
+        "Vertido muy lento y controlado sin salpicaduras"
+      ],
+      "cons": [
+        "Cuesta más del doble que el Cosori",
+        "El flujo tan restringido de su boquilla es lento si quieres llenar una tetera grande"
+      ],
+      "analysis": "El Fellow Stagg EKG es el estándar estético y técnico del mundo barista doméstico. Para el té verde japonés brilla especialmente porque su controlador PID permite fijar exactamente 72 °C para un ceremonial dulce como Marukyu Wako, o bajar a 55 °C para un gyokuro de hoja sin pasarse ni un grado. Además, el contrapeso del mango hace que verter 60 ml exactos sobre el chawan parezca un gesto sin esfuerzo. Pagas un sobreprecio claro por el diseño y la precisión grado a grado, pero está construido para durar años.",
+      "queryES": "Fellow Stagg EKG hervidor electrico",
+      "queryUS": "Fellow Stagg EKG electric gooseneck kettle"
+    },
+    {
+      "name": "Cosori Hervidor Cuello de Cisne con Control de Temperatura",
+      "badge": "Compra inteligente calidad-precio",
+      "bestFor": "Preparar matcha diario a 75–80 °C gastando menos de la mitad que en el Fellow",
+      "category": "Hervidores Eléctricos para Té",
+      "originOrMaterial": "Acero inoxidable 304 libre de BPA",
+      "gradeOrType": "5 botones preestablecidos",
+      "weightOrCapacity": "0,8 litros (1200 W)",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "70 € – 85 €",
+      "keySpecs": [
+        "5 temperaturas predefinidas: 71 °C (delicado), 80 °C (té verde/matcha), 85 °C, 90 °C y 100 °C",
+        "Interior 100 % acero inoxidable sin juntas plásticas en contacto con el agua",
+        "Función Keep Warm de 1 hora y apagado automático",
+        "Calentamiento rápido de 1200 W"
+      ],
+      "pros": [
+        "Incluye botones de 71 °C y 80 °C que cubren el 100 % de los matchas",
+        "Ahorras entre 80 € y 100 € frente al Fellow Stagg EKG",
+        "Boquilla cuello de cisne cómoda y caudal algo más ágil para llenar tazas"
+      ],
+      "cons": [
+        "No permite seleccionar grados intermedios como 55 °C o 75 °C exactos",
+        "Base táctil algo más grande y con estética más convencional"
+      ],
+      "analysis": "Para el 90 % de los aficionados al té matcha, el Cosori Cuello de Cisne resuelve la vida por menos de 85 euros. Su botón de 80 °C calienta el agua al punto exacto para que, al caer sobre un chawan a temperatura ambiente, quede en unos 75 °C reales; y si preparas un ceremonial muy sensible puedes pulsar directamente el botón de 71 °C. Tiene el mismo acero inoxidable 304 y los mismos 1200 W de potencia que el Fellow, sacrificando únicamente el dial grado a grado y el diseño de estudio.",
+      "queryES": "Cosori hervidor cuello de cisne control temperatura",
+      "queryUS": "Cosori electric gooseneck kettle temperature control"
+    },
+    {
+      "name": "Brewista Artisan Variable Temperature (1.0 L)",
+      "badge": "Alternativa PID con más capacidad",
+      "bestFor": "Quienes quieren control grado a grado como Fellow pero con mayor caudal y capacidad",
+      "category": "Hervidores Barista PID",
+      "originOrMaterial": "Acero inoxidable y acabados madera/mate",
+      "gradeOrType": "Controlador PID grado a grado",
+      "weightOrCapacity": "1,0 litro",
+      "costPerCupEstimate": "Inversión única",
+      "priceRange": "130 € – 160 €",
+      "keySpecs": [
+        "Ajuste grado a grado con pantalla táctil capacitiva",
+        "Capacidad de 1 litro útil para familias o varias tazas",
+        "Boquilla fina pero con flujo ligeramente más rápido que Stagg",
+        "Función Keep Warm de 1 hora"
+      ],
+      "pros": [
+        "A menudo 20–30 € más barato que Fellow Stagg EKG",
+        "Mayor capacidad para preparar té para varias personas",
+        "Control PID muy estable"
+      ],
+      "cons": [
+        "La base táctil brillante muestra más huellas que el dial mate de Fellow",
+        "Algo más voluminoso sobre encimeras pequeñas"
+      ],
+      "analysis": "Brewista Artisan es el tercer vértice clásico de esta comparativa. Si te convence el control grado a grado del Fellow pero buscas 1 litro de capacidad o un flujo de agua menos lento para llenar vasos grandes, Brewista ofrece un rendimiento PID excelente a un precio ligeramente inferior.",
+      "queryES": "Brewista Artisan hervidor temperatura",
+      "queryUS": "Brewista Artisan variable temperature kettle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-pid-vs-preajustes-para-matcha",
+      "heading": "Control grado a grado (PID) frente a botones de 71 °C y 80 °C",
+      "paragraphs": [
+        "La principal diferencia técnica entre ambos hervidores es el selector de temperatura. Fellow Stagg EKG utiliza un algoritmo PID con dial giratorio que mantiene cualquier grado exacto desde 40 °C hasta 100 °C, evitando que la resistencia se pase por inercia al acercarse al objetivo.",
+        "Cosori emplea cinco botones preestablecidos: 71 °C, 80 °C, 85 °C, 90 °C y 100 °C. Para preparar matcha (cuyo rango ideal es 70–80 °C), tener los dos escalones clave de 71 °C y 80 °C cubre prácticamente cualquier necesidad diaria, aunque si también preparas gyokuro a 55 °C echarás de menos el ajuste libre del Fellow."
+      ]
+    },
+    {
+      "id": "velocidad-de-calentamiento-y-caudal",
+      "heading": "Potencia, rapidez y precisión del cuello de cisne",
+      "paragraphs": [
+        "Tanto Fellow Stagg EKG como Cosori funcionan con 1200 W de potencia, por lo que tardan casi lo mismo en calentar 300 ml de agua hasta 80 °C (alrededor de 90–110 segundos). Ninguno es lento para una o dos tazas.",
+        "Donde sí se nota diferencia es en la boquilla: el Stagg EKG tiene un restrictor de flujo interno que ofrece un chorro finísimo y vertical, pensado para verter en círculos sobre café V60. En matcha solo necesitas verter 60 ml en el bol, así que el caudal ligeramente más vivo del Cosori resulta incluso más ágil."
+      ],
+      "callout": {
+        "label": "Truco con el botón de 80 °C de Cosori",
+        "text": "Si tu chawan está frío, pulsar 80 °C en el Cosori y verter los 65 ml directamente deja la mezcla en unos 74–75 °C reales dentro del cuenco, justo en el punto dulce del matcha ceremonial."
+      }
+    },
+    {
+      "id": "materiales-calidad-y-mantenimiento",
+      "heading": "Acabados, ruido y limpieza de la cal",
+      "paragraphs": [
+        "Ambos utilizan acero inoxidable 304 de grado alimentario en el interior de la jarra, sin piezas plásticas tocando el agua caliente, lo cual es fundamental para no alterar el sabor sutil del té verde.",
+        "El acabado mate del Fellow y su dial físico dan una sensación táctil de producto de gama alta superior al panel táctil capacitivo del Cosori. En ambos casos, si vives en una zona de agua dura, conviene descalcificar el fondo cada mes con una cucharadita de ácido cítrico o un chorrito de vinagre diluido para que el sensor térmico no pierda precisión."
+      ],
+      "bullets": [
+        "Utiliza agua filtrada o mineral baja en cal: protege las resistencias y mejora muchísimo el umami del matcha.",
+        "No llenes la jarra entera si solo vas a hacer una taza de 60 ml: calienta 250 ml para ahorrar tiempo y electricidad."
+      ]
+    },
+    {
+      "id": "consumo-y-espacio-en-encimera",
+      "heading": "Tamaño en cocina y comodidad de uso diario",
+      "paragraphs": [
+        "La base cuadrada compacta del Fellow Stagg EKG ocupa poquísimo espacio y es muy limpia visualmente. La base del Cosori es algo más alargada al alojar la botonera frontal, aunque sigue siendo estrecha comparada con hervidores tradicionales de 1,7 litros.",
+        "En ambos casos la función Keep Warm de 60 minutos es un acierto si preparas una segunda taza de matcha o café a media mañana."
+      ]
+    },
+    {
+      "id": "cual-comprar-segun-tu-perfil",
+      "heading": "Veredicto: ¿cuándo compensa pagar el doble por el Fellow?",
+      "paragraphs": [
+        "Compra el Cosori Cuello de Cisne si quieres un hervidor fiable, bonito y con botones exactos de 71 °C y 80 °C para tu matcha diario sin gastar más de 85 €. Con los 90 € que te ahorras tienes para tres o cuatro latas de excelente matcha ceremonial de Uji.",
+        "Compra el Fellow Stagg EKG si además del matcha preparas café de filtro V60/Chemex, infusionas gyokuro a 55 °C y valoras tener un objeto de diseño icónico en tu encimera."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Decisión final de compra en Amazon",
+    "paragraphs": [
+      "Para el 90 % de los lectores de MiMatcha.top, el Cosori Cuello de Cisne es la compra más racional: sus preajustes de 71 °C y 80 °C clavan la temperatura del té matcha con la misma rapidez y acero inoxidable 304 que el Fellow.",
+      "Reserva el Fellow Stagg EKG si el presupuesto no es un freno y quieres precisión grado a grado para tés japoneses a baja temperatura o café pour-over."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Cosori Cuello de Cisne pita fuerte al alcanzar la temperatura?",
+      "answer": "Emite tres pitidos suaves de aviso (que en la mayoría de ediciones recientes pueden silenciarse manteniendo pulsado el botón correspondiente) para avisar que ha llegado a los 80 °C."
+    },
+    {
+      "question": "¿Se puede usar el Fellow Stagg EKG para hervir agua normal a 100 °C?",
+      "answer": "Sí, girando el dial hasta 100 °C funciona como cualquier hervidor eléctrico rápido."
+    },
+    {
+      "question": "¿Qué capacidad mínima de agua necesitan para encenderse?",
+      "answer": "Ambos requieren cubrir la marca mínima interior (alrededor de 200–250 ml) para proteger la resistencia, aunque tú solo viertas 65 ml en tu taza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hervidores-control-temperatura-matcha",
+    "mejores-basculas-precision-latas-hermeticas-matcha",
+    "mejores-termos-vasos-llevar-matcha",
+    "fellow-stagg-ekg-hervidor-temperatura-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

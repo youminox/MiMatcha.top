@@ -1,0 +1,200 @@
+{
+  "id": 146,
+  "slug": "efectos-secundarios-contraindicaciones-te-matcha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "beneficios-salud-cafeina-matcha",
+  "title": "Contraindicaciones y Efectos Secundarios del Té Matcha",
+  "metaDescription": "Cuándo moderar o consultar con tu médico: sensibilidad a cafeína, reflujo, medicación anticoagulante/betabloqueantes o anemia ferropénica.",
+  "primaryKeyword": "contraindicaciones efectos secundarios te matcha",
+  "secondaryKeywords": [
+    "contraindicaciones efectos secundarios te matcha guia",
+    "te matcha japones contraindicaciones efectos secundarios",
+    "beneficios salud cafeina matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver contraindicaciones efectos secundarios te matcha con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Consumo Responsable (1–2 tazas/día)",
+    "waterTemp": "75 °C",
+    "gramsPerCup": "2 g (55–70 mg cafeína)",
+    "costPerCup": "Moderación y seguridad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El té matcha es seguro para la mayoría de adultos sanos en dosis de 1 a 2 tazas diarias (2–4 g de polvo), pero tiene contraindicaciones reales en situaciones concretas: personas con anemia ferropénica (las catequinas reducen la absorción de hierro no hemo si se toma junto a las comidas), sensibilidad alta a la cafeína o insomnio, reflujo gastroesofágico en ayunas, embarazo (donde conviene limitar cafeína total) y pacientes con medicación específica como anticoagulantes con vitamina K o ciertos betabloqueantes.",
+  "products": [
+    {
+      "name": "Matcha & CO Hojicha Orgánico en Polvo (Té Tostado Bajo en Teína)",
+      "badge": "Alternativa sin cafeína alta",
+      "bestFor": "Quienes tienen sensibilidad a la cafeína o buscan tomar té verde japonés por la tarde",
+      "category": "Alternativas Bajas en Cafeína",
+      "originOrMaterial": "Japón (té verde tostado molido)",
+      "gradeOrType": "Hojicha en polvo ecológico",
+      "weightOrCapacity": "30 g / 80 g",
+      "costPerCupEstimate": "~0,85 € / taza",
+      "priceRange": "15 € – 24 €",
+      "keySpecs": [
+        "Contenido mínimo de cafeína gracias al tostado tradicional de las hojas",
+        "Misma preparación cremosa en latte que el matcha",
+        "Perfil suave a caramelo, cacao y nuez tostada",
+        "Muy gentil con el estómago sensible"
+      ],
+      "pros": [
+        "Permite disfrutar del ritual de batido japonés sin insomnio ni palpitaciones",
+        "Mucho menos astringente para personas con gastritis o reflujo leve",
+        "Apto para tomar después de cenar"
+      ],
+      "cons": [
+        "No tiene color verde brillante ni el mismo perfil fresco del matcha",
+        "Menor concentración de EGCG que el té verde sin tostar"
+      ],
+      "analysis": "Cuando alguien descubre que el matcha le provoca nerviosismo vespertino, insomnio o pesadez gástrica, no tiene por qué renunciar al ritual del té japonés molido. El hojicha en polvo de Matcha & CO se elabora tostando las hojas y tallos de té verde japonés, lo que reduce drásticamente tanto la cafeína como las catequinas astringentes. Se bate igual en latte y resulta mucho más amable para estómagos sensibles o consumo nocturno.",
+      "queryES": "Matcha and CO hojicha polvo",
+      "queryUS": "organic japanese hojicha powder roasted green tea"
+    },
+    {
+      "name": "Naoki Matcha Superior Blend (40 g)",
+      "badge": "Opción pura y testada",
+      "bestFor": "Adultos sanos que buscan un matcha japonés limpio y controlado frente a contaminantes",
+      "category": "Matcha Ceremonial",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha",
+      "weightOrCapacity": "40 g (20 tazas)",
+      "costPerCupEstimate": "~0,95 € / taza",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Origen japonés verificado y testado frente a metales pesados",
+        "Sin azúcares, colorantes ni rellenos ocultos",
+        "Baja astringencia en comparación con polvos culinarios",
+        "Dosis clara de 2 g por preparación"
+      ],
+      "pros": [
+        "Menor irritación gástrica que un polvo culinario amargo",
+        "Control analítico de pureza",
+        "Fácil de dosificar en 1 o 1,5 g si buscas menor carga de cafeína"
+      ],
+      "cons": [
+        "Contiene cafeína natural (55–70 mg por 2 g)"
+      ],
+      "analysis": "Parte de los efectos secundarios digestivos atribuidos al matcha vienen de consumir polvos culinarios baratos y muy astringentes con el estómago vacío. Elegir un matcha de primera cosecha japonés testado en laboratorio como Naoki Superior Blend y ajustar la dosis a 1–1,5 gramos con leche reduce notablemente las molestias sin perder los beneficios.",
+      "queryES": "Naoki Matcha Superior Blend",
+      "queryUS": "Naoki Matcha Superior Blend"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cafeina-insomnio-y-sensibilidad-cardiaca",
+      "heading": "Cafeína, nerviosismo y trastornos del sueño",
+      "paragraphs": [
+        "Aunque la L-teanina suaviza el impacto de la cafeína, el matcha NO es un té descafeinado: una taza de 2 gramos aporta entre 55 y 70 mg de cafeína (más que un té verde en bolsita convencional). Si tomas tres o cuatro tazas grandes al día puedes superar los 250 mg y sufrir taquicardia, temblor o ansiedad si eres metabolizador lento de cafeína.",
+        "Asimismo, tomar matcha después de las 16:00 h suele retrasar el inicio del sueño profundo en personas sensibles, incluso si no percibes nerviosismo inmediato al acostarte. En esos casos conviene reducir la dosis a 1 gramo por la mañana o cambiar a hojicha tostado por la tarde."
+      ]
+    },
+    {
+      "id": "tabla-contraindicaciones-y-precauciones",
+      "heading": "Resumen de contraindicaciones y cómo actuar en cada caso",
+      "paragraphs": [
+        "Esta tabla recoge los principales grupos de precaución clínica, el motivo fisiológico y las pautas prácticas recomendadas para cada situación:"
+      ],
+      "table": {
+        "caption": "Guía de precauciones y contraindicaciones del té matcha",
+        "headers": [
+          "Situación / Condición",
+          "Motivo fisiológico",
+          "Recomendación práctica"
+        ],
+        "rows": [
+          [
+            "Anemia ferropénica",
+            "Los taninos y EGCG inhiben absorción de hierro vegetal",
+            "Separar el matcha al menos 1,5–2 horas de las comidas principales"
+          ],
+          [
+            "Gastritis o reflujo en ayunas",
+            "Las catequinas estimulan secreción ácida gástrica",
+            "No tomarlo en ayunas; preferir latte con comida previa"
+          ],
+          [
+            "Embarazo y lactancia",
+            "Límite seguro de cafeína (<200 mg/día) y absorción de folato",
+            "Consultar médico; máx. 1 taza ligera ocasional lejos de suplementos"
+          ],
+          [
+            "Anticoagulantes (acenocumarol/warfarina)",
+            "La hoja entera contiene vitamina K natural",
+            "Consultar con hematólogo antes de introducir consumo diario"
+          ],
+          [
+            "Betabloqueantes (ej. nadolol) / Estatinas",
+            "Dosis altas de extracto de té verde alteran transportadores OATP",
+            "Evitar dosis altas; consultar con tu médico si tomas medicación crónica"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "anemia-y-absorcion-de-hierro",
+      "heading": "Té matcha y anemia: el problema del horario con las comidas",
+      "paragraphs": [
+        "Los polifenoles del té verde forman complejos insolubles con el hierro no hemo (el presente en legumbres, verduras, cereales y suplementos orales) dentro del tubo digestivo, reduciendo su absorción entre un 25 % y un 60 % si se beben juntos durante la misma comida.",
+        "No significa que tengas que prohibirte el matcha si tienes tendencia a ferritina baja o anemia ferropénica leve, pero sí debes separarlo de las comidas principales ricas en hierro y de tu pastilla de hierro al menos 90 a 120 minutos. Tomarlo a media mañana lejos del desayuno o de la comida resuelve casi por completo esta interacción."
+      ],
+      "callout": {
+        "label": "Regla para tomar matcha sin molestias gástricas",
+        "text": "Si notas náuseas, ardor o acidez tras beber matcha por la mañana, casi siempre se debe a tomarlo solo con agua en ayunas. Desayuna primero algo sólido o prepáralo en matcha latte con leche para proteger la mucosa gástrica."
+      }
+    },
+    {
+      "id": "interacciones-con-medicamentos-y-higado",
+      "heading": "Interacciones farmacológicas y mito sobre toxicidad hepática",
+      "paragraphs": [
+        "Conviene distinguir claramente entre beber té matcha tradicional (2–4 gramos diarios de hoja en taza) y tomar cápsulas concentradas de extracto de té verde en ayunas (800+ mg de EGCG aislado). Los casos raros de hepatotoxicidad documentados en literatura médica se asocian casi en exclusiva a suplementos en pastillas de extracto concentrado, no al consumo moderado de matcha en bebida dentro de una dieta equilibrada.",
+        "Sin embargo, si tomas medicación crónica —especialmente anticoagulantes antagonistas de la vitamina K (por el contenido de vitamina K de la hoja entera), ciertos betabloqueantes como el nadolol o fármacos para la presión arterial—, consulta siempre con tu médico antes de convertir el matcha en un hábito diario para evitar alteraciones en la absorción del tratamiento."
+      ]
+    },
+    {
+      "id": "dosis-maxima-recomendada-al-dia",
+      "heading": "Cuál es la dosis diaria segura para un adulto sano",
+      "paragraphs": [
+        "Para un adulto sano sin patologías previas, el rango seguro y beneficioso se sitúa entre 1 y 2 tazas diarias (2 a 4 gramos de matcha japonés certificado al día), repartidas preferiblemente antes de las 15:00 h.",
+        "Superar los 6–8 gramos diarios de forma continuada aumenta el riesgo de molestias digestivas, exceso de cafeína y acumulación innecesaria de catequinas sin aportar beneficios extra. Escucha siempre la respuesta de tu propio descanso y digestión."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué me dan náuseas cuando tomo té matcha por la mañana?",
+      "answer": "Suele ocurrir al beberlo en ayunas solo con agua: los taninos y catequinas irritan la mucosa del estómago vacío. Tómalo siempre después de desayunar o mezclado con leche vegetal o entera."
+    },
+    {
+      "question": "¿Puedo tomar matcha si estoy embarazada?",
+      "answer": "La cafeína total durante el embarazo debe mantenerse por debajo de 200 mg diarios según las guías obstétricas, y las dosis altas de catequinas pueden interferir con el ácido fólico. Consulta con tu ginecólogo antes de tomarlo."
+    },
+    {
+      "question": "¿El té matcha sube la tensión arterial?",
+      "answer": "Puede producir un ligero aumento transitorio de la presión arterial en personas no acostumbradas a la cafeína, aunque es bastante más suave que el café gracias a la L-teanina. Si eres hipertenso o tomas medicación, consúltalo con tu médico."
+    },
+    {
+      "question": "¿El matcha estriñe o da diarrea?",
+      "answer": "En dosis normales de 1–2 tazas no suele alterar el tránsito. En personas sensibles, tomarlo en ayunas puede acelerar el peristaltismo por la cafeína, mientras que abusar de polvos muy ricos en taninos puede resultar ligeramente astringente."
+    }
+  ],
+  "relatedSlugs": [
+    "matcha-vs-cafe-cafeina-l-teanina-energia",
+    "cuanta-cafeina-tiene-una-taza-de-te-matcha",
+    "que-es-la-l-teanina-del-matcha-ondas-alfa",
+    "antioxidantes-egcg-matcha-vs-te-verde",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": 43,
+  "slug": "vanilla-cold-foam-matcha-latte-receta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Vanilla Cold Foam Matcha Latte: Espuma Fría de Vainilla",
+  "metaDescription": "Truco de cafetería para batir espuma fría dulce de vainilla estable sobre un iced matcha latte con crema, leche entera o versión proteica.",
+  "primaryKeyword": "vanilla cold foam matcha latte",
+  "secondaryKeywords": [
+    "vanilla cold foam matcha latte guia",
+    "te matcha japones vanilla cold foam",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver vanilla cold foam matcha latte con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Kagoshima (Japón)",
+    "grade": "Ceremonial Primera Cosecha",
+    "waterTemp": "75 °C (shot de matcha)",
+    "gramsPerCup": "2,5 g / vaso 350 ml",
+    "costPerCup": "~1,35 € en casa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr una vanilla cold foam espesa y brillante que flote sobre tu iced matcha latte sin hundirse, bate durante 25–30 segundos con espumador eléctrico 45 ml de nata para montar fría (35 % MG), 30 ml de leche entera o de avena fría y 10 ml de sirope de vainilla hasta obtener una crema fluida tipo yogur bebible.",
+  "products": [
+    {
+      "name": "Matcha & CO Té Matcha Ceremonial Ecológico (30 g / 80 g)",
+      "badge": "Contraste perfecto con vainilla",
+      "bestFor": "Lograr una base de iced matcha vibrante que contraste bajo la nube blanca",
+      "category": "Matcha Ceremonial Bio",
+      "originOrMaterial": "Uji, Kioto (Japón)",
+      "gradeOrType": "Ceremonial Primera Cosecha Bio",
+      "weightOrCapacity": "30 g / 80 g",
+      "costPerCupEstimate": "~1,15 € / ración",
+      "priceRange": "19 € – 44 €",
+      "keySpecs": [
+        "Verde jade eléctrico que luce bajo la espuma blanca",
+        "Perfil umami limpio que equilibra el dulzor de la vainilla",
+        "Certificación ecológica europea",
+        "Fácil disolución en poca agua"
+      ],
+      "pros": [
+        "No queda opacado por la capa dulce de vainilla",
+        "Color intenso muy fotogénico en vaso transparente",
+        "Disponible con envío rápido en Amazon España"
+      ],
+      "cons": [
+        "Conviene tamizarlo siempre para evitar motas",
+        "Evitar agua a más de 80 °C al batir el shot"
+      ],
+      "analysis": "La espuma fría de vainilla aporta una sensación dulce y láctea en el primer contacto con los labios. Para que el resultado sea equilibrado y no sepa solo a postre, la base inferior de iced matcha necesita carácter vegetal y frescor. Matcha & CO Ceremonial ofrece exactamente ese punto umami limpio y un verde vivo que destaca bajo la capa cremosa.",
+      "queryES": "Matcha and CO te matcha ceremonial ecologico",
+      "queryUS": "Matcha and CO ceremonial matcha organic"
+    },
+    {
+      "name": "Espumador de Leche Eléctrico Doble Varilla / Carga USB",
+      "badge": "Clave para la cold foam estable",
+      "bestFor": "Montar la mezcla fría de nata y leche en 25 segundos sin que quede líquida",
+      "category": "Accesorios Barista",
+      "originOrMaterial": "Acero inoxidable y motor alta RPM",
+      "gradeOrType": "Espumador manual eléctrico",
+      "weightOrCapacity": "Recargable USB",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "13 € – 20 €",
+      "keySpecs": [
+        "Alta velocidad de giro para montar nata y leche en frío",
+        "Varilla fácil de limpiar bajo el grifo",
+        "Funciona en vasos altos estrechos para evitar salpicaduras",
+        "Batería recargable con buena potencia constante"
+      ],
+      "pros": [
+        "Logra la textura exacta de cafetería en menos de medio minuto",
+        "Sirve también para batir el shot de matcha si no tienes chasen",
+        "No pierde potencia como los modelos baratos con pilas gastadas"
+      ],
+      "cons": [
+        "Si bates más de 45 segundos puede montar demasiado la nata",
+        "Conviene usar un vaso alto para no manchar la encimera"
+      ],
+      "analysis": "Hacer cold foam en frío exige más potencia de aireación que espumar leche caliente, porque la grasa láctea fría ofrece mayor resistencia inicial. Un espumador eléctrico recargable con buen par motor introduce microburbujas uniformes en 25–30 segundos, dejando una crema brillante que se desliza despacio sobre el hielo.",
+      "queryES": "espumador leche electrico usb potente",
+      "queryUS": "rechargeable milk frother cold foam"
+    }
+  ],
+  "sections": [
+    {
+      "id": "secreto-textura-vanilla-cold-foam",
+      "heading": "El truco de cafetería para que la espuma fría flote y no se hunda",
+      "paragraphs": [
+        "Mucha gente intenta hacer cold foam batiendo solo leche desnatada o bebida vegetal normal en frío y se frustra al ver que la espuma desaparece en treinta segundos o se mezcla con el matcha. La física de la espuma fría requiere grasa y proteína bien refrigeradas.",
+        "La fórmula estándar de cafetería (la famosa Sweet Cream Cold Foam) combina nata líquida para montar (35 % de materia grasa) con leche entera en proporción aproximada de 3:2, más un toque de sirope o extracto de vainilla. La grasa de la nata atrapa el aire y crea una emulsión estable, mientras la leche la mantiene lo bastante fluida como para verterla."
+      ],
+      "bullets": [
+        "Todo muy frío (4 °C): tanto la nata como la leche deben salir directo de la nevera.",
+        "Punto exacto de batido: 25–30 segundos; debe quedar como yogur líquido brillante, no como nata montada rígida.",
+        "Una pizca mínima de sal (opcional) potencia la vainilla y realza el umami del matcha."
+      ]
+    },
+    {
+      "id": "tabla-versiones-cold-foam",
+      "heading": "Tres recetas de Vanilla Cold Foam según tu dieta (clásica, vegana y proteica)",
+      "paragraphs": [
+        "Puedes adaptar la capa superior sin renunciar a una espuma densa y estable eligiendo la proporción adecuada."
+      ],
+      "table": {
+        "caption": "Fórmulas de Vanilla Cold Foam para 1 vaso (350 ml)",
+        "headers": [
+          "Versión",
+          "Ingredientes de la espuma",
+          "Tiempo de batido",
+          "Resultado en taza"
+        ],
+        "rows": [
+          [
+            "Clásica de cafetería",
+            "45 ml nata (35 % MG) + 30 ml leche entera + 10 ml sirope vainilla",
+            "25 – 30 seg",
+            "Muy cremosa, brillante y estable 10+ min"
+          ],
+          [
+            "Vegana (Sin lácteos)",
+            "50 ml nata vegetal de coco/avena fría + 25 ml avena barista + vainilla",
+            "30 – 35 seg",
+            "Densa, ligera nota dulce y buena flotabilidad"
+          ],
+          [
+            "Alta en proteína",
+            "60 ml leche fría + 10 g proteína whey vainilla + 15 ml nata o queso crema",
+            "25 – 30 seg",
+            "Espuma firme con ~10 g extra de proteína"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-iced-matcha-con-cold-foam",
+      "heading": "Paso a paso: prepara la base y corona con la espuma de vainilla",
+      "paragraphs": [
+        "Empieza por la base de iced matcha latte: tamiza 2,5 g de matcha ceremonial, bátelo con 45 ml de agua a 75 °C hasta disolverlo por completo. En un vaso alto con hielo abundante, vierte 150 ml de leche fría (entera o avena barista) y añade el shot de matcha.",
+        "Aparte, en un vaso medidor frío, pon los ingredientes de tu vanilla cold foam y bate con el espumador eléctrico moviéndolo de arriba abajo durante 25–30 segundos. Cuando duplique su volumen y tenga brillo sedoso, viértela suavemente sobre la capa verde usando el dorso de una cuchara para que flote intacta."
+      ],
+      "callout": {
+        "label": "Cómo beberlo sin pajita",
+        "text": "Si puedes, tómalo directamente del borde del vaso sin pajita (o con tapa de cafetería): así en cada sorbo entra primero la espuma fría dulce de vainilla y justo detrás el matcha fresco."
+      }
+    },
+    {
+      "id": "como-hacer-version-matcha-cold-foam",
+      "heading": "Variante invertida: bebida base blanca con Matcha Cold Foam verde",
+      "paragraphs": [
+        "Si ya dominas la espuma de vainilla, puedes invertir los colores para variar. Prepara una base fría de leche con hielo y vainilla (o un café iced americano), y añade 1,5 g de matcha tamizado directamente dentro de la mezcla de nata y leche antes de batir la cold foam.",
+        "Al batir durante 30 segundos obtendrás una nube verde jade dulce y aterciopelada que flota sobre el vaso blanco o sobre el café frío."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-batir-cold-foam",
+      "heading": "Por qué se corta o se queda líquida tu espuma fría",
+      "paragraphs": [
+        "Si la espuma queda líquida y se hunde al instante dentro del matcha, casi siempre es por usar solo leche baja en grasa o porque los ingredientes estaban templados. Sin un mínimo de grasa fría (nata o versión barista densa), las burbujas de aire estallan en segundos.",
+        "En el extremo opuesto, si bates demasiado tiempo la nata (más de un minuto), pasará de crema fluida a nata montada sólida o mantequilla, quedando un pegote duro que no se integra al beber."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer vanilla cold foam solo con leche entera sin nata?",
+      "answer": "La leche entera fría con espumador crea una espuma ligera, pero se deshace rápido y tiende a mezclarse con el hielo. Añadir 40–45 ml de nata líquida para montar es lo que da la textura densa de cafetería."
+    },
+    {
+      "question": "¿Sirve la prensa francesa para batir la cold foam?",
+      "answer": "Sí. Echa la mezcla fría dentro de una prensa francesa limpia y bombea el émbolo arriba y abajo con rapidez durante 20–25 segundos hasta lograr una crema espesa y brillante."
+    },
+    {
+      "question": "¿Puedo usar extracto puro de vainilla en lugar de sirope?",
+      "answer": "Sí, usa media cucharadita de extracto o pasta de vainilla junto con una cucharadita de azúcar glas, miel líquida o sirope de arce para darle el punto dulce."
+    },
+    {
+      "question": "¿Se puede guardar la cold foam sobrante en la nevera?",
+      "answer": "Aguanta unas horas en la nevera en un tarro tapado, aunque perderá algo de aire; antes de volver a usarla dale un toque de 10 segundos con el espumador."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

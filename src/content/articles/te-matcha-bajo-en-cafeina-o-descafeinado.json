@@ -1,0 +1,252 @@
+{
+  "id": 299,
+  "slug": "te-matcha-bajo-en-cafeina-o-descafeinado",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "matcha-latte-culinario",
+  "title": "Té Matcha Descafeinado y Bajo en Cafeína: Opciones Reales",
+  "metaDescription": "Explicamos el proceso de descafeinado natural con agua y comparamos las alternativas reales disponibles en Amazon (DoMatcha Decaf, Hojicha orgánico en polvo).",
+  "primaryKeyword": "te matcha descafeinado o bajo en cafeina",
+  "secondaryKeywords": [
+    "te matcha descafeinado o bajo en cafeina amazon",
+    "domatcha decaf matcha",
+    "matcha latte culinario"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar te matcha descafeinado o bajo en cafeina con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "DoMatcha Decaf Matcha",
+    "Jade Leaf Hojicha Powder",
+    "Matcha & CO Hojicha"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Kagoshima / Uji (Japón)",
+    "grade": "Descafeinado al Agua & Hojicha",
+    "waterTemp": "75–80 °C",
+    "gramsPerCup": "2 g / 65–180 ml",
+    "costPerCup": "0,45 € – 1,50 €"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El verdadero té matcha descafeinado existe, pero es escaso y más caro porque requiere lavar las hojas mediante procesos naturales con agua o CO2 supercrítico sin destruir la clorofila. DoMatcha Decaf es la referencia real en Amazon si quieres matcha verde con menos de 5 mg de cafeína por taza; si prefieres una alternativa naturalmente muy baja en cafeína (~7–10 mg) y con sabor tostado delicioso para la tarde o noche, el hojicha en polvo (Jade Leaf o Matcha & CO) es la opción más inteligente.",
+  "comparisonTable": {
+    "caption": "Opciones reales de matcha descafeinado y alternativas bajas en cafeína en Amazon",
+    "headers": [
+      "Producto",
+      "Tipo de té",
+      "Cafeína aprox. / taza",
+      "Proceso",
+      "Coste / taza",
+      "Perfil de sabor"
+    ],
+    "rows": [
+      [
+        "DoMatcha Decaf Matcha",
+        "Matcha verde descafeinado",
+        "~2 – 5 mg",
+        "Descafeinado natural con agua",
+        "~1,45 €",
+        "Verde suave, ligeramente menos umami"
+      ],
+      [
+        "Jade Leaf Hojicha Powder",
+        "Té verde tostado en polvo",
+        "~7 – 12 mg",
+        "Tostado natural a alta temp.",
+        "~0,55 €",
+        "Caramelo, cacao, nuez tostada"
+      ],
+      [
+        "Matcha & CO Hojicha Orgánico",
+        "Té verde tostado en polvo",
+        "~7 – 12 mg",
+        "Tostado artesanal en Japón",
+        "~0,60 €",
+        "Cálido, dulce, cero amargor"
+      ],
+      [
+        "Matcha Ceremonial Estándar (ref.)",
+        "Matcha sin descafeinar",
+        "~60 – 75 mg",
+        "Sombreado tradicional",
+        "~1,00 €",
+        "Umami vegetal intenso"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DoMatcha Organic Decaf Matcha (30 g)",
+      "badge": "Auténtico matcha descafeinado",
+      "bestFor": "Embarazadas, personas sensibles a la cafeína o quienes desean el sabor verde del matcha por la noche",
+      "category": "Matcha Descafeinado",
+      "originOrMaterial": "Kagoshima (Japón)",
+      "gradeOrType": "Matcha Orgánico Descafeinado con Agua",
+      "weightOrCapacity": "30 g (15 tazas)",
+      "costPerCupEstimate": "~1,45 € / taza",
+      "priceRange": "20 € – 26 €",
+      "keySpecs": [
+        "Elimina más del 95 % de la cafeína mediante proceso natural con agua",
+        "Sin disolventes químicos (libre de cloruro de metileno o acetato de etilo)",
+        "Conserva un color verde limpio y textura fina de matcha",
+        "Cultivo japonés orgánico certificado"
+      ],
+      "pros": [
+        "Permite disfrutar un matcha latte verde a las nueve de la noche sin desvelarse",
+        "Método de descafeinado seguro y respetuoso con la hoja",
+        "Menor acidez y cero nerviosismo frente al café descafeinado"
+      ],
+      "cons": [
+        "El lavado con agua arrastra parte de la L-teanina y reduce el umami dulce",
+        "Precio elevado para su formato de 30 gramos"
+      ],
+      "analysis": "DoMatcha es prácticamente la única marca consolidada en Amazon que ofrece un auténtico matcha verde japonés descafeinado con garantías técnicas. Al utilizar únicamente agua filtrada para extraer la cafeína antes de la molienda, evita disolventes químicos agresivos. Conviene ser realista con la cata: el proceso reduce ligeramente la intensidad aromática respecto a un ceremonial convencional, pero en leche tibia o iced latte cumple de maravilla para quitarse el antojo nocturno sin afectar al descanso.",
+      "queryES": "DoMatcha Decaf matcha descafeinado",
+      "queryUS": "DoMatcha Organic Decaf Matcha 30g"
+    },
+    {
+      "name": "Jade Leaf Hojicha Powder Orgánico (100 g)",
+      "badge": "Mejor alternativa natural sin químicos",
+      "bestFor": "Sustituir el latte de tarde/noche con un perfil tostado cálido y mínimo coste",
+      "category": "Hojicha en Polvo (Bajo en Cafeína)",
+      "originOrMaterial": "Kagoshima y Uji (Japón)",
+      "gradeOrType": "Té verde tostado molido fino",
+      "weightOrCapacity": "100 g (40 raciones)",
+      "costPerCupEstimate": "~0,55 € / taza",
+      "priceRange": "20 € – 26 €",
+      "keySpecs": [
+        "Hojas y tallos de té verde japonés tostados lentamente",
+        "Contenido natural muy bajo en cafeína (~7–10 mg por ración)",
+        "Certificación orgánica JAS y USDA",
+        "Se bate igual que el matcha con chasen o espumador"
+      ],
+      "pros": [
+        "Sabor reconfortante a caramelo, avellana tostada y cacao suave",
+        "Cuesta menos de la mitad por taza que el matcha descafeinado",
+        "Sin ningún proceso industrial de descafeinación"
+      ],
+      "cons": [
+        "Es marrón tostado, no verde esmeralda",
+        "No sabe a hierba fresca de matcha, sino a té tostado dulce"
+      ],
+      "analysis": "Si tu objetivo al buscar matcha descafeinado es tomar una bebida cremosa por la tarde o después de cenar que no te quite el sueño, el hojicha en polvo de Jade Leaf suele gustar incluso más que el matcha descafeinado. El tostado tradicional sublima gran parte de la cafeína y elimina por completo la astringencia, dejando un polvo dulce y aromático que con leche de avena caliente sabe casi a galleta tostada.",
+      "queryES": "Jade Leaf Hojicha powder organico",
+      "queryUS": "Jade Leaf Organic Hojicha Powder 100g"
+    },
+    {
+      "name": "Matcha & CO Hojicha Orgánico (60 g / 80 g)",
+      "badge": "Alternativa rápida en Amazon España",
+      "bestFor": "Quienes compran en España y quieren probar el hojicha latte japonés sin esperas",
+      "category": "Hojicha en Polvo (Bajo en Cafeína)",
+      "originOrMaterial": "Kioto / Japón",
+      "gradeOrType": "Hojicha Orgánico Molido",
+      "weightOrCapacity": "60 g – 80 g",
+      "costPerCupEstimate": "~0,60 € / taza",
+      "priceRange": "15 € – 21 €",
+      "keySpecs": [
+        "Té verde japonés tostado y molido en polvo fino",
+        "Envase opaco con cierre hermético",
+        "Muy bajo en teína de forma 100 % natural",
+        "Excelente solubilidad en leche caliente o fría"
+      ],
+      "pros": [
+        "Disponibilidad directa y envío rápido en Amazon España",
+        "Apto para niños, embarazadas (consultar dosis) y tomas nocturnas",
+        "Cero amargor incluso preparado con agua caliente a 85 °C"
+      ],
+      "cons": [
+        "Menor capacidad antioxidante EGCG que el matcha verde sin tostar",
+        "Envase más pequeño que Jade Leaf 100 g"
+      ],
+      "analysis": "Matcha & CO acerca el hojicha japonés al público europeo con un formato cómodo y envío inmediato. En taza ofrece notas limpias de madera dulce, caramelo ligero y chocolate suave. Es la opción más práctica en Amazon ES si buscas una bebida reconfortante sin nerviosismo nocturno.",
+      "queryES": "Matcha & CO Hojicha organico",
+      "queryUS": "Matcha & CO Hojicha"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-descafeina-el-matcha-sin-quimicos",
+      "heading": "Cómo funciona el descafeinado natural con agua en el té matcha",
+      "paragraphs": [
+        "A diferencia del café, donde los granos verdes duros aguantan bien la extracción de cafeína, las hojas de tencha destinadas al matcha son extremadamente finas y delicadas. Descafeinarlas con disolventes químicos destruiría su perfil y dejaría residuos.",
+        "Por eso las marcas serias como DoMatcha utilizan el método de agua filtrada: las hojas enteras (antes de molerlas) se sumergen en agua pura controlada para disolver la cafeína, que luego se filtra mediante carbón activo, y finalmente se secan y muelen en piedra. Es un proceso costoso que inevitablemente reduce un poco la L-teanina dulce, pero conserva el color verde y la mayor parte de los polifenoles."
+      ]
+    },
+    {
+      "id": "por-que-el-hojicha-es-el-gran-secreto-bajo-en-cafeina",
+      "heading": "Hojicha en polvo: por qué Japón lo prefiere por la tarde",
+      "paragraphs": [
+        "En Japón casi nadie bebe matcha descafeinado: cuando cae la tarde y buscan una bebida reconfortante sin cafeína, recurren al hojicha. Se elabora tostando hojas maduras y tallos de té verde bancha o kukicha en tambores de porcelana a ~200 °C.",
+        "Ese tostado reduce de forma natural la cafeína a apenas 7–10 mg por taza (una octava parte que un espresso y mucho menos que un matcha normal) y transforma el sabor herbáceo en notas cálidas de avellana, caramelo y cacao. Molido en polvo fino, se prepara exactamente igual que un matcha latte."
+      ],
+      "callout": {
+        "label": "Cuidado con los «matchas azules» o falsos descafeinados",
+        "text": "Muchos productos vendidos en Amazon como «Matcha sin cafeína» en polvo azul o rosa no son té matcha: son flores de guisante mariposa (butterfly pea) o remolacha molida. Si buscas té verde real descafeinado, verifica que el ingrediente sea Camellia sinensis."
+      }
+    },
+    {
+      "id": "como-preparar-matcha-normal-con-menos-cafeina",
+      "heading": "Truco si ya tienes matcha normal: cómo modular su impacto",
+      "paragraphs": [
+        "Si tienes una lata de matcha convencional en casa y eres sensible a la cafeína, puedes reducir la carga por taza bajando la dosis a 1–1,2 gramos en 180 ml de leche tibia (en lugar de 2,5 g) y utilizando agua a 70 °C. La menor temperatura extrae la cafeína con algo menos de eficiencia mientras mantiene el sabor suave.",
+        "Además, tomarlo siempre después de desayunar en lugar de en ayunas ralentiza la absorción y evita cualquier molestia gástrica o temblor."
+      ]
+    },
+    {
+      "id": "comparativa-de-catequinas-y-antioxidantes",
+      "heading": "Qué pasa con los antioxidantes al descafeinar o tostar",
+      "paragraphs": [
+        "El lavado con agua del matcha descafeinado conserva entre el 70 % y el 80 % de las catequinas EGCG originales, manteniendo un buen perfil antioxidante sin el efecto estimulante.",
+        "El hojicha, al someterse a tueste térmico, pierde parte de la vitamina C y las catequinas frescas, pero a cambio gana pirazinas aromáticas relajantes que favorecen la digestión tras las comidas."
+      ]
+    },
+    {
+      "id": "cual-comprar-segun-tu-necesidad",
+      "heading": "Veredicto: DoMatcha Decaf frente a Hojicha en polvo",
+      "paragraphs": [
+        "Elige DoMatcha Decaf si quieres específicamente el sabor vegetal y el color verde brillante del matcha clásico sin cafeína (por ejemplo durante el embarazo o por intolerancia estricta a la teína).",
+        "Elige Hojicha en polvo de Jade Leaf o Matcha & CO si buscas una bebida caliente o fría deliciosa para la tarde-noche, con cero amargor, textura cremosa en latte y un coste por taza mucho más bajo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra: qué elegir según tu tolerancia a la cafeína",
+    "paragraphs": [
+      "Si buscas conservar el sabor verde vegetal y la estética clásica del matcha sin apenas teína, DoMatcha Organic Decaf es la única apuesta consolidada con descafeinado natural al agua en Amazon. Revisa siempre que el vendedor tenga buena rotación para recibir una lata fresca.",
+      "Si no te importa cambiar el verde por un tono tostado cálido y buscas la mejor relación calidad-precio para tus tardes o noches, el hojicha orgánico en polvo de Jade Leaf o Matcha & CO ofrece un sabor dulce natural con menos de 10 mg de cafeína por taza y sin ningún procesado de descafeinación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El matcha descafeinado tiene 0,0 % de cafeína?",
+      "answer": "No existe el 0,0 % absoluto en descafeinados naturales al agua: conserva restos mínimos de entre 2 y 5 mg por taza (frente a los 60–75 mg de un matcha normal), una cantidad despreciable que no altera el sueño."
+    },
+    {
+      "question": "¿Puedo tomar hojicha antes de dormir?",
+      "answer": "Para la gran mayoría de personas sí, ya que aporta menos de 10 mg de cafeína y su efecto es muy suave. Solo personas con hipersensibilidad extrema deberían optar por una infusión sin teína como el rooibos o la cebada tostada (mugicha)."
+    },
+    {
+      "question": "¿Por qué hay tan pocas marcas de matcha descafeinado real?",
+      "answer": "Porque el proceso de descafeinado natural encarece mucho la materia prima y reduce ligeramente el dulzor umami, por lo que la demanda en Japón prefiere directamente el hojicha."
+    },
+    {
+      "question": "¿El hojicha en polvo se bate con el mismo chasen del matcha?",
+      "answer": "Sí, se prepara exactamente igual: 2 gramos tamizados con 50 ml de agua a 80 °C batidos en zigzag, y después añades tu leche favorita."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-te-matcha-latte-culinario",
+    "mejores-te-matcha-con-colageno-funcionales",
+    "jade-leaf-matcha-culinary-grade-100g",
+    "encha-matcha-organico-grado-latte",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

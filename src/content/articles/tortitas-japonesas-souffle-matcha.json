@@ -1,0 +1,212 @@
+{
+  "id": 232,
+  "slug": "tortitas-japonesas-souffle-matcha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "recetas-bebidas-reposteria-matcha",
+  "title": "Tortitas Japonesas Soufflé de Matcha: Altas y Esponjosas",
+  "metaDescription": "Truco del merengue firme con cremor tártaro y cocción tapada con vapor de agua para lograr pancakes japoneses de 4 cm de altura.",
+  "primaryKeyword": "tortitas japonesas souffle matcha receta",
+  "secondaryKeywords": [
+    "tortitas japonesas souffle matcha receta guia",
+    "te matcha japones tortitas japonesas souffle",
+    "recetas bebidas reposteria matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver tortitas japonesas souffle matcha receta con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Uji / Nishio (Japón)",
+    "grade": "Culinario Premium o Latte",
+    "waterTemp": "Cocción suave 145–155 °C",
+    "gramsPerCup": "6–8 g / 4 tortitas",
+    "costPerCup": "~1,10 € por ración"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las tortitas japonesas soufflé de matcha alcanzan entre 3,5 y 4,5 cm de altura gracias a dos técnicas combinadas: un merengue firme montado a punto de picos duros con estabilizante ácido (cremor tártaro o gotas de limón) y una cocción lenta en sartén tapada con unas gotas de agua para generar vapor. Usar matcha culinario japonés tamizado aporta un color verde vivo y un contrapunto ligeramente amargo al dulzor de la crema.",
+  "products": [
+    {
+      "name": "Jade Leaf Matcha Culinary Grade (100 g)",
+      "badge": "Ideal para repostería esponjosa",
+      "bestFor": "Teñir masas horneadas o a la sartén con verde vivo y sabor nítido",
+      "category": "Matcha Culinario Japonés",
+      "originOrMaterial": "Uji y Kagoshima (Japón)",
+      "gradeOrType": "Culinario Premium Orgánico",
+      "weightOrCapacity": "100 g",
+      "costPerCupEstimate": "~0,42 € / 2 g",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Sabor firme que sobrevive al huevo, leche y azúcar",
+        "Molienda fina que se integra sin grumos tras tamizar",
+        "Certificación orgánica USDA y japonesa",
+        "Bolsa opaca hermética de 100 g muy rentable"
+      ],
+      "pros": [
+        "No se apaga a marrón grisáceo en la cocción suave con tapa",
+        "Aporta sabor auténtico a té verde frente a los lácteos",
+        "Coste contenido para experimentar en repostería"
+      ],
+      "cons": [
+        "Demasiado intenso para beberlo solo con agua",
+        "Conviene tamizarlo junto con la harina para repartirlo uniforme"
+      ],
+      "analysis": "En repostería esponjosa como los pancakes soufflé, el huevo y la leche tienden a diluir el aroma de los tés ceremoniales delicados y caros. Jade Leaf Culinary Grade ofrece justo el perfil vegetal concentrado que necesita una masa aireada: mantiene un tono verde jade atractivo en el interior de la tortita y aporta ese contraste adulto que evita que el postre resulte empalagoso. Además, su formato de 100 gramos permite utilizar 6 u 8 gramos por tanda sin remordimientos por el precio.",
+      "queryES": "Jade Leaf Matcha Culinary Grade 100g",
+      "queryUS": "Jade Leaf Matcha Culinary Grade 100g"
+    },
+    {
+      "name": "Juego de Aros de Silicona y Batidor de Varillas de Precisión",
+      "badge": "Ayuda extra para altura uniforme",
+      "bestFor": "Contener la masa si aún no dominas el apilado a cuchara",
+      "category": "Utensilios de Repostería Matcha",
+      "originOrMaterial": "Silicona alimentaria / Acero",
+      "gradeOrType": "Moldes antiadherentes resistentes a 230 °C",
+      "weightOrCapacity": "Pack de 4 aros de 7–8 cm",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "10 € – 16 €",
+      "keySpecs": [
+        "Silicona libre de BPA flexible para desmoldar sin romper la miga",
+        "Asas plegables que permiten tapar la sartén por completo",
+        "Aptos para lavavajillas",
+        "útiles también para huevos poché o tortitas americanas"
+      ],
+      "pros": [
+        "Garantizan paredes rectas y tortitas cilíndricas de cafetería japonesa",
+        "Evitan que el merengue se desparrame por la sartén",
+        "Muy económicos y fáciles de guardar"
+      ],
+      "cons": [
+        "Hay que engrasar ligeramente el interior del aro para que no se pegue",
+        "Restan algo de rapidez al momento de dar la vuelta"
+      ],
+      "analysis": "Aunque los maestros de Tokio apilan los montones de masa soufflé a pulso con una manga pastelera sobre la plancha, en casa es fácil que la primera tanda se extienda a lo ancho si el merengue pierde algo de aire. Unos aros bajos de silicona con asas plegables actúan como encofrado limpio: permiten tapar la sartén sin obstáculos y aseguran tortitas altas y simétricas desde el primer intento.",
+      "queryES": "aros silicona tortitas japonesas",
+      "queryUS": "silicone japanese pancake rings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-del-merengue-y-proporciones-exactas",
+      "heading": "Por qué suben las tortitas soufflé (y por qué se desinflan si fallas)",
+      "paragraphs": [
+        "A diferencia de los pancakes americanos, que dependen de mucha harina y levadura química, las tortitas japonesas soufflé son básicamente un bizcocho aireado a la plancha. Su estructura se sostiene casi por completo en las burbujas de aire atrapadas en las claras montadas.",
+        "Para que el merengue aguante la mezcla con las yemas y el calor de la sartén sin colapsar, necesitas claras frías recién separadas sin una gota de grasa, 1/4 de cucharadita de cremor tártaro (o unas gotas de zumo de limón) y añadir el azúcar en tres tandas cuando las claras ya estén espumosas."
+      ]
+    },
+    {
+      "id": "ingredientes-medidos-en-gramos-4-tortitas",
+      "heading": "Ingredientes exactos en gramos para 4 tortitas altas",
+      "paragraphs": [
+        "Trabajar en gramos con báscula de cocina marca la diferencia entre una tortilla verde plana y un soufflé tembloroso. La tabla siguiente recoge las proporciones equilibradas para dos raciones generosas."
+      ],
+      "table": {
+        "caption": "Fórmula exacta para 4 tortitas japonesas soufflé de té matcha",
+        "headers": [
+          "Ingrediente",
+          "Cantidad",
+          "Función en la masa"
+        ],
+        "rows": [
+          [
+            "Huevos L (separados en yemas y claras)",
+            "2 unidades",
+            "Las claras dan volumen; las yemas aportan grasa y emulgente"
+          ],
+          [
+            "Harina de trigo floja (repostería)",
+            "35 g",
+            "Estructura ligera sin desarrollar gluten duro"
+          ],
+          [
+            "Té matcha culinario japonés tamizado",
+            "6–7 g",
+            "Color verde vivo y sabor vegetal equilibrado"
+          ],
+          [
+            "Leche entera o bebida de soja",
+            "25 ml",
+            "Hidrata la pasta base de yemas y matcha"
+          ],
+          [
+            "Azúcar blanco fino",
+            "30 g",
+            "Estabiliza el merengue y dora suavemente"
+          ],
+          [
+            "Cremor tártaro o zumo de limón",
+            "1/4 cdta",
+            "Fortalece los enlaces proteicos de las claras"
+          ],
+          [
+            "Levadura química (opcional)",
+            "1/2 cdta",
+            "Empuje extra en el centro durante el vapor"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-mezcla-y-coccion-al-vapor",
+      "heading": "Elaboración paso a paso: mezcla envolvente y cocción tapada",
+      "paragraphs": [
+        "Bate primero las 2 yemas con la leche hasta integrarlas. Tamiza encima la harina, la levadura y los 6–7 gramos de té matcha, mezclando con varillas suaves hasta obtener una crema verde espesa y sin grumos. Reserva.",
+        "En un bol impecablemente limpio y seco, monta las 2 claras con el cremor tártaro a velocidad media. Cuando blanqueen, incorpora los 30 g de azúcar en tres veces subiendo a velocidad media-alta hasta lograr picos firmes y brillantes que no caigan al inclinar el bol. Incorpora un tercio del merengue a la pasta de matcha para aligerarla, y luego integra el resto en dos tandas con espátula haciendo movimientos envolventes suaves de abajo arriba."
+      ],
+      "bullets": [
+        "Precalienta una sartén antiadherente a fuego muy bajo (nivel 2–3 de 9) y úntala apenas con una gota de aceite neutro.",
+        "Coloca dos montones altos de masa (añade una segunda cucharada encima tras 2 minutos para ganar altura).",
+        "Echa una cucharadita de agua en un hueco libre de la sartén y tapa al instante para cocinar 5–6 minutos por cada lado."
+      ]
+    },
+    {
+      "id": "como-dar-la-vuelta-sin-romper-la-altura",
+      "heading": "El momento crítico: dar la vuelta y controlar el calor",
+      "paragraphs": [
+        "La prisa es el enemigo número uno de esta receta. Si el fuego está medio-alto, la base se quemará en tres minutos mientras el centro sigue crudo y líquido, desinflándose en cuanto retires la tapa.",
+        "Cuando veas que los laterales de la tortita ya tienen cuerpo mate y al mover la sartén se despega limpia, desliza una espátula fina de silicona por debajo y gírala con un movimiento decidido pero suave. Añade otra cucharadita de agua, vuelve a tapar y cocina 4–5 minutos más."
+      ],
+      "callout": {
+        "label": "Sírvelas al instante",
+        "text": "Como cualquier soufflé, estas tortitas alcanzan su máxima altura justo al salir de la sartén. Ten listos los platos templados, nata montada ligera, azúcar glas o sirope de arce antes de empezar a cocinar."
+      }
+    },
+    {
+      "id": "acompanamientos-que-potencian-el-matcha",
+      "heading": "Toppings recomendados que respetan el té verde",
+      "paragraphs": [
+        "Evita salsas de chocolate muy densas que tapan por completo el aroma del matcha. Funcionan de maravilla la crema chantilly poco azucarada, los frutos rojos frescos (frambuesas o fresas ácidas), mantequilla batida con miel o una bola pequeña de helado de vainilla.",
+        "Si quieres un toque japonés clásico, acompaña el plato con pasta dulce de judía roja (anko) y un espolvoreado ligero de matcha tamizado por encima justo antes de llevarlo a la mesa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mis tortitas soufflé de matcha quedan verdes por dentro pero marrones por fuera?",
+      "answer": "Es normal un ligero dorado tostado en las caras en contacto con la sartén, pero si quedan muy oscuras significa que la temperatura del fuego estaba demasiado alta. Baja el fuego al mínimo y usa el vapor de agua con tapa."
+    },
+    {
+      "question": "¿Puedo hacer esta receta sin gluten?",
+      "answer": "Sí. Al llevar solo 35 gramos de harina, puedes sustituirla en proporción 1:1 por harina de arroz glutinoso o una mezcla sin gluten para repostería obteniendo una textura igual de esponjosa."
+    },
+    {
+      "question": "¿Se pueden recalentar si sobran?",
+      "answer": "No conservan la altura inicial al enfriarse porque el vapor interno se condensa, aunque siguen tiernas. Conviene calcular dos huevos por cada dos comensales y comerlas recién hechas."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-matcha-latte-caliente-cremoso",
+    "receta-iced-matcha-latte-en-capas",
+    "receta-strawberry-matcha-latte-viral",
+    "receta-blueberry-matcha-latte-casero",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

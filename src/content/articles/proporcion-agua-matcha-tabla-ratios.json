@@ -1,0 +1,231 @@
+{
+  "id": 211,
+  "slug": "proporcion-agua-matcha-tabla-ratios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "temperatura-conservacion-matcha",
+  "title": "Tabla de Proporciones Agua y Matcha (Usucha, Latte y Koicha)",
+  "metaDescription": "Referencia rápida de gramos de matcha, mililitros de agua y temperatura exacta para 6 preparaciones distintas.",
+  "primaryKeyword": "proporcion agua y te matcha tabla",
+  "secondaryKeywords": [
+    "proporcion agua y te matcha tabla guia",
+    "te matcha japones proporcion agua y",
+    "temperatura conservacion matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver proporcion agua y te matcha tabla con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Estándar japonés Urasenke / Barista",
+    "grade": "Usucha, Koicha, Latte y Cold Brew",
+    "waterTemp": "4 °C a 78 °C según receta",
+    "gramsPerCup": "1,5 g – 4 g por ración",
+    "costPerCup": "Variable según dosis"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La proporción estándar de té matcha y agua en la preparación japonesa clásica (usucha) es de 2 gramos de polvo por cada 60–70 ml de agua a 72–75 °C (ratio 1:32). Para koicha espeso se duplica el té hasta 4 gramos en solo 30–35 ml de agua (ratio 1:8), mientras que un shot para matcha latte usa 3 gramos en 40 ml de agua a 75–78 °C antes de añadir la leche.",
+  "products": [
+    {
+      "name": "Fellow Stagg EKG Hervidor Eléctrico con Control de Temperatura",
+      "badge": "Precisión térmica al grado",
+      "bestFor": "Clavar 70 °C para koicha o 75 °C para usucha sin termómetros externos",
+      "category": "Hervidores de Precisión",
+      "originOrMaterial": "Acero inoxidable 304 con cuello de cisne",
+      "gradeOrType": "Control PID grado a grado (40–100 °C)",
+      "weightOrCapacity": "0,9 L",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "155 € – 185 €",
+      "keySpecs": [
+        "Control PID exacto entre 40 °C y 100 °C",
+        "Modo Hold para mantener la temperatura 60 minutos",
+        "Vertido lento y preciso gracias al cuello de cisne",
+        "Cronómetro integrado en la base"
+      ],
+      "pros": [
+        "Elimina el riesgo de escaldar el matcha con agua hirviendo",
+        "Permite verter exactamente 40 o 65 ml con control total",
+        "Diseño robusto y minimalista para la encimera"
+      ],
+      "cons": [
+        "Inversión elevada si solo preparas una taza ocasional",
+        "Capacidad de 0,9 L pensada para uso individual o parejas"
+      ],
+      "analysis": "La proporción entre agua y matcha pierde gran parte de su eficacia si la temperatura no acompaña al ratio elegido. Un koicha de 4 gramos preparado a 88 °C resulta imbebible por astringencia, mientras que un shot de latte a 60 °C no extrae suficiente cuerpo. El Fellow Stagg EKG resuelve esa variable con control PID grado a grado y un cuello de cisne que dosifica el chorro con suavidad sobre el polvo tamizado, evitando salpicaduras en los bordes del chawan. Si tomas matcha ceremonial a diario, contar con temperatura exacta repetible marca tanta diferencia como la propia calidad de la hoja.",
+      "queryES": "Fellow Stagg EKG hervidor control temperatura",
+      "queryUS": "Fellow Stagg EKG electric kettle"
+    },
+    {
+      "name": "Chashaku de Bambú Japonés + Báscula 0,1 g",
+      "badge": "Dúo de dosificación exacta",
+      "bestFor": "Traducir las cucharadas tradicionales a gramos reales sin fallos",
+      "category": "Utensilios de Medición",
+      "originOrMaterial": "Bambú natural / Plataforma digital 0,1 g",
+      "gradeOrType": "Medición tradicional + precisión digital",
+      "weightOrCapacity": "1 chashaku (~1 g por scoop) + báscula",
+      "costPerCupEstimate": "Reutilizable",
+      "priceRange": "18 € – 28 €",
+      "keySpecs": [
+        "Dos chashakus colmados equivalen aproximadamente a 2 gramos",
+        "La báscula confirma el peso real en cualquier formato",
+        "Evita desperdiciar matcha ceremonial en dosis excesivas",
+        "Fácil mantenimiento en seco"
+      ],
+      "pros": [
+        "Combina el placer del ritual japonés con exactitud matemática",
+        "Permite cambiar fácilmente entre usucha (2 g) y latte (3 g)",
+        "Muy accesible económicamente"
+      ],
+      "cons": [
+        "El chashaku sin báscula varía según lo esponjoso que esté el polvo",
+        "La báscula requiere superficie nivelada"
+      ],
+      "analysis": "En la ceremonia del té se habla de «dos chashakus», pero un polvo recién tamizado ocupa más volumen que uno apelmazado en el fondo de la lata, por lo que dos cucharadas pueden pesar desde 1,4 hasta 2,6 gramos. Usar el chashaku tradicional apoyando el chawan sobre una báscula de 0,1 g te permite disfrutar del gesto ceremonial sin perder la precisión del ratio 1:30 o 1:13. Es la forma más sencilla de reproducir exactamente la taza que más te gustó ayer.",
+      "queryES": "chashaku cuchara bambu matcha bascula 0.1g",
+      "queryUS": "japanese bamboo chashaku scoop digital scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-maestra-proporciones-matcha-agua",
+      "heading": "Tabla maestra de proporciones: 6 formas de preparar té matcha",
+      "paragraphs": [
+        "A diferencia del café filtrado —donde el ratio suele moverse en una horquilla estrecha alrededor de 1:16—, el té matcha admite desde pastas densas casi como chocolate fundido hasta refrescos fríos muy ligeros. Esta tabla resume los seis ratios de referencia utilizados en escuelas japonesas y barras de especialidad."
+      ],
+      "table": {
+        "caption": "Ratios exactos de matcha, agua y temperatura por preparación",
+        "headers": [
+          "Preparación",
+          "Matcha (g)",
+          "Agua (ml)",
+          "Ratio",
+          "Temperatura",
+          "Perfil sensorial"
+        ],
+        "rows": [
+          [
+            "Usucha suave (iniciación)",
+            "1,5 g",
+            "70 ml",
+            "1:47",
+            "70–73 °C",
+            "Ligero, dulce, cero amargor"
+          ],
+          [
+            "Usucha estándar japonés",
+            "2,0 g",
+            "65 ml",
+            "1:32",
+            "72–75 °C",
+            "Equilibrado, espuma cremosa"
+          ],
+          [
+            "Usucha intenso / energético",
+            "2,5 g",
+            "60 ml",
+            "1:24",
+            "72–75 °C",
+            "Cuerpo medio-alto, umami largo"
+          ],
+          [
+            "Koicha ceremonial espeso",
+            "4,0 g",
+            "30–35 ml",
+            "1:8",
+            "68–72 °C",
+            "Untuoso como crema, sin espuma"
+          ],
+          [
+            "Shot para Matcha Latte",
+            "3,0 g",
+            "40 ml (+180 ml leche)",
+            "1:13 (shot)",
+            "75–78 °C",
+            "Intenso para cortar la leche"
+          ],
+          [
+            "Cold Brew / Agua fría",
+            "2,0 g",
+            "180–200 ml",
+            "1:95",
+            "4–10 °C",
+            "Refrescante, dulzor limpio"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "usucha-frente-a-koicha",
+      "heading": "Usucha frente a Koicha: por qué cambia tanto el ratio y el batido",
+      "paragraphs": [
+        "El usucha («té fino») es el formato cotidiano que casi todo el mundo conoce: 2 gramos batidos enérgicamente en movimiento M o W con 65 ml de agua a 72–75 °C hasta generar una corona uniforme de microespuma verde.",
+        "El koicha («té espeso») se reserva únicamente para los matchas ceremoniales de gama más alta (primera cosecha, cero astringencia). Lleva el doble de té en la mitad de agua (4 g en 30–35 ml a 70 °C) y no se bate rápido para crear espuma, sino que se amasa suavemente con movimientos circulares lentos hasta obtener una textura brillante similar a la pintura al óleo o al chocolate derretido."
+      ]
+    },
+    {
+      "id": "como-afecta-la-temperatura-al-ratio",
+      "heading": "Relación entre proporción y temperatura del agua",
+      "paragraphs": [
+        "Cuanto más concentrado es el ratio, más baja debe ser la temperatura si vas a beber el té solo sin leche. En un koicha de 1:8, un agua a 82 °C extraería demasiadas catequinas amargas y arruinaría la experiencia; mantenerla entre 68 °C y 72 °C prioriza la disolución de aminoácidos dulces (L-teanina).",
+        "Por el contrario, cuando preparas un shot de 1:13 destinado a mezclarse con 200 ml de leche entera o de avena, subir el agua a 75–78 °C ayuda a extraer cuerpo y carácter vegetal para que el sabor del té no desaparezca bajo el lácteo."
+      ],
+      "bullets": [
+        "Nunca uses agua recién hervida (95–100 °C): quema los aromas frescos y dispara la astringencia.",
+        "Si no tienes termómetro, pasa el agua hervida a un recipiente frío (yuzamashi) y espera 2 minutos: bajará cerca de 75 °C.",
+        "La dureza del agua también importa: usa agua mineral blanda de mineralización muy débil."
+      ]
+    },
+    {
+      "id": "equivalencias-sin-bascula",
+      "heading": "Equivalencias aproximadas si todavía no tienes báscula",
+      "paragraphs": [
+        "Aunque pesar en décimas de gramo es lo ideal, si estás de viaje o aún no tienes báscula puedes guiarte por medidas de volumen estándar teniendo en cuenta que el matcha tamizado es muy ligero y esponjoso."
+      ],
+      "callout": {
+        "label": "Referencia rápida de cucharas",
+        "text": "1 gramo de matcha equivale a 1 cucharada chashaku colmada o 1/2 cucharadita de café rasa (2,5 ml). Para una taza usucha estándar (2 g), usa 2 chashakus colmados o 1 cucharadita rasa sin apretar el polvo."
+      }
+    },
+    {
+      "id": "como-ajustar-tu-ratio-personal",
+      "heading": "Cómo ajustar el ratio según tu paladar en tres días",
+      "paragraphs": [
+        "Empieza siempre con la base 2,0 g / 65 ml a 74 °C. Si notas la taza demasiado intensa o ligeramente astringente al final, no añadas azúcar de inmediato: prueba primero a bajar a 1,7 g o a subir el agua a 75 ml a 70 °C.",
+        "Si por el contrario el té te parece aguado o flojo en boca, reduce el agua a 55 ml antes de gastar más gramos de polvo; concentrar ligeramente el volumen realza la cremosidad sin aumentar el coste por taza."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la proporción ideal de matcha por taza para empezar?",
+      "answer": "2 gramos de matcha tamizado en 65 ml de agua a 72–75 °C para tomarlo solo (usucha), o 3 gramos en 40 ml de agua si lo vas a mezclar con 180–200 ml de leche."
+    },
+    {
+      "question": "¿Cuántos gramos son dos cucharadas de chashaku?",
+      "answer": "De media, dos cucharadas tradicionales de chashaku bien colmadas pesan entre 1,8 y 2,2 gramos, dependiendo de la densidad de la molienda."
+    },
+    {
+      "question": "¿Se puede usar agua fría del todo para disolver el matcha?",
+      "answer": "Sí, especialmente en verano o para botellas agitadoras (shaker). Sin embargo, disolverlo primero en 20 ml de agua tibia (70 °C) y luego añadir agua fría con hielo produce menos grumos y libera mejor el aroma."
+    },
+    {
+      "question": "¿Qué pasa si echo 4 gramos de matcha culinario para hacer koicha?",
+      "answer": "Sabrá extremadamente amargo y terroso. El koicha (ratio 1:8) solo debe hacerse con matcha ceremonial de primera cosecha de alta calidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hervidores-control-temperatura-matcha",
+    "mejores-basculas-precision-latas-hermeticas-matcha",
+    "mejores-termos-vasos-llevar-matcha",
+    "fellow-stagg-ekg-hervidor-temperatura-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

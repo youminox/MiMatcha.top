@@ -1,0 +1,211 @@
+{
+  "id": 95,
+  "slug": "diferencia-chawan-verano-hirajawan-invierno-tsutsu",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tazones-chawan-kits-matcha",
+  "title": "Chawan de Verano (Hirajawan) vs Invierno (Tsutsu-jawan)",
+  "metaDescription": "Cómo la geometría abierta o cilíndrica del cuenco japonés controla la velocidad de enfriamiento del té según la estación del año.",
+  "primaryKeyword": "tipos de chawan verano invierno japon",
+  "secondaryKeywords": [
+    "tipos de chawan verano invierno japon guia",
+    "te matcha japones tipos de chawan",
+    "tazones chawan kits matcha"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver tipos de chawan verano invierno japon con datos reales, tabla útil, FAQs y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [],
+  "matchaSpecBadge": {
+    "origin": "Mino / Raku / Hagi (Japón)",
+    "grade": "Ceremonial Usucha & Koicha",
+    "waterTemp": "70–80 °C según estación",
+    "gramsPerCup": "2 g / 65 ml",
+    "costPerCup": "Utensilio reutilizable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "5 min de lectura",
+  "wordCount": 1065,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la cerámica japonesa del chanoyu, la forma del chawan responde a la termodinámica: el hirajawan de verano es ancho y poco profundo (14–15 cm de diámetro) para disipar el calor rápido mediante evaporación superficial, mientras que el tsutsu-jawan de invierno es estrecho, alto y de paredes gruesas para retener la temperatura en la mano y proteger el té del aire frío.",
+  "products": [
+    {
+      "name": "Chawan Artesanal de Cerámica Mino Ware (12 cm)",
+      "badge": "Equilibrio todo el año",
+      "bestFor": "Uso diario versátil en primavera, otoño e invierno moderado",
+      "category": "Tazones Chawan de Cerámica",
+      "originOrMaterial": "Cerámica Mino-yaki (Gifu, Japón)",
+      "gradeOrType": "Chawan estándar de pared media",
+      "weightOrCapacity": "380–450 ml (diámetro ~12 cm)",
+      "costPerCupEstimate": "Uso ilimitado",
+      "priceRange": "24 € – 38 €",
+      "keySpecs": [
+        "Diámetro amplio que permite batir en W sin golpear el chasen",
+        "Base plana (chadamari) que facilita recoger el polvo del fondo",
+        "Esmalte interior liso que no daña las púas de bambú",
+        "Apto para usucha diario con 60–80 ml de agua"
+      ],
+      "pros": [
+        "Geometría intermedia apta tanto para días templados como fríos",
+        "Retención térmica equilibrada sin quemar los dedos",
+        "Acabado japonés auténtico con buena estabilidad sobre la mesa"
+      ],
+      "cons": [
+        "No disipa el calor tan rápido como un hirajawan plano en pleno agosto",
+        "Al ser esmaltado a mano, cada pieza presenta ligeras variaciones"
+      ],
+      "analysis": "Para quienes no desean coleccionar un cuenco distinto por cada estación, un chawan de cerámica Mino de unos 12 cm de diámetro y 7,5 cm de altura ofrece el compromiso técnico más práctico. Su boca permite mover el chasen con holgura para generar microespuma fina, mientras que el grosor de la arcilla mantiene el té caliente durante los tres o cuatro minutos que dura la degustación.",
+      "queryES": "chawan ceramica japonesa matcha mino",
+      "queryUS": "japanese ceramic matcha bowl chawan mino ware"
+    },
+    {
+      "name": "Tazón Matcha con Boquilla Vertedora (Katakuchi Chawan)",
+      "badge": "Ideal para verano y matcha latte frío",
+      "bestFor": "Batir el concentrado de matcha y verterlo sobre hielo o leche fría",
+      "category": "Tazones Chawan Funcionales",
+      "originOrMaterial": "Cerámica gres esmaltada",
+      "gradeOrType": "Katakuchi de boca abierta",
+      "weightOrCapacity": "450–500 ml",
+      "costPerCupEstimate": "Uso ilimitado",
+      "priceRange": "19 € – 29 €",
+      "keySpecs": [
+        "Pico vertedor lateral antigoteo para trasvasar a vaso alto",
+        "Boca ancha de enfriamiento rápido similar al hirajawan",
+        "Apto para lavavajillas según fabricante, aunque se recomienda lavado a mano",
+        "Interior amplio para batido rápido con chasen de 80 o 100 púas"
+      ],
+      "pros": [
+        "Evita derrames al preparar iced matcha latte en verano",
+        "Permite que el concentrado temple en pocos segundos",
+        "Muy cómodo para principiantes que aún perfeccionan el pulso"
+      ],
+      "cons": [
+        "Menos tradicional para ceremonia formal de usucha",
+        "La boquilla requiere espacio extra al guardar en estantes estrechos"
+      ],
+      "analysis": "Si tu consumo veraniego gira en torno al matcha con hielo o bebidas frías, el katakuchi resuelve el paso más incómodo: transferir el té recién batido desde el cuenco hasta el vaso sin manchar la encimera. Su abertura ancha acelera la pérdida de calor igual que un hirajawan clásico, evitando derretir de golpe los cubitos de hielo.",
+      "queryES": "tazon matcha con boquilla chawan",
+      "queryUS": "matcha bowl with spout katakuchi chawan"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-termica-del-chawan",
+      "heading": "Física térmica del chawan: por qué importa la geometría",
+      "paragraphs": [
+        "En la tradición del chanoyu (ceremonia del té japonesa), ningún objeto es meramente decorativo. La silueta del cuenco regula directamente la tasa de enfriamiento del usucha (té ligero) y del koicha (té espeso) desde el instante en que el agua a 75–80 °C entra en contacto con el polvo tamizado.",
+        "Cuando un líquido caliente reposa en un recipiente abierto, pierde calor principalmente por evaporación superficial y convección en la boca del cuenco, además de conducción a través de las paredes cerámicas. Al modificar la relación entre diámetro y altura, el alfarero japonés controla cuántos grados desciende el té antes de llegar a los labios del invitado."
+      ]
+    },
+    {
+      "id": "hirajawan-cuenco-de-verano",
+      "heading": "Hirajawan: el cuenco ancho y poco profundo de verano",
+      "paragraphs": [
+        "El término hirajawan significa literalmente «cuenco plano». Presenta un diámetro amplio, habitualmente entre 14 y 15,5 cm, con una altura reducida de 5 a 6 cm y paredes ligeramente más finas que se abren hacia el exterior como una flor.",
+        "Esta gran superficie expuesta al aire permite que el vapor escape con rapidez, bajando la temperatura del matcha varios grados en cuestión de segundos. Al mismo tiempo, ofrece una sensación visual de frescura y ligereza muy apreciada entre junio y septiembre en Japón. Para batir en un hirajawan conviene controlar el movimiento de muñeca con precisión para no salpicar por encima del borde bajo."
+      ],
+      "bullets": [
+        "Diámetro habitual: 14–15,5 cm; altura: 5–6 cm.",
+        "Enfriamiento rápido ideal para días calurosos y usucha refrescante.",
+        "Permite apreciar mejor el color verde esmeralda de la espuma bajo la luz natural."
+      ]
+    },
+    {
+      "id": "tsutsu-jawan-cuenco-de-invierno",
+      "heading": "Tsutsu-jawan: el cuenco cilíndrico que guarda el calor",
+      "paragraphs": [
+        "En el extremo opuesto se sitúa el tsutsu-jawan o «cuenco tubo». Su diseño es estrecho (9,5–10,5 cm de diámetro), alto (8,5–10 cm) y con paredes verticales de cerámica gruesa, a menudo elaborada en barro Raku o Hagi de baja conductividad térmica.",
+        "Al reducir la boca del recipiente, disminuye la superficie de evaporación y el aire frío del invierno tarda más en enfriar el té. Además, cuando el bebedor acuna el cuenco entre ambas palmas, el calor acumulado en las paredes transmite una calidez reconfortante a las manos sin llegar a quemar gracias a la porosidad de la arcilla."
+      ],
+      "callout": {
+        "label": "Dato técnico de batido",
+        "text": "En un tsutsu-jawan estrecho no puedes trazar recorridos largos con el chasen; conviene usar un batidor de 80 púas con cuerpo algo más recogido y trabajar con movimientos cortos de muñeca cerca del centro."
+      }
+    },
+    {
+      "id": "comparativa-tecnica-chawan-estaciones",
+      "heading": "Comparativa directa: Hirajawan vs Chawan estándar vs Tsutsu-jawan",
+      "paragraphs": [
+        "La siguiente tabla resume las medidas reales, el comportamiento térmico y las exigencias de manejo de cada geometría para que identifiques qué formato encaja mejor con tu clima y tu técnica de batido."
+      ],
+      "table": {
+        "caption": "Dimensiones y comportamiento térmico de los principales tipos de chawan",
+        "headers": [
+          "Tipo de chawan",
+          "Estación",
+          "Diámetro / Altura",
+          "Retención de calor",
+          "Comodidad para batir"
+        ],
+        "rows": [
+          [
+            "Hirajawan",
+            "Verano (junio–septiembre)",
+            "14–15,5 cm / 5–6 cm",
+            "Baja (enfría rápido)",
+            "Media (cuidado con salpicar)"
+          ],
+          [
+            "Hantsutsu-jawan (Estándar)",
+            "Todo el año / entretiempo",
+            "11,5–13 cm / 7–8 cm",
+            "Media-alta equilibrada",
+            "Muy alta (la más cómoda)"
+          ],
+          [
+            "Tsutsu-jawan",
+            "Invierno (diciembre–febrero)",
+            "9,5–10,5 cm / 8,5–10 cm",
+            "Muy alta (mantiene calor)",
+            "Media-baja (espacio estrecho)"
+          ],
+          [
+            "Katakuchi (con boquilla)",
+            "Uso moderno / iced latte",
+            "12–13,5 cm / 7–8 cm",
+            "Media",
+            "Muy alta + vertido limpio"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-elegir-y-precalentar",
+      "heading": "Cómo precalentar cada cuenco antes de preparar matcha",
+      "paragraphs": [
+        "Independientemente de si usas un tsutsu-jawan de invierno o un cuenco estándar, el paso previo más importante es el chakin-shibori o templado del bol: vierte un dedo de agua caliente en el cuenco vacío, gira el chasen dentro unos segundos para hidratar el bambú y tira esa agua antes de secar el interior con un paño limpio.",
+        "En invierno, este precalentamiento evita que la cerámica fría robe entre 8 y 12 °C al agua de infusión en cuanto la viertes, asegurando que el matcha se emulsione a la temperatura correcta sin perder aroma ni cremosidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar un tsutsu-jawan de invierno para batir matcha todos los días?",
+      "answer": "Sí, aunque requiere algo más de práctica porque sus paredes altas y boca estrecha dejan menos margen lateral para mover el chasen. Si eres principiante, un cuenco estándar de 12 cm resulta mucho más cómodo para conseguir espuma densa."
+    },
+    {
+      "question": "¿Qué material retiene mejor el calor en invierno: porcelana o cerámica Raku?",
+      "answer": "La cerámica Raku y el gres de paredes gruesas retienen mejor el calor y resultan más agradables al tacto porque tienen mayor porosidad y menor conductividad térmica que la porcelana fina."
+    },
+    {
+      "question": "¿Sirve un hirajawan de verano para preparar koicha (té espeso)?",
+      "answer": "No es lo habitual. El koicha se sirve tradicionalmente en cuencos de paredes más recogidas y oscuras (como Raku negro) porque al llevar muy poca agua (30–40 ml) se enfriaría demasiado rápido en un plato ancho como el hirajawan."
+    },
+    {
+      "question": "¿Qué diámetro mínimo debe tener un chawan para batir sin chocar el chasen?",
+      "answer": "Para batir con comodidad y sin desgastar las púas exteriores contra la pared, busca un diámetro interior mínimo de 11,5 cm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-preparacion-te-matcha",
+    "mejores-tazones-chawan-ceramica-matcha",
+    "mejores-tamices-coladores-furui-matcha",
+    "mejores-kits-matcha-para-regalar",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}

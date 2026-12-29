@@ -1,0 +1,257 @@
+{
+  "id": 170,
+  "slug": "hervidores-cuello-cisne-temperatura-regulable",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "temperatura-conservacion-matcha",
+  "title": "Hervidores Cuello de Cisne con Control de Temperatura",
+  "metaDescription": "Por qué el vertido lento y el ajuste exacto a 75–80 °C mejoran la espuma del matcha: comparamos Fellow Stagg EKG, Cosori y Timemore Fish Smart.",
+  "primaryKeyword": "hervidor cuello de cisne temperatura regulable te",
+  "secondaryKeywords": [
+    "hervidor cuello de cisne temperatura regulable te amazon",
+    "fellow stagg ekg",
+    "temperatura conservacion matcha"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar hervidor cuello de cisne temperatura regulable te con análisis técnico, tablas comparativas y enlaces directos a Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Fellow Stagg EKG",
+    "Cosori Gooseneck",
+    "Timemore Fish Smart Kettle"
+  ],
+  "matchaSpecBadge": {
+    "origin": "Acero inoxidable 304 + Control PID",
+    "grade": "Precisión ±1 °C (rango 40–100 °C)",
+    "waterTemp": "75 °C (usucha) / 78–80 °C (latte)",
+    "gramsPerCup": "Vertido controlado de 50–70 ml",
+    "costPerCup": "Inversión duradera (5+ años)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un hervidor eléctrico de cuello de cisne con control PID de temperatura elimina las dos causas principales de un matcha amargo y mal emulsionado: el agua hirviendo que quema los aminoácidos (L-teanina) y los chorros bruscos que salpican el polvo tamizado contra las paredes del chawan. Para uso diario, Cosori Gooseneck ofrece la mejor relación calidad-precio, Timemore Fish Smart destaca por su velocidad y Fellow Stagg EKG lidera en precisión y diseño.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de hervidores cuello de cisne para matcha en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Control de temperatura",
+      "Potencia",
+      "Función Hold",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Fellow Stagg EKG",
+        "0,9 L",
+        "Dial grado a grado (40–100 °C)",
+        "1200 W",
+        "Sí (60 min)",
+        "Puristas del diseño y precisión PID"
+      ],
+      [
+        "Cosori Gooseneck Eléctrico",
+        "0,8 L",
+        "5 presets (71–100 °C) + grados según versión",
+        "1200 W",
+        "Sí (60 min)",
+        "Mejor compra calidad-precio"
+      ],
+      [
+        "Timemore Fish Smart Kettle",
+        "0,6 L / 0,8 L",
+        "Panel táctil deslizante grado a grado",
+        "1000–1500 W",
+        "Sí (hasta 12 h según modelo)",
+        "Vertido muy vertical y respuesta rápida"
+      ],
+      [
+        "Hervidor convencional sin control",
+        "1,5–1,7 L",
+        "Solo ebullición a 100 °C",
+        "2000 W",
+        "No",
+        "No apto para matcha sin termómetro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fellow Stagg EKG Hervidor Eléctrico (0,9 L)",
+      "badge": "Referencia de precisión",
+      "bestFor": "Quienes buscan control exacto al grado, estética minimalista y vertido sedoso",
+      "category": "Hervidores Cuello de Cisne",
+      "originOrMaterial": "Acero inoxidable 304 y base mate",
+      "gradeOrType": "Control PID grado a grado (40–100 °C)",
+      "weightOrCapacity": "0,9 litros",
+      "costPerCupEstimate": "Inversión de largo plazo",
+      "priceRange": "155 € – 195 €",
+      "keySpecs": [
+        "Controlador PID que evita pasarse de la temperatura fijada",
+        "Dial giratorio muy intuitivo con pantalla LCD integrada en la base",
+        "Modo Hold durante 60 minutos para mantener el agua a 75 °C",
+        "Boquilla cuello de cisne contrapesada para flujo laminar"
+      ],
+      "pros": [
+        "Mantiene 75 °C con exactitud milimétrica sin sobrecalentar",
+        "Equilibrio del asa sobresaliente al dosificar apenas 50 ml",
+        "Materiales robustos y diseño icónico de encimera"
+      ],
+      "cons": [
+        "Precio elevado frente a Cosori",
+        "El flujo máximo es deliberadamente lento si llenas teteras grandes"
+      ],
+      "analysis": "Fellow Stagg EKG es el estándar de oro tanto en barras de café de especialidad como en cocinas dedicadas al té japonés. Su controlador PID calcula la inercia térmica de la resistencia para detener el calentamiento justo en 75 °C sin subir a 82 °C por accidente, algo vital cuando preparas un matcha ceremonial delicado. Además, su asa contrapesada y la boquilla estrecha permiten verter exactamente 50 o 60 ml en hilo fino sobre el polvo tamizado, evitando que el matcha salpique hacia el borde del cuenco antes de empezar a batir. Es caro, pero dura años.",
+      "queryES": "Fellow Stagg EKG hervidor cuello de cisne",
+      "queryUS": "Fellow Stagg EKG electric gooseneck kettle"
+    },
+    {
+      "name": "Cosori Hervidor Cuello de Cisne Eléctrico (0,8 L)",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Conseguir temperatura exacta para matcha sin gastar más de 80 euros",
+      "category": "Hervidores Cuello de Cisne",
+      "originOrMaterial": "Acero inoxidable 304 grado alimentario",
+      "gradeOrType": "5 preajustes (incluye 71 °C y 80 °C) / versión Smart",
+      "weightOrCapacity": "0,8 litros",
+      "costPerCupEstimate": "Inversión muy rentable",
+      "priceRange": "65 € – 85 €",
+      "keySpecs": [
+        "Interior 100 % acero inoxidable sin plásticos en contacto con agua caliente",
+        "Botones táctiles rápidos para té verde (71–80 °C) y mantenimiento 60 min",
+        "Potencia de 1200 W con calentamiento rápido para 250 ml",
+        "Versión Smart con ajuste grado a grado desde móvil en algunos mercados"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que el Fellow Stagg EKG",
+        "Calienta muy rápido y tiene buen aislamiento acústico",
+        "Excelente disponibilidad y soporte en Amazon"
+      ],
+      "cons": [
+        "La versión estándar salta por presets (71 °C / 80 °C) salvo el modelo Smart",
+        "El acabado mate puede marcar huellas si se manipula con manos húmedas"
+      ],
+      "analysis": "Para la inmensa mayoría de aficionados al té matcha, el Cosori Gooseneck resuelve el problema térmico por menos de la mitad de presupuesto que Fellow. Aunque el modelo clásico no incluye dial grado a grado sino cinco botones predefinidos (con un salto entre 71 °C y 80 °C, o ajuste fino en la edición Smart), ambos valores caen dentro de la ventana segura del té verde japonés. Si eliges el botón de 80 °C y viertes en un chawan a temperatura ambiente, el agua cae a 75–76 °C al tocar el polvo, logrando una extracción dulce y limpia sin esfuerzo.",
+      "queryES": "Cosori hervidor cuello de cisne temperatura regulable",
+      "queryUS": "Cosori electric gooseneck kettle temperature control"
+    },
+    {
+      "name": "Timemore Fish Smart Kettle (0,6 L / 0,8 L)",
+      "badge": "Vertido más vertical",
+      "bestFor": "Quienes prefieren panel táctil minimalista y chorro fino de precisión",
+      "category": "Hervidores Cuello de Cisne",
+      "originOrMaterial": "Acero inoxidable 304 recubierto",
+      "gradeOrType": "Control táctil grado a grado (40–100 °C)",
+      "weightOrCapacity": "0,6 L o 0,8 L",
+      "costPerCupEstimate": "Inversión media-alta",
+      "priceRange": "95 € – 130 €",
+      "keySpecs": [
+        "Barra táctil deslizante para elegir cualquier temperatura entre 40 y 100 °C",
+        "Diseño de boquilla que corta la gota al instante sin goteos",
+        "Formato compacto de 600 ml ideal para una o dos tazas",
+        "Doble pantalla LED visible incluso con poca luz"
+      ],
+      "pros": [
+        "Permite elegir exactamente 74 °C o 76 °C con un toque",
+        "La versión de 600 ml ocupa poquísimo espacio en la encimera",
+        "Flujo muy fácil de modular desde gota lenta a chorro medio"
+      ],
+      "cons": [
+        "La barra táctil requiere dedos secos para responder a la primera",
+        "Menor capacidad máxima si preparas té para cuatro personas"
+      ],
+      "analysis": "Timemore Fish Smart ocupa el punto intermedio perfecto entre Cosori y Fellow. Aporta el control exacto al grado que falta en el Cosori básico, manteniendo un precio bastante inferior al Stagg EKG. Su boquilla tiene un corte muy limpio que facilita dosificar 30 ml exactos para hacer pasta de koicha o 60 ml para usucha sin pasarse ni una gota, y la versión de 600 ml calienta la ración individual en apenas minuto y medio.",
+      "queryES": "Timemore Fish Smart hervidor cuello de cisne",
+      "queryUS": "Timemore Fish Smart electric gooseneck kettle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-temperatura-importa-en-matcha",
+      "heading": "Por qué la temperatura entre 72 °C y 80 °C cambia por completo el sabor del matcha",
+      "paragraphs": [
+        "A diferencia de una infusión de té negro que pide agua a punto de ebullición, el té matcha se consume en suspensión total: te bebes la hoja entera molida. Cuando viertes agua a 95–100 °C directamente sobre el polvo, extraes de golpe una carga excesiva de catequinas y taninos astringentes que tapan la dulzura natural de la L-teanina.",
+        "El rango óptimo se sitúa entre 72 °C y 76 °C para usucha ceremonial puro, y hasta 78–80 °C si vas a preparar un matcha latte con leche fría o bebida vegetal. Un hervidor con termostato regulable elimina la necesidad de hervir agua a 100 °C y esperar a ojo varios minutos con un termómetro externo."
+      ]
+    },
+    {
+      "id": "ventajas-reales-cuello-de-cisne",
+      "heading": "Qué aporta el cuello de cisne frente a un hervidor normal",
+      "paragraphs": [
+        "Un hervidor convencional tiene una boca ancha pensada para llenar una tetera de litro en segundos. Al intentar servir apenas 60 ml en un cuenco chawan, el agua cae con fuerza descontrolada, levanta nubes de polvo seco de matcha y deja motas pegadas a las paredes que luego cuesta deshacer.",
+        "La boquilla estrecha y curvada de un hervidor cuello de cisne reduce el caudal y convierte el chorro en un flujo laminar suave. Puedes humedecer primero el polvo con 15 ml para formar una pasta lisa y luego añadir los 45 ml restantes sin salpicar."
+      ],
+      "bullets": [
+        "Control exacto de los 50–65 ml de agua sin necesidad de jarra medidora aparte.",
+        "Menor caída térmica durante el vertido si precalientas ligeramente el bol.",
+        "Utilidad doble si también preparas café de filtro (V60, Chemex) o té verde japonés en hojas (gyokuro, sencha)."
+      ]
+    },
+    {
+      "id": "control-pid-vs-termostato-basico",
+      "heading": "Controlador PID vs presets simples: qué buscar en la ficha técnica",
+      "paragraphs": [
+        "Los hervidores más baratos cortan la resistencia cuando el sensor llega a 75 °C, pero el calor residual del metal sigue subiendo el agua hasta 81–83 °C. Los modelos con electrónica PID (como Fellow Stagg EKG o Timemore Fish Smart) pulsan la potencia de forma intermitente en los últimos grados para clavarse en la cifra elegida.",
+        "También es fundamental verificar que el interior del depósito y la tapa no tengan piezas de plástico barato en contacto directo con el vapor, apostando siempre por acero inoxidable 304 de grado alimentario."
+      ],
+      "callout": {
+        "label": "Truco térmico del chawan",
+        "text": "Si tu cuenco cerámico está frío (18–20 °C), absorberá unos 4–5 °C del agua al instante. Programa el hervidor a 78–79 °C si quieres que la mezcla real dentro del bol ronde los 74 °C ideales."
+      }
+    },
+    {
+      "id": "agua-mineral-y-mantenimiento-cal",
+      "heading": "Qué agua usar y cómo evitar que la cal estropee el cuello de cisne",
+      "paragraphs": [
+        "La boquilla estrecha de un cuello de cisne es sensible a las incrustaciones de cal si vives en una zona de agua dura. Además, el exceso de calcio y bicarbonatos apaga los matices dulces del matcha japonés.",
+        "Utiliza agua embotellada de mineralización débil o agua filtrada por jarra. Si notas depósitos blancos en el fondo de acero, realiza una descalcificación mensual hirviendo agua con una cucharadita de ácido cítrico alimentario durante diez minutos y enjuagando dos veces."
+      ]
+    },
+    {
+      "id": "capacidad-potencia-y-seguridad",
+      "heading": "Capacidad ideal (0,6 L vs 0,9 L) y función de mantenimiento",
+      "paragraphs": [
+        "Aunque un hervidor de 0,8 o 0,9 litros parezca pequeño frente a los modelos de 1,7 litros de cocina, para matcha y café de filtro es el tamaño óptimo: pesa mucho menos en la muñeca al verter despacio y calienta 300 ml en menos de dos minutos.",
+        "Asegúrate de que incluya función «Hold» de al menos 30–60 minutos y apagado automático en seco. Así puedes encenderlo al entrar a la cocina, preparar el tamiz y tener el agua exactamente a 75 °C cuando vayas a batir."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu hervidor cuello de cisne hoy",
+    "paragraphs": [
+      "La elección entre estos tres referentes depende de cuánto quieras invertir y de si también preparas café de filtro o tés en hoja delicados. Si buscas máxima fiabilidad sin pagar sobreprecio de diseño, el Cosori Gooseneck de 0,8 L ofrece interior íntegro en acero inoxidable, buen vertido y presets rápidos por menos de 85 euros.",
+      "Si valoras el ajuste grado a grado para clavar 74 °C exactos en matchas ceremoniales de Uji, da el salto al Timemore Fish Smart por su relación prestaciones-precio, o al Fellow Stagg EKG si quieres la mejor ergonomía y estética de encimera del mercado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la temperatura exacta para programar el hervidor con matcha?",
+      "answer": "Entre 75 °C y 78 °C para matcha ceremonial bebido solo con agua (usucha), y hasta 80 °C si vas a preparar matcha latte con leche fría."
+    },
+    {
+      "question": "¿Es imprescindible un hervidor cuello de cisne para hacer matcha?",
+      "answer": "No es obligatorio, pero sí el accesorio eléctrico que más mejora la consistencia diaria: evita quemar el té por agua demasiado caliente y permite medir y verter los 60 ml con suavidad sin salpicar."
+    },
+    {
+      "question": "¿El interior de Fellow, Cosori y Timemore tiene plástico?",
+      "answer": "Los tres modelos utilizan depósito interno de acero inoxidable 304 de grado alimentario, minimizando el contacto del agua caliente con plásticos."
+    },
+    {
+      "question": "¿Cuánto tarda en calentar agua para una taza de matcha?",
+      "answer": "Llenando el mínimo operativo (unos 250–300 ml), cualquiera de estos modelos alcanza los 75 °C en aproximadamente 90 a 120 segundos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hervidores-control-temperatura-matcha",
+    "mejores-basculas-precision-latas-hermeticas-matcha",
+    "mejores-termos-vasos-llevar-matcha",
+    "fellow-stagg-ekg-hervidor-temperatura-matcha",
+    "mejores-te-matcha-ceremonial-calidad-precio"
+  ]
+}
