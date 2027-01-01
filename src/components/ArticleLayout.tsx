@@ -2,8 +2,28 @@ import Link from "next/link";
 import type { ArticleCardDTO, ArticleData } from "@/lib/types";
 import { SUBTYPE_LABELS } from "@/lib/types";
 import { getClusterById, LEGAL_OWNER, SITE_DOMAIN, SITE_URL } from "@/lib/site";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import ReadingProgress from "@/components/ReadingProgress";
+
+const STATIC_PRICE_HEADER_RE =
+  /precio\s*(aprox|orientativo|estimado|medio|referencia)|rango\s*de\s*precio|^precio(\s*\(.*\))?$/i;
+
+function sanitizeArticleTable<T extends { headers: string[]; rows: string[][] }>(
+  table: T
+): T {
+  if (!table?.headers?.length) return table;
+  const keepIndices = table.headers
+    .map((h, idx) => (STATIC_PRICE_HEADER_RE.test(h.trim()) ? -1 : idx))
+    .filter((idx) => idx >= 0);
+  if (keepIndices.length === table.headers.length || keepIndices.length === 0) {
+    return table;
+  }
+  return {
+    ...table,
+    headers: keepIndices.map((idx) => table.headers[idx]),
+    rows: (table.rows || []).map((row) => keepIndices.map((idx) => row[idx] ?? "")),
+  };
+}
 
 interface ArticleLayoutProps {
   article: ArticleData;
@@ -298,17 +318,19 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                 </p>
               </section>
 
-              {/* Top Comparison Table (Transactional Above the Fold) */}
-              {article.comparisonTable && article.comparisonTable.rows?.length > 0 && (
+              {/* Top Comparison Table (Transactional Above the Fold — static price columns stripped for strict Amazon compliance) */}
+              {article.comparisonTable && article.comparisonTable.rows?.length > 0 && (() => {
+                const cleanTable = sanitizeArticleTable(article.comparisonTable);
+                return (
                 <section id="tabla-comparativa" className="scroll-mt-28 space-y-4">
                   <h2 className="ravel-h text-3xl sm:text-4xl">
-                    {article.comparisonTable.caption || "Tabla comparativa rápida."}
+                    {cleanTable.caption || "Tabla comparativa rápida."}
                   </h2>
                   <div className="overflow-x-auto rounded-3xl border border-[#100d0c]/15 bg-white shadow-sm">
                     <table className="w-full min-w-[600px] border-collapse text-left text-sm">
                       <thead className="bg-[#100d0c] text-[#ece0d8]">
                         <tr>
-                          {article.comparisonTable.headers.map((h) => (
+                          {cleanTable.headers.map((h) => (
                             <th key={h} className="px-4 py-3.5 font-mono text-xs font-bold uppercase">
                               {h}
                             </th>
@@ -316,7 +338,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                         </tr>
                       </thead>
                       <tbody className="divide-y divide-[#100d0c]/10">
-                        {article.comparisonTable.rows.map((row, rIdx) => (
+                        {cleanTable.rows.map((row, rIdx) => (
                           <tr
                             key={rIdx}
                             className="transition-colors hover:bg-[#faf5f2]"
@@ -339,9 +361,10 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                     </table>
                   </div>
                 </section>
-              )}
+                );
+              })()}
 
-              {/* Primary Amazon Products Showcase (Transactional) */}
+              {/* Primary Amazon Products Showcase (Transactional — Live ES Creators API + Hybrid Mode) */}
               {isTx && article.products && article.products.length > 0 && (
                 <section id="modelos-recomendados" className="scroll-mt-28 space-y-6">
                   <h2 className="ravel-h text-3xl sm:text-4xl">
@@ -349,11 +372,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                       ? "Ficha técnica y alternativas en Amazon."
                       : "Análisis de los productos seleccionados en Amazon."}
                   </h2>
-                  <div className="space-y-6">
-                    {article.products.map((prod, idx) => (
-                      <AmazonProductCard key={prod.name} product={prod} rankIndex={idx} />
-                    ))}
-                  </div>
+                  <AmazonLiveComparisonBlock products={article.products} showRank />
                 </section>
               )}
 
@@ -398,12 +417,14 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                       </div>
                     )}
 
-                    {sec.table && sec.table.rows?.length > 0 && (
+                    {sec.table && sec.table.rows?.length > 0 && (() => {
+                      const cleanSecTable = sanitizeArticleTable(sec.table);
+                      return (
                       <div className="overflow-x-auto rounded-3xl border border-[#100d0c]/15 bg-white shadow-sm">
                         <table className="w-full min-w-[540px] border-collapse text-left text-sm">
                           <thead className="bg-[#100d0c] text-[#ece0d8]">
                             <tr>
-                              {sec.table.headers.map((h) => (
+                              {cleanSecTable.headers.map((h) => (
                                 <th
                                   key={h}
                                   className="px-4 py-3 font-mono text-xs font-bold uppercase"
@@ -414,7 +435,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                             </tr>
                           </thead>
                           <tbody className="divide-y divide-[#100d0c]/10">
-                            {sec.table.rows.map((row, rIdx) => (
+                            {cleanSecTable.rows.map((row, rIdx) => (
                               <tr key={rIdx} className="hover:bg-[#faf5f2]">
                                 {row.map((cell, cIdx) => (
                                   <td
@@ -433,7 +454,8 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                           </tbody>
                         </table>
                       </div>
-                    )}
+                      );
+                    })()}
                   </section>
                 );
               })}
@@ -444,11 +466,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                   <h2 className="ravel-h text-3xl sm:text-4xl">
                     Producto recomendado en Amazon para esta guía.
                   </h2>
-                  <div className="space-y-5">
-                    {article.products.map((prod) => (
-                      <AmazonProductCard key={prod.name} product={prod} />
-                    ))}
-                  </div>
+                  <AmazonLiveComparisonBlock products={article.products} showRank={false} />
                 </section>
               )}
 

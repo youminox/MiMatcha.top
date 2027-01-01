@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelMatchaScrollFilm from "@/components/home/RavelMatchaScrollFilm";
 import RavelMatchaShowcaseSection from "@/components/home/RavelMatchaShowcaseSection";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import MatchaCostCalculator from "@/components/MatchaCostCalculator";
 
 export const revalidate = 86400;
@@ -101,6 +102,9 @@ export default function HomePage() {
 
       {/* 3. Interactive Cost-per-Cup & Tin Duration Calculator */}
       <MatchaCostCalculator publishedSlugs={publishedSlugs} />
+
+      {/* 3.5. Live Amazon ES Showcase (4 Flagship Matcha Niche Products) */}
+      <AmazonHomeShowcase />
 
       {/* 4. Mandatory Home Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (
